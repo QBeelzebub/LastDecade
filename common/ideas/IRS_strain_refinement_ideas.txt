@@ -1,0 +1,45 @@
+ideas = {
+	country = {
+		IRS_refined_swarm = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			equipment_bonus = {
+				rupter_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+				mangler_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+				carrier_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+				primitive_summoner_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+			}
+		}
+
+		IRS_refined_pure_line = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			equipment_bonus = {
+				vigilante_battery_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+				monarch_hunter_equipment = { soft_attack = 0.10 breakthrough = 0.10 instant = yes }
+				primitive_tozoon_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+				primitive_longarms_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+				primitive_reeker_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+				primitive_manducater_equipment = { soft_attack = 0.10 defense = 0.10 instant = yes }
+			}
+		}
+
+		IRS_refined_heavy_line = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			equipment_bonus = {
+				haunter_titan_equipment = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+				srp_marauder_equipment = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+				srp_burrower_chassis = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+				srp_bolster_chassis = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+				srp_warden_chassis = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+				srp_colony_carrier_chassis = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+				srp_dreadnaut_chassis = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+				srp_overlord_chassis = { soft_attack = 0.08 hard_attack = 0.08 defense = 0.08 instant = yes }
+			}
+		}
+	}
+}

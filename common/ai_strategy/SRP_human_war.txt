@@ -68,6 +68,7 @@ CHN_canal_war = {
 		EFH = { has_war_with = USA is_subject = no has_capitulated = no }
 		NOT = { has_global_flag = LD_panama_settled }
 		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 		NOT = { has_global_flag = LD_first_atlantic_war_ended }
 		NOT = { has_global_flag = LD_second_atlantic_war_open }
 	}

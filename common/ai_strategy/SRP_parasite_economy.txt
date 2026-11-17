@@ -23,13 +23,13 @@ parasite_unit_production = {
 	ai_strategy = {
 		type = build_army
 		id = infantry
-		value = 300
+		value = 4000
 	}
 
 	ai_strategy = {
 		type = build_army
 		id = garrison
-		value = 150
+		value = 400
 	}
 
 	ai_strategy = {
@@ -41,7 +41,7 @@ parasite_unit_production = {
 	ai_strategy = {
 		type = build_army
 		id = marines
-		value = 150
+		value = 600
 	}
 
 	ai_strategy = {
@@ -54,12 +54,6 @@ parasite_unit_production = {
 		type = equipment_production_min_factories_archetype
 		id = basic_parasite_equipment
 		value = 1
-	}
-
-	ai_strategy = {
-		type = equipment_production_min_factories_archetype
-		id = rupter_equipment
-		value = 22
 	}
 
 	ai_strategy = {
@@ -78,6 +72,45 @@ parasite_unit_production = {
 		id = srp_synaptic_ganglion
 		value = 1
 	}
+}
+
+parasite_rupter_flood = {
+	allowed = { is_full_parasite = yes }
+	enable = { NOT = { has_tech = advanced_pure_parasites } }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = rupter_equipment value = 22 }
+}
+
+parasite_rupter_trickle = {
+	allowed = { is_full_parasite = yes }
+	enable = {
+		has_tech = advanced_pure_parasites
+		NOT = { has_tech = late_preeminent_parasites }
+		NOT = { has_equipment = { rupter_equipment > 14999 } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = rupter_equipment value = 8 }
+}
+
+parasite_rupter_filler = {
+	allowed = { is_full_parasite = yes }
+	enable = {
+		has_tech = late_preeminent_parasites
+		NOT = { has_equipment = { rupter_equipment > 14999 } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = rupter_equipment value = 4 }
+}
+
+parasite_rupter_surplus = {
+	allowed = { is_full_parasite = yes }
+	enable = { has_equipment = { rupter_equipment > 14999 } }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_variant_production_factor id = rupter_equipment value = -90 }
 }
 
 parasite_primitive_early_production = {
@@ -129,7 +162,7 @@ parasite_ranger_production = {
 	enable = { has_tech = assimilated_predators }
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = build_army id = rangers_role value = 40 }
+	ai_strategy = { type = build_army id = rangers_role value = 800 }
 	ai_strategy = { type = equipment_production_min_factories_archetype id = mangler_equipment value = 2 }
 }
 
@@ -138,7 +171,7 @@ parasite_armor_deployment = {
 	enable = { has_tech = late_preeminent_parasites }
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = build_army id = armor value = 60 }
+	ai_strategy = { type = build_army id = armor value = 1500 }
 }
 
 SRP_parasite_airforce_strategy = {

@@ -1,4 +1,4 @@
-srp_public_confidence = {
+SRP_situation = {
 
     USA_congressional_emergency_resolution = {
         icon = generic_political_actions
@@ -6,6 +6,8 @@ srp_public_confidence = {
         allowed = { tag = USA }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = USA
             NOT = { is_full_parasite = yes }
         }
@@ -50,6 +52,8 @@ srp_public_confidence = {
         allowed = { tag = USA }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = USA
             NOT = { is_full_parasite = yes }
         }
@@ -96,6 +100,7 @@ srp_public_confidence = {
         allowed = { tag = USA }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = USA
             NOT = { is_full_parasite = yes }
             has_country_flag = USA_joint_containment_boards_active
@@ -121,6 +126,7 @@ srp_public_confidence = {
         allowed = { tag = USA }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = USA
             NOT = { is_full_parasite = yes }
             has_idea = USA_continental_containment_command
@@ -163,6 +169,7 @@ srp_public_confidence = {
         allowed = { tag = USA }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = USA
             NOT = { is_full_parasite = yes }
             has_country_flag = USA_northern_logistics_command_active
@@ -190,6 +197,7 @@ srp_public_confidence = {
         allowed = { tag = USA }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = USA
             NOT = { is_full_parasite = yes }
             has_country_flag = USA_anomalous_infestation_reporting

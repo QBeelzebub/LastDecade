@@ -1,4 +1,4 @@
-srp_public_confidence = {
+SRP_situation = {
 
     CHN_state_media_reassurance = {
         icon = generic_political_actions
@@ -6,6 +6,8 @@ srp_public_confidence = {
         allowed = { tag = CHN }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = CHN
             NOT = { is_full_parasite = yes }
         }
@@ -46,6 +48,8 @@ srp_public_confidence = {
         allowed = { tag = CHN }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = CHN
             NOT = { is_full_parasite = yes }
         }
@@ -87,6 +91,7 @@ srp_public_confidence = {
         allowed = { tag = CHN }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = CHN
             NOT = { is_full_parasite = yes }
         }

@@ -1,4 +1,4 @@
-IRS_phase0_operations = {
+IRS_hive = {
 	IRS_phase0_infestation_surge = {
 		icon = GFX_decision_generic_operation
 
@@ -38,6 +38,7 @@ IRS_phase0_operations = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			has_country_flag = IRS_seeding_ops_phase0_active
 			any_controlled_state = {
 				beckon_cluster > 0
@@ -76,6 +77,7 @@ IRS_phase0_operations = {
 		icon = GFX_decision_generic_operation
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			has_country_flag = IRS_emergence_ops_phase0_active
 		}
 

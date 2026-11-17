@@ -406,7 +406,41 @@ technologies = {
 			base = 3
 			modifier = { factor = 2 has_war = yes }
 		}
+
+		path = {
+			leads_to_tech = refined_pure_strains
+			research_cost_coeff = 1
+		}
 	}
+
+	refined_pure_strains = {
+		allow = {
+			is_parasite_nation = yes
+		}
+
+		research_cost = 6
+		start_year = 2029
+		force_use_small_tech_layout = yes
+
+		enable_equipments = {
+			vigilante_battery_equipment_2
+			monarch_hunter_equipment_2
+		}
+
+		categories = {
+			srp_iris_tech
+		}
+		folder = {
+			name = parasite_folder
+			position = { x = 12 y = 10 }
+		}
+
+		ai_will_do = {
+			base = 3
+			modifier = { factor = 2 has_war = yes }
+		}
+	}
+
 
 	nexus_flesh_refinement = {
 		allow = {
@@ -641,7 +675,76 @@ technologies = {
 			base = 3
 			modifier = { factor = 2 has_war = yes }
 		}
+
+		path = {
+			leads_to_tech = refined_preeminent_strains
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = apex_membrane_densification
+			research_cost_coeff = 1
+		}
 	}
+
+	refined_preeminent_strains = {
+		allow = {
+			is_parasite_nation = yes
+		}
+
+		research_cost = 8
+		start_year = 2031
+		force_use_small_tech_layout = yes
+
+		enable_equipments = {
+			haunter_titan_equipment_2
+			srp_marauder_equipment_2
+			herd_parasite_equipment_2
+			scourer_equipment_2
+			culler_equipment_2
+		}
+
+		categories = {
+			srp_iris_tech
+		}
+		folder = {
+			name = parasite_folder
+			position = { x = 20 y = 2 }
+		}
+
+		ai_will_do = {
+			base = 3
+			modifier = { factor = 2 has_war = yes }
+		}
+	}
+
+	apex_membrane_densification = {
+		allow = {
+			is_parasite_nation = yes
+		}
+
+		research_cost = 7
+		start_year = 2030
+		force_use_small_tech_layout = yes
+
+		enable_equipment_modules = {
+			srp_carapace_plating_3
+		}
+
+		categories = {
+			srp_iris_tech
+		}
+		folder = {
+			name = parasite_folder
+			position = { x = 20 y = 4 }
+		}
+
+		ai_will_do = {
+			base = 3
+			modifier = { factor = 2 has_war = yes }
+		}
+	}
+
 
 	nexus_mastery = {
 		allow = {
@@ -899,6 +1002,7 @@ technologies = {
 		force_use_small_tech_layout = yes
 
 		convoy_raiding_efficiency_factor = 0.25
+		navy_submarine_attack_factor = 0.10
 		naval_enemy_retreat_chance = -0.25
 		naval_detection = 0.10
 
@@ -1097,6 +1201,7 @@ technologies = {
 			srp_bogle_shimmer_hide
 			srp_wraith_nade_gland
 			srp_wraith_contact_aura
+			srp_wraith_phase_membrane
 			srp_succor_brood_pouch
 		}
 
@@ -1275,6 +1380,9 @@ technologies = {
 		enable_subunits = {
 			hibernal
 		}
+		enable_equipments = {
+			hibernal_equipment_1
+		}
 
 		categories = {
 			srp_iris_tech
@@ -1295,6 +1403,9 @@ technologies = {
 		enable_subunits = {
 			ancient_overlord
 		}
+		enable_equipments = {
+			ancient_overlord_equipment_1
+		}
 
 		categories = {
 			srp_iris_tech
@@ -1314,6 +1425,9 @@ technologies = {
 
 		enable_subunits = {
 			cordon
+		}
+		enable_equipments = {
+			cordon_equipment_1
 		}
 
 		categories = {
@@ -1372,6 +1486,16 @@ technologies = {
 		start_year = 2018
 		enable_subunits = { culler }
 		enable_equipments = { culler_equipment_1 }
+	}
+
+	coastal_beckon_tech = {
+		allow = { always = no }
+		research_cost = 1
+		start_year = 2018
+		enable_building = {
+			building = coastal_beckon
+			level = 6
+		}
 	}
 
 	KNX_vagrant_unlock_magistrate = {

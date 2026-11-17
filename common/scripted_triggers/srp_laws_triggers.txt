@@ -1,0 +1,1226 @@
+
+srp_law_crisis = {
+	OR = {
+		has_war = yes
+		threat > 0.25
+		has_global_flag = parasites_emerged
+		has_country_flag = srp_law_crisis_declared
+	}
+}
+
+srp_law_has_srp_emergency_powers = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_emergency_powers = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_emergency_powers_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_emergency_powers_locked }
+	NOT = { has_country_flag = srp_law_srp_emergency_powers_cooldown }
+}
+srp_law_req_srp_civil_society_intact = {
+	always = yes
+}
+srp_law_shown_srp_civil_society_intact = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_emergency_legislation = {
+	always = yes
+}
+srp_law_shown_srp_emergency_legislation = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_emergency_legislation
+	}
+}
+srp_law_req_srp_security_state = {
+	has_war_support > 0.20
+}
+srp_law_shown_srp_security_state = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_security_state
+	}
+}
+srp_law_req_srp_martial_law = {
+	has_war_support > 0.35
+}
+srp_law_shown_srp_martial_law = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_martial_law
+	}
+}
+srp_law_req_srp_total_emergency_regime = {
+	has_war = yes
+	has_war_support > 0.50
+}
+srp_law_shown_srp_total_emergency_regime = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_total_emergency_regime
+	}
+}
+
+srp_law_has_mobilization_laws = {
+	always = yes
+}
+srp_law_base_mobilization_laws = {
+	always = yes
+}
+srp_law_mobilization_laws_unlocked = {
+	NOT = { has_country_flag = srp_law_mobilization_laws_locked }
+	NOT = { has_country_flag = srp_law_mobilization_laws_cooldown }
+}
+srp_law_req_srp_professional_force = {
+	always = yes
+}
+srp_law_shown_srp_professional_force = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_selective_service = {
+	has_war_support > 0.10
+}
+srp_law_shown_srp_selective_service = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_national_service_requirement = {
+	has_war_support > 0.25
+}
+srp_law_shown_srp_national_service_requirement = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_universal_conscription = {
+	has_war_support > 0.40
+}
+srp_law_shown_srp_universal_conscription = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_nogov_every_hand_armed = {
+	always = no
+}
+srp_law_shown_srp_nogov_every_hand_armed = {
+	NOT = { is_full_parasite = yes }
+	has_idea = SRP_no_functioning_government
+}
+srp_law_req_srp_desperate_enlistment = {
+	has_war_support > 0.60
+}
+srp_law_shown_srp_desperate_enlistment = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_IRS_dormant_emergence = {
+	always = yes
+}
+srp_law_shown_IRS_dormant_emergence = {
+	tag = IRS
+}
+srp_law_req_IRS_coordinated_brood = {
+	has_country_flag = IRS_phase_1_active
+}
+srp_law_shown_IRS_coordinated_brood = {
+	tag = IRS
+}
+srp_law_req_IRS_hive_convergence = {
+	has_country_flag = IRS_phase_2_active
+}
+srp_law_shown_IRS_hive_convergence = {
+	tag = IRS
+}
+srp_law_req_IRS_total_swarm_state = {
+	has_country_flag = IRS_phase_3_active
+}
+srp_law_shown_IRS_total_swarm_state = {
+	tag = IRS
+}
+srp_law_req_KNX_minimal_strain = {
+	always = yes
+}
+srp_law_shown_KNX_minimal_strain = {
+	tag = KNX
+}
+srp_law_req_KNX_selective_cultivation = {
+	always = yes
+}
+srp_law_shown_KNX_selective_cultivation = {
+	tag = KNX
+}
+srp_law_req_KNX_full_brood_expansion = {
+	always = yes
+}
+srp_law_shown_KNX_full_brood_expansion = {
+	tag = KNX
+}
+srp_law_req_KNX_emergency_spawning = {
+	has_war_support > 0.40
+}
+srp_law_shown_KNX_emergency_spawning = {
+	tag = KNX
+}
+srp_law_req_TET_brood_spawning = {
+	always = yes
+}
+srp_law_shown_TET_brood_spawning = {
+	tag = TET
+}
+
+srp_law_has_srp_suppression = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		has_global_flag = parasites_emerged
+		NOT = { has_idea = srp_suppression_none }
+	}
+}
+srp_law_base_srp_suppression = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_suppression_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_suppression_locked }
+	NOT = { has_country_flag = srp_law_srp_suppression_cooldown }
+}
+srp_law_req_srp_suppression_none = {
+	always = yes
+}
+srp_law_shown_srp_suppression_none = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_controlled_burns_doctrine = {
+	always = yes
+}
+srp_law_shown_controlled_burns_doctrine = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_chemical_suppression_doctrine = {
+	has_tech = srp_chemical_suppression
+	check_variable = { public_panic > 149 }
+}
+srp_law_shown_chemical_suppression_doctrine = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_dirty_bomb_doctrine = {
+	has_tech = srp_rtg_program
+	check_variable = { public_panic > 299 }
+}
+srp_law_shown_dirty_bomb_doctrine = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_economy = {
+	always = yes
+}
+srp_law_base_economy = {
+	always = yes
+}
+srp_law_economy_unlocked = {
+	NOT = { has_country_flag = srp_law_economy_locked }
+	NOT = { has_country_flag = srp_law_economy_cooldown }
+}
+srp_law_req_srp_peacetime_economy = {
+	always = yes
+}
+srp_law_shown_srp_peacetime_economy = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_crisis_mobilization = {
+	has_war_support > 0.10
+}
+srp_law_shown_srp_crisis_mobilization = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_wartime_direction = {
+	has_war_support > 0.25
+}
+srp_law_shown_srp_wartime_direction = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_total_war_production = {
+	has_war_support > 0.50
+}
+srp_law_shown_srp_total_war_production = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_nogov_salvage_economy = {
+	always = no
+}
+srp_law_shown_srp_nogov_salvage_economy = {
+	NOT = { is_full_parasite = yes }
+	has_idea = SRP_no_functioning_government
+}
+srp_law_req_srp_emergency_command_economy = {
+	has_war_support > 0.70
+}
+srp_law_shown_srp_emergency_command_economy = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_IRS_passive_accumulation = {
+	always = yes
+}
+srp_law_shown_IRS_passive_accumulation = {
+	tag = IRS
+}
+srp_law_req_IRS_cultivation_focus = {
+	always = yes
+}
+srp_law_shown_IRS_cultivation_focus = {
+	tag = IRS
+}
+srp_law_req_IRS_surge_directive = {
+	check_variable = { IRS_evolution_points > 49 }
+}
+srp_law_shown_IRS_surge_directive = {
+	tag = IRS
+}
+srp_law_req_IRS_apex_consumption = {
+	check_variable = { IRS_evolution_points > 199 }
+}
+srp_law_shown_IRS_apex_consumption = {
+	tag = IRS
+}
+srp_law_req_KNX_hidden_reserve = {
+	always = yes
+}
+srp_law_shown_KNX_hidden_reserve = {
+	tag = KNX
+}
+srp_law_req_KNX_opportunist_footing = {
+	always = yes
+}
+srp_law_shown_KNX_opportunist_footing = {
+	tag = KNX
+}
+srp_law_req_KNX_active_expansion = {
+	always = yes
+}
+srp_law_shown_KNX_active_expansion = {
+	tag = KNX
+}
+srp_law_req_KNX_open_campaign = {
+	has_war_support > 0.40
+}
+srp_law_shown_KNX_open_campaign = {
+	tag = KNX
+}
+srp_law_req_TET_brood_husbandry = {
+	always = yes
+}
+srp_law_shown_TET_brood_husbandry = {
+	tag = TET
+}
+
+srp_law_has_trade_laws = {
+	always = yes
+}
+srp_law_base_trade_laws = {
+	always = yes
+}
+srp_law_trade_laws_unlocked = {
+	NOT = { has_country_flag = srp_law_trade_laws_locked }
+	NOT = { has_country_flag = srp_law_trade_laws_cooldown }
+}
+srp_law_req_srp_open_global_market = {
+	always = yes
+}
+srp_law_shown_srp_open_global_market = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_managed_imports = {
+	always = yes
+}
+srp_law_shown_srp_managed_imports = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_strategic_protectionism = {
+	OR = {
+		has_war = yes
+		has_war_support > 0.20
+	}
+}
+srp_law_shown_srp_strategic_protectionism = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_emergency_rationing = {
+	has_war = yes
+	has_war_support > 0.35
+}
+srp_law_shown_srp_emergency_rationing = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_nogov_no_exports = {
+	always = no
+}
+srp_law_shown_srp_nogov_no_exports = {
+	NOT = { is_full_parasite = yes }
+	has_idea = SRP_no_functioning_government
+}
+srp_law_req_srp_total_supply_lockdown = {
+	has_war = yes
+	has_war_support > 0.55
+}
+srp_law_shown_srp_total_supply_lockdown = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_IRS_measured_digestion = {
+	always = yes
+}
+srp_law_shown_IRS_measured_digestion = {
+	tag = IRS
+}
+srp_law_req_IRS_aggressive_absorption = {
+	check_variable = { IRS_evolution_points > 49 }
+}
+srp_law_shown_IRS_aggressive_absorption = {
+	tag = IRS
+}
+srp_law_req_IRS_total_assimilation = {
+	check_variable = { IRS_evolution_points > 149 }
+}
+srp_law_shown_IRS_total_assimilation = {
+	tag = IRS
+}
+srp_law_req_IRS_ecological_dominion = {
+	check_variable = { IRS_evolution_points > 299 }
+}
+srp_law_shown_IRS_ecological_dominion = {
+	tag = IRS
+}
+srp_law_req_KNX_complete_isolation = {
+	always = yes
+}
+srp_law_shown_KNX_complete_isolation = {
+	tag = KNX
+}
+srp_law_req_KNX_silent_observation = {
+	always = yes
+}
+srp_law_shown_KNX_silent_observation = {
+	tag = KNX
+}
+srp_law_req_KNX_selective_dialogue = {
+	always = yes
+}
+srp_law_shown_KNX_selective_dialogue = {
+	tag = KNX
+}
+srp_law_req_KNX_strategic_alignment = {
+	has_war_support > 0.20
+}
+srp_law_shown_KNX_strategic_alignment = {
+	tag = KNX
+}
+srp_law_req_TET_bound_supply = {
+	always = yes
+}
+srp_law_shown_TET_bound_supply = {
+	tag = TET
+}
+
+srp_law_has_srp_fiscal_policy = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_fiscal_policy = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_fiscal_policy_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_fiscal_policy_locked }
+	NOT = { has_country_flag = srp_law_srp_fiscal_policy_cooldown }
+}
+srp_law_req_srp_laissez_faire = {
+	always = yes
+}
+srp_law_shown_srp_laissez_faire = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_keynesian_intervention = {
+	always = yes
+}
+srp_law_shown_srp_keynesian_intervention = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_social_democracy = {
+	always = yes
+}
+srp_law_shown_srp_social_democracy = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_austerity_measures = {
+	always = yes
+}
+srp_law_shown_srp_austerity_measures = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_war_socialism = {
+	always = yes
+}
+srp_law_shown_srp_war_socialism = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_war_socialism
+	}
+}
+
+srp_law_has_srp_machine_intelligence = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		has_global_flag = srp_mi_arc_begun
+		NOT = { has_idea = srp_mi_restricted }
+	}
+}
+srp_law_base_srp_machine_intelligence = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_machine_intelligence_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_machine_intelligence_locked }
+	NOT = { has_country_flag = srp_law_srp_machine_intelligence_cooldown }
+}
+srp_law_req_srp_mi_prohibited = {
+	always = yes
+}
+srp_law_shown_srp_mi_prohibited = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_mi_restricted = {
+	always = yes
+}
+srp_law_shown_srp_mi_restricted = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_mi_licensed = {
+	has_tech = srp_compute_2
+}
+srp_law_shown_srp_mi_licensed = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_mi_integrated = {
+	has_tech = srp_compute_3
+}
+srp_law_shown_srp_mi_integrated = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_mi_unrestricted = {
+	has_tech = srp_compute_4
+}
+srp_law_shown_srp_mi_unrestricted = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_srp_press = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_press = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_press_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_press_locked }
+	NOT = { has_country_flag = srp_law_srp_press_cooldown }
+}
+srp_law_req_srp_press_free = {
+	OR = { has_government = democratic has_stability > 0.50 }
+}
+srp_law_shown_srp_press_free = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_press_emergency_broadcast = {
+	always = yes
+}
+srp_law_shown_srp_press_emergency_broadcast = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_press_emergency_broadcast
+	}
+}
+srp_law_req_srp_press_censorship = {
+	OR = {
+		NOT = { has_government = democratic }
+		has_idea = srp_emergency_legislation
+		has_idea = srp_security_state
+		has_idea = srp_martial_law
+		has_idea = srp_total_emergency_regime
+	}
+}
+srp_law_shown_srp_press_censorship = {
+	NOT = { is_full_parasite = yes }
+	OR = { srp_law_crisis = yes has_idea = srp_press_censorship NOT = { has_government = democratic } }
+}
+srp_law_req_srp_press_state_media = {
+	OR = {
+		NOT = { has_government = democratic }
+		has_idea = srp_security_state
+		has_idea = srp_martial_law
+		has_idea = srp_total_emergency_regime
+	}
+}
+srp_law_shown_srp_press_state_media = {
+	NOT = { is_full_parasite = yes }
+	OR = { srp_law_crisis = yes has_idea = srp_press_state_media NOT = { has_government = democratic } }
+}
+
+srp_law_has_srp_movement = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_movement = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_movement_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_movement_locked }
+	NOT = { has_country_flag = srp_law_srp_movement_cooldown }
+}
+srp_law_req_srp_move_free = {
+	always = yes
+}
+srp_law_shown_srp_move_free = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_move_registration = {
+	always = yes
+}
+srp_law_shown_srp_move_registration = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_move_curfews = {
+	OR = {
+		has_idea = srp_emergency_legislation
+		has_idea = srp_security_state
+		has_idea = srp_martial_law
+		has_idea = srp_total_emergency_regime
+	}
+}
+srp_law_shown_srp_move_curfews = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_move_curfews
+	}
+}
+srp_law_req_srp_move_internal_passports = {
+	OR = {
+		has_idea = srp_security_state
+		has_idea = srp_martial_law
+		has_idea = srp_total_emergency_regime
+	}
+}
+srp_law_shown_srp_move_internal_passports = {
+	NOT = { is_full_parasite = yes }
+	NOT = { original_tag = EFH }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_move_internal_passports
+	}
+}
+
+srp_law_has_srp_draft_exemptions = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_draft_exemptions = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_draft_exemptions_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_draft_exemptions_locked }
+	NOT = { has_country_flag = srp_law_srp_draft_exemptions_cooldown }
+}
+srp_law_req_srp_exempt_none = {
+	has_war_support > 0.50
+}
+srp_law_shown_srp_exempt_none = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_exempt_none
+	}
+}
+srp_law_req_srp_exempt_reserved = {
+	has_war_support > 0.20
+}
+srp_law_shown_srp_exempt_reserved = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_exempt_reserved
+	}
+}
+srp_law_req_srp_exempt_standard = {
+	always = yes
+}
+srp_law_shown_srp_exempt_standard = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_exempt_scientific = {
+	always = yes
+}
+srp_law_shown_srp_exempt_scientific = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_exempt_generous = {
+	always = yes
+}
+srp_law_shown_srp_exempt_generous = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_srp_training = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_training = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_training_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_training_locked }
+	NOT = { has_country_flag = srp_law_srp_training_cooldown }
+}
+srp_law_req_srp_train_extended = {
+	always = yes
+}
+srp_law_shown_srp_train_extended = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_train_standard = {
+	always = yes
+}
+srp_law_shown_srp_train_standard = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_train_shortened = {
+	has_war = yes
+}
+srp_law_shown_srp_train_shortened = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_train_basic_only = {
+	has_war = yes
+	has_war_support > 0.40
+}
+srp_law_shown_srp_train_basic_only = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_srp_rules_of_engagement = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_rules_of_engagement = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_rules_of_engagement_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_rules_of_engagement_locked }
+	NOT = { has_country_flag = srp_law_srp_rules_of_engagement_cooldown }
+}
+srp_law_req_srp_roe_restrictive = {
+	always = yes
+}
+srp_law_shown_srp_roe_restrictive = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_roe_standard = {
+	always = yes
+}
+srp_law_shown_srp_roe_standard = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_roe_permissive = {
+	has_war = yes
+}
+srp_law_shown_srp_roe_permissive = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_roe_free_fire = {
+	any_enemy_country = { is_full_parasite = yes }
+}
+srp_law_shown_srp_roe_free_fire = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_srp_rationing = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		NOT = { has_idea = srp_ration_none }
+	}
+}
+srp_law_base_srp_rationing = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_rationing_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_rationing_locked }
+	NOT = { has_country_flag = srp_law_srp_rationing_cooldown }
+}
+srp_law_req_srp_ration_none = {
+	always = yes
+}
+srp_law_shown_srp_ration_none = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_ration_fuel = {
+	always = yes
+}
+srp_law_shown_srp_ration_fuel = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_ration_fuel
+	}
+}
+srp_law_req_srp_ration_points = {
+	has_war_support > 0.20
+}
+srp_law_shown_srp_ration_points = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_ration_points
+	}
+}
+srp_law_req_srp_ration_total = {
+	has_war = yes
+	has_war_support > 0.40
+}
+srp_law_shown_srp_ration_total = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_ration_total
+	}
+}
+
+srp_law_has_srp_labour = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_labour = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_labour_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_labour_locked }
+	NOT = { has_country_flag = srp_law_srp_labour_cooldown }
+}
+srp_law_req_srp_labour_free = {
+	always = yes
+}
+srp_law_shown_srp_labour_free = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_labour_extended_hours = {
+	always = yes
+}
+srp_law_shown_srp_labour_extended_hours = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_labour_essential_work = {
+	has_war_support > 0.25
+}
+srp_law_shown_srp_labour_essential_work = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_labour_essential_work
+	}
+}
+srp_law_req_srp_labour_conscription = {
+	OR = {
+		has_idea = srp_martial_law
+		has_idea = srp_total_emergency_regime
+	}
+}
+srp_law_shown_srp_labour_conscription = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_labour_conscription
+	}
+}
+
+srp_law_has_srp_medical = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		NOT = { has_idea = srp_med_shared }
+	}
+}
+srp_law_base_srp_medical = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_medical_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_medical_locked }
+	NOT = { has_country_flag = srp_law_srp_medical_cooldown }
+}
+srp_law_req_srp_med_civilian_first = {
+	always = yes
+}
+srp_law_shown_srp_med_civilian_first = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_med_shared = {
+	always = yes
+}
+srp_law_shown_srp_med_shared = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_med_military_first = {
+	has_war = yes
+}
+srp_law_shown_srp_med_military_first = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_med_triage = {
+	has_war = yes
+	has_war_support > 0.40
+}
+srp_law_shown_srp_med_triage = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_srp_displaced = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_displaced = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_displaced_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_displaced_locked }
+	NOT = { has_country_flag = srp_law_srp_displaced_cooldown }
+}
+srp_law_req_srp_dp_open = {
+	always = yes
+}
+srp_law_shown_srp_dp_open = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_dp_vetted = {
+	always = yes
+}
+srp_law_shown_srp_dp_vetted = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_dp_camps = {
+	has_war_support > 0.20
+}
+srp_law_shown_srp_dp_camps = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_dp_camps
+	}
+}
+srp_law_req_srp_dp_closed = {
+	always = yes
+}
+srp_law_shown_srp_dp_closed = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_srp_civil_defence = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_civil_defence = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_civil_defence_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_civil_defence_locked }
+	NOT = { has_country_flag = srp_law_srp_civil_defence_cooldown }
+}
+srp_law_req_srp_cd_minimal = {
+	always = yes
+}
+srp_law_shown_srp_cd_minimal = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_cd_wardens = {
+	always = yes
+}
+srp_law_shown_srp_cd_wardens = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_cd_drills = {
+	has_war_support > 0.20
+}
+srp_law_shown_srp_cd_drills = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_cd_drills
+	}
+}
+srp_law_req_srp_cd_total = {
+	has_war_support > 0.35
+}
+srp_law_shown_srp_cd_total = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_cd_total
+	}
+}
+
+srp_law_has_srp_lgbt_rights = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_lgbt_rights = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_lgbt_rights_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_lgbt_rights_locked }
+	NOT = { has_country_flag = srp_law_srp_lgbt_rights_cooldown }
+}
+srp_law_req_srp_lgbt_criminalised = {
+	always = yes
+}
+srp_law_shown_srp_lgbt_criminalised = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_lgbt_unrecognised = {
+	always = yes
+}
+srp_law_shown_srp_lgbt_unrecognised = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_lgbt_civil_unions = {
+	NOT = { has_idea = srp_lgbt_criminalised }
+	has_stability > 0.40
+}
+srp_law_shown_srp_lgbt_civil_unions = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_lgbt_equal_marriage = {
+	has_government = democratic
+	has_idea = srp_lgbt_civil_unions
+	has_stability > 0.50
+}
+srp_law_shown_srp_lgbt_equal_marriage = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_lgbt_full_equality = {
+	has_government = democratic
+	has_idea = srp_lgbt_equal_marriage
+	has_stability > 0.60
+}
+srp_law_shown_srp_lgbt_full_equality = {
+	NOT = { is_full_parasite = yes }
+}
+
+srp_law_has_srp_women_service = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_women_service = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_women_service_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_women_service_locked }
+	NOT = { has_country_flag = srp_law_srp_women_service_cooldown }
+}
+srp_law_req_srp_women_excluded = {
+	always = yes
+}
+srp_law_shown_srp_women_excluded = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_women_support_roles = {
+	always = yes
+}
+srp_law_shown_srp_women_support_roles = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_women_combat_roles = {
+	NOT = { has_idea = srp_women_excluded }
+	has_stability > 0.40
+}
+srp_law_shown_srp_women_combat_roles = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_women_universal_service = {
+	has_idea = srp_women_combat_roles
+	has_war_support > 0.30
+}
+srp_law_shown_srp_women_universal_service = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_women_universal_service
+	}
+}
+
+srp_law_has_srp_education = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_education = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_education_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_education_locked }
+	NOT = { has_country_flag = srp_law_srp_education_cooldown }
+}
+srp_law_req_srp_edu_public = {
+	always = yes
+}
+srp_law_shown_srp_edu_public = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_edu_free_higher = {
+	has_stability > 0.50
+}
+srp_law_shown_srp_edu_free_higher = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_edu_technical_priority = {
+	always = yes
+}
+srp_law_shown_srp_edu_technical_priority = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_edu_technical_priority
+	}
+}
+srp_law_req_srp_edu_schools_closed = {
+	has_war = yes
+	has_war_support > 0.50
+}
+srp_law_shown_srp_edu_schools_closed = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_edu_schools_closed
+	}
+}
+
+srp_law_has_srp_penal = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_base_srp_penal = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_srp_penal_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_penal_locked }
+	NOT = { has_country_flag = srp_law_srp_penal_cooldown }
+}
+srp_law_req_srp_penal_rehabilitation = {
+	has_stability > 0.50
+}
+srp_law_shown_srp_penal_rehabilitation = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_penal_incarceration = {
+	always = yes
+}
+srp_law_shown_srp_penal_incarceration = {
+	NOT = { is_full_parasite = yes }
+}
+srp_law_req_srp_penal_labour = {
+	always = yes
+}
+srp_law_shown_srp_penal_labour = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_penal_labour
+	}
+}
+srp_law_req_srp_penal_battalions = {
+	has_war = yes
+}
+srp_law_shown_srp_penal_battalions = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_law_crisis = yes
+		has_idea = srp_penal_battalions
+	}
+}
+
+srp_law_has_srp_relay_density = {
+	is_full_parasite = yes
+}
+srp_law_base_srp_relay_density = {
+	is_full_parasite = yes
+}
+srp_law_srp_relay_density_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_relay_density_locked }
+	NOT = { has_country_flag = srp_law_srp_relay_density_cooldown }
+}
+srp_law_req_srp_relay_sparse = {
+	always = yes
+}
+srp_law_shown_srp_relay_sparse = {
+	is_full_parasite = yes
+}
+srp_law_req_srp_relay_even = {
+	always = yes
+}
+srp_law_shown_srp_relay_even = {
+	is_full_parasite = yes
+}
+srp_law_req_srp_relay_dense = {
+	always = yes
+}
+srp_law_shown_srp_relay_dense = {
+	is_full_parasite = yes
+}
+srp_law_req_srp_relay_saturated = {
+	has_war = yes
+}
+srp_law_shown_srp_relay_saturated = {
+	is_full_parasite = yes
+}
+
+srp_law_has_srp_lineage_priority = {
+	original_tag = IRS
+}
+srp_law_base_srp_lineage_priority = {
+	original_tag = IRS
+}
+srp_law_srp_lineage_priority_unlocked = {
+	NOT = { has_country_flag = srp_law_srp_lineage_priority_locked }
+	NOT = { has_country_flag = srp_law_srp_lineage_priority_cooldown }
+}
+srp_law_req_srp_lineage_none = {
+	always = yes
+}
+srp_law_shown_srp_lineage_none = {
+	original_tag = IRS
+}
+srp_law_req_srp_lineage_iris = {
+	always = yes
+}
+srp_law_shown_srp_lineage_iris = {
+	original_tag = IRS
+}
+srp_law_req_srp_lineage_vitreous = {
+	has_completed_focus = IRS_vitreous_contact
+}
+srp_law_shown_srp_lineage_vitreous = {
+	original_tag = IRS
+}
+srp_law_req_srp_lineage_tromos = {
+	has_completed_focus = IRS_tromos_contact
+}
+srp_law_shown_srp_lineage_tromos = {
+	original_tag = IRS
+}
+
+srp_cab_has_hab = {
+	original_tag = EFH
+}
+srp_cab_hab_open = {
+	has_country_flag = EFH_hyperbiology_founded
+}
+srp_cab_hab_can_hire = {
+	power_balance_value = {
+		id = EFH_power_balance
+		value < 0
+	}
+}
+srp_cab_hab_director_free = {
+	NOT = { check_variable = { srp_cab_hab_director > 0 } }
+}
+srp_cab_hab_staff_free = {
+	check_variable = { srp_cab_hab_staff_count < 4 }
+}
+srp_cab_is_seated_EFH_reinhard_voss_hab = {
+	has_country_flag = srp_cab_EFH_reinhard_voss_hab_seated
+}
+srp_cab_is_seated_EFH_ashley_woods_hab = {
+	has_country_flag = srp_cab_EFH_ashley_woods_hab_seated
+}
+srp_cab_is_seated_EFH_matthias_kroger_hab = {
+	has_country_flag = srp_cab_EFH_matthias_kroger_hab_seated
+}

@@ -1,10 +1,11 @@
 
-EFH_eurasian_coordination = {
+SRP_situation = {
 
 	EFH_sino_logistics_corridor = {
 		icon = generic_industry
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
 		}
@@ -50,6 +51,7 @@ EFH_eurasian_coordination = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
 		}
@@ -86,6 +88,7 @@ EFH_eurasian_coordination = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
 		}

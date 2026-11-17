@@ -54,18 +54,27 @@ SRP_recalc_escalation_idea = {
 
 
 SRP_escalate_low_effect = {
-	EFH = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
+	if = {
+		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
+		EFH = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 SRP_escalate_medium_effect = {
-	EFH = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
+	if = {
+		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
+		EFH = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 SRP_escalate_high_effect = {
-	EFH = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
+	if = {
+		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
+		EFH = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 SRP_escalate_summit_ratchet_effect = {
@@ -77,8 +86,11 @@ SRP_escalate_summit_ratchet_effect = {
 }
 
 SRP_escalate_drift_effect = {
-	EFH = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
+	if = {
+		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
+		EFH = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 
@@ -95,4 +107,18 @@ SRP_deescalate_medium_effect = {
 SRP_deescalate_high_effect = {
 	EFH = { add_to_variable = { EFH_USA_escalation = -20 } SRP_recalc_escalation_idea = yes }
 	USA = { add_to_variable = { EFH_USA_escalation = -20 } SRP_recalc_escalation_idea = yes }
+}
+
+LD_summit_war_preparations_effect = {
+	if = {
+		limit = { has_country_flag = LD_prep_maritimes_done }
+		add_timed_idea = { idea = LD_maritimes_forward days = 180 }
+	}
+	if = {
+		limit = {
+			country_exists = USA
+			USA = { has_country_flag = LD_prep_canadian_line_done }
+		}
+		USA = { add_timed_idea = { idea = LD_canadian_line_forward days = 180 } }
+	}
 }

@@ -1,0 +1,342 @@
+
+srp_policy_membrane_shot = {
+	icon = GFX_mio_policy_casting_specialists
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_infantry_and_support_equipment
+			has_mio_equipment_type = infantry_equipment
+			has_mio_equipment_type = support_equipment
+			has_mio_equipment_type = srp_rtg_infantry_equipment
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			ap_attack = 0.05
+		}
+	}
+}
+
+srp_policy_burn_logistics = {
+	icon = GFX_mio_policy_cutting_corners
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_artillery
+			has_mio_equipment_type = artillery_equipment
+			has_mio_equipment_type = anti_tank_equipment
+			has_mio_equipment_type = anti_air_equipment
+			has_mio_equipment_type = rocket_artillery_equipment
+			has_mio_equipment_type = srp_atgm_equipment
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			build_cost_ic = -0.05
+			soft_attack = 0.03
+		}
+	}
+}
+
+srp_policy_sealed_crew = {
+	icon = GFX_mio_policy_welding_specialists
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_light_tank
+			has_mio_equipment_type = srp_mbt_chassis
+		}
+	}
+	available = { has_mio_size > 7 }
+	equipment_bonus = {
+		same_as_mio = {
+			hardness = 0.02
+			reliability = 0.05
+		}
+	}
+}
+
+srp_policy_swarm_culling = {
+	icon = GFX_mio_policy_assembly_line_optimisers
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_infantry_and_support_equipment
+			has_mio_equipment_type = infantry_equipment
+			has_mio_equipment_type = support_equipment
+			has_mio_equipment_type = srp_rtg_infantry_equipment
+			has_mio_equipment_type = mio_cat_eq_all_artillery
+			has_mio_equipment_type = artillery_equipment
+			has_mio_equipment_type = anti_tank_equipment
+			has_mio_equipment_type = anti_air_equipment
+			has_mio_equipment_type = rocket_artillery_equipment
+			has_mio_equipment_type = srp_atgm_equipment
+			has_mio_equipment_type = mio_cat_eq_all_light_tank
+			has_mio_equipment_type = srp_mbt_chassis
+			has_mio_equipment_type = mio_cat_eq_srp_ifv
+			has_mio_equipment_type = srp_ifv_equipment
+			has_mio_equipment_type = srp_truck_equipment
+		}
+	}
+	available = { has_mio_size > 9 }
+	equipment_bonus = {
+		same_as_mio = {
+			soft_attack = 0.05
+			build_cost_ic = 0.05
+		}
+	}
+}
+
+srp_policy_cheap_hulls = {
+	icon = GFX_mio_policy_coastal_battlefleet
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_ships_no_convoys
+			has_mio_equipment_type = srp_destroyer_hull
+			has_mio_equipment_type = srp_carrier_hull
+			has_mio_equipment_type = srp_submarine_hull
+			has_mio_equipment_type = srp_battleship_hull
+			has_mio_equipment_type = IRS_devourer_hull
+			has_mio_equipment_type = IRS_abyssant_hull
+			has_mio_equipment_type = IRS_colossant_hull
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			build_cost_ic = -0.08
+			reliability = -0.04
+		}
+	}
+}
+
+srp_policy_thrust_margin = {
+	icon = GFX_mio_policy_propulsion_experimenters
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_small_plane
+			has_mio_equipment_type = mio_cat_eq_all_medium_plane
+			has_mio_equipment_type = mio_cat_eq_all_large_plane
+			has_mio_equipment_type = srp_fighter_airframe
+			has_mio_equipment_type = srp_strategic_bomber_airframe
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			maximum_speed = 0.05
+			air_range = -0.05
+		}
+	}
+}
+
+srp_policy_biomass_thrift = {
+	icon = GFX_mio_policy_cutting_corners
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_parasite_equipment
+			has_mio_equipment_type = mio_cat_eq_srp_parasite_armor
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			build_cost_ic = -0.08
+			reliability = -0.03
+		}
+	}
+}
+
+srp_policy_dense_membrane = {
+	icon = GFX_mio_policy_casting_specialists
+	allowed = { has_mio_equipment_type = mio_cat_eq_srp_parasite_armor }
+	available = { has_mio_size > 7 }
+	equipment_bonus = {
+		same_as_mio = {
+			armor_value = 0.06
+			maximum_speed = -0.05
+		}
+	}
+}
+
+srp_policy_dispatcher_sync = {
+	icon = GFX_mio_policy_experimental_development_teams
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_parasite_equipment
+			has_mio_equipment_type = mio_cat_eq_srp_parasite_armor
+		}
+	}
+	available = { has_mio_size > 9 }
+	equipment_bonus = {
+		same_as_mio = {
+			breakthrough = 0.05
+		}
+	}
+}
+
+srp_policy_ground_support_racks = {
+	icon = GFX_mio_policy_modular_assembly
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_small_plane
+			has_mio_equipment_type = mio_cat_eq_all_medium_plane
+			has_mio_equipment_type = srp_fighter_airframe
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			air_ground_attack = 0.06
+			air_agility = -0.03
+		}
+	}
+}
+
+srp_policy_airframe_hardening = {
+	icon = GFX_mio_policy_perfect_finish
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_small_plane
+			has_mio_equipment_type = mio_cat_eq_all_medium_plane
+			has_mio_equipment_type = mio_cat_eq_all_large_plane
+			has_mio_equipment_type = srp_fighter_airframe
+			has_mio_equipment_type = srp_strategic_bomber_airframe
+		}
+	}
+	available = { has_mio_size > 7 }
+	equipment_bonus = {
+		same_as_mio = {
+			reliability = 0.08
+			build_cost_ic = 0.03
+		}
+	}
+}
+
+srp_policy_extended_loiter = {
+	icon = GFX_mio_policy_wind_tunnel_pioneers
+	allowed = {
+		OR = {
+			has_mio_equipment_type = mio_cat_eq_all_large_plane
+			has_mio_equipment_type = mio_cat_eq_all_medium_plane
+			has_mio_equipment_type = srp_strategic_bomber_airframe
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			air_range = 0.08
+			maximum_speed = -0.03
+		}
+	}
+}
+
+srp_policy_quiet_running = {
+	icon = GFX_mio_policy_stable_platforms
+	allowed = {
+		OR = {
+			has_mio_equipment_type = srp_submarine_hull
+			has_mio_equipment_type = ship_hull_submarine
+			has_mio_equipment_type = IRS_devourer_hull
+			has_mio_equipment_type = IRS_abyssant_hull
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			sub_visibility = -0.08
+			naval_speed = -0.03
+		}
+	}
+}
+
+srp_policy_escort_discipline = {
+	icon = GFX_mio_policy_great_sea_keeping
+	allowed = {
+		OR = {
+			has_mio_equipment_type = srp_destroyer_hull
+			has_mio_equipment_type = mio_cat_eq_all_destroyer
+		}
+	}
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			sub_detection = 0.08
+			naval_speed = -0.03
+		}
+	}
+}
+
+srp_policy_fibre_optic_link = {
+	icon = GFX_mio_policy_mechanical_genius
+	allowed = { has_mio_equipment_type = srp_fpv_drone_equipment }
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			reliability = 0.08
+			build_cost_ic = 0.04
+		}
+	}
+}
+
+srp_policy_disposable_batteries = {
+	icon = GFX_mio_policy_cutting_corners
+	allowed = { has_mio_equipment_type = srp_fpv_drone_equipment }
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			build_cost_ic = -0.08
+			reliability = -0.04
+		}
+	}
+}
+
+srp_policy_ruthless_contracts = {
+	icon = GFX_mio_policy_ruthless_contracts
+	allowed = { always = yes }
+	available = { has_mio_size > 5 }
+	organization_modifier = {
+		military_industrial_organization_funds_gain = 0.1
+	}
+}
+
+srp_policy_vertical_integration = {
+	icon = GFX_mio_policy_vertical_integration
+	allowed = { always = yes }
+	available = { has_mio_size > 5 }
+	production_bonus = {
+		same_as_mio = {
+			production_resource_need_factor = -0.1
+		}
+	}
+}
+
+srp_policy_mechanical_genius = {
+	icon = GFX_mio_policy_mechanical_genius
+	allowed = { always = yes }
+	available = { has_mio_size > 5 }
+	equipment_bonus = {
+		same_as_mio = {
+			reliability = 0.08
+		}
+	}
+}
+
+srp_policy_assembly_line_optimisers = {
+	icon = GFX_mio_policy_assembly_line_optimisers
+	allowed = { always = yes }
+	available = { has_mio_size > 5 }
+	production_bonus = {
+		same_as_mio = {
+			production_efficiency_cap_factor = 0.05
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+}
+
+srp_policy_experimental_teams = {
+	icon = GFX_mio_policy_experimental_development_teams
+	allowed = { always = yes }
+	available = { has_mio_size > 5 }
+	organization_modifier = {
+		military_industrial_organization_research_bonus = 0.1
+	}
+}

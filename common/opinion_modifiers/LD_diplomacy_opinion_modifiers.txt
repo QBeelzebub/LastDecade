@@ -106,4 +106,17 @@ opinion_modifiers = {
 	ARU_EFH_docket = {
 		value = 15
 	}
+
+	srp_law_liberalised = {
+		value = 15
+		decay = 1
+	}
+	srp_law_crackdown = {
+		value = -15
+		decay = 1
+	}
+	srp_efh_chn_press_welcomed = {
+		value = 30
+		decay = 1
+	}
 }

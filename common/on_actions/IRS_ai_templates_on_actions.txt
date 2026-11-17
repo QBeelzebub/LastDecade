@@ -1,0 +1,17 @@
+on_actions = {
+	on_monthly_IRS = {
+		effect = {
+			if = {
+				limit = { is_ai = yes }
+				IRS_grant_ai_templates = yes
+			}
+			if = {
+				limit = {
+					is_ai = yes
+					has_tech = early_pure_parasites
+				}
+				army_experience = 10
+			}
+		}
+	}
+}

@@ -1,9 +1,11 @@
-srp_warhead_production = {
+SRP_space = {
 
 	SRP_deploy_warhead_to_active = {
 		icon = generic_industry
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
+			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
 			OR = { original_tag = EFH original_tag = USA }
 		}
 
@@ -34,6 +36,8 @@ srp_warhead_production = {
 		icon = generic_industry
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
+			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
 			OR = { original_tag = EFH original_tag = USA }
 		}
 

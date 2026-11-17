@@ -1159,7 +1159,6 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = EFH_northern_war_authorized
 			SRP_escalate_high_effect = yes
-			news_event = { id = efh.4 days = 1 }
 		}
 	}
 
@@ -1432,7 +1431,7 @@ focus_tree = {
 					occupier = USA
 					occupied = EFH
 				}
-				if = { limit = { NOT = { has_resistance = yes } } start_resistance = EFH }
+				if = { limit = { NOT = { has_resistance = yes } NOT = { is_controlled_by = EFH } } start_resistance = EFH }
 				set_resistance = 30
 				add_resistance_target = {
 					amount = 50
@@ -1888,6 +1887,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = EFH_terms_of_appointment_tt
+			hidden_effect = { play_song = "ow_i_like_it_here" }
 			EFH_bop_medium_ha_effect = yes
 			hidden_effect = {
 				set_country_flag = EFH_directorate_formed

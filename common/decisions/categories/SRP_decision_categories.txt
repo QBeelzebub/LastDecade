@@ -1,7 +1,7 @@
-srp_public_confidence = {
-	icon = generic_political_actions
-	priority = 180
-	visible_when_empty = no
+SRP_situation = {
+	icon = generic_crisis
+	priority = 300
+	visible_when_empty = yes
 
 	allowed = {
 		NOT = { SRP_is_parasite_tag = yes }
@@ -10,39 +10,13 @@ srp_public_confidence = {
 	visible = {
 		NOT = { is_full_parasite = yes }
 	}
+
+	scripted_gui = SRP_situation_ui
 }
 
-srp_national_policy = {
-	icon = generic_political_actions
-	priority = 200
-	visible_when_empty = yes
-
-	allowed = {
-		NOT = { OR = { tag = IRS tag = KNX } }
-	}
-
-	visible = {
-		has_country_flag = SRP_testing_national_policy
-	}
-
-	scripted_gui = srp_national_laws_ui
-}
-
-SRP_moon_base = {
+SRP_space = {
 	icon = generic_research
-	priority = 80
-	visible_when_empty = no
-	allowed = {
-		OR = {
-			original_tag = EFH
-			original_tag = USA
-		}
-	}
-}
-
-SRP_orbital_program = {
-	icon = generic_research
-	priority = 82
+	priority = 180
 	visible_when_empty = yes
 	allowed = {
 		OR = {
@@ -50,6 +24,8 @@ SRP_orbital_program = {
 			original_tag = USA
 		}
 	}
+
+	scripted_gui = SRP_space_ui
 }
 
 SRP_consortium = {
@@ -62,20 +38,5 @@ SRP_consortium = {
 			tag = EFH tag = USA tag = CHN tag = JAP
 			tag = OCE tag = SAC tag = AFR tag = KNX
 		}
-	}
-}
-
-srp_warhead_production = {
-	icon = generic_industry
-	priority = 81
-	visible_when_empty = no
-	allowed = {
-		OR = {
-			original_tag = EFH
-			original_tag = USA
-		}
-	}
-	visible = {
-		check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
 	}
 }

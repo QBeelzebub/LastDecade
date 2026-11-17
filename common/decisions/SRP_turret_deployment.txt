@@ -1,4 +1,4 @@
-srp_turret_deployment = {
+SRP_situation = {
 	SRP_deploy_laser_turret = {
 		icon = GFX_decision_generic_industry
 
@@ -28,6 +28,7 @@ srp_turret_deployment = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { is_full_parasite = yes }
 			has_tech = srp_laser_turret_tech
 		}

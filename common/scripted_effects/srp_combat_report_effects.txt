@@ -1,0 +1,420 @@
+
+srp_combat_hive_tier_flags_effect = {
+	if = { limit = { has_tech = assimilated_predators NOT = { has_global_flag = srp_combat_hive_assimilated } } set_global_flag = srp_combat_hive_assimilated }
+	if = { limit = { has_tech = early_primitive_parasites NOT = { has_global_flag = srp_combat_hive_primitive } } set_global_flag = srp_combat_hive_primitive }
+	if = { limit = { has_tech = late_primitive_parasites NOT = { has_global_flag = srp_combat_hive_late_primitive } } set_global_flag = srp_combat_hive_late_primitive }
+	if = { limit = { has_tech = parasite_dispatcher_fields NOT = { has_global_flag = srp_combat_hive_dispatchers } } set_global_flag = srp_combat_hive_dispatchers }
+	if = { limit = { has_tech = early_pure_parasites NOT = { has_global_flag = srp_combat_hive_early_pure } } set_global_flag = srp_combat_hive_early_pure }
+	if = { limit = { has_tech = advanced_pure_parasites NOT = { has_global_flag = srp_combat_hive_adv_pure } } set_global_flag = srp_combat_hive_adv_pure }
+	if = { limit = { has_tech = advanced_preeminent_parasites NOT = { has_global_flag = srp_combat_hive_adv_preeminent } } set_global_flag = srp_combat_hive_adv_preeminent }
+	if = { limit = { has_tech = late_preeminent_parasites NOT = { has_global_flag = srp_combat_hive_late_preeminent } } set_global_flag = srp_combat_hive_late_preeminent }
+	if = { limit = { has_tech = apex_preeminent_parasites NOT = { has_global_flag = srp_combat_hive_apex } } set_global_flag = srp_combat_hive_apex }
+	if = { limit = { has_tech = primitive_yelloweye_tech NOT = { has_global_flag = srp_combat_hive_yelloweye } } set_global_flag = srp_combat_hive_yelloweye }
+	if = { limit = { has_tech = pure_aerial_parasites NOT = { has_global_flag = srp_combat_hive_aerial_pure } } set_global_flag = srp_combat_hive_aerial_pure }
+	if = { limit = { has_tech = preeminent_aerial_parasites NOT = { has_global_flag = srp_combat_hive_aerial_preeminent } } set_global_flag = srp_combat_hive_aerial_preeminent }
+	if = { limit = { has_tech = devourer_emergence NOT = { has_global_flag = srp_combat_hive_devourers } } set_global_flag = srp_combat_hive_devourers }
+}
+
+srp_combat_hive_reports_effect = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = srp_combat_hive_cd }
+			NOT = { has_country_flag = srp_combat_40_fired }
+			casualties_k > 50
+		}
+		set_country_flag = srp_combat_40_fired
+		set_country_flag = { flag = srp_combat_hive_cd value = 1 days = 25 }
+		log = "SRPCOMBAT srp_combat.40 for [Root.GetTag], [GetDateText]"
+		country_event = { id = srp_combat.40 days = 1 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = srp_combat_hive_cd }
+			NOT = { has_country_flag = srp_combat_41_fired }
+			any_enemy_country = { has_tech = srp_rtg_rounds }
+		}
+		set_country_flag = srp_combat_41_fired
+		set_country_flag = { flag = srp_combat_hive_cd value = 1 days = 25 }
+		log = "SRPCOMBAT srp_combat.41 for [Root.GetTag], [GetDateText]"
+		country_event = { id = srp_combat.41 days = 1 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = srp_combat_hive_cd }
+			NOT = { has_country_flag = srp_combat_42_fired }
+			any_enemy_country = {
+				OR = {
+					has_tech = srp_nbc_sealing
+					has_tech = srp_mbt_chassis3
+				}
+			}
+		}
+		set_country_flag = srp_combat_42_fired
+		set_country_flag = { flag = srp_combat_hive_cd value = 1 days = 25 }
+		log = "SRPCOMBAT srp_combat.42 for [Root.GetTag], [GetDateText]"
+		country_event = { id = srp_combat.42 days = 1 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = srp_combat_hive_cd }
+			NOT = { has_country_flag = srp_combat_43_fired }
+			has_tech = devourer_convoy_hunting
+		}
+		set_country_flag = srp_combat_43_fired
+		set_country_flag = { flag = srp_combat_hive_cd value = 1 days = 25 }
+		log = "SRPCOMBAT srp_combat.43 for [Root.GetTag], [GetDateText]"
+		country_event = { id = srp_combat.43 days = 1 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = srp_combat_hive_cd }
+			NOT = { has_country_flag = srp_combat_44_fired }
+			casualties_k > 300
+		}
+		set_country_flag = srp_combat_44_fired
+		set_country_flag = { flag = srp_combat_hive_cd value = 1 days = 25 }
+		log = "SRPCOMBAT srp_combat.44 for [Root.GetTag], [GetDateText]"
+		country_event = { id = srp_combat.44 days = 1 }
+	}
+}
+
+srp_combat_human_reports_effect = {
+	if = {
+		limit = { srp_combat_in_parasite_war = yes }
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				NOT = { has_state_flag = srp_combat_was_heavy }
+				check_variable = { iris_infestation_level > 74 }
+			}
+			set_state_flag = srp_combat_was_heavy
+		}
+	}
+
+	if = {
+		limit = { NOT = { has_country_flag = srp_combat_report_cd } }
+
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_1_fired }
+				srp_combat_in_parasite_war = yes
+				srp_combat_parasite_casualties_1k = yes
+			}
+			set_country_flag = srp_combat_1_fired
+			set_country_flag = { flag = srp_combat_contact_year value = 1 days = 365 }
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.1 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.1 days = 1 }
+		}
+
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_2_fired }
+				has_country_flag = srp_combat_1_fired
+				srp_combat_parasite_casualties_20k = yes
+			}
+			set_country_flag = srp_combat_2_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.2 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.2 days = 1 }
+		}
+
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_24_fired }
+				has_country_flag = srp_combat_1_fired
+				NOT = { has_country_flag = srp_combat_contact_year }
+				srp_combat_in_parasite_war = yes
+				all_core_state = { is_controlled_by = ROOT }
+			}
+			set_country_flag = srp_combat_24_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.24 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.24 days = 1 }
+		}
+
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_3_fired }
+				has_global_flag = srp_combat_hive_assimilated
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_3_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.3 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.3 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_4_fired }
+				has_global_flag = srp_combat_hive_primitive
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_4_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.4 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.4 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_11_fired }
+				has_global_flag = srp_combat_hive_yelloweye
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_11_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.11 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.11 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_5_fired }
+				has_global_flag = srp_combat_hive_late_primitive
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_5_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.5 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.5 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_27_fired }
+				has_global_flag = srp_combat_hive_dispatchers
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_27_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.27 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.27 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_6_fired }
+				has_global_flag = srp_combat_hive_early_pure
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_6_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.6 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.6 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_7_fired }
+				has_global_flag = srp_combat_hive_adv_pure
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_7_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.7 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.7 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_14_fired }
+				has_global_flag = srp_combat_hive_devourers
+				srp_combat_in_parasite_war = yes
+				has_convoys_war_support < -0.01
+			}
+			set_country_flag = srp_combat_14_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.14 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.14 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_12_fired }
+				has_global_flag = srp_combat_hive_aerial_pure
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_12_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.12 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.12 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_8_fired }
+				has_global_flag = srp_combat_hive_adv_preeminent
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_8_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.8 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.8 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_9_fired }
+				has_global_flag = srp_combat_hive_late_preeminent
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_9_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.9 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.9 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_13_fired }
+				has_global_flag = srp_combat_hive_aerial_preeminent
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_13_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.13 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.13 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_10_fired }
+				has_global_flag = srp_combat_hive_apex
+				srp_combat_reads_hive_reports = yes
+			}
+			set_country_flag = srp_combat_10_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.10 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.10 days = 1 }
+		}
+
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_15_fired }
+				has_tech = srp_rtg_rounds
+				NOT = { original_tag = EFH }
+				NOT = { original_tag = USA }
+			}
+			set_country_flag = srp_combat_15_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.15 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.15 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_16_fired }
+				has_tech = srp_atgm_2
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_16_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.16 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.16 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_17_fired }
+				has_tech = srp_thermobaric_rockets
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_17_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.17 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.17 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_18_fired }
+				has_tech = srp_helicopter_2
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_18_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.18 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.18 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_19_fired }
+				has_tech = srp_nbc_sealing
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_19_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.19 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.19 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_20_fired }
+				has_tech = srp_point_defence_laser
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_20_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.20 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.20 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_21_fired }
+				has_tech = srp_burn_teams
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_21_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.21 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.21 days = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_22_fired }
+				has_tech = srp_drone_support_tech
+				srp_combat_in_parasite_war = yes
+			}
+			set_country_flag = srp_combat_22_fired
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.22 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.22 days = 1 }
+		}
+
+		if = {
+			limit = {
+				NOT = { has_country_flag = srp_combat_report_cd }
+				NOT = { has_country_flag = srp_combat_burn_lane_cd }
+				srp_combat_in_parasite_war = yes
+				any_owned_state = {
+					is_controlled_by = ROOT
+					has_state_flag = srp_combat_was_heavy
+					check_variable = { iris_infestation_level < 25 }
+				}
+			}
+			random_owned_state = {
+				limit = {
+					is_controlled_by = ROOT
+					has_state_flag = srp_combat_was_heavy
+					check_variable = { iris_infestation_level < 25 }
+				}
+				clr_state_flag = srp_combat_was_heavy
+				save_event_target_as = srp_combat_cleared_state
+			}
+			set_country_flag = { flag = srp_combat_burn_lane_cd value = 1 days = 180 }
+			set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+			log = "SRPCOMBAT srp_combat.23 for [Root.GetTag], [GetDateText]"
+			country_event = { id = srp_combat.23 }
+		}
+	}
+}

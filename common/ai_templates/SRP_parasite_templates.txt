@@ -49,9 +49,9 @@ parasite_infantry = {
 
 		target_template = {
 			regiments = {
-				primitive_longarms = 4
-				primitive_reeker = 3
-				rupter_pack = 6
+				primitive_longarms = 5
+				primitive_reeker = 4
+				rupter_pack = 2
 			}
 		}
 	}
@@ -103,7 +103,8 @@ parasite_infantry = {
 		target_template = {
 			regiments = {
 				monarch_hunter = 4
-				rupter_pack = 8
+				vigilante_battery = 4
+				primitive_tozoon = 4
 			}
 		}
 	}
@@ -243,8 +244,8 @@ parasite_armor = {
 
 		target_template = {
 			regiments = {
-				adapted_burrower = 4
-				rupter_pack = 8
+				adapted_burrower = 6
+				primitive_tozoon = 2
 			}
 
 			support = {
@@ -261,24 +262,23 @@ parasite_armor = {
 		reinforce_prio = 2
 
 		upgrade_prio = {
-			base = 2
+			base = 6
 
 			modifier = {
-				factor = 3
+				factor = 0.5
 				has_tech = apex_preeminent_parasites
 			}
 		}
 
 		enable = {
-			has_tech = apex_preeminent_parasites
+			has_tech = late_preeminent_parasites
 		}
 
 		target_template = {
 			regiments = {
 				adapted_warden = 2
 				adapted_bolster = 2
-				adapted_burrower = 2
-				rupter_pack = 6
+				adapted_burrower = 3
 			}
 
 			support = {
@@ -288,6 +288,69 @@ parasite_armor = {
 			regimental_support = {
 				srp_bolster_regimental = 1
 				srp_summoner_regimental = 1
+			}
+		}
+	}
+
+	parasite_apex_host = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 6
+		}
+
+		enable = {
+			has_tech = apex_preeminent_parasites
+		}
+
+		target_template = {
+			regiments = {
+				overlord = 1
+				dreadnaut = 2
+				colony_carrier = 1
+			}
+
+			support = {
+				adapted_summoner = 1
+			}
+		}
+	}
+
+	parasite_genesis_hibernal = {
+		reinforce_prio = 2
+		upgrade_prio = { base = 8 }
+		enable = { has_tech = hibernal_genesis }
+		target_template = {
+			regiments = {
+				hibernal = 2
+				monarch_hunter = 2
+				vigilante_battery = 2
+			}
+		}
+	}
+
+	parasite_genesis_cordon = {
+		reinforce_prio = 2
+		upgrade_prio = { base = 8 }
+		enable = { has_tech = cordon_genesis }
+		target_template = {
+			regiments = {
+				cordon = 2
+				monarch_hunter = 2
+				vigilante_battery = 2
+			}
+		}
+	}
+
+	parasite_genesis_ancient_overlord = {
+		reinforce_prio = 2
+		upgrade_prio = { base = 8 }
+		enable = { has_tech = ancient_overlord_genesis }
+		target_template = {
+			regiments = {
+				ancient_overlord = 2
+				monarch_hunter = 2
+				vigilante_battery = 2
 			}
 		}
 	}
@@ -338,8 +401,7 @@ parasite_rangers = {
 
 		target_template = {
 			regiments = {
-				mangler_pack = 4
-				rupter_pack = 8
+				mangler_pack = 12
 			}
 		}
 	}
@@ -362,8 +424,8 @@ parasite_rangers = {
 
 		target_template = {
 			regiments = {
-				srp_marauder = 4
-				rupter_pack = 6
+				srp_marauder = 6
+				mangler_pack = 4
 			}
 
 			regimental_support = {
@@ -401,6 +463,31 @@ parasite_landing_swarm = {
 		}
 	}
 
+	parasite_landing_host = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 3
+
+			modifier = {
+				factor = 3
+				has_tech = early_primitive_parasites
+			}
+		}
+
+		enable = {
+			has_tech = early_primitive_parasites
+		}
+
+		target_template = {
+			regiments = {
+				primitive_longarms = 4
+				primitive_reeker = 3
+				rupter_pack = 4
+			}
+		}
+	}
+
 	parasite_landing_vanguard = {
 		reinforce_prio = 2
 
@@ -419,8 +506,8 @@ parasite_landing_swarm = {
 
 		target_template = {
 			regiments = {
-				adapted_burrower = 3
-				rupter_pack = 6
+				adapted_burrower = 5
+				primitive_tozoon = 3
 			}
 		}
 	}
@@ -466,6 +553,67 @@ knx_irregulars = {
 			regiments = {
 				primitive_manducater = 6
 				rupter_pack = 4
+			}
+		}
+	}
+
+	knx_bastion = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 5
+		}
+
+		enable = {
+			has_tech = advanced_pure_parasites
+		}
+
+		target_template = {
+			regiments = {
+				rupter_pack = 4
+				vigilante_battery = 2
+				monarch_hunter = 2
+				primitive_longarms = 2
+			}
+		}
+	}
+
+	knx_culler_line = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 7
+		}
+
+		enable = {
+			has_tech = KNX_vagrant_unlock_culler
+		}
+
+		target_template = {
+			regiments = {
+				culler = 4
+				vigilante_battery = 2
+				monarch_hunter = 2
+			}
+		}
+	}
+
+	knx_magistrate_line = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 9
+		}
+
+		enable = {
+			has_tech = KNX_vagrant_unlock_magistrate
+		}
+
+		target_template = {
+			regiments = {
+				magistrate = 2
+				culler = 2
+				vigilante_battery = 2
 			}
 		}
 	}

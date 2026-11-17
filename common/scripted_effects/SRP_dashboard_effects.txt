@@ -1,0 +1,61 @@
+SRP_update_top_killers = {
+	set_variable = { SRP_killer_1_score = 0 }
+	set_variable = { SRP_killer_2_score = 0 }
+	clear_variable = SRP_killer_1
+	clear_variable = SRP_killer_2
+	every_other_country = {
+		limit = {
+			PREV = { casualties_inflicted_by = { opponent = PREV thousands > 0.99 } }
+		}
+		set_temp_variable = { srp_kill_score = 1 }
+		if = {
+			limit = { PREV = { casualties_inflicted_by = { opponent = PREV thousands > 2.99 } } }
+			set_temp_variable = { srp_kill_score = 2 }
+		}
+		if = {
+			limit = { PREV = { casualties_inflicted_by = { opponent = PREV thousands > 9.99 } } }
+			set_temp_variable = { srp_kill_score = 3 }
+		}
+		if = {
+			limit = { PREV = { casualties_inflicted_by = { opponent = PREV thousands > 29.99 } } }
+			set_temp_variable = { srp_kill_score = 4 }
+		}
+		if = {
+			limit = { PREV = { casualties_inflicted_by = { opponent = PREV thousands > 99.99 } } }
+			set_temp_variable = { srp_kill_score = 5 }
+		}
+		if = {
+			limit = { PREV = { casualties_inflicted_by = { opponent = PREV thousands > 299.99 } } }
+			set_temp_variable = { srp_kill_score = 6 }
+		}
+		if = {
+			limit = { PREV = { casualties_inflicted_by = { opponent = PREV thousands > 999.99 } } }
+			set_temp_variable = { srp_kill_score = 7 }
+		}
+		if = {
+			limit = { PREV = { casualties_inflicted_by = { opponent = PREV thousands > 2999.99 } } }
+			set_temp_variable = { srp_kill_score = 8 }
+		}
+		set_temp_variable = { srp_kill_placed = 0 }
+		if = {
+			limit = { check_variable = { var = srp_kill_score value = PREV.SRP_killer_1_score compare = greater_than } }
+			set_temp_variable = { srp_kill_placed = 1 }
+			PREV = {
+				set_variable = { SRP_killer_2 = SRP_killer_1 }
+				set_variable = { SRP_killer_2_score = SRP_killer_1_score }
+				set_variable = { SRP_killer_1 = PREV }
+				set_variable = { SRP_killer_1_score = srp_kill_score }
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { srp_kill_placed = 0 }
+				check_variable = { var = srp_kill_score value = PREV.SRP_killer_2_score compare = greater_than }
+			}
+			PREV = {
+				set_variable = { SRP_killer_2 = PREV }
+				set_variable = { SRP_killer_2_score = srp_kill_score }
+			}
+		}
+	}
+}

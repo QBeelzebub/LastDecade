@@ -341,6 +341,18 @@ guiTypes = {
 					format = center
 					Orientation = "UPPER_LEFT"
 				}
+				instantTextBoxType = {
+					name = "support_year_4"
+					position = { x = 1090 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2028"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
 
 
 
@@ -814,6 +826,18 @@ guiTypes = {
 						Orientation = "UPPER_LEFT"
 					}
 					instantTextBoxType = {
+						name = "armour_year_11"
+						position = { x = 0 y = 716 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 0}
+						text = "2032"
+						maxWidth = 80
+						maxHeight = 32
+						format = center
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
 						name = "armour_year_5"
 						position = { x = 0 y = 806 }
 						textureFile = ""
@@ -1079,7 +1103,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2020"
+						text = "2021"
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1092,7 +1116,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2021"
+						text = "2022"
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1118,7 +1142,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2024"
+						text = "2027"
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1131,7 +1155,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2025"
+						text = "2030"
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1144,7 +1168,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2026"
+						text = "2032"
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1157,7 +1181,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2027"
+						text = "2035"
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1170,7 +1194,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2028"
+						text = ""
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1183,7 +1207,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2029"
+						text = ""
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1203,7 +1227,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2020"
+						text = "2021"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1216,7 +1240,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2021"
+						text = "2022"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1242,7 +1266,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2024"
+						text = "2027"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1255,7 +1279,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2025"
+						text = "2030"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1268,7 +1292,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2026"
+						text = "2032"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1281,7 +1305,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2027"
+						text = "2035"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1294,7 +1318,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2028"
+						text = ""
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1307,7 +1331,7 @@ guiTypes = {
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2029"
+						text = ""
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -2250,6 +2274,30 @@ guiTypes = {
 					format = center
 					Orientation = "UPPER_LEFT"
 				}
+				instantTextBoxType = {
+					name = "airtech_year_4"
+					position = { x = 30 y = 533 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2027"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "airtech_year_5"
+					position = { x = 30 y = 623 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2030"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
 
 			}
 
@@ -2293,35 +2341,35 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_fighter_gen4_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 360 }
+				size = { width = 70 height = 1000 }
 				slotsize = { width = 70 height = 45 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "srp_bomber_1_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 360 }
+				size = { width = 70 height = 1000 }
 				slotsize = { width = 70 height = 45 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "srp_cas_1_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 360 }
+				size = { width = 70 height = 1000 }
 				slotsize = { width = 70 height = 45 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "srp_transport_1_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 360 }
+				size = { width = 70 height = 1000 }
 				slotsize = { width = 70 height = 45 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "srp_helicopter_1_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 360 }
+				size = { width = 70 height = 1000 }
 				slotsize = { width = 70 height = 45 }
 				format = "UP"
 			}

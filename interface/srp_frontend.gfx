@@ -50,6 +50,24 @@ spriteTypes = {
 		noOfFrames = 3
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
 	}
+	spriteType = {
+		name = "GFX_srp_menu_button_darkgreen"
+		textureFile = "gfx/interface/frontend/srp_menu_button_darkgreen.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_menu_button_steel"
+		textureFile = "gfx/interface/frontend/srp_menu_button_steel.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_menu_button_darkred"
+		textureFile = "gfx/interface/frontend/srp_menu_button_darkred.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
 
 	spriteType = {
 		name = "GFX_srp_icon_overwinter"
@@ -70,7 +88,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = "GFX_srp_ha_logo"
-		texturefile = "gfx/interface/frontend/srp_ha_logo.dds"
+		texturefile = "gfx/interface/frontend/srp_ha_logo_clear.dds"
 	}
 
 	spriteType = {
@@ -177,5 +195,362 @@ spriteTypes = {
 		textureFile = "gfx/interface/frontend/srp_lobby_filter_entry.dds"
 		noOfFrames = 2
 		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+
+	spriteType = {
+		name = "GFX_srp_escmenu_bg"
+		textureFile = "gfx/interface/frontend/srp_escmenu_bg.dds"
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+
+	spriteType = {
+		name = "GFX_srp_settings_bg"
+		textureFile = "gfx/interface/frontend/srp_settings_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_ingame_bg"
+		textureFile = "gfx/interface/frontend/srp_settings_ingame_bg.dds"
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_tab"
+		textureFile = "gfx/interface/frontend/srp_settings_tab.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_ingame_tab"
+		textureFile = "gfx/interface/frontend/srp_settings_ingame_tab.dds"
+		noOfFrames = 2
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_settings_body"
+		texturefile = "gfx/interface/frontend/srp_settings_body.dds"
+		size = { x = 464 y = 150 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_settings_row"
+		textureFile = "gfx/interface/frontend/srp_settings_row.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_checkbox"
+		textureFile = "gfx/interface/frontend/srp_settings_checkbox.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_settings_button_123"
+		textureFile = "gfx/interface/frontend/srp_settings_button_123.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_button_261"
+		textureFile = "gfx/interface/frontend/srp_settings_button_261.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_button_80"
+		textureFile = "gfx/interface/frontend/srp_settings_button_80.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_arrow_left"
+		textureFile = "gfx/interface/frontend/srp_settings_arrow_left.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_arrow_right"
+		textureFile = "gfx/interface/frontend/srp_settings_arrow_right.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_slider_left"
+		textureFile = "gfx/interface/frontend/srp_settings_slider_left.dds"
+		noOfFrames = 4
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_slider_right"
+		textureFile = "gfx/interface/frontend/srp_settings_slider_right.dds"
+		noOfFrames = 4
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_settings_slider_thumb"
+		textureFile = "gfx/interface/frontend/srp_settings_slider_thumb.dds"
+		noOfFrames = 4
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_settings_slider_track"
+		texturefile = "gfx/interface/frontend/srp_settings_slider_track.dds"
+		size = { x = 320 y = 16 }
+		borderSize = { x = 4 y = 4 }
+		tilingCenter = yes
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_srp_tile_window"
+		texturefile = "gfx/interface/frontend/srp_tile_window.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_tile_box"
+		texturefile = "gfx/interface/frontend/srp_tile_box.dds"
+		size = { x = 48 y = 48 }
+		borderSize = { x = 16 y = 16 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_tile_thin"
+		texturefile = "gfx/interface/frontend/srp_tile_thin.dds"
+		size = { x = 96 y = 96 }
+		borderSize = { x = 4 y = 4 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_load_top"
+		textureFile = "gfx/interface/frontend/srp_load_top.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_load_bottom_screen"
+		textureFile = "gfx/interface/frontend/srp_load_bottom_screen.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_load_bottom"
+		textureFile = "gfx/interface/frontend/srp_load_bottom.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_save_file_tab"
+		textureFile = "gfx/interface/frontend/srp_save_file_tab.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_srp_save_entry"
+		textureFile = "gfx/interface/frontend/srp_save_entry.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_custom_rules_button"
+		textureFile = "gfx/interface/frontend/srp_custom_rules_button.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_rules_sidepanel"
+		textureFile = "gfx/interface/frontend/srp_rules_sidepanel.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_popup_window"
+		textureFile = "gfx/interface/frontend/srp_popup_window.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_popup_header"
+		textureFile = "gfx/interface/frontend/srp_popup_header.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_text_well_325"
+		textureFile = "gfx/interface/frontend/srp_text_well_325.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_text_well_203"
+		textureFile = "gfx/interface/frontend/srp_text_well_203.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_text_well_154"
+		textureFile = "gfx/interface/frontend/srp_text_well_154.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_rules_slider_bg"
+		textureFile = "gfx/interface/frontend/srp_rules_slider_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_blue_148"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_blue_148.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_grey_148"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_grey_148.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_red_123"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_red_123.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_green_123"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_green_123.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_blue_123"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_blue_123.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_amber_123"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_amber_123.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_darkgreen_123"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_darkgreen_123.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_grey_123"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_grey_123.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_red_83"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_red_83.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_srp_cs_vig_left"
+		texturefile = "gfx/interface/frontend/srp_cs_vig_left.dds"
+		size = { x = 600 y = 2160 }
+		borderSize = { x = 0 y = 0 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_cs_vig_top"
+		texturefile = "gfx/interface/frontend/srp_cs_vig_top.dds"
+		size = { x = 3840 y = 120 }
+		borderSize = { x = 0 y = 0 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_cs_vig_bottom"
+		texturefile = "gfx/interface/frontend/srp_cs_vig_bottom.dds"
+		size = { x = 3840 y = 110 }
+		borderSize = { x = 0 y = 0 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_cs_grain"
+		texturefile = "gfx/interface/frontend/srp_cs_grain.dds"
+		size = { x = 3840 y = 2160 }
+		borderSize = { x = 0 y = 0 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_cs_column"
+		texturefile = "gfx/interface/frontend/srp_cs_column.dds"
+		size = { x = 600 y = 288 }
+		borderSize = { x = 16 y = 16 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_cs_edge_growth"
+		textureFile = "gfx/interface/frontend/srp_cs_edge_growth.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_corner_growth"
+		textureFile = "gfx/interface/frontend/srp_cs_corner_growth.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_scenario"
+		textureFile = "gfx/interface/frontend/srp_cs_scenario.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_rule"
+		textureFile = "gfx/interface/frontend/srp_cs_rule.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_rule_head"
+		textureFile = "gfx/interface/frontend/srp_cs_rule_head.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_portrait_edge"
+		textureFile = "gfx/interface/frontend/srp_cs_portrait_edge.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_flag_edge"
+		textureFile = "gfx/interface/frontend/srp_cs_flag_edge.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_row"
+		textureFile = "gfx/interface/frontend/srp_cs_row.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cs_diff_containment"
+		textureFile = "gfx/interface/frontend/srp_cs_diff_containment.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_cs_diff_breach"
+		textureFile = "gfx/interface/frontend/srp_cs_diff_breach.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_cs_diff_open_war"
+		textureFile = "gfx/interface/frontend/srp_cs_diff_open_war.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_cs_diff_collapse"
+		textureFile = "gfx/interface/frontend/srp_cs_diff_collapse.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_cs_diff_telotic"
+		textureFile = "gfx/interface/frontend/srp_cs_diff_telotic.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_cs_extend"
+		textureFile = "gfx/interface/frontend/srp_cs_extend.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_cs_start"
+		textureFile = "gfx/interface/frontend/srp_cs_start.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_teal_261"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_teal_261.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_amber_261"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_amber_261.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_purple_200"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_purple_200.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_lobby_button_grey_528"
+		textureFile = "gfx/interface/frontend/srp_lobby_button_grey_528.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
 	}
 }

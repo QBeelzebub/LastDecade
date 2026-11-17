@@ -1,0 +1,204 @@
+SAC_basin_monthly = {
+	if = {
+		limit = {
+			date > 2021.1.1
+			has_global_flag = parasites_emerged
+			NOT = { has_country_flag = SAC_primitives_spreading }
+		}
+		set_country_flag = SAC_primitives_spreading
+		country_event = { id = sac.2 days = 2 }
+	}
+	if = {
+		limit = {
+			has_country_flag = SAC_primitives_spreading
+			date < 2022.1.1
+		}
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				SAC_is_basin_state = yes
+				NOT = { check_variable = { iris_infestation_level > 19 } }
+			}
+			random_select_amount = 2
+			add_to_variable = { var = iris_infestation_level value = 35 }
+			SRP_refresh_infestation_state = yes
+		}
+	}
+
+	if = {
+		limit = {
+			has_country_flag = SAC_primitives_spreading
+			date > 2021.12.31
+			date < 2023.1.1
+		}
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				SAC_is_basin_state = yes
+				NOT = { check_variable = { iris_infestation_level > 29 } }
+			}
+			random_select_amount = 3
+			add_to_variable = { var = iris_infestation_level value = 45 }
+			SRP_refresh_infestation_state = yes
+		}
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				has_state_flag = SAC_rocado_cleared
+				NOT = { check_variable = { iris_infestation_level > 29 } }
+			}
+			random = {
+				chance = 40
+				add_to_variable = { var = iris_infestation_level value = 30 }
+				SRP_refresh_infestation_state = yes
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			date > 2021.3.1
+			has_global_flag = parasites_emerged
+			NOT = { has_country_flag = SAC_sea_lanes_closed }
+		}
+		set_country_flag = SAC_sea_lanes_closed
+		country_event = { id = sac.3 days = 1 }
+	}
+
+	if = {
+		limit = {
+			date > 2021.9.1
+			date < 2022.1.1
+			has_completed_focus = SAC_operacao_rocado
+			NOT = { has_country_flag = SAC_machete_year }
+		}
+		set_country_flag = SAC_machete_year
+		country_event = { id = sac.4 days = 1 }
+	}
+
+	if = {
+		limit = {
+			date > 2022.1.1
+			has_country_flag = SAC_primitives_spreading
+			NOT = { has_country_flag = SAC_adapted_resprout }
+		}
+		set_country_flag = SAC_adapted_resprout
+		country_event = { id = sac.5 days = 1 }
+	}
+
+	if = {
+		limit = {
+			date > 2022.4.1
+			has_country_flag = SAC_sea_lanes_closed
+			NOT = { has_country_flag = SAC_fertiliser_short }
+		}
+		set_country_flag = SAC_fertiliser_short
+		country_event = { id = sac.6 days = 1 }
+	}
+
+	if = {
+		limit = {
+			date > 2022.6.1
+			has_country_flag = SAC_sea_lanes_closed
+			NOT = { has_country_flag = SAC_venezuela_failed }
+			any_owned_state = { state = 307 }
+		}
+		set_country_flag = SAC_venezuela_failed
+		country_event = { id = sac.7 days = 1 }
+	}
+
+	if = {
+		limit = {
+			date > 2022.9.1
+			NOT = { has_country_flag = SAC_kourou_closed }
+			any_owned_state = { state = 310 }
+		}
+		set_country_flag = SAC_kourou_closed
+		country_event = { id = sac.8 days = 1 }
+	}
+
+	if = {
+		limit = {
+			date > 2023.1.1
+			has_global_flag = parasites_emerged
+			country_exists = IRS
+			NOT = { has_global_flag = SAC_basin_wave_1_started }
+		}
+		set_global_flag = SAC_basin_wave_1_started
+		country_event = { id = sac.9 days = 1 }
+	}
+	if = {
+		limit = {
+			date > 2023.7.1
+			has_global_flag = SAC_basin_wave_1_started
+			country_exists = IRS
+			NOT = { has_global_flag = SAC_basin_wave_2_started }
+		}
+		set_global_flag = SAC_basin_wave_2_started
+		country_event = { id = sac.10 days = 1 }
+	}
+
+	if = {
+		limit = {
+			date > 2023.10.1
+			has_global_flag = SAC_basin_wave_1_started
+			NOT = { has_country_flag = SAC_mats_in_sao_paulo }
+			any_owned_state = { state = 501 }
+		}
+		set_country_flag = SAC_mats_in_sao_paulo
+		country_event = { id = sac.13 days = 1 }
+	}
+
+	if = {
+		limit = {
+			country_exists = IRS
+			any_owned_state = {
+				is_controlled_by = ROOT
+				has_state_flag = SAC_basin_tide
+				check_variable = { iris_infestation_level > 99 }
+				NOT = { has_state_flag = SAC_basin_loss_pending }
+			}
+		}
+		random_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				has_state_flag = SAC_basin_tide
+				check_variable = { iris_infestation_level > 99 }
+				NOT = { has_state_flag = SAC_basin_loss_pending }
+			}
+			set_state_flag = SAC_basin_loss_pending
+			save_event_target_as = sac_basin_state
+			ROOT = { country_event = { id = sac.11 } }
+		}
+	}
+}
+
+SAC_start_basin_tide = {
+	set_state_flag = SAC_basin_tide
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = SAC_basin_tide_modifier } } }
+		add_dynamic_modifier = { modifier = SAC_basin_tide_modifier }
+	}
+	if = {
+		limit = { check_variable = { iris_infestation_level < sac_tide_seed } }
+		set_variable = { var = iris_infestation_level value = sac_tide_seed }
+	}
+	SRP_refresh_infestation_state = yes
+}
+
+SAC_lose_state_to_basin = {
+	clr_state_flag = SAC_basin_loss_pending
+	clr_state_flag = SAC_basin_tide
+	if = {
+		limit = { has_dynamic_modifier = { modifier = SAC_basin_tide_modifier } }
+		remove_dynamic_modifier = { modifier = SAC_basin_tide_modifier }
+	}
+	transfer_state_to = IRS
+	add_core_of = IRS
+	if = {
+		limit = { free_building_slots = { building = beckon_cluster size > 0 include_locked = no } }
+		add_building_construction = { type = beckon_cluster level = 1 instant_build = yes }
+	}
+	set_variable = { var = iris_infestation_level value = 100 }
+	SRP_refresh_infestation_state = yes
+}

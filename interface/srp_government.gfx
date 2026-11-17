@@ -1,0 +1,645 @@
+spriteTypes = {
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_steel"
+		texturefile = "gfx/interface/government/srp_gov_bg_steel.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_steel"
+		texturefile = "gfx/interface/government/srp_pol_face_steel.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_steel"
+		texturefile = "gfx/interface/government/srp_dec_face_steel.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_efh"
+		texturefile = "gfx/interface/government/srp_gov_bg_efh.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_efh"
+		texturefile = "gfx/interface/government/srp_pol_face_efh.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_efh"
+		texturefile = "gfx/interface/government/srp_dec_face_efh.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_hive"
+		texturefile = "gfx/interface/government/srp_gov_bg_hive.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_hive"
+		texturefile = "gfx/interface/government/srp_pol_face_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_hive"
+		texturefile = "gfx/interface/government/srp_dec_face_hive.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_knox"
+		texturefile = "gfx/interface/government/srp_gov_bg_knox.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_knox"
+		texturefile = "gfx/interface/government/srp_pol_face_knox.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_knox"
+		texturefile = "gfx/interface/government/srp_dec_face_knox.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_gov_growth_hive"
+		texturefile = "gfx/interface/government/srp_gov_growth_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_gov_growth_knox"
+		texturefile = "gfx/interface/government/srp_gov_growth_knox.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_usa"
+		texturefile = "gfx/interface/government/srp_gov_bg_usa.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_usa"
+		texturefile = "gfx/interface/government/srp_pol_face_usa.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_usa"
+		texturefile = "gfx/interface/government/srp_dec_face_usa.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_chn"
+		texturefile = "gfx/interface/government/srp_gov_bg_chn.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_chn"
+		texturefile = "gfx/interface/government/srp_pol_face_chn.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_chn"
+		texturefile = "gfx/interface/government/srp_dec_face_chn.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_aru"
+		texturefile = "gfx/interface/government/srp_gov_bg_aru.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_aru"
+		texturefile = "gfx/interface/government/srp_pol_face_aru.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_aru"
+		texturefile = "gfx/interface/government/srp_dec_face_aru.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_ind"
+		texturefile = "gfx/interface/government/srp_gov_bg_ind.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_ind"
+		texturefile = "gfx/interface/government/srp_pol_face_ind.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_ind"
+		texturefile = "gfx/interface/government/srp_dec_face_ind.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_rsf"
+		texturefile = "gfx/interface/government/srp_gov_bg_rsf.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_rsf"
+		texturefile = "gfx/interface/government/srp_pol_face_rsf.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_rsf"
+		texturefile = "gfx/interface/government/srp_dec_face_rsf.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_sac"
+		texturefile = "gfx/interface/government/srp_gov_bg_sac.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_sac"
+		texturefile = "gfx/interface/government/srp_pol_face_sac.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_sac"
+		texturefile = "gfx/interface/government/srp_dec_face_sac.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_afr"
+		texturefile = "gfx/interface/government/srp_gov_bg_afr.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_afr"
+		texturefile = "gfx/interface/government/srp_pol_face_afr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_afr"
+		texturefile = "gfx/interface/government/srp_dec_face_afr.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_asi"
+		texturefile = "gfx/interface/government/srp_gov_bg_asi.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_asi"
+		texturefile = "gfx/interface/government/srp_pol_face_asi.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_asi"
+		texturefile = "gfx/interface/government/srp_dec_face_asi.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_gov_bg_oce"
+		texturefile = "gfx/interface/government/srp_gov_bg_oce.dds"
+		size = { x = 192 y = 192 }
+		borderSize = { x = 64 y = 64 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_pol_face_oce"
+		texturefile = "gfx/interface/government/srp_pol_face_oce.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_face_oce"
+		texturefile = "gfx/interface/government/srp_dec_face_oce.dds"
+	}
+
+	spriteType = {
+		name = "GFX_srp_gov_close"
+		texturefile = "gfx/interface/government/srp_gov_close.dds"
+		effectFile = "gfx/FX/buttonstate.shader"
+	}
+	spriteType = {
+		name = "GFX_srp_pol_goal_button"
+		texturefile = "gfx/interface/government/srp_pol_goal_button.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_pol_faction_button"
+		texturefile = "gfx/interface/government/srp_pol_faction_button.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_srp_pol_bop_button"
+		texturefile = "gfx/interface/government/srp_pol_bop_button.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_gov_button_amber_172"
+		texturefile = "gfx/interface/government/srp_gov_button_amber_172.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_gov_button_blue_172"
+		texturefile = "gfx/interface/government/srp_gov_button_blue_172.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_gov_button_teal_172"
+		texturefile = "gfx/interface/government/srp_gov_button_teal_172.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_pol_idea_header"
+		texturefile = "gfx/interface/government/srp_pol_idea_header.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_category_header"
+		texturefile = "gfx/interface/government/srp_dec_category_header.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_dec_desc_tile"
+		texturefile = "gfx/interface/government/srp_dec_desc_tile.dds"
+		size = { x = 48 y = 48 }
+		borderSize = { x = 16 y = 16 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_srp_dec_item"
+		texturefile = "gfx/interface/government/srp_dec_item.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_srp_dec_event_header"
+		texturefile = "gfx/interface/government/srp_dec_event_header.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_event_item"
+		texturefile = "gfx/interface/government/srp_dec_event_item.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_select"
+		texturefile = "gfx/interface/government/srp_dec_select.dds"
+		noOfFrames = 4
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_dec_track_2"
+		texturefile = "gfx/interface/government/srp_dec_track_2.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_dec_track_3"
+		texturefile = "gfx/interface/government/srp_dec_track_3.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_srp_dec_fold"
+		texturefile = "gfx/interface/government/srp_dec_fold.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_pol_pie_ring"
+		texturefile = "gfx/interface/government/srp_pol_pie_ring.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_srp_dip_upper"
+		texturefile = "gfx/interface/government/srp_dip_upper.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_top"
+		texturefile = "gfx/interface/government/srp_dip_top.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_spirits"
+		texturefile = "gfx/interface/government/srp_dip_spirits.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_tab_bg"
+		texturefile = "gfx/interface/government/srp_dip_tab_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_relation"
+		texturefile = "gfx/interface/government/srp_dip_relation.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_opinion"
+		texturefile = "gfx/interface/government/srp_dip_opinion.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_unity"
+		texturefile = "gfx/interface/government/srp_dip_unity.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_opinion_small"
+		texturefile = "gfx/interface/government/srp_dip_opinion_small.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_leader_frame"
+		texturefile = "gfx/interface/government/srp_dip_leader_frame.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_flag_frame"
+		texturefile = "gfx/interface/government/srp_dip_flag_frame.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_binding"
+		texturefile = "gfx/interface/government/srp_dip_binding.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_list_entry"
+		texturefile = "gfx/interface/government/srp_dip_list_entry.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_header_short"
+		texturefile = "gfx/interface/government/srp_dip_header_short.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_details_header"
+		texturefile = "gfx/interface/government/srp_dip_details_header.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_pie_ring"
+		texturefile = "gfx/interface/government/srp_dip_pie_ring.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_srp_dip_tab"
+		texturefile = "gfx/interface/government/srp_dip_tab.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_dip_goal"
+		texturefile = "gfx/interface/government/srp_dip_goal.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_action"
+		texturefile = "gfx/interface/government/srp_dip_action.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_text_well_108"
+		texturefile = "gfx/interface/government/srp_text_well_108.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_gov_button_grey_221"
+		texturefile = "gfx/interface/government/srp_gov_button_grey_221.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_gov_button_teal_221"
+		texturefile = "gfx/interface/government/srp_gov_button_teal_221.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_bottom"
+		texturefile = "gfx/interface/government/srp_dip_bottom.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_efh"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_efh.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_efh"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_efh.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_efh"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_efh.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_efh"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_efh.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_efh"
+		texturefile = "gfx/interface/government/srp_dip_over_efh.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_usa"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_usa.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_usa"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_usa.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_usa"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_usa.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_usa"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_usa.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_usa"
+		texturefile = "gfx/interface/government/srp_dip_over_usa.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_chn"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_chn.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_chn"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_chn.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_chn"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_chn.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_chn"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_chn.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_chn"
+		texturefile = "gfx/interface/government/srp_dip_over_chn.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_aru"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_aru.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_aru"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_aru.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_aru"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_aru.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_aru"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_aru.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_aru"
+		texturefile = "gfx/interface/government/srp_dip_over_aru.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_ind"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_ind.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_ind"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_ind.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_ind"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_ind.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_ind"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_ind.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_ind"
+		texturefile = "gfx/interface/government/srp_dip_over_ind.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_rsf"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_rsf.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_rsf"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_rsf.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_rsf"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_rsf.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_rsf"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_rsf.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_rsf"
+		texturefile = "gfx/interface/government/srp_dip_over_rsf.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_sac"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_sac.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_sac"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_sac.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_sac"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_sac.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_sac"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_sac.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_sac"
+		texturefile = "gfx/interface/government/srp_dip_over_sac.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_afr"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_afr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_afr"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_afr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_afr"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_afr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_afr"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_afr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_afr"
+		texturefile = "gfx/interface/government/srp_dip_over_afr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_asi"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_asi.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_asi"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_asi.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_asi"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_asi.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_asi"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_asi.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_asi"
+		texturefile = "gfx/interface/government/srp_dip_over_asi.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_oce"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_oce.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_oce"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_oce.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_oce"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_oce.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_oce"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_oce.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_oce"
+		texturefile = "gfx/interface/government/srp_dip_over_oce.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_hive"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_hive"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_hive"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_hive"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_hive"
+		texturefile = "gfx/interface/government/srp_dip_over_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_l_knox"
+		texturefile = "gfx/interface/government/srp_dip_edge_l_knox.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_r_knox"
+		texturefile = "gfx/interface/government/srp_dip_edge_r_knox.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_t_knox"
+		texturefile = "gfx/interface/government/srp_dip_edge_t_knox.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_edge_b_knox"
+		texturefile = "gfx/interface/government/srp_dip_edge_b_knox.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_over_knox"
+		texturefile = "gfx/interface/government/srp_dip_over_knox.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_growth_hive"
+		texturefile = "gfx/interface/government/srp_dip_growth_hive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_dip_growth_knox"
+		texturefile = "gfx/interface/government/srp_dip_growth_knox.dds"
+	}
+}

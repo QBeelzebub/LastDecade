@@ -1,0 +1,904 @@
+guiTypes = {
+	containerWindowType = {
+		name = "srp_pol_steel"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_steel"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_steel"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_efh"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_efh"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_efh"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_usa"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_usa"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_usa"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_chn"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_chn"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_chn"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_aru"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_aru"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_aru"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_ind"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_ind"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_ind"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_rsf"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_rsf"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_rsf"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_sac"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_sac"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_sac"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_afr"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_afr"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_afr"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_asi"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_asi"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_asi"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_oce"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_oce"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_oce"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_hive"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_hive"
+		}
+		iconType = {
+			name = "growth"
+			spriteType = "GFX_srp_gov_growth_hive"
+			position = { x = 0 y = -600 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_hive"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_knox"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_knox"
+		}
+		iconType = {
+			name = "growth"
+			spriteType = "GFX_srp_gov_growth_knox"
+			position = { x = 0 y = -600 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_pol_face_knox"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_steel"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_steel"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_steel"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_efh"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_efh"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_efh"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_usa"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_usa"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_usa"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_chn"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_chn"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_chn"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_aru"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_aru"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_aru"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_ind"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_ind"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_ind"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_rsf"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_rsf"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_rsf"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_sac"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_sac"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_sac"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_afr"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_afr"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_afr"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_asi"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_asi"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_asi"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_oce"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_oce"
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_oce"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_hive"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_hive"
+		}
+		iconType = {
+			name = "growth"
+			spriteType = "GFX_srp_gov_growth_hive"
+			position = { x = 0 y = -600 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_hive"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dec_knox"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_gov_bg_knox"
+		}
+		iconType = {
+			name = "growth"
+			spriteType = "GFX_srp_gov_growth_knox"
+			position = { x = 0 y = -600 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "face"
+			spriteType = "GFX_srp_dec_face_knox"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dip_efh"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_efh"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_efh"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_efh"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_efh"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_efh"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_usa"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_usa"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_usa"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_usa"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_usa"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_usa"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_chn"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_chn"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_chn"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_chn"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_chn"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_chn"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_aru"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_aru"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_aru"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_aru"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_aru"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_aru"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_ind"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_ind"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_ind"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_ind"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_ind"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_ind"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_rsf"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_rsf"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_rsf"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_rsf"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_rsf"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_rsf"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_sac"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_sac"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_sac"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_sac"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_sac"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_sac"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_afr"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_afr"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_afr"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_afr"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_afr"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_afr"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_asi"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_asi"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_asi"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_asi"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_asi"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_asi"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_oce"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_oce"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_oce"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_oce"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_oce"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_oce"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_hive"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "growth"
+			spriteType = "GFX_srp_dip_growth_hive"
+			position = { x = 0 y = -600 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_hive"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_hive"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_hive"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_hive"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_hive"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "srp_dip_knox"
+		position = { x = 0 y = -50 }
+		size = { width = 550 height = 100%% }
+		iconType = {
+			name = "growth"
+			spriteType = "GFX_srp_dip_growth_knox"
+			position = { x = 0 y = -600 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "over"
+			spriteType = "GFX_srp_dip_over_knox"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_l"
+			spriteType = "GFX_srp_dip_edge_l_knox"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_r"
+			spriteType = "GFX_srp_dip_edge_r_knox"
+			position = { x = -8 y = 0 }
+			Orientation = "UPPER_RIGHT"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_t"
+			spriteType = "GFX_srp_dip_edge_t_knox"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "edge_b"
+			spriteType = "GFX_srp_dip_edge_b_knox"
+			position = { x = 0 y = -8 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+}

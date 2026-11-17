@@ -66,4 +66,23 @@ equipments = {
 			chromium = 1
 		}
 	}
+
+	srp_fpv_drone_equipment_3 = {
+		year = 2028
+		archetype = srp_fpv_drone_equipment
+		parent = srp_fpv_drone_equipment_2
+		priority = 16
+		visual_level = 1
+		reliability = 0.82
+		defense = 3
+		breakthrough = 4
+		soft_attack = 7
+		hard_attack = 3
+		ap_attack = 12
+		build_cost_ic = 4.5
+		resources = {
+			aluminium = 1
+			chromium = 1
+		}
+	}
 }

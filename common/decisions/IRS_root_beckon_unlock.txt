@@ -1,9 +1,10 @@
-irs_root_beckon_discovery = {
+IRS_hive = {
 
 	IRS_discover_boreic = {
 		icon = GFX_decision_generic_construction
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			original_tag = IRS
 			NOT = { has_country_flag = IRS_boreic_discovered }
 		}
@@ -28,6 +29,7 @@ irs_root_beckon_discovery = {
 		icon = GFX_decision_generic_construction
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			original_tag = IRS
 			NOT = { has_country_flag = IRS_alclidic_discovered }
 		}
@@ -52,6 +54,7 @@ irs_root_beckon_discovery = {
 		icon = GFX_decision_generic_construction
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			original_tag = IRS
 			NOT = { has_country_flag = IRS_sinic_discovered }
 		}
@@ -76,6 +79,7 @@ irs_root_beckon_discovery = {
 		icon = GFX_decision_generic_construction
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			original_tag = IRS
 			NOT = { has_country_flag = IRS_tethysic_discovered }
 		}
@@ -101,6 +105,7 @@ irs_root_beckon_discovery = {
 		icon = GFX_decision_generic_construction
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			original_tag = IRS
 			NOT = { has_country_flag = IRS_ferritic_discovered }
 		}
@@ -125,6 +130,7 @@ irs_root_beckon_discovery = {
 		icon = GFX_decision_generic_construction
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			original_tag = IRS
 			NOT = { has_country_flag = IRS_plutonic_discovered }
 		}

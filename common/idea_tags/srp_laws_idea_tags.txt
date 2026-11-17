@@ -1,0 +1,43 @@
+
+idea_categories = {
+	srp_laws = {
+		slot = srp_emergency_powers
+		slot = mobilization_laws
+		slot = srp_suppression
+		slot = economy
+		slot = trade_laws
+		slot = srp_fiscal_policy
+		slot = srp_machine_intelligence
+		slot = srp_press
+		slot = srp_movement
+		slot = srp_draft_exemptions
+		slot = srp_training
+		slot = srp_rules_of_engagement
+		slot = srp_rationing
+		slot = srp_labour
+		slot = srp_medical
+		slot = srp_displaced
+		slot = srp_civil_defence
+		slot = srp_lgbt_rights
+		slot = srp_women_service
+		slot = srp_education
+		slot = srp_penal
+		slot = srp_relay_density
+		slot = srp_lineage_priority
+		politics_tab = no
+		ledger = civilian
+		cost = 150
+		removal_cost = -1
+	}
+	srp_cabinet_hab = {
+		character_slot = srp_hab_director
+		character_slot = srp_hab_staff
+		character_slot = srp_hab_staff
+		character_slot = srp_hab_staff
+		character_slot = srp_hab_staff
+		politics_tab = no
+		ledger = civilian
+		cost = 100
+		removal_cost = 0
+	}
+}

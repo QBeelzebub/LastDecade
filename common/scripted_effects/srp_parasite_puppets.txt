@@ -90,6 +90,14 @@ IRS_tethysic_landfall = {
 		add_extra_state_shared_building_slots = 4
 		add_building_construction = { type = beckon_cluster level = 4 instant_build = yes }
 		add_building_construction = { type = naval_base level = 2 province = 1398 instant_build = yes }
+		set_building_level = {
+			type = bunker
+			level = 4
+			province = {
+				all_provinces = yes
+				level < 4
+			}
+		}
 	}
 
 	release_puppet = TET
@@ -103,8 +111,8 @@ IRS_tethysic_landfall = {
 		TET_brood_baseline = yes
 		set_country_flag = TET_landed_from_the_sea
 		set_technology = { early_primitive_parasites = 1 popup = no }
-		add_equipment_to_stockpile = { type = rupter_equipment_1 amount = 6000 producer = IRS }
-		add_equipment_to_stockpile = { type = primitive_reeker_equipment_1 amount = 400 producer = IRS }
+		add_equipment_to_stockpile = { type = rupter_equipment_1 amount = 12000 producer = IRS }
+		add_equipment_to_stockpile = { type = primitive_reeker_equipment_1 amount = 12000 producer = IRS }
 		load_oob = "TET_landfall"
 	}
 

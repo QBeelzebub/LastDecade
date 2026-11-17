@@ -124,28 +124,12 @@ news_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit" }
 		set_global_flag = LD_second_summit_convened
 		if = {
 			limit = { original_tag = EFH }
-			set_country_flag = { flag = LD_summit_cd value = 1 days = 120 }
-		}
-		if = {
-			limit = {
-				original_tag = EFH
-				OR = {
-					check_variable = { EFH_USA_escalation > 79 }
-					AND = {
-						has_country_flag = EFH_northern_war_authorized
-						check_variable = { EFH_USA_escalation > 64 }
-					}
-				}
-			}
-			country_event = { id = efh.20 days = 1 }
-		}
-		if = {
-			limit = {
-				original_tag = EFH
-				NOT = {
+			if = {
+				limit = {
 					OR = {
 						check_variable = { EFH_USA_escalation > 79 }
 						AND = {
@@ -154,8 +138,36 @@ news_event = {
 						}
 					}
 				}
+				country_event = { id = efh.20 days = 1 }
 			}
-			country_event = { id = efh.22 days = 1 }
+			if = {
+				limit = {
+					check_variable = { EFH_USA_escalation > 64 }
+					check_variable = { EFH_USA_escalation < 80 }
+					NOT = { has_country_flag = EFH_northern_war_authorized }
+				}
+				country_event = { id = efh.25 days = 1 }
+			}
+			if = {
+				limit = {
+					check_variable = { EFH_USA_escalation > 49 }
+					check_variable = { EFH_USA_escalation < 65 }
+					check_variable = { EFH_summit_holds > 2 }
+				}
+				country_event = { id = efh.25 days = 1 }
+			}
+			if = {
+				limit = {
+					check_variable = { EFH_USA_escalation > 49 }
+					check_variable = { EFH_USA_escalation < 65 }
+					NOT = { check_variable = { EFH_summit_holds > 2 } }
+				}
+				country_event = { id = efh.22 days = 1 }
+			}
+			if = {
+				limit = { check_variable = { EFH_USA_escalation < 50 } }
+				news_event = { id = efh.27 days = 1 }
+			}
 		}
 	}
 
@@ -172,8 +184,12 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit_no_agreement" }
 		add_to_variable = { EFH_summit_holds = 1 }
 		SRP_escalate_summit_ratchet_effect = yes
+		if = { limit = { check_variable = { EFH_summit_holds = 1 } } set_global_flag = LD_summit_3_booked }
+		if = { limit = { check_variable = { EFH_summit_holds = 2 } } set_global_flag = LD_summit_4_booked }
+		if = { limit = { check_variable = { EFH_summit_holds = 3 } } set_global_flag = LD_summit_5_booked }
 	}
 
 	option = {
@@ -301,8 +317,12 @@ country_event = {
 		NOT = { has_global_flag = LD_panama_war_opened }
 		NOT = { has_global_flag = LD_panama_settled }
 		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 	}
-	immediate = { set_global_flag = LD_atlantic_nuclear_opened }
+	immediate = {
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|atlantic_war_nuclear" }
+		set_global_flag = LD_atlantic_nuclear_opened
+	}
 	option = {
 		name = efh.20.a
 		declare_war_on = {
@@ -312,11 +332,121 @@ country_event = {
 		276 = { add_dynamic_modifier = { modifier = fallout_thermonuclear } }
 		357 = { add_dynamic_modifier = { modifier = fallout_thermonuclear } }
 		add_ideas = EFH_nuclear_war_rally
-		add_ideas = EFH_nuclear_war_blowback
+		if = {
+			limit = { has_country_flag = LD_prep_evacuation_done }
+			add_timed_idea = { idea = EFH_nuclear_war_blowback days = 365 }
+		}
+		if = {
+			limit = { NOT = { has_country_flag = LD_prep_evacuation_done } }
+			add_ideas = EFH_nuclear_war_blowback
+		}
+		LD_summit_war_preparations_effect = yes
 		USA = { add_ideas = USA_nuclear_war_shock }
 		CHN = { country_event = { id = world.1 days = 1 } }
 		SAC = { country_event = { id = world.1 days = 1 } }
 		IRS = { country_event = { id = irs.1 days = 1 } }
+	}
+}
+
+country_event = {
+	id = efh.25
+	title = efh.25.t
+	desc = efh.25.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	trigger = {
+		tag = EFH
+		country_exists = USA
+		NOT = { has_war_with = USA }
+		NOT = { is_in_faction_with = USA }
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+	}
+	immediate = {
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|atlantic_war_conventional" }
+		set_global_flag = LD_atlantic_conventional_opened
+	}
+	option = {
+		name = efh.25.a
+		declare_war_on = {
+			target = USA
+			type = annex_everything
+		}
+		if = {
+			limit = { has_country_flag = LD_prep_evacuation_done }
+			add_stability = 0.03
+		}
+		LD_summit_war_preparations_effect = yes
+		CHN = { country_event = { id = world.1 days = 1 } }
+		SAC = { country_event = { id = world.1 days = 1 } }
+		IRS = { country_event = { id = irs.1 days = 1 } }
+	}
+}
+
+news_event = {
+	id = efh.26
+	major = yes
+	title = efh.26.t
+	desc = efh.26.d
+	picture = GFX_news_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = efh.26.a
+	}
+}
+
+news_event = {
+	id = efh.27
+	major = yes
+	title = efh.27.t
+	desc = efh.27.d
+	picture = GFX_news_event_generic_sign_treaty2
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { original_tag = EFH }
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit_holds" }
+			set_global_flag = LD_summit_settled
+			add_political_power = 50
+			SRP_deescalate_low_effect = yes
+			if = {
+				limit = { country_exists = USA }
+				USA = { add_political_power = 50 }
+			}
+		}
+	}
+
+	option = {
+		name = efh.27.a
+	}
+}
+
+news_event = {
+	id = efh.28
+	major = yes
+	title = efh.28.t
+	desc = efh.28.d
+	picture = GFX_news_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|six_weeks_end" } }
+
+	option = {
+		name = efh.28.a
+		ai_chance = { base = 70 }
+		if = {
+			limit = { OR = { original_tag = EFH original_tag = USA } }
+			add_war_support = 0.02
+		}
+	}
+	option = {
+		name = efh.28.b
+		ai_chance = { base = 30 }
+		trigger = { OR = { original_tag = EFH original_tag = USA } }
+		add_political_power = -25
+		SRP_deescalate_low_effect = yes
 	}
 }
 
@@ -391,6 +521,8 @@ country_event = {
 	desc = efh.30.d
 	picture = GFX_report_event_generic_sign_treaty2
 	is_triggered_only = yes
+
+	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|integration_agreement" } }
 
 	option = {
 		name = efh.30.a

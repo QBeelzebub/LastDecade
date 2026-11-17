@@ -3,7 +3,7 @@ KNX_vagrant_genome_mio = {
 	icon = GFX_idea_generic_electronics_concern_2
 
 	allowed = { original_tag = KNX }
-	equipment_type = { basic_parasite_equipment pure_parasite_equipment preeminent_parasite_equipment }
+	equipment_type = { basic_parasite_equipment pure_parasite_equipment preeminent_parasite_equipment arbiter_equipment culler_equipment magistrate_equipment }
 	research_categories = { infantry_weapons }
 
 	initial_trait = {
@@ -145,5 +145,70 @@ KNX_vagrant_genome_mio = {
 		}
 
 		ai_will_do = { base = 5 }
+	}
+
+	trait = {
+		token = KNX_vagrant_root_bastion
+		name = KNX_vagrant_root_bastion
+		icon = GFX_generic_mio_department_icon_infantry_quality
+
+		position = { x = 1 y = 0 }
+		relative_position_id = KNX_vagrant_culler_protocol
+		all_parents = { KNX_vagrant_culler_protocol }
+
+		available = {
+			KNX = {
+				any_owned_state = {
+					has_dynamic_modifier = { modifier = knx_root_stronghold }
+				}
+			}
+		}
+
+		equipment_bonus = {
+			defense = 0.1
+		}
+		ai_will_do = { base = 3 }
+	}
+
+	trait = {
+		token = KNX_vagrant_culler_lines
+		name = KNX_vagrant_culler_lines
+		icon = GFX_generic_mio_department_icon_infantry_quality
+
+		position = { x = 0 y = 1 }
+		relative_position_id = KNX_vagrant_culler_protocol
+		all_parents = { KNX_vagrant_culler_protocol }
+
+		available = {
+			KNX = { has_tech = KNX_vagrant_unlock_culler }
+		}
+
+		equipment_bonus = {
+			build_cost_ic = -0.08
+		}
+		ai_will_do = { base = 3 }
+	}
+
+	trait = {
+		token = KNX_vagrant_long_horizon
+		name = KNX_vagrant_long_horizon
+		icon = GFX_generic_mio_department_icon_infantry_quality
+
+		position = { x = 0 y = 1 }
+		relative_position_id = KNX_vagrant_sovereignty
+		all_parents = { KNX_vagrant_sovereignty }
+
+		special_trait_background = yes
+
+		equipment_bonus = {
+			defense = 0.05
+			soft_attack = 0.05
+			reliability = 0.05
+		}
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 3 }
 	}
 }

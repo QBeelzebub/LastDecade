@@ -16,7 +16,10 @@ IRS_naval_swarm_strategy = {
 	ai_strategy = { type = naval_invasion_dominance_weight value = 40 }
 
 	ai_strategy = { type = naval_mission_threshold  id = MISSION_NAVAL_INVASION_SUPPORT  value = -100 }
-	ai_strategy = { type = naval_mission_threshold  id = MISSION_PATROL                  value = -100 }
+	ai_strategy = { type = naval_mission_threshold  id = MISSION_PATROL                  value = -190 }
+	ai_strategy = { type = naval_mission_threshold  id = MISSION_STRIKE_FORCE            value = -190 }
+	ai_strategy = { type = naval_mission_threshold  id = MISSION_CONVOY_RAIDING          value = -190 }
+	ai_strategy = { type = naval_mission_threshold  id = MISSION_CONVOY_ESCORT           value = -100 }
 
 	ai_strategy = { type = equipment_production_min_factories_archetype id = IRS_devourer_hull value = 8 }
 	ai_strategy = { type = equipment_production_min_factories id = submarine value = 8 }
@@ -25,7 +28,7 @@ IRS_naval_swarm_strategy = {
 
 IRS_convoy_war = {
 	allowed = { original_tag = IRS }
-	enable = { NOT = { has_war_with = SAC } }
+	enable = { always = yes }
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = convoy_raiding_target  id = EFH  value = 100 }
@@ -47,71 +50,90 @@ IRS_convoy_crossing = {
 	ai_strategy = { type = convoy_raiding_target  id = SAC  value = 100 }
 }
 
-
-IRS_colossant_quota = {
+IRS_supply_chain_war = {
 	allowed = { original_tag = IRS }
-	enable = { has_navy_size = { size < 16 type = capital_ship } }
+	enable = {
+		OR = {
+			has_war_with = EFH
+			has_war_with = CHN
+			has_war_with = SAC
+		}
+	}
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = unit_ratio                    id = capital_ship value = 60 }
-	ai_strategy = { type = equipment_production_min_factories_archetype id = IRS_colossant_hull value = 5 }
-	ai_strategy = { type = equipment_production_factor  id = capital_ship value = 100 }
+	ai_strategy = { type = naval_convoy_raid_region id = 65  value = 400 }
+	ai_strategy = { type = naval_convoy_raid_region id = 63  value = 400 }
+	ai_strategy = { type = naval_convoy_raid_region id = 53  value = 300 }
+	ai_strategy = { type = naval_convoy_raid_region id = 52  value = 250 }
+	ai_strategy = { type = naval_convoy_raid_region id = 60  value = 250 }
+	ai_strategy = { type = naval_convoy_raid_region id = 100 value = 250 }
+	ai_strategy = { type = naval_convoy_raid_region id = 104 value = 200 }
+
+	ai_strategy = { type = naval_dominance id = 65 value = 100 }
+	ai_strategy = { type = naval_dominance id = 63 value = 100 }
+	ai_strategy = { type = naval_dominance id = 85 value = 90  }
+	ai_strategy = { type = naval_dominance id = 60 value = 90  }
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = IRS_devourer_hull value = 14 }
 }
+
 
 IRS_colossant_ratio = {
 	allowed = { original_tag = IRS }
-	enable = { has_navy_size = { size > 15 type = capital_ship } }
+	enable = { always = yes }
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = unit_ratio id = capital_ship value = 10 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = IRS_colossant_hull value = 5 }
+	ai_strategy = { type = unit_ratio id = capital_ship value = 15 }
 	ai_strategy = { type = equipment_variant_production_factor id = IRS_devourer_hull  value = 300 }
-	ai_strategy = { type = equipment_variant_production_factor id = IRS_colossant_hull value = -150 }
-	ai_strategy = { type = equipment_production_factor id = capital_ship value = -150 }
+	ai_strategy = { type = equipment_production_factor id = capital_ship value = -60 }
 }
 
 IRS_convoy_stage_1_bootstrap = {
 	allowed = { original_tag = IRS }
 	enable = {
-		NOT = { has_equipment = { convoy > 249 } }
+		NOT = { has_equipment = { convoy > 999 } }
 	}
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_production_factor  id = convoy value = 120 }
-	ai_strategy = { type = equipment_production_min_factories id = convoy value = 6 }
+	ai_strategy = { type = equipment_production_min_factories id = convoy value = 48 }
 }
 
 IRS_convoy_stage_2_easing = {
 	allowed = { original_tag = IRS }
 	enable = {
-		has_equipment = { convoy > 249 }
-		NOT = { has_equipment = { convoy > 999 } }
+		has_equipment = { convoy > 999 }
+		NOT = { has_equipment = { convoy > 1999 } }
 	}
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = equipment_production_factor  id = convoy value = 100 }
-	ai_strategy = { type = equipment_production_min_factories id = convoy value = 2 }
+	ai_strategy = { type = equipment_production_factor  id = convoy value = 60 }
+	ai_strategy = { type = equipment_production_min_factories id = convoy value = 16 }
 }
 
 IRS_convoy_stage_3_suppressed = {
 	allowed = { original_tag = IRS }
 	enable = {
-		has_equipment = { convoy > 999 }
-		NOT = { has_equipment = { convoy > 4999 } }
+		has_equipment = { convoy > 1999 }
+		NOT = { has_equipment = { convoy > 3999 } }
 	}
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = equipment_production_factor  id = convoy value = -60 }
-	ai_strategy = { type = equipment_production_min_factories id = convoy value = 1 }
+	ai_strategy = { type = equipment_production_factor  id = convoy value = -40 }
+	ai_strategy = { type = equipment_production_min_factories id = convoy value = 4 }
+	ai_strategy = { type = unit_ratio                   id = convoy value = -15 }
 }
 
 IRS_convoy_stage_4_saturated = {
 	allowed = { original_tag = IRS }
 	enable = {
-		has_equipment = { convoy > 4999 }
+		has_equipment = { convoy > 3999 }
 	}
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_production_factor  id = convoy value = -500 }
+	ai_strategy = { type = unit_ratio                   id = convoy value = -19 }
 }
 
 IRS_logistics_strategy = {
@@ -121,4 +143,163 @@ IRS_logistics_strategy = {
 
 	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_supply_swarm value = 4 }
 	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_bio_rail     value = 2 }
+}
+
+IRS_logistics_scale = {
+	allowed = { original_tag = IRS }
+	enable = { num_of_military_factories > 99 }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_supply_swarm value = 6  }
+}
+
+IRS_logistics_rail = {
+	allowed = { original_tag = IRS }
+	enable = {
+		num_of_military_factories > 99
+		NOT = { has_equipment = { parasite_bio_rail > 999 } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_bio_rail value = 15 }
+}
+
+IRS_logistics_rail_large = {
+	allowed = { original_tag = IRS }
+	enable = {
+		num_of_military_factories > 399
+		NOT = { has_equipment = { parasite_bio_rail > 999 } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_bio_rail value = 25 }
+}
+
+IRS_logistics_scale_large = {
+	allowed = { original_tag = IRS }
+	enable = { num_of_military_factories > 399 }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_supply_swarm value = 10 }
+}
+
+IRS_better_parasites_primitive = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = early_primitive_parasites
+		NOT = { has_tech = advanced_pure_parasites }
+		num_of_military_factories > 39
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_longarms_equipment value = 8 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_reeker_equipment value = 8 }
+}
+
+IRS_better_parasites_tozoon = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = late_primitive_parasites
+		NOT = { has_equipment = { primitive_tozoon_equipment > 1999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_tozoon_equipment value = 18 }
+}
+
+IRS_better_parasites_vigilante = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = early_pure_parasites
+		NOT = { has_equipment = { vigilante_battery_equipment > 1999 } }
+		num_of_military_factories > 79
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = vigilante_battery_equipment value = 20 }
+}
+
+IRS_better_parasites_monarch = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = advanced_pure_parasites
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = monarch_hunter_equipment value = 24 }
+}
+
+IRS_better_parasites_mangler = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = assimilated_predators
+		NOT = { has_tech = late_preeminent_parasites }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = mangler_equipment value = 4 }
+}
+
+IRS_better_parasites_adapted = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = late_preeminent_parasites
+		num_of_military_factories > 149
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_burrower_chassis value = 15 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_marauder_equipment value = 10 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_warden_chassis value = 14 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_bolster_chassis value = 14 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_bolster_membrane value = 10 }
+}
+
+IRS_better_parasites_apex = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = apex_preeminent_parasites
+		num_of_military_factories > 199
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_overlord_chassis value = 14 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_dreadnaut_chassis value = 16 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_colony_carrier_chassis value = 10 }
+}
+
+IRS_better_parasites_hibernal_genesis = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = hibernal_genesis
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = hibernal_equipment value = 6 }
+}
+
+IRS_better_parasites_cordon_genesis = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = cordon_genesis
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = cordon_equipment value = 6 }
+}
+
+IRS_better_parasites_ancient_overlord_genesis = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = ancient_overlord_genesis
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = ancient_overlord_equipment value = 6 }
 }

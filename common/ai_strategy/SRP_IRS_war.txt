@@ -233,6 +233,31 @@ IRS_area_central_america = {
 	ai_strategy = { type = invasion_unit_request  area = irs_central_america_landing  value = 30  }
 	ai_strategy = { type = naval_dominance        id   = 53  value = 100 }
 	ai_strategy = { type = ignore_army_incompetence value = 1 }
+
+	ai_strategy = { type = area_priority          id   = irs_caribbean_landing   value = 320 }
+	ai_strategy = { type = area_priority          id   = irs_gulf_coast_landing  value = 320 }
+	ai_strategy = { type = invasion_unit_request  area = irs_caribbean_landing   value = 30  }
+	ai_strategy = { type = invasion_unit_request  area = irs_gulf_coast_landing  value = 30  }
+	ai_strategy = { type = naval_dominance        id   = 52   value = 90 }
+	ai_strategy = { type = naval_dominance        id   = 170  value = 90 }
+	ai_strategy = { type = naval_dominance        id   = 106  value = 80 }
+}
+
+IRS_round_panama = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_war_with = SAC
+		any_owned_state = { is_on_continent = south_america }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority          id   = irs_caribbean_landing        value = 300 }
+	ai_strategy = { type = area_priority          id   = irs_central_america_landing  value = 300 }
+	ai_strategy = { type = invasion_unit_request  area = irs_caribbean_landing        value = 30  }
+	ai_strategy = { type = invasion_unit_request  area = irs_central_america_landing  value = 30  }
+	ai_strategy = { type = naval_dominance        id   = 53  value = 100 }
+	ai_strategy = { type = naval_dominance        id   = 52  value = 80  }
+	ai_strategy = { type = strategic_air_importance id = 34 value = 26000 }
 }
 
 IRS_area_global = {
@@ -255,8 +280,27 @@ IRS_amphibious_appetite = {
 	enable = { has_country_flag = IRS_phase_2_full_complete }
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = naval_invasion_focus value = 150 }
+	ai_strategy = { type = naval_invasion_focus value = 400 }
 	ai_strategy = { type = role_ratio id = marines value = 20 }
+
+	ai_strategy = { type = area_priority id = UK               value = 120 }
+	ai_strategy = { type = area_priority id = home_islands     value = 120 }
+	ai_strategy = { type = area_priority id = east_indies      value = 120 }
+	ai_strategy = { type = area_priority id = just_philippines value = 120 }
+	ai_strategy = { type = area_priority id = oceania          value = 120 }
+
+	ai_strategy = { type = invade id = AFR value = 250 }
+	ai_strategy = { type = invade id = ARU value = 250 }
+	ai_strategy = { type = invade id = ASI value = 250 }
+	ai_strategy = { type = invade id = CHN value = 250 }
+	ai_strategy = { type = invade id = EFH value = 250 }
+	ai_strategy = { type = invade id = IND value = 250 }
+	ai_strategy = { type = invade id = JAP value = 250 }
+	ai_strategy = { type = invade id = OCE value = 250 }
+	ai_strategy = { type = invade id = RSF value = 250 }
+	ai_strategy = { type = invade id = SAC value = 250 }
+	ai_strategy = { type = invade id = SWR value = 250 }
+	ai_strategy = { type = invade id = USA value = 250 }
 }
 
 IRS_Kill_SAC = {
@@ -313,6 +357,7 @@ IRS_sac_before_europe = {
 		has_war_with = SAC
 		SAC = { has_capitulated = no }
 		SAC = { num_of_controlled_states > 5 }
+		NOT = { date > 2023.1.1 }
 	}
 	abort_when_not_enabled = yes
 
@@ -334,8 +379,8 @@ IRS_madagascar_landing_drive = {
 	ai_strategy = { type = naval_dominance  id = 102  value = 100 }
 	ai_strategy = { type = naval_dominance  id = 103  value = 100 }
 
-	ai_strategy = { type = area_priority         id   = irs_madagascar_landing  value = 60 }
-	ai_strategy = { type = invasion_unit_request area = irs_madagascar_landing  value = 12  }
+	ai_strategy = { type = area_priority         id   = irs_madagascar_landing  value = 400 }
+	ai_strategy = { type = invasion_unit_request area = irs_madagascar_landing  value = 30  }
 }
 
 IRS_prepare_for_south_america = {
@@ -413,6 +458,125 @@ IRS_seas_oceania = {
 	ai_strategy = { type = naval_dominance id = 81 value = 70 }
 	ai_strategy = { type = naval_dominance id = 86 value = 70 }
 	ai_strategy = { type = invade id = OCE value = 150 }
+}
+
+IRS_europe_italy_first = {
+	allowed = { original_tag = IRS }
+	enable = {
+		srp_ai_story_mode = yes
+		has_war_with = EFH
+		date > 2023.1.1
+		NOT = { controls_state = 160 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority          id   = italy  value = 800 }
+	ai_strategy = { type = invasion_unit_request  area = italy  value = 60  }
+	ai_strategy = { type = area_priority          id   = irs_iberia  value = -400 }
+	ai_strategy = { type = naval_dominance        id   = 29   value = 30 }
+	ai_strategy = { type = naval_dominance        id   = 169  value = 50 }
+	ai_strategy = { type = naval_dominance        id   = 168  value = 50 }
+}
+
+IRS_europe_iberia_second = {
+	allowed = { original_tag = IRS }
+	enable = {
+		srp_ai_story_mode = yes
+		has_war_with = EFH
+		controls_state = 115
+		NOT = { controls_state = 165 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority          id   = irs_iberia  value = 560 }
+	ai_strategy = { type = invasion_unit_request  area = irs_iberia  value = 40  }
+	ai_strategy = { type = naval_dominance        id   = 47   value = 40 }
+	ai_strategy = { type = naval_dominance        id   = 68   value = 30 }
+}
+
+IRS_europe_pyrenees_hold = {
+	allowed = { original_tag = IRS }
+	enable = {
+		srp_ai_story_mode = yes
+		has_war_with = EFH
+		EFH = { num_of_controlled_states > 119 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority       id   = vichy_mainland  value = -480 }
+	ai_strategy = { type = front_unit_request  area = vichy_mainland  value = -200 }
+}
+
+IRS_europe_balkans_third = {
+	allowed = { original_tag = IRS }
+	enable = {
+		srp_ai_story_mode = yes
+		has_war_with = EFH
+		controls_state = 169
+		NOT = { controls_state = 186 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority          id   = greater_balkans  value = 560 }
+	ai_strategy = { type = invasion_unit_request  area = greater_balkans  value = 40  }
+	ai_strategy = { type = naval_dominance        id   = 202  value = 50 }
+}
+
+IRS_europe_east_last = {
+	allowed = { original_tag = IRS }
+	enable = {
+		srp_ai_story_mode = yes
+		has_war_with = EFH
+		NOT = { controls_state = 186 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority       id   = irs_east_europe  value = -480 }
+	ai_strategy = { type = front_unit_request  area = irs_east_europe  value = -200 }
+}
+
+IRS_seas_world = {
+	allowed = { original_tag = IRS }
+	enable = { has_country_flag = IRS_global_phase_active }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = naval_dominance id = 16  value = 60 }
+	ai_strategy = { type = naval_dominance id = 173 value = 60 }
+	ai_strategy = { type = naval_dominance id = 18  value = 60 }
+	ai_strategy = { type = naval_dominance id = 43  value = 60 }
+	ai_strategy = { type = naval_dominance id = 42  value = 60 }
+	ai_strategy = { type = naval_dominance id = 47  value = 60 }
+	ai_strategy = { type = naval_dominance id = 48  value = 60 }
+	ai_strategy = { type = naval_dominance id = 44  value = 60 }
+	ai_strategy = { type = naval_dominance id = 45  value = 60 }
+	ai_strategy = { type = naval_dominance id = 174 value = 60 }
+	ai_strategy = { type = naval_dominance id = 206 value = 60 }
+	ai_strategy = { type = naval_dominance id = 207 value = 60 }
+	ai_strategy = { type = naval_dominance id = 279 value = 60 }
+	ai_strategy = { type = naval_dominance id = 9   value = 60 }
+	ai_strategy = { type = naval_dominance id = 30  value = 60 }
+	ai_strategy = { type = naval_dominance id = 54  value = 60 }
+	ai_strategy = { type = naval_dominance id = 55  value = 60 }
+	ai_strategy = { type = naval_dominance id = 57  value = 60 }
+	ai_strategy = { type = naval_dominance id = 50  value = 60 }
+	ai_strategy = { type = naval_dominance id = 108 value = 60 }
+	ai_strategy = { type = naval_dominance id = 63  value = 60 }
+	ai_strategy = { type = naval_dominance id = 107 value = 60 }
+	ai_strategy = { type = naval_dominance id = 89  value = 60 }
+	ai_strategy = { type = naval_dominance id = 171 value = 60 }
+	ai_strategy = { type = naval_dominance id = 73  value = 60 }
+	ai_strategy = { type = naval_dominance id = 76  value = 60 }
+	ai_strategy = { type = naval_dominance id = 77  value = 60 }
+	ai_strategy = { type = naval_dominance id = 78  value = 60 }
+	ai_strategy = { type = naval_dominance id = 79  value = 60 }
+	ai_strategy = { type = naval_dominance id = 80  value = 60 }
+	ai_strategy = { type = naval_dominance id = 90  value = 60 }
+	ai_strategy = { type = naval_dominance id = 87  value = 60 }
+	ai_strategy = { type = naval_dominance id = 84  value = 60 }
+	ai_strategy = { type = naval_dominance id = 83  value = 60 }
+	ai_strategy = { type = naval_dominance id = 94  value = 60 }
+	ai_strategy = { type = naval_dominance id = 98  value = 60 }
+	ai_strategy = { type = naval_dominance id = 74  value = 60 }
 }
 
 IRS_tethysic_sea_road = {
@@ -505,4 +669,16 @@ IRS_phase2_global_aggression = {
 	ai_strategy = { type = conquer    id = USA  value = 300 }
 	ai_strategy = { type = conquer    id = JAP  value = 250 }
 	ai_strategy = { type = conquer    id = RSF  value = 200 }
+}
+
+IRS_africa_finish = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_war_with = AFR
+		NOT = { AFR = { has_capitulated = yes } }
+		AFR = { num_of_controlled_states > 3 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority id = africa value = 500 }
 }

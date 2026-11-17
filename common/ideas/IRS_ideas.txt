@@ -1,5 +1,25 @@
 ideas = {
 	country = {
+		IRS_hive_ascendant = {
+			picture = generic_production_bonus
+			allowed = { original_tag = IRS }
+			removal_cost = -1
+			research_bonus = {
+				srp_iris_tech = 1.00
+			}
+			modifier = {
+				army_attack_factor = 0.30
+				army_defence_factor = 0.25
+				army_org_factor = 0.20
+				breakthrough_factor = 0.20
+				land_reinforce_rate = 0.05
+				research_speed_factor = 0.20
+				industrial_capacity_factory = 0.25
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.25
+			}
+		}
+
 		overlord_wake_presence = {
 			picture = generic_army_tank
 			allowed = { always = yes }

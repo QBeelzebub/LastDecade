@@ -1,0 +1,88 @@
+ideas = {
+
+	country = {
+
+		SAC_club_of_governments = {
+			picture = generic_foreign_policy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+
+		SAC_uninsured_sea = {
+			picture = generic_economic_crisis
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = -0.05
+				consumer_goods_factor = 0.05
+				fuel_gain_factor = -0.20
+			}
+		}
+
+		SAC_food_at_home = {
+			picture = generic_trade_deal
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+				fuel_gain_factor = -0.10
+				stability_factor = 0.03
+			}
+		}
+
+		SAC_fertiliser_shortage = {
+			picture = generic_army_problems
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.15
+				stability_factor = -0.04
+			}
+		}
+
+		SAC_fertiliser_rationed = {
+			picture = generic_production
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.05
+				stability_factor = -0.01
+			}
+		}
+
+		SAC_rocado_idea = {
+			picture = generic_army_support
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				experience_gain_army = 0.1
+				army_org_factor = 0.03
+			}
+		}
+
+		SAC_neutrality_idea = {
+			picture = generic_neutrality_drift_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				war_support_factor = -0.10
+			}
+		}
+
+		SAC_forward_belt_idea = {
+			picture = generic_fortify_the_borders
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.03
+				army_org_factor = 0.03
+				experience_gain_army = 0.05
+			}
+		}
+	}
+}

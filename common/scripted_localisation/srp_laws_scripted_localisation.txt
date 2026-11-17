@@ -1,0 +1,2058 @@
+
+defined_text = {
+	name = srp_law_srp_emergency_powers_current
+	text = { trigger = { has_idea = srp_civil_society_intact } localization_key = srp_civil_society_intact }
+	text = { trigger = { has_idea = srp_emergency_legislation } localization_key = srp_emergency_legislation }
+	text = { trigger = { has_idea = srp_security_state } localization_key = srp_security_state }
+	text = { trigger = { has_idea = srp_martial_law } localization_key = srp_martial_law }
+	text = { trigger = { has_idea = srp_total_emergency_regime } localization_key = srp_total_emergency_regime }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_emergency_powers_current_icon
+	text = { trigger = { has_idea = srp_civil_society_intact } localization_key = srp_law_opt_601_icon }
+	text = { trigger = { has_idea = srp_emergency_legislation } localization_key = srp_law_opt_602_icon }
+	text = { trigger = { has_idea = srp_security_state } localization_key = srp_law_opt_603_icon }
+	text = { trigger = { has_idea = srp_martial_law } localization_key = srp_law_opt_604_icon }
+	text = { trigger = { has_idea = srp_total_emergency_regime } localization_key = srp_law_opt_605_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_emergency_powers_current_fx
+	text = { trigger = { has_idea = srp_civil_society_intact } localization_key = srp_law_opt_601_fx }
+	text = { trigger = { has_idea = srp_emergency_legislation } localization_key = srp_law_opt_602_fx }
+	text = { trigger = { has_idea = srp_security_state } localization_key = srp_law_opt_603_fx }
+	text = { trigger = { has_idea = srp_martial_law } localization_key = srp_law_opt_604_fx }
+	text = { trigger = { has_idea = srp_total_emergency_regime } localization_key = srp_law_opt_605_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_emergency_powers_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_emergency_powers_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_emergency_powers_cooldown } localization_key = srp_law_srp_emergency_powers_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_601_status
+	text = { trigger = { has_idea = srp_civil_society_intact } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_emergency_powers_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_civil_society_intact = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_602_status
+	text = { trigger = { has_idea = srp_emergency_legislation } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_emergency_powers_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_emergency_legislation = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_603_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_low }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_low }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_603_status
+	text = { trigger = { has_idea = srp_security_state } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_emergency_powers_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_security_state = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_604_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_medium }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_medium }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_604_status
+	text = { trigger = { has_idea = srp_martial_law } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_emergency_powers_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_martial_law = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_605_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_high }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_high }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_605_status
+	text = { trigger = { has_idea = srp_total_emergency_regime } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_emergency_powers_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_total_emergency_regime = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_mobilization_laws_current
+	text = { trigger = { has_idea = srp_professional_force } localization_key = srp_professional_force }
+	text = { trigger = { has_idea = srp_selective_service } localization_key = srp_selective_service }
+	text = { trigger = { has_idea = srp_national_service_requirement } localization_key = srp_national_service_requirement }
+	text = { trigger = { has_idea = srp_universal_conscription } localization_key = srp_universal_conscription }
+	text = { trigger = { has_idea = srp_nogov_every_hand_armed } localization_key = srp_nogov_every_hand_armed }
+	text = { trigger = { has_idea = srp_desperate_enlistment } localization_key = srp_desperate_enlistment }
+	text = { trigger = { has_idea = IRS_dormant_emergence } localization_key = IRS_dormant_emergence }
+	text = { trigger = { has_idea = IRS_coordinated_brood } localization_key = IRS_coordinated_brood }
+	text = { trigger = { has_idea = IRS_hive_convergence } localization_key = IRS_hive_convergence }
+	text = { trigger = { has_idea = IRS_total_swarm_state } localization_key = IRS_total_swarm_state }
+	text = { trigger = { has_idea = KNX_minimal_strain } localization_key = KNX_minimal_strain }
+	text = { trigger = { has_idea = KNX_selective_cultivation } localization_key = KNX_selective_cultivation }
+	text = { trigger = { has_idea = KNX_full_brood_expansion } localization_key = KNX_full_brood_expansion }
+	text = { trigger = { has_idea = KNX_emergency_spawning } localization_key = KNX_emergency_spawning }
+	text = { trigger = { has_idea = TET_brood_spawning } localization_key = TET_brood_spawning }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_mobilization_laws_current_icon
+	text = { trigger = { has_idea = srp_professional_force } localization_key = srp_law_opt_101_icon }
+	text = { trigger = { has_idea = srp_selective_service } localization_key = srp_law_opt_102_icon }
+	text = { trigger = { has_idea = srp_national_service_requirement } localization_key = srp_law_opt_103_icon }
+	text = { trigger = { has_idea = srp_universal_conscription } localization_key = srp_law_opt_104_icon }
+	text = { trigger = { has_idea = srp_nogov_every_hand_armed } localization_key = srp_law_opt_105_icon }
+	text = { trigger = { has_idea = srp_desperate_enlistment } localization_key = srp_law_opt_106_icon }
+	text = { trigger = { has_idea = IRS_dormant_emergence } localization_key = srp_law_opt_107_icon }
+	text = { trigger = { has_idea = IRS_coordinated_brood } localization_key = srp_law_opt_108_icon }
+	text = { trigger = { has_idea = IRS_hive_convergence } localization_key = srp_law_opt_109_icon }
+	text = { trigger = { has_idea = IRS_total_swarm_state } localization_key = srp_law_opt_110_icon }
+	text = { trigger = { has_idea = KNX_minimal_strain } localization_key = srp_law_opt_111_icon }
+	text = { trigger = { has_idea = KNX_selective_cultivation } localization_key = srp_law_opt_112_icon }
+	text = { trigger = { has_idea = KNX_full_brood_expansion } localization_key = srp_law_opt_113_icon }
+	text = { trigger = { has_idea = KNX_emergency_spawning } localization_key = srp_law_opt_114_icon }
+	text = { trigger = { has_idea = TET_brood_spawning } localization_key = srp_law_opt_115_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_mobilization_laws_current_fx
+	text = { trigger = { has_idea = srp_professional_force } localization_key = srp_law_opt_101_fx }
+	text = { trigger = { has_idea = srp_selective_service } localization_key = srp_law_opt_102_fx }
+	text = { trigger = { has_idea = srp_national_service_requirement } localization_key = srp_law_opt_103_fx }
+	text = { trigger = { has_idea = srp_universal_conscription } localization_key = srp_law_opt_104_fx }
+	text = { trigger = { has_idea = srp_nogov_every_hand_armed } localization_key = srp_law_opt_105_fx }
+	text = { trigger = { has_idea = srp_desperate_enlistment } localization_key = srp_law_opt_106_fx }
+	text = { trigger = { has_idea = IRS_dormant_emergence } localization_key = srp_law_opt_107_fx }
+	text = { trigger = { has_idea = IRS_coordinated_brood } localization_key = srp_law_opt_108_fx }
+	text = { trigger = { has_idea = IRS_hive_convergence } localization_key = srp_law_opt_109_fx }
+	text = { trigger = { has_idea = IRS_total_swarm_state } localization_key = srp_law_opt_110_fx }
+	text = { trigger = { has_idea = KNX_minimal_strain } localization_key = srp_law_opt_111_fx }
+	text = { trigger = { has_idea = KNX_selective_cultivation } localization_key = srp_law_opt_112_fx }
+	text = { trigger = { has_idea = KNX_full_brood_expansion } localization_key = srp_law_opt_113_fx }
+	text = { trigger = { has_idea = KNX_emergency_spawning } localization_key = srp_law_opt_114_fx }
+	text = { trigger = { has_idea = TET_brood_spawning } localization_key = srp_law_opt_115_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_mobilization_laws_lock_text
+	text = { trigger = { has_country_flag = srp_law_mobilization_laws_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_mobilization_laws_cooldown } localization_key = srp_law_mobilization_laws_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_101_status
+	text = { trigger = { has_idea = srp_professional_force } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_professional_force = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_102_status
+	text = { trigger = { has_idea = srp_selective_service } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_selective_service = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_103_status
+	text = { trigger = { has_idea = srp_national_service_requirement } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_national_service_requirement = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_104_status
+	text = { trigger = { has_idea = srp_universal_conscription } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_universal_conscription = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_105_status
+	text = { trigger = { has_idea = srp_nogov_every_hand_armed } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_nogov_every_hand_armed = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > -1 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_106_status
+	text = { trigger = { has_idea = srp_desperate_enlistment } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_desperate_enlistment = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_107_status
+	text = { trigger = { has_idea = IRS_dormant_emergence } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_dormant_emergence = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_108_status
+	text = { trigger = { has_idea = IRS_coordinated_brood } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_coordinated_brood = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_109_status
+	text = { trigger = { has_idea = IRS_hive_convergence } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_hive_convergence = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_110_status
+	text = { trigger = { has_idea = IRS_total_swarm_state } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_total_swarm_state = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_111_status
+	text = { trigger = { has_idea = KNX_minimal_strain } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_minimal_strain = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_112_status
+	text = { trigger = { has_idea = KNX_selective_cultivation } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_selective_cultivation = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_113_status
+	text = { trigger = { has_idea = KNX_full_brood_expansion } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_full_brood_expansion = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_114_status
+	text = { trigger = { has_idea = KNX_emergency_spawning } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_emergency_spawning = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_115_status
+	text = { trigger = { has_idea = TET_brood_spawning } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_mobilization_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_TET_brood_spawning = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_suppression_current
+	text = { trigger = { has_idea = srp_suppression_none } localization_key = srp_suppression_none }
+	text = { trigger = { has_idea = controlled_burns_doctrine } localization_key = controlled_burns_doctrine }
+	text = { trigger = { has_idea = chemical_suppression_doctrine } localization_key = chemical_suppression_doctrine }
+	text = { trigger = { has_idea = dirty_bomb_doctrine } localization_key = dirty_bomb_doctrine }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_suppression_current_icon
+	text = { trigger = { has_idea = srp_suppression_none } localization_key = srp_law_opt_201_icon }
+	text = { trigger = { has_idea = controlled_burns_doctrine } localization_key = srp_law_opt_202_icon }
+	text = { trigger = { has_idea = chemical_suppression_doctrine } localization_key = srp_law_opt_203_icon }
+	text = { trigger = { has_idea = dirty_bomb_doctrine } localization_key = srp_law_opt_204_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_suppression_current_fx
+	text = { trigger = { has_idea = srp_suppression_none } localization_key = srp_law_opt_201_fx }
+	text = { trigger = { has_idea = controlled_burns_doctrine } localization_key = srp_law_opt_202_fx }
+	text = { trigger = { has_idea = chemical_suppression_doctrine } localization_key = srp_law_opt_203_fx }
+	text = { trigger = { has_idea = dirty_bomb_doctrine } localization_key = srp_law_opt_204_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_suppression_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_suppression_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_suppression_cooldown } localization_key = srp_law_srp_suppression_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_201_status
+	text = { trigger = { has_idea = srp_suppression_none } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_suppression_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_suppression_none = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 74 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_202_status
+	text = { trigger = { has_idea = controlled_burns_doctrine } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_suppression_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_controlled_burns_doctrine = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 74 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_203_status
+	text = { trigger = { has_idea = chemical_suppression_doctrine } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_suppression_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_chemical_suppression_doctrine = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_204_status
+	text = { trigger = { has_idea = dirty_bomb_doctrine } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_suppression_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_dirty_bomb_doctrine = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_economy_current
+	text = { trigger = { has_idea = srp_peacetime_economy } localization_key = srp_peacetime_economy }
+	text = { trigger = { has_idea = srp_crisis_mobilization } localization_key = srp_crisis_mobilization }
+	text = { trigger = { has_idea = srp_wartime_direction } localization_key = srp_wartime_direction }
+	text = { trigger = { has_idea = srp_total_war_production } localization_key = srp_total_war_production }
+	text = { trigger = { has_idea = srp_nogov_salvage_economy } localization_key = srp_nogov_salvage_economy }
+	text = { trigger = { has_idea = srp_emergency_command_economy } localization_key = srp_emergency_command_economy }
+	text = { trigger = { has_idea = IRS_passive_accumulation } localization_key = IRS_passive_accumulation }
+	text = { trigger = { has_idea = IRS_cultivation_focus } localization_key = IRS_cultivation_focus }
+	text = { trigger = { has_idea = IRS_surge_directive } localization_key = IRS_surge_directive }
+	text = { trigger = { has_idea = IRS_apex_consumption } localization_key = IRS_apex_consumption }
+	text = { trigger = { has_idea = KNX_hidden_reserve } localization_key = KNX_hidden_reserve }
+	text = { trigger = { has_idea = KNX_opportunist_footing } localization_key = KNX_opportunist_footing }
+	text = { trigger = { has_idea = KNX_active_expansion } localization_key = KNX_active_expansion }
+	text = { trigger = { has_idea = KNX_open_campaign } localization_key = KNX_open_campaign }
+	text = { trigger = { has_idea = TET_brood_husbandry } localization_key = TET_brood_husbandry }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_economy_current_icon
+	text = { trigger = { has_idea = srp_peacetime_economy } localization_key = srp_law_opt_301_icon }
+	text = { trigger = { has_idea = srp_crisis_mobilization } localization_key = srp_law_opt_302_icon }
+	text = { trigger = { has_idea = srp_wartime_direction } localization_key = srp_law_opt_303_icon }
+	text = { trigger = { has_idea = srp_total_war_production } localization_key = srp_law_opt_304_icon }
+	text = { trigger = { has_idea = srp_nogov_salvage_economy } localization_key = srp_law_opt_305_icon }
+	text = { trigger = { has_idea = srp_emergency_command_economy } localization_key = srp_law_opt_306_icon }
+	text = { trigger = { has_idea = IRS_passive_accumulation } localization_key = srp_law_opt_307_icon }
+	text = { trigger = { has_idea = IRS_cultivation_focus } localization_key = srp_law_opt_308_icon }
+	text = { trigger = { has_idea = IRS_surge_directive } localization_key = srp_law_opt_309_icon }
+	text = { trigger = { has_idea = IRS_apex_consumption } localization_key = srp_law_opt_310_icon }
+	text = { trigger = { has_idea = KNX_hidden_reserve } localization_key = srp_law_opt_311_icon }
+	text = { trigger = { has_idea = KNX_opportunist_footing } localization_key = srp_law_opt_312_icon }
+	text = { trigger = { has_idea = KNX_active_expansion } localization_key = srp_law_opt_313_icon }
+	text = { trigger = { has_idea = KNX_open_campaign } localization_key = srp_law_opt_314_icon }
+	text = { trigger = { has_idea = TET_brood_husbandry } localization_key = srp_law_opt_315_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_economy_current_fx
+	text = { trigger = { has_idea = srp_peacetime_economy } localization_key = srp_law_opt_301_fx }
+	text = { trigger = { has_idea = srp_crisis_mobilization } localization_key = srp_law_opt_302_fx }
+	text = { trigger = { has_idea = srp_wartime_direction } localization_key = srp_law_opt_303_fx }
+	text = { trigger = { has_idea = srp_total_war_production } localization_key = srp_law_opt_304_fx }
+	text = { trigger = { has_idea = srp_nogov_salvage_economy } localization_key = srp_law_opt_305_fx }
+	text = { trigger = { has_idea = srp_emergency_command_economy } localization_key = srp_law_opt_306_fx }
+	text = { trigger = { has_idea = IRS_passive_accumulation } localization_key = srp_law_opt_307_fx }
+	text = { trigger = { has_idea = IRS_cultivation_focus } localization_key = srp_law_opt_308_fx }
+	text = { trigger = { has_idea = IRS_surge_directive } localization_key = srp_law_opt_309_fx }
+	text = { trigger = { has_idea = IRS_apex_consumption } localization_key = srp_law_opt_310_fx }
+	text = { trigger = { has_idea = KNX_hidden_reserve } localization_key = srp_law_opt_311_fx }
+	text = { trigger = { has_idea = KNX_opportunist_footing } localization_key = srp_law_opt_312_fx }
+	text = { trigger = { has_idea = KNX_active_expansion } localization_key = srp_law_opt_313_fx }
+	text = { trigger = { has_idea = KNX_open_campaign } localization_key = srp_law_opt_314_fx }
+	text = { trigger = { has_idea = TET_brood_husbandry } localization_key = srp_law_opt_315_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_economy_lock_text
+	text = { trigger = { has_country_flag = srp_law_economy_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_economy_cooldown } localization_key = srp_law_economy_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_301_status
+	text = { trigger = { has_idea = srp_peacetime_economy } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_peacetime_economy = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_302_status
+	text = { trigger = { has_idea = srp_crisis_mobilization } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_crisis_mobilization = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_303_status
+	text = { trigger = { has_idea = srp_wartime_direction } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_wartime_direction = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_304_status
+	text = { trigger = { has_idea = srp_total_war_production } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_total_war_production = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_305_status
+	text = { trigger = { has_idea = srp_nogov_salvage_economy } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_nogov_salvage_economy = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > -1 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_306_status
+	text = { trigger = { has_idea = srp_emergency_command_economy } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_emergency_command_economy = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_307_status
+	text = { trigger = { has_idea = IRS_passive_accumulation } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_passive_accumulation = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_308_status
+	text = { trigger = { has_idea = IRS_cultivation_focus } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_cultivation_focus = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_309_status
+	text = { trigger = { has_idea = IRS_surge_directive } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_surge_directive = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_310_status
+	text = { trigger = { has_idea = IRS_apex_consumption } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_apex_consumption = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_311_status
+	text = { trigger = { has_idea = KNX_hidden_reserve } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_hidden_reserve = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_312_status
+	text = { trigger = { has_idea = KNX_opportunist_footing } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_opportunist_footing = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_313_status
+	text = { trigger = { has_idea = KNX_active_expansion } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_active_expansion = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_314_status
+	text = { trigger = { has_idea = KNX_open_campaign } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_open_campaign = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_315_status
+	text = { trigger = { has_idea = TET_brood_husbandry } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_economy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_TET_brood_husbandry = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_trade_laws_current
+	text = { trigger = { has_idea = srp_open_global_market } localization_key = srp_open_global_market }
+	text = { trigger = { has_idea = srp_managed_imports } localization_key = srp_managed_imports }
+	text = { trigger = { has_idea = srp_strategic_protectionism } localization_key = srp_strategic_protectionism }
+	text = { trigger = { has_idea = srp_emergency_rationing } localization_key = srp_emergency_rationing }
+	text = { trigger = { has_idea = srp_nogov_no_exports } localization_key = srp_nogov_no_exports }
+	text = { trigger = { has_idea = srp_total_supply_lockdown } localization_key = srp_total_supply_lockdown }
+	text = { trigger = { has_idea = IRS_measured_digestion } localization_key = IRS_measured_digestion }
+	text = { trigger = { has_idea = IRS_aggressive_absorption } localization_key = IRS_aggressive_absorption }
+	text = { trigger = { has_idea = IRS_total_assimilation } localization_key = IRS_total_assimilation }
+	text = { trigger = { has_idea = IRS_ecological_dominion } localization_key = IRS_ecological_dominion }
+	text = { trigger = { has_idea = KNX_complete_isolation } localization_key = KNX_complete_isolation }
+	text = { trigger = { has_idea = KNX_silent_observation } localization_key = KNX_silent_observation }
+	text = { trigger = { has_idea = KNX_selective_dialogue } localization_key = KNX_selective_dialogue }
+	text = { trigger = { has_idea = KNX_strategic_alignment } localization_key = KNX_strategic_alignment }
+	text = { trigger = { has_idea = TET_bound_supply } localization_key = TET_bound_supply }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_trade_laws_current_icon
+	text = { trigger = { has_idea = srp_open_global_market } localization_key = srp_law_opt_401_icon }
+	text = { trigger = { has_idea = srp_managed_imports } localization_key = srp_law_opt_402_icon }
+	text = { trigger = { has_idea = srp_strategic_protectionism } localization_key = srp_law_opt_403_icon }
+	text = { trigger = { has_idea = srp_emergency_rationing } localization_key = srp_law_opt_404_icon }
+	text = { trigger = { has_idea = srp_nogov_no_exports } localization_key = srp_law_opt_405_icon }
+	text = { trigger = { has_idea = srp_total_supply_lockdown } localization_key = srp_law_opt_406_icon }
+	text = { trigger = { has_idea = IRS_measured_digestion } localization_key = srp_law_opt_407_icon }
+	text = { trigger = { has_idea = IRS_aggressive_absorption } localization_key = srp_law_opt_408_icon }
+	text = { trigger = { has_idea = IRS_total_assimilation } localization_key = srp_law_opt_409_icon }
+	text = { trigger = { has_idea = IRS_ecological_dominion } localization_key = srp_law_opt_410_icon }
+	text = { trigger = { has_idea = KNX_complete_isolation } localization_key = srp_law_opt_411_icon }
+	text = { trigger = { has_idea = KNX_silent_observation } localization_key = srp_law_opt_412_icon }
+	text = { trigger = { has_idea = KNX_selective_dialogue } localization_key = srp_law_opt_413_icon }
+	text = { trigger = { has_idea = KNX_strategic_alignment } localization_key = srp_law_opt_414_icon }
+	text = { trigger = { has_idea = TET_bound_supply } localization_key = srp_law_opt_415_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_trade_laws_current_fx
+	text = { trigger = { has_idea = srp_open_global_market } localization_key = srp_law_opt_401_fx }
+	text = { trigger = { has_idea = srp_managed_imports } localization_key = srp_law_opt_402_fx }
+	text = { trigger = { has_idea = srp_strategic_protectionism } localization_key = srp_law_opt_403_fx }
+	text = { trigger = { has_idea = srp_emergency_rationing } localization_key = srp_law_opt_404_fx }
+	text = { trigger = { has_idea = srp_nogov_no_exports } localization_key = srp_law_opt_405_fx }
+	text = { trigger = { has_idea = srp_total_supply_lockdown } localization_key = srp_law_opt_406_fx }
+	text = { trigger = { has_idea = IRS_measured_digestion } localization_key = srp_law_opt_407_fx }
+	text = { trigger = { has_idea = IRS_aggressive_absorption } localization_key = srp_law_opt_408_fx }
+	text = { trigger = { has_idea = IRS_total_assimilation } localization_key = srp_law_opt_409_fx }
+	text = { trigger = { has_idea = IRS_ecological_dominion } localization_key = srp_law_opt_410_fx }
+	text = { trigger = { has_idea = KNX_complete_isolation } localization_key = srp_law_opt_411_fx }
+	text = { trigger = { has_idea = KNX_silent_observation } localization_key = srp_law_opt_412_fx }
+	text = { trigger = { has_idea = KNX_selective_dialogue } localization_key = srp_law_opt_413_fx }
+	text = { trigger = { has_idea = KNX_strategic_alignment } localization_key = srp_law_opt_414_fx }
+	text = { trigger = { has_idea = TET_bound_supply } localization_key = srp_law_opt_415_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_trade_laws_lock_text
+	text = { trigger = { has_country_flag = srp_law_trade_laws_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_trade_laws_cooldown } localization_key = srp_law_trade_laws_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_401_status
+	text = { trigger = { has_idea = srp_open_global_market } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_open_global_market = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_402_status
+	text = { trigger = { has_idea = srp_managed_imports } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_managed_imports = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_403_status
+	text = { trigger = { has_idea = srp_strategic_protectionism } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_strategic_protectionism = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_404_status
+	text = { trigger = { has_idea = srp_emergency_rationing } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_emergency_rationing = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_405_status
+	text = { trigger = { has_idea = srp_nogov_no_exports } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_nogov_no_exports = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > -1 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_406_status
+	text = { trigger = { has_idea = srp_total_supply_lockdown } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_total_supply_lockdown = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_407_status
+	text = { trigger = { has_idea = IRS_measured_digestion } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_measured_digestion = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_408_status
+	text = { trigger = { has_idea = IRS_aggressive_absorption } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_aggressive_absorption = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_409_status
+	text = { trigger = { has_idea = IRS_total_assimilation } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_total_assimilation = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_410_status
+	text = { trigger = { has_idea = IRS_ecological_dominion } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_IRS_ecological_dominion = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_411_status
+	text = { trigger = { has_idea = KNX_complete_isolation } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_complete_isolation = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_412_status
+	text = { trigger = { has_idea = KNX_silent_observation } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_silent_observation = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_413_status
+	text = { trigger = { has_idea = KNX_selective_dialogue } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_selective_dialogue = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_414_status
+	text = { trigger = { has_idea = KNX_strategic_alignment } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_KNX_strategic_alignment = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_415_status
+	text = { trigger = { has_idea = TET_bound_supply } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_trade_laws_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_TET_bound_supply = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_fiscal_policy_current
+	text = { trigger = { has_idea = srp_laissez_faire } localization_key = srp_laissez_faire }
+	text = { trigger = { has_idea = srp_keynesian_intervention } localization_key = srp_keynesian_intervention }
+	text = { trigger = { has_idea = srp_social_democracy } localization_key = srp_social_democracy }
+	text = { trigger = { has_idea = srp_austerity_measures } localization_key = srp_austerity_measures }
+	text = { trigger = { has_idea = srp_war_socialism } localization_key = srp_war_socialism }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_fiscal_policy_current_icon
+	text = { trigger = { has_idea = srp_laissez_faire } localization_key = srp_law_opt_501_icon }
+	text = { trigger = { has_idea = srp_keynesian_intervention } localization_key = srp_law_opt_502_icon }
+	text = { trigger = { has_idea = srp_social_democracy } localization_key = srp_law_opt_503_icon }
+	text = { trigger = { has_idea = srp_austerity_measures } localization_key = srp_law_opt_504_icon }
+	text = { trigger = { has_idea = srp_war_socialism } localization_key = srp_law_opt_505_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_fiscal_policy_current_fx
+	text = { trigger = { has_idea = srp_laissez_faire } localization_key = srp_law_opt_501_fx }
+	text = { trigger = { has_idea = srp_keynesian_intervention } localization_key = srp_law_opt_502_fx }
+	text = { trigger = { has_idea = srp_social_democracy } localization_key = srp_law_opt_503_fx }
+	text = { trigger = { has_idea = srp_austerity_measures } localization_key = srp_law_opt_504_fx }
+	text = { trigger = { has_idea = srp_war_socialism } localization_key = srp_law_opt_505_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_fiscal_policy_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_fiscal_policy_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_fiscal_policy_cooldown } localization_key = srp_law_srp_fiscal_policy_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_501_status
+	text = { trigger = { has_idea = srp_laissez_faire } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_fiscal_policy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_laissez_faire = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_502_status
+	text = { trigger = { has_idea = srp_keynesian_intervention } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_fiscal_policy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_keynesian_intervention = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_503_status
+	text = { trigger = { has_idea = srp_social_democracy } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_fiscal_policy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_social_democracy = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_504_status
+	text = { trigger = { has_idea = srp_austerity_measures } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_fiscal_policy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_austerity_measures = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_505_status
+	text = { trigger = { has_idea = srp_war_socialism } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_fiscal_policy_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_war_socialism = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_machine_intelligence_current
+	text = { trigger = { has_idea = srp_mi_prohibited } localization_key = srp_mi_prohibited }
+	text = { trigger = { has_idea = srp_mi_restricted } localization_key = srp_mi_restricted }
+	text = { trigger = { has_idea = srp_mi_licensed } localization_key = srp_mi_licensed }
+	text = { trigger = { has_idea = srp_mi_integrated } localization_key = srp_mi_integrated }
+	text = { trigger = { has_idea = srp_mi_unrestricted } localization_key = srp_mi_unrestricted }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_machine_intelligence_current_icon
+	text = { trigger = { has_idea = srp_mi_prohibited } localization_key = srp_law_opt_701_icon }
+	text = { trigger = { has_idea = srp_mi_restricted } localization_key = srp_law_opt_702_icon }
+	text = { trigger = { has_idea = srp_mi_licensed } localization_key = srp_law_opt_703_icon }
+	text = { trigger = { has_idea = srp_mi_integrated } localization_key = srp_law_opt_704_icon }
+	text = { trigger = { has_idea = srp_mi_unrestricted } localization_key = srp_law_opt_705_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_machine_intelligence_current_fx
+	text = { trigger = { has_idea = srp_mi_prohibited } localization_key = srp_law_opt_701_fx }
+	text = { trigger = { has_idea = srp_mi_restricted } localization_key = srp_law_opt_702_fx }
+	text = { trigger = { has_idea = srp_mi_licensed } localization_key = srp_law_opt_703_fx }
+	text = { trigger = { has_idea = srp_mi_integrated } localization_key = srp_law_opt_704_fx }
+	text = { trigger = { has_idea = srp_mi_unrestricted } localization_key = srp_law_opt_705_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_machine_intelligence_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_machine_intelligence_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_machine_intelligence_cooldown } localization_key = srp_law_srp_machine_intelligence_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_701_status
+	text = { trigger = { has_idea = srp_mi_prohibited } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_machine_intelligence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_mi_prohibited = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 249 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_702_status
+	text = { trigger = { has_idea = srp_mi_restricted } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_machine_intelligence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_mi_restricted = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_703_status
+	text = { trigger = { has_idea = srp_mi_licensed } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_machine_intelligence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_mi_licensed = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_704_status
+	text = { trigger = { has_idea = srp_mi_integrated } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_machine_intelligence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_mi_integrated = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_705_status
+	text = { trigger = { has_idea = srp_mi_unrestricted } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_machine_intelligence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_mi_unrestricted = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 249 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_press_current
+	text = { trigger = { has_idea = srp_press_free } localization_key = srp_press_free }
+	text = { trigger = { has_idea = srp_press_emergency_broadcast } localization_key = srp_press_emergency_broadcast }
+	text = { trigger = { has_idea = srp_press_censorship } localization_key = srp_press_censorship }
+	text = { trigger = { has_idea = srp_press_state_media } localization_key = srp_press_state_media }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_press_current_icon
+	text = { trigger = { has_idea = srp_press_free } localization_key = srp_law_opt_801_icon }
+	text = { trigger = { has_idea = srp_press_emergency_broadcast } localization_key = srp_law_opt_802_icon }
+	text = { trigger = { has_idea = srp_press_censorship } localization_key = srp_law_opt_803_icon }
+	text = { trigger = { has_idea = srp_press_state_media } localization_key = srp_law_opt_804_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_press_current_fx
+	text = { trigger = { has_idea = srp_press_free } localization_key = srp_law_opt_801_fx }
+	text = { trigger = { has_idea = srp_press_emergency_broadcast } localization_key = srp_law_opt_802_fx }
+	text = { trigger = { has_idea = srp_press_censorship } localization_key = srp_law_opt_803_fx }
+	text = { trigger = { has_idea = srp_press_state_media } localization_key = srp_law_opt_804_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_press_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_press_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_press_cooldown } localization_key = srp_law_srp_press_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_801_status
+	text = { trigger = { has_idea = srp_press_free } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_press_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_press_free = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_802_status
+	text = { trigger = { has_idea = srp_press_emergency_broadcast } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_press_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_press_emergency_broadcast = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_803_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_low }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_low }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_803_status
+	text = { trigger = { has_idea = srp_press_censorship } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_press_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_press_censorship = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_804_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_medium }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_medium }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_804_status
+	text = { trigger = { has_idea = srp_press_state_media } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_press_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_press_state_media = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_movement_current
+	text = { trigger = { has_idea = srp_move_free } localization_key = srp_move_free }
+	text = { trigger = { has_idea = srp_move_registration } localization_key = srp_move_registration }
+	text = { trigger = { has_idea = srp_move_curfews } localization_key = srp_move_curfews }
+	text = { trigger = { has_idea = srp_move_internal_passports } localization_key = srp_move_internal_passports }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_movement_current_icon
+	text = { trigger = { has_idea = srp_move_free } localization_key = srp_law_opt_901_icon }
+	text = { trigger = { has_idea = srp_move_registration } localization_key = srp_law_opt_902_icon }
+	text = { trigger = { has_idea = srp_move_curfews } localization_key = srp_law_opt_903_icon }
+	text = { trigger = { has_idea = srp_move_internal_passports } localization_key = srp_law_opt_904_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_movement_current_fx
+	text = { trigger = { has_idea = srp_move_free } localization_key = srp_law_opt_901_fx }
+	text = { trigger = { has_idea = srp_move_registration } localization_key = srp_law_opt_902_fx }
+	text = { trigger = { has_idea = srp_move_curfews } localization_key = srp_law_opt_903_fx }
+	text = { trigger = { has_idea = srp_move_internal_passports } localization_key = srp_law_opt_904_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_movement_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_movement_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_movement_cooldown } localization_key = srp_law_srp_movement_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_901_status
+	text = { trigger = { has_idea = srp_move_free } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_movement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_move_free = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_902_status
+	text = { trigger = { has_idea = srp_move_registration } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_movement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_move_registration = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_903_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_low }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_low }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_903_status
+	text = { trigger = { has_idea = srp_move_curfews } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_movement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_move_curfews = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_904_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_medium }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_medium }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_904_status
+	text = { trigger = { has_idea = srp_move_internal_passports } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_movement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_move_internal_passports = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_draft_exemptions_current
+	text = { trigger = { has_idea = srp_exempt_none } localization_key = srp_exempt_none }
+	text = { trigger = { has_idea = srp_exempt_reserved } localization_key = srp_exempt_reserved }
+	text = { trigger = { has_idea = srp_exempt_standard } localization_key = srp_exempt_standard }
+	text = { trigger = { has_idea = srp_exempt_scientific } localization_key = srp_exempt_scientific }
+	text = { trigger = { has_idea = srp_exempt_generous } localization_key = srp_exempt_generous }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_draft_exemptions_current_icon
+	text = { trigger = { has_idea = srp_exempt_none } localization_key = srp_law_opt_1001_icon }
+	text = { trigger = { has_idea = srp_exempt_reserved } localization_key = srp_law_opt_1002_icon }
+	text = { trigger = { has_idea = srp_exempt_standard } localization_key = srp_law_opt_1003_icon }
+	text = { trigger = { has_idea = srp_exempt_scientific } localization_key = srp_law_opt_1004_icon }
+	text = { trigger = { has_idea = srp_exempt_generous } localization_key = srp_law_opt_1005_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_draft_exemptions_current_fx
+	text = { trigger = { has_idea = srp_exempt_none } localization_key = srp_law_opt_1001_fx }
+	text = { trigger = { has_idea = srp_exempt_reserved } localization_key = srp_law_opt_1002_fx }
+	text = { trigger = { has_idea = srp_exempt_standard } localization_key = srp_law_opt_1003_fx }
+	text = { trigger = { has_idea = srp_exempt_scientific } localization_key = srp_law_opt_1004_fx }
+	text = { trigger = { has_idea = srp_exempt_generous } localization_key = srp_law_opt_1005_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_draft_exemptions_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_draft_exemptions_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_draft_exemptions_cooldown } localization_key = srp_law_srp_draft_exemptions_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1001_status
+	text = { trigger = { has_idea = srp_exempt_none } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_draft_exemptions_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_exempt_none = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1002_status
+	text = { trigger = { has_idea = srp_exempt_reserved } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_draft_exemptions_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_exempt_reserved = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1003_status
+	text = { trigger = { has_idea = srp_exempt_standard } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_draft_exemptions_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_exempt_standard = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1004_status
+	text = { trigger = { has_idea = srp_exempt_scientific } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_draft_exemptions_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_exempt_scientific = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1005_status
+	text = { trigger = { has_idea = srp_exempt_generous } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_draft_exemptions_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_exempt_generous = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_training_current
+	text = { trigger = { has_idea = srp_train_extended } localization_key = srp_train_extended }
+	text = { trigger = { has_idea = srp_train_standard } localization_key = srp_train_standard }
+	text = { trigger = { has_idea = srp_train_shortened } localization_key = srp_train_shortened }
+	text = { trigger = { has_idea = srp_train_basic_only } localization_key = srp_train_basic_only }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_training_current_icon
+	text = { trigger = { has_idea = srp_train_extended } localization_key = srp_law_opt_1101_icon }
+	text = { trigger = { has_idea = srp_train_standard } localization_key = srp_law_opt_1102_icon }
+	text = { trigger = { has_idea = srp_train_shortened } localization_key = srp_law_opt_1103_icon }
+	text = { trigger = { has_idea = srp_train_basic_only } localization_key = srp_law_opt_1104_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_training_current_fx
+	text = { trigger = { has_idea = srp_train_extended } localization_key = srp_law_opt_1101_fx }
+	text = { trigger = { has_idea = srp_train_standard } localization_key = srp_law_opt_1102_fx }
+	text = { trigger = { has_idea = srp_train_shortened } localization_key = srp_law_opt_1103_fx }
+	text = { trigger = { has_idea = srp_train_basic_only } localization_key = srp_law_opt_1104_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_training_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_training_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_training_cooldown } localization_key = srp_law_srp_training_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1101_status
+	text = { trigger = { has_idea = srp_train_extended } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_training_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_train_extended = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1102_status
+	text = { trigger = { has_idea = srp_train_standard } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_training_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_train_standard = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1103_status
+	text = { trigger = { has_idea = srp_train_shortened } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_training_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_train_shortened = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1104_status
+	text = { trigger = { has_idea = srp_train_basic_only } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_training_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_train_basic_only = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_rules_of_engagement_current
+	text = { trigger = { has_idea = srp_roe_restrictive } localization_key = srp_roe_restrictive }
+	text = { trigger = { has_idea = srp_roe_standard } localization_key = srp_roe_standard }
+	text = { trigger = { has_idea = srp_roe_permissive } localization_key = srp_roe_permissive }
+	text = { trigger = { has_idea = srp_roe_free_fire } localization_key = srp_roe_free_fire }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_rules_of_engagement_current_icon
+	text = { trigger = { has_idea = srp_roe_restrictive } localization_key = srp_law_opt_1201_icon }
+	text = { trigger = { has_idea = srp_roe_standard } localization_key = srp_law_opt_1202_icon }
+	text = { trigger = { has_idea = srp_roe_permissive } localization_key = srp_law_opt_1203_icon }
+	text = { trigger = { has_idea = srp_roe_free_fire } localization_key = srp_law_opt_1204_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_rules_of_engagement_current_fx
+	text = { trigger = { has_idea = srp_roe_restrictive } localization_key = srp_law_opt_1201_fx }
+	text = { trigger = { has_idea = srp_roe_standard } localization_key = srp_law_opt_1202_fx }
+	text = { trigger = { has_idea = srp_roe_permissive } localization_key = srp_law_opt_1203_fx }
+	text = { trigger = { has_idea = srp_roe_free_fire } localization_key = srp_law_opt_1204_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_rules_of_engagement_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_rules_of_engagement_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_rules_of_engagement_cooldown } localization_key = srp_law_srp_rules_of_engagement_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1201_status
+	text = { trigger = { has_idea = srp_roe_restrictive } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rules_of_engagement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_roe_restrictive = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1202_status
+	text = { trigger = { has_idea = srp_roe_standard } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rules_of_engagement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_roe_standard = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1203_status
+	text = { trigger = { has_idea = srp_roe_permissive } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rules_of_engagement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_roe_permissive = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1204_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_low }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_low }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_1204_status
+	text = { trigger = { has_idea = srp_roe_free_fire } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rules_of_engagement_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_roe_free_fire = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_rationing_current
+	text = { trigger = { has_idea = srp_ration_none } localization_key = srp_ration_none }
+	text = { trigger = { has_idea = srp_ration_fuel } localization_key = srp_ration_fuel }
+	text = { trigger = { has_idea = srp_ration_points } localization_key = srp_ration_points }
+	text = { trigger = { has_idea = srp_ration_total } localization_key = srp_ration_total }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_rationing_current_icon
+	text = { trigger = { has_idea = srp_ration_none } localization_key = srp_law_opt_1301_icon }
+	text = { trigger = { has_idea = srp_ration_fuel } localization_key = srp_law_opt_1302_icon }
+	text = { trigger = { has_idea = srp_ration_points } localization_key = srp_law_opt_1303_icon }
+	text = { trigger = { has_idea = srp_ration_total } localization_key = srp_law_opt_1304_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_rationing_current_fx
+	text = { trigger = { has_idea = srp_ration_none } localization_key = srp_law_opt_1301_fx }
+	text = { trigger = { has_idea = srp_ration_fuel } localization_key = srp_law_opt_1302_fx }
+	text = { trigger = { has_idea = srp_ration_points } localization_key = srp_law_opt_1303_fx }
+	text = { trigger = { has_idea = srp_ration_total } localization_key = srp_law_opt_1304_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_rationing_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_rationing_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_rationing_cooldown } localization_key = srp_law_srp_rationing_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1301_status
+	text = { trigger = { has_idea = srp_ration_none } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rationing_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_ration_none = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1302_status
+	text = { trigger = { has_idea = srp_ration_fuel } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rationing_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_ration_fuel = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1303_status
+	text = { trigger = { has_idea = srp_ration_points } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rationing_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_ration_points = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1304_status
+	text = { trigger = { has_idea = srp_ration_total } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_rationing_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_ration_total = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_labour_current
+	text = { trigger = { has_idea = srp_labour_free } localization_key = srp_labour_free }
+	text = { trigger = { has_idea = srp_labour_extended_hours } localization_key = srp_labour_extended_hours }
+	text = { trigger = { has_idea = srp_labour_essential_work } localization_key = srp_labour_essential_work }
+	text = { trigger = { has_idea = srp_labour_conscription } localization_key = srp_labour_conscription }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_labour_current_icon
+	text = { trigger = { has_idea = srp_labour_free } localization_key = srp_law_opt_1401_icon }
+	text = { trigger = { has_idea = srp_labour_extended_hours } localization_key = srp_law_opt_1402_icon }
+	text = { trigger = { has_idea = srp_labour_essential_work } localization_key = srp_law_opt_1403_icon }
+	text = { trigger = { has_idea = srp_labour_conscription } localization_key = srp_law_opt_1404_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_labour_current_fx
+	text = { trigger = { has_idea = srp_labour_free } localization_key = srp_law_opt_1401_fx }
+	text = { trigger = { has_idea = srp_labour_extended_hours } localization_key = srp_law_opt_1402_fx }
+	text = { trigger = { has_idea = srp_labour_essential_work } localization_key = srp_law_opt_1403_fx }
+	text = { trigger = { has_idea = srp_labour_conscription } localization_key = srp_law_opt_1404_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_labour_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_labour_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_labour_cooldown } localization_key = srp_law_srp_labour_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1401_status
+	text = { trigger = { has_idea = srp_labour_free } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_labour_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_labour_free = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1402_status
+	text = { trigger = { has_idea = srp_labour_extended_hours } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_labour_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_labour_extended_hours = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1403_status
+	text = { trigger = { has_idea = srp_labour_essential_work } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_labour_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_labour_essential_work = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1404_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_medium }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_medium }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_1404_status
+	text = { trigger = { has_idea = srp_labour_conscription } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_labour_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_labour_conscription = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_medical_current
+	text = { trigger = { has_idea = srp_med_civilian_first } localization_key = srp_med_civilian_first }
+	text = { trigger = { has_idea = srp_med_shared } localization_key = srp_med_shared }
+	text = { trigger = { has_idea = srp_med_military_first } localization_key = srp_med_military_first }
+	text = { trigger = { has_idea = srp_med_triage } localization_key = srp_med_triage }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_medical_current_icon
+	text = { trigger = { has_idea = srp_med_civilian_first } localization_key = srp_law_opt_1501_icon }
+	text = { trigger = { has_idea = srp_med_shared } localization_key = srp_law_opt_1502_icon }
+	text = { trigger = { has_idea = srp_med_military_first } localization_key = srp_law_opt_1503_icon }
+	text = { trigger = { has_idea = srp_med_triage } localization_key = srp_law_opt_1504_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_medical_current_fx
+	text = { trigger = { has_idea = srp_med_civilian_first } localization_key = srp_law_opt_1501_fx }
+	text = { trigger = { has_idea = srp_med_shared } localization_key = srp_law_opt_1502_fx }
+	text = { trigger = { has_idea = srp_med_military_first } localization_key = srp_law_opt_1503_fx }
+	text = { trigger = { has_idea = srp_med_triage } localization_key = srp_law_opt_1504_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_medical_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_medical_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_medical_cooldown } localization_key = srp_law_srp_medical_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1501_status
+	text = { trigger = { has_idea = srp_med_civilian_first } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_medical_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_med_civilian_first = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1502_status
+	text = { trigger = { has_idea = srp_med_shared } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_medical_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_med_shared = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1503_status
+	text = { trigger = { has_idea = srp_med_military_first } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_medical_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_med_military_first = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1504_status
+	text = { trigger = { has_idea = srp_med_triage } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_medical_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_med_triage = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_displaced_current
+	text = { trigger = { has_idea = srp_dp_open } localization_key = srp_dp_open }
+	text = { trigger = { has_idea = srp_dp_vetted } localization_key = srp_dp_vetted }
+	text = { trigger = { has_idea = srp_dp_camps } localization_key = srp_dp_camps }
+	text = { trigger = { has_idea = srp_dp_closed } localization_key = srp_dp_closed }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_displaced_current_icon
+	text = { trigger = { has_idea = srp_dp_open } localization_key = srp_law_opt_1601_icon }
+	text = { trigger = { has_idea = srp_dp_vetted } localization_key = srp_law_opt_1602_icon }
+	text = { trigger = { has_idea = srp_dp_camps } localization_key = srp_law_opt_1603_icon }
+	text = { trigger = { has_idea = srp_dp_closed } localization_key = srp_law_opt_1604_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_displaced_current_fx
+	text = { trigger = { has_idea = srp_dp_open } localization_key = srp_law_opt_1601_fx }
+	text = { trigger = { has_idea = srp_dp_vetted } localization_key = srp_law_opt_1602_fx }
+	text = { trigger = { has_idea = srp_dp_camps } localization_key = srp_law_opt_1603_fx }
+	text = { trigger = { has_idea = srp_dp_closed } localization_key = srp_law_opt_1604_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_displaced_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_displaced_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_displaced_cooldown } localization_key = srp_law_srp_displaced_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1601_status
+	text = { trigger = { has_idea = srp_dp_open } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_displaced_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_dp_open = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1602_status
+	text = { trigger = { has_idea = srp_dp_vetted } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_displaced_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_dp_vetted = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1603_status
+	text = { trigger = { has_idea = srp_dp_camps } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_displaced_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_dp_camps = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1604_status
+	text = { trigger = { has_idea = srp_dp_closed } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_displaced_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_dp_closed = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_civil_defence_current
+	text = { trigger = { has_idea = srp_cd_minimal } localization_key = srp_cd_minimal }
+	text = { trigger = { has_idea = srp_cd_wardens } localization_key = srp_cd_wardens }
+	text = { trigger = { has_idea = srp_cd_drills } localization_key = srp_cd_drills }
+	text = { trigger = { has_idea = srp_cd_total } localization_key = srp_cd_total }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_civil_defence_current_icon
+	text = { trigger = { has_idea = srp_cd_minimal } localization_key = srp_law_opt_1701_icon }
+	text = { trigger = { has_idea = srp_cd_wardens } localization_key = srp_law_opt_1702_icon }
+	text = { trigger = { has_idea = srp_cd_drills } localization_key = srp_law_opt_1703_icon }
+	text = { trigger = { has_idea = srp_cd_total } localization_key = srp_law_opt_1704_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_civil_defence_current_fx
+	text = { trigger = { has_idea = srp_cd_minimal } localization_key = srp_law_opt_1701_fx }
+	text = { trigger = { has_idea = srp_cd_wardens } localization_key = srp_law_opt_1702_fx }
+	text = { trigger = { has_idea = srp_cd_drills } localization_key = srp_law_opt_1703_fx }
+	text = { trigger = { has_idea = srp_cd_total } localization_key = srp_law_opt_1704_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_civil_defence_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_civil_defence_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_civil_defence_cooldown } localization_key = srp_law_srp_civil_defence_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1701_status
+	text = { trigger = { has_idea = srp_cd_minimal } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_civil_defence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_cd_minimal = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1702_status
+	text = { trigger = { has_idea = srp_cd_wardens } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_civil_defence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_cd_wardens = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1703_status
+	text = { trigger = { has_idea = srp_cd_drills } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_civil_defence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_cd_drills = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1704_status
+	text = { trigger = { has_idea = srp_cd_total } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_civil_defence_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_cd_total = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_lgbt_rights_current
+	text = { trigger = { has_idea = srp_lgbt_criminalised } localization_key = srp_lgbt_criminalised }
+	text = { trigger = { has_idea = srp_lgbt_unrecognised } localization_key = srp_lgbt_unrecognised }
+	text = { trigger = { has_idea = srp_lgbt_civil_unions } localization_key = srp_lgbt_civil_unions }
+	text = { trigger = { has_idea = srp_lgbt_equal_marriage } localization_key = srp_lgbt_equal_marriage }
+	text = { trigger = { has_idea = srp_lgbt_full_equality } localization_key = srp_lgbt_full_equality }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_lgbt_rights_current_icon
+	text = { trigger = { has_idea = srp_lgbt_criminalised } localization_key = srp_law_opt_1801_icon }
+	text = { trigger = { has_idea = srp_lgbt_unrecognised } localization_key = srp_law_opt_1802_icon }
+	text = { trigger = { has_idea = srp_lgbt_civil_unions } localization_key = srp_law_opt_1803_icon }
+	text = { trigger = { has_idea = srp_lgbt_equal_marriage } localization_key = srp_law_opt_1804_icon }
+	text = { trigger = { has_idea = srp_lgbt_full_equality } localization_key = srp_law_opt_1805_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_lgbt_rights_current_fx
+	text = { trigger = { has_idea = srp_lgbt_criminalised } localization_key = srp_law_opt_1801_fx }
+	text = { trigger = { has_idea = srp_lgbt_unrecognised } localization_key = srp_law_opt_1802_fx }
+	text = { trigger = { has_idea = srp_lgbt_civil_unions } localization_key = srp_law_opt_1803_fx }
+	text = { trigger = { has_idea = srp_lgbt_equal_marriage } localization_key = srp_law_opt_1804_fx }
+	text = { trigger = { has_idea = srp_lgbt_full_equality } localization_key = srp_law_opt_1805_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_lgbt_rights_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_lgbt_rights_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_lgbt_rights_cooldown } localization_key = srp_law_srp_lgbt_rights_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1801_status
+	text = { trigger = { has_idea = srp_lgbt_criminalised } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lgbt_rights_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lgbt_criminalised = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1802_status
+	text = { trigger = { has_idea = srp_lgbt_unrecognised } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lgbt_rights_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lgbt_unrecognised = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1803_status
+	text = { trigger = { has_idea = srp_lgbt_civil_unions } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lgbt_rights_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lgbt_civil_unions = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1804_status
+	text = { trigger = { has_idea = srp_lgbt_equal_marriage } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lgbt_rights_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lgbt_equal_marriage = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1805_status
+	text = { trigger = { has_idea = srp_lgbt_full_equality } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lgbt_rights_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lgbt_full_equality = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 249 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_women_service_current
+	text = { trigger = { has_idea = srp_women_excluded } localization_key = srp_women_excluded }
+	text = { trigger = { has_idea = srp_women_support_roles } localization_key = srp_women_support_roles }
+	text = { trigger = { has_idea = srp_women_combat_roles } localization_key = srp_women_combat_roles }
+	text = { trigger = { has_idea = srp_women_universal_service } localization_key = srp_women_universal_service }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_women_service_current_icon
+	text = { trigger = { has_idea = srp_women_excluded } localization_key = srp_law_opt_1901_icon }
+	text = { trigger = { has_idea = srp_women_support_roles } localization_key = srp_law_opt_1902_icon }
+	text = { trigger = { has_idea = srp_women_combat_roles } localization_key = srp_law_opt_1903_icon }
+	text = { trigger = { has_idea = srp_women_universal_service } localization_key = srp_law_opt_1904_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_women_service_current_fx
+	text = { trigger = { has_idea = srp_women_excluded } localization_key = srp_law_opt_1901_fx }
+	text = { trigger = { has_idea = srp_women_support_roles } localization_key = srp_law_opt_1902_fx }
+	text = { trigger = { has_idea = srp_women_combat_roles } localization_key = srp_law_opt_1903_fx }
+	text = { trigger = { has_idea = srp_women_universal_service } localization_key = srp_law_opt_1904_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_women_service_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_women_service_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_women_service_cooldown } localization_key = srp_law_srp_women_service_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_1901_status
+	text = { trigger = { has_idea = srp_women_excluded } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_women_service_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_women_excluded = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1902_status
+	text = { trigger = { has_idea = srp_women_support_roles } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_women_service_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_women_support_roles = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1903_status
+	text = { trigger = { has_idea = srp_women_combat_roles } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_women_service_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_women_combat_roles = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_1904_status
+	text = { trigger = { has_idea = srp_women_universal_service } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_women_service_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_women_universal_service = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_education_current
+	text = { trigger = { has_idea = srp_edu_public } localization_key = srp_edu_public }
+	text = { trigger = { has_idea = srp_edu_free_higher } localization_key = srp_edu_free_higher }
+	text = { trigger = { has_idea = srp_edu_technical_priority } localization_key = srp_edu_technical_priority }
+	text = { trigger = { has_idea = srp_edu_schools_closed } localization_key = srp_edu_schools_closed }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_education_current_icon
+	text = { trigger = { has_idea = srp_edu_public } localization_key = srp_law_opt_2001_icon }
+	text = { trigger = { has_idea = srp_edu_free_higher } localization_key = srp_law_opt_2002_icon }
+	text = { trigger = { has_idea = srp_edu_technical_priority } localization_key = srp_law_opt_2003_icon }
+	text = { trigger = { has_idea = srp_edu_schools_closed } localization_key = srp_law_opt_2004_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_education_current_fx
+	text = { trigger = { has_idea = srp_edu_public } localization_key = srp_law_opt_2001_fx }
+	text = { trigger = { has_idea = srp_edu_free_higher } localization_key = srp_law_opt_2002_fx }
+	text = { trigger = { has_idea = srp_edu_technical_priority } localization_key = srp_law_opt_2003_fx }
+	text = { trigger = { has_idea = srp_edu_schools_closed } localization_key = srp_law_opt_2004_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_education_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_education_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_education_cooldown } localization_key = srp_law_srp_education_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_2001_status
+	text = { trigger = { has_idea = srp_edu_public } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_education_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_edu_public = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2002_status
+	text = { trigger = { has_idea = srp_edu_free_higher } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_education_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_edu_free_higher = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2003_status
+	text = { trigger = { has_idea = srp_edu_technical_priority } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_education_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_edu_technical_priority = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2004_status
+	text = { trigger = { has_idea = srp_edu_schools_closed } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_education_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_edu_schools_closed = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 199 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_penal_current
+	text = { trigger = { has_idea = srp_penal_rehabilitation } localization_key = srp_penal_rehabilitation }
+	text = { trigger = { has_idea = srp_penal_incarceration } localization_key = srp_penal_incarceration }
+	text = { trigger = { has_idea = srp_penal_labour } localization_key = srp_penal_labour }
+	text = { trigger = { has_idea = srp_penal_battalions } localization_key = srp_penal_battalions }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_penal_current_icon
+	text = { trigger = { has_idea = srp_penal_rehabilitation } localization_key = srp_law_opt_2101_icon }
+	text = { trigger = { has_idea = srp_penal_incarceration } localization_key = srp_law_opt_2102_icon }
+	text = { trigger = { has_idea = srp_penal_labour } localization_key = srp_law_opt_2103_icon }
+	text = { trigger = { has_idea = srp_penal_battalions } localization_key = srp_law_opt_2104_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_penal_current_fx
+	text = { trigger = { has_idea = srp_penal_rehabilitation } localization_key = srp_law_opt_2101_fx }
+	text = { trigger = { has_idea = srp_penal_incarceration } localization_key = srp_law_opt_2102_fx }
+	text = { trigger = { has_idea = srp_penal_labour } localization_key = srp_law_opt_2103_fx }
+	text = { trigger = { has_idea = srp_penal_battalions } localization_key = srp_law_opt_2104_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_penal_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_penal_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_penal_cooldown } localization_key = srp_law_srp_penal_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_2101_status
+	text = { trigger = { has_idea = srp_penal_rehabilitation } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_penal_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_penal_rehabilitation = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2102_status
+	text = { trigger = { has_idea = srp_penal_incarceration } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_penal_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_penal_incarceration = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2103_status
+	text = { trigger = { has_idea = srp_penal_labour } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_penal_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_penal_labour = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2104_note
+	text = { trigger = { original_tag = USA } localization_key = srp_law_note_usa_low }
+	text = { trigger = { original_tag = EFH } localization_key = srp_law_note_efh_low }
+	text = { localization_key = srp_law_empty }
+}
+defined_text = {
+	name = srp_law_opt_2104_status
+	text = { trigger = { has_idea = srp_penal_battalions } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_penal_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_penal_battalions = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_relay_density_current
+	text = { trigger = { has_idea = srp_relay_sparse } localization_key = srp_relay_sparse }
+	text = { trigger = { has_idea = srp_relay_even } localization_key = srp_relay_even }
+	text = { trigger = { has_idea = srp_relay_dense } localization_key = srp_relay_dense }
+	text = { trigger = { has_idea = srp_relay_saturated } localization_key = srp_relay_saturated }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_relay_density_current_icon
+	text = { trigger = { has_idea = srp_relay_sparse } localization_key = srp_law_opt_2201_icon }
+	text = { trigger = { has_idea = srp_relay_even } localization_key = srp_law_opt_2202_icon }
+	text = { trigger = { has_idea = srp_relay_dense } localization_key = srp_law_opt_2203_icon }
+	text = { trigger = { has_idea = srp_relay_saturated } localization_key = srp_law_opt_2204_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_relay_density_current_fx
+	text = { trigger = { has_idea = srp_relay_sparse } localization_key = srp_law_opt_2201_fx }
+	text = { trigger = { has_idea = srp_relay_even } localization_key = srp_law_opt_2202_fx }
+	text = { trigger = { has_idea = srp_relay_dense } localization_key = srp_law_opt_2203_fx }
+	text = { trigger = { has_idea = srp_relay_saturated } localization_key = srp_law_opt_2204_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_relay_density_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_relay_density_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_relay_density_cooldown } localization_key = srp_law_srp_relay_density_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_2201_status
+	text = { trigger = { has_idea = srp_relay_sparse } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_relay_density_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_relay_sparse = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2202_status
+	text = { trigger = { has_idea = srp_relay_even } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_relay_density_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_relay_even = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2203_status
+	text = { trigger = { has_idea = srp_relay_dense } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_relay_density_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_relay_dense = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2204_status
+	text = { trigger = { has_idea = srp_relay_saturated } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_relay_density_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_relay_saturated = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 149 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_srp_lineage_priority_current
+	text = { trigger = { has_idea = srp_lineage_none } localization_key = srp_lineage_none }
+	text = { trigger = { has_idea = srp_lineage_iris } localization_key = srp_lineage_iris }
+	text = { trigger = { has_idea = srp_lineage_vitreous } localization_key = srp_lineage_vitreous }
+	text = { trigger = { has_idea = srp_lineage_tromos } localization_key = srp_lineage_tromos }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_lineage_priority_current_icon
+	text = { trigger = { has_idea = srp_lineage_none } localization_key = srp_law_opt_2301_icon }
+	text = { trigger = { has_idea = srp_lineage_iris } localization_key = srp_law_opt_2302_icon }
+	text = { trigger = { has_idea = srp_lineage_vitreous } localization_key = srp_law_opt_2303_icon }
+	text = { trigger = { has_idea = srp_lineage_tromos } localization_key = srp_law_opt_2304_icon }
+	text = { localization_key = srp_law_icon_none }
+}
+defined_text = {
+	name = srp_law_srp_lineage_priority_current_fx
+	text = { trigger = { has_idea = srp_lineage_none } localization_key = srp_law_opt_2301_fx }
+	text = { trigger = { has_idea = srp_lineage_iris } localization_key = srp_law_opt_2302_fx }
+	text = { trigger = { has_idea = srp_lineage_vitreous } localization_key = srp_law_opt_2303_fx }
+	text = { trigger = { has_idea = srp_lineage_tromos } localization_key = srp_law_opt_2304_fx }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_srp_lineage_priority_lock_text
+	text = { trigger = { has_country_flag = srp_law_srp_lineage_priority_locked } localization_key = srp_law_locked_events }
+	text = { trigger = { has_country_flag = srp_law_srp_lineage_priority_cooldown } localization_key = srp_law_srp_lineage_priority_cd_text }
+	text = { localization_key = srp_law_unlocked_text }
+}
+defined_text = {
+	name = srp_law_opt_2301_status
+	text = { trigger = { has_idea = srp_lineage_none } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lineage_priority_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lineage_none = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2302_status
+	text = { trigger = { has_idea = srp_lineage_iris } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lineage_priority_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lineage_iris = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2303_status
+	text = { trigger = { has_idea = srp_lineage_vitreous } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lineage_priority_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lineage_vitreous = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_opt_2304_status
+	text = { trigger = { has_idea = srp_lineage_tromos } localization_key = srp_law_status_current }
+	text = { trigger = { NOT = { srp_law_srp_lineage_priority_unlocked = yes } } localization_key = srp_law_status_locked }
+	text = { trigger = { NOT = { srp_law_req_srp_lineage_tromos = yes } } localization_key = srp_law_status_reqs }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_law_status_open }
+}
+defined_text = {
+	name = srp_law_picker_title
+	text = { trigger = { check_variable = { srp_law_open = 6 } } localization_key = srp_law_srp_emergency_powers }
+	text = { trigger = { check_variable = { srp_law_open = 1 } } localization_key = srp_law_mobilization_laws }
+	text = { trigger = { check_variable = { srp_law_open = 2 } } localization_key = srp_law_srp_suppression }
+	text = { trigger = { check_variable = { srp_law_open = 3 } } localization_key = srp_law_economy }
+	text = { trigger = { check_variable = { srp_law_open = 4 } } localization_key = srp_law_trade_laws }
+	text = { trigger = { check_variable = { srp_law_open = 5 } } localization_key = srp_law_srp_fiscal_policy }
+	text = { trigger = { check_variable = { srp_law_open = 7 } } localization_key = srp_law_srp_machine_intelligence }
+	text = { trigger = { check_variable = { srp_law_open = 8 } } localization_key = srp_law_srp_press }
+	text = { trigger = { check_variable = { srp_law_open = 9 } } localization_key = srp_law_srp_movement }
+	text = { trigger = { check_variable = { srp_law_open = 10 } } localization_key = srp_law_srp_draft_exemptions }
+	text = { trigger = { check_variable = { srp_law_open = 11 } } localization_key = srp_law_srp_training }
+	text = { trigger = { check_variable = { srp_law_open = 12 } } localization_key = srp_law_srp_rules_of_engagement }
+	text = { trigger = { check_variable = { srp_law_open = 13 } } localization_key = srp_law_srp_rationing }
+	text = { trigger = { check_variable = { srp_law_open = 14 } } localization_key = srp_law_srp_labour }
+	text = { trigger = { check_variable = { srp_law_open = 15 } } localization_key = srp_law_srp_medical }
+	text = { trigger = { check_variable = { srp_law_open = 16 } } localization_key = srp_law_srp_displaced }
+	text = { trigger = { check_variable = { srp_law_open = 17 } } localization_key = srp_law_srp_civil_defence }
+	text = { trigger = { check_variable = { srp_law_open = 18 } } localization_key = srp_law_srp_lgbt_rights }
+	text = { trigger = { check_variable = { srp_law_open = 19 } } localization_key = srp_law_srp_women_service }
+	text = { trigger = { check_variable = { srp_law_open = 20 } } localization_key = srp_law_srp_education }
+	text = { trigger = { check_variable = { srp_law_open = 21 } } localization_key = srp_law_srp_penal }
+	text = { trigger = { check_variable = { srp_law_open = 22 } } localization_key = srp_law_srp_relay_density }
+	text = { trigger = { check_variable = { srp_law_open = 23 } } localization_key = srp_law_srp_lineage_priority }
+	text = { trigger = { check_variable = { srp_law_open = 50 } } localization_key = srp_cab_hab }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_law_picker_desc
+	text = { trigger = { check_variable = { srp_law_open = 6 } } localization_key = srp_law_srp_emergency_powers_desc }
+	text = { trigger = { check_variable = { srp_law_open = 1 } } localization_key = srp_law_mobilization_laws_desc }
+	text = { trigger = { check_variable = { srp_law_open = 2 } } localization_key = srp_law_srp_suppression_desc }
+	text = { trigger = { check_variable = { srp_law_open = 3 } } localization_key = srp_law_economy_desc }
+	text = { trigger = { check_variable = { srp_law_open = 4 } } localization_key = srp_law_trade_laws_desc }
+	text = { trigger = { check_variable = { srp_law_open = 5 } } localization_key = srp_law_srp_fiscal_policy_desc }
+	text = { trigger = { check_variable = { srp_law_open = 7 } } localization_key = srp_law_srp_machine_intelligence_desc }
+	text = { trigger = { check_variable = { srp_law_open = 8 } } localization_key = srp_law_srp_press_desc }
+	text = { trigger = { check_variable = { srp_law_open = 9 } } localization_key = srp_law_srp_movement_desc }
+	text = { trigger = { check_variable = { srp_law_open = 10 } } localization_key = srp_law_srp_draft_exemptions_desc }
+	text = { trigger = { check_variable = { srp_law_open = 11 } } localization_key = srp_law_srp_training_desc }
+	text = { trigger = { check_variable = { srp_law_open = 12 } } localization_key = srp_law_srp_rules_of_engagement_desc }
+	text = { trigger = { check_variable = { srp_law_open = 13 } } localization_key = srp_law_srp_rationing_desc }
+	text = { trigger = { check_variable = { srp_law_open = 14 } } localization_key = srp_law_srp_labour_desc }
+	text = { trigger = { check_variable = { srp_law_open = 15 } } localization_key = srp_law_srp_medical_desc }
+	text = { trigger = { check_variable = { srp_law_open = 16 } } localization_key = srp_law_srp_displaced_desc }
+	text = { trigger = { check_variable = { srp_law_open = 17 } } localization_key = srp_law_srp_civil_defence_desc }
+	text = { trigger = { check_variable = { srp_law_open = 18 } } localization_key = srp_law_srp_lgbt_rights_desc }
+	text = { trigger = { check_variable = { srp_law_open = 19 } } localization_key = srp_law_srp_women_service_desc }
+	text = { trigger = { check_variable = { srp_law_open = 20 } } localization_key = srp_law_srp_education_desc }
+	text = { trigger = { check_variable = { srp_law_open = 21 } } localization_key = srp_law_srp_penal_desc }
+	text = { trigger = { check_variable = { srp_law_open = 22 } } localization_key = srp_law_srp_relay_density_desc }
+	text = { trigger = { check_variable = { srp_law_open = 23 } } localization_key = srp_law_srp_lineage_priority_desc }
+	text = { trigger = { check_variable = { srp_law_open = 50 } } localization_key = srp_cab_hab_desc }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
+	name = srp_cab_hab_director_name
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { localization_key = srp_cab_seat_empty_name }
+}
+defined_text = {
+	name = srp_cab_hab_director_portrait
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { localization_key = srp_cab_seat_empty_portrait }
+}
+defined_text = {
+	name = srp_cab_hab_staff_1_name
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { localization_key = srp_cab_seat_empty_name }
+}
+defined_text = {
+	name = srp_cab_hab_staff_1_portrait
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { localization_key = srp_cab_seat_empty_portrait }
+}
+defined_text = {
+	name = srp_cab_hab_staff_2_name
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { localization_key = srp_cab_seat_empty_name }
+}
+defined_text = {
+	name = srp_cab_hab_staff_2_portrait
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { localization_key = srp_cab_seat_empty_portrait }
+}
+defined_text = {
+	name = srp_cab_hab_staff_3_name
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { localization_key = srp_cab_seat_empty_name }
+}
+defined_text = {
+	name = srp_cab_hab_staff_3_portrait
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { localization_key = srp_cab_seat_empty_portrait }
+}
+defined_text = {
+	name = srp_cab_hab_staff_4_name
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { localization_key = srp_cab_seat_empty_name }
+}
+defined_text = {
+	name = srp_cab_hab_staff_4_portrait
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { localization_key = srp_cab_seat_empty_portrait }
+}
+defined_text = {
+	name = srp_law_opt_5001_status
+	text = { trigger = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes has_country_flag = srp_cab_EFH_reinhard_voss_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5002_status
+	text = { trigger = { srp_cab_is_seated_EFH_ashley_woods_hab = yes has_country_flag = srp_cab_EFH_ashley_woods_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_ashley_woods_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5003_status
+	text = { trigger = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes has_country_flag = srp_cab_EFH_matthias_kroger_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}

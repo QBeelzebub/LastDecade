@@ -13,216 +13,162 @@ focus_tree = {
 
 
 	focus = {
-		id = SAC_mobilize_the_nation
-		icon = GFX_focus_srp_generic_mobilize
-		x = 6
+		id = SAC_the_council
+		icon = GFX_focus_SAC_the_council
+		x = 10
 		y = 0
-		cost = 7.5
+		cost = 5
 		completion_reward = {
-			add_stability = 0.05
-			add_war_support = 0.05
+			add_ideas = SAC_club_of_governments
 			add_political_power = 50
 		}
 	}
 
 
 	focus = {
-		id = SAC_crisis_governance
-		icon = GFX_focus_srp_generic_crisis_governance
-		relative_position_id = SAC_mobilize_the_nation
-		x = -6
+		id = SAC_common_tariff
+		icon = GFX_focus_SAC_common_tariff
+		relative_position_id = SAC_the_council
+		x = -8
 		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_mobilize_the_nation }
+		cost = 7
+		prerequisite = { focus = SAC_the_council }
 		completion_reward = {
-			add_stability = 0.10
-			add_political_power = 50
+			capital_scope = {
+				if = {
+					limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = no } }
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = { is_capital = yes }
+					free_building_slots = { building = industrial_complex size > 0 include_locked = no }
+				}
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
 		}
 	}
 
 	focus = {
-		id = SAC_popular_mandate
-		icon = GFX_focus_srp_generic_popular_mandate
-		relative_position_id = SAC_crisis_governance
+		id = SAC_neutral_in_law
+		icon = GFX_focus_SAC_neutral_in_law
+		relative_position_id = SAC_common_tariff
 		x = 0
 		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_crisis_governance }
-		completion_reward = {
-			add_stability = 0.05
-			add_war_support = 0.05
-			add_political_power = 25
+		cost = 5
+		prerequisite = { focus = SAC_common_tariff }
+		available = {
+			OR = {
+				AND = {
+					country_exists = EFH
+					country_exists = USA
+					EFH = { has_war_with = USA }
+				}
+				date > 2022.3.1
+			}
+			NOT = { has_war_with = EFH }
+			NOT = { has_war_with = USA }
 		}
-	}
-
-	focus = {
-		id = SAC_wartime_mandate
-		icon = GFX_focus_srp_generic_wartime_mandate
-		relative_position_id = SAC_popular_mandate
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_popular_mandate }
+		ai_will_do = { base = 20 }
 		completion_reward = {
-			add_war_support = 0.10
+			add_ideas = SAC_neutrality_idea
+			set_country_flag = SAC_neutral
 			add_political_power = 50
 		}
 	}
 
+	focus = {
+		id = SAC_resettle_the_north
+		icon = GFX_focus_SAC_resettle_the_north
+		relative_position_id = SAC_neutral_in_law
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = SAC_neutral_in_law }
+		available = {
+			has_country_flag = SAC_venezuela_failed
+		}
+		completion_reward = {
+			add_manpower = 30000
+			add_stability = 0.03
+		}
+	}
+
 
 	focus = {
-		id = SAC_industrial_base
-		icon = GFX_focus_srp_generic_industrial_base
-		relative_position_id = SAC_mobilize_the_nation
+		id = SAC_amazon_working_group
+		icon = GFX_focus_SAC_amazon_working_group
+		relative_position_id = SAC_the_council
+		x = -3
+		y = 1
+		cost = 5
+		prerequisite = { focus = SAC_the_council }
+		available = {
+			has_global_flag = parasites_emerged
+		}
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = SAC_amazon_working_group
+				bonus = 0.25
+				uses = 1
+				category = srp_parasite_tech
+			}
+			country_event = { id = sac.1 days = 1 }
+		}
+	}
+
+	focus = {
+		id = SAC_operacao_rocado
+		icon = GFX_focus_SAC_operacao_rocado
+		relative_position_id = SAC_amazon_working_group
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = SAC_amazon_working_group }
+		available = {
+			OR = {
+				has_country_flag = SAC_primitives_spreading
+				date > 2021.1.1
+			}
+		}
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			add_ideas = SAC_rocado_idea
+			set_country_flag = SAC_rocado_unlocked
+			custom_effect_tooltip = SAC_rocado_unlocked_tt
+		}
+	}
+
+	focus = {
+		id = SAC_paid_crews
+		icon = GFX_focus_SAC_paid_crews
+		relative_position_id = SAC_operacao_rocado
 		x = -2
 		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_mobilize_the_nation }
+		cost = 5
+		prerequisite = { focus = SAC_operacao_rocado }
 		completion_reward = {
-			capital_scope = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
+			set_country_flag = SAC_paid_crews
+			custom_effect_tooltip = SAC_paid_crews_tt
+			army_experience = 10
 		}
 	}
 
 	focus = {
-		id = SAC_arms_manufacture
-		icon = GFX_focus_srp_generic_arms_manufacture
-		relative_position_id = SAC_industrial_base
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_industrial_base }
-		completion_reward = {
-			capital_scope = {
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
-
-	focus = {
-		id = SAC_war_economy
-		icon = GFX_focus_srp_generic_war_economy
-		relative_position_id = SAC_arms_manufacture
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_arms_manufacture }
-		completion_reward = {
-			capital_scope = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
-
-
-	focus = {
-		id = SAC_infrastructure_push
-		icon = GFX_focus_srp_generic_infrastructure
-		relative_position_id = SAC_mobilize_the_nation
+		id = SAC_jungle_warfare_centre
+		icon = GFX_focus_SAC_jungle_warfare_centre
+		relative_position_id = SAC_operacao_rocado
 		x = 2
 		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_mobilize_the_nation }
+		cost = 7
+		prerequisite = { focus = SAC_operacao_rocado }
 		completion_reward = {
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-			}
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-			}
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-			}
-		}
-	}
-
-	focus = {
-		id = SAC_resource_extraction
-		icon = GFX_focus_srp_generic_resource_extraction
-		relative_position_id = SAC_infrastructure_push
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_infrastructure_push }
-		completion_reward = {
-			capital_scope = {
-				add_resource = { type = steel amount = 8 }
-				add_resource = { type = aluminium amount = 4 }
-			}
-		}
-	}
-
-	focus = {
-		id = SAC_logistics_network
-		icon = GFX_focus_srp_generic_logistics_network
-		relative_position_id = SAC_resource_extraction
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_resource_extraction }
-		completion_reward = {
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-			}
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-			}
-		}
-	}
-
-
-	focus = {
-		id = SAC_university_funding
-		icon = GFX_focus_srp_generic_university
-		relative_position_id = SAC_mobilize_the_nation
-		x = 6
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_mobilize_the_nation }
-		completion_reward = {
+			army_experience = 20
 			add_tech_bonus = {
-				name = SAC_university_funding
-				bonus = 0.5
-				uses = 1
-				category = industry
-			}
-		}
-	}
-
-	focus = {
-		id = SAC_applied_sciences
-		icon = GFX_focus_srp_generic_applied_sciences
-		relative_position_id = SAC_university_funding
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_university_funding }
-		completion_reward = {
-			add_tech_bonus = {
-				name = SAC_applied_sciences
+				name = SAC_jungle_warfare_centre
 				bonus = 0.5
 				uses = 1
 				category = land_doctrine
@@ -231,15 +177,202 @@ focus_tree = {
 	}
 
 	focus = {
-		id = SAC_tech_acceleration
-		icon = GFX_focus_srp_generic_tech_acceleration
-		relative_position_id = SAC_applied_sciences
+		id = SAC_dry_season_burns
+		icon = GFX_focus_SAC_dry_season_burns
+		relative_position_id = SAC_paid_crews
 		x = 0
 		y = 1
-		cost = 7.5
-		prerequisite = { focus = SAC_applied_sciences }
+		cost = 5
+		prerequisite = { focus = SAC_paid_crews }
+		available = {
+			date > 2022.1.1
+		}
 		completion_reward = {
-			add_research_slot = 1
+			add_tech_bonus = {
+				name = SAC_dry_season_burns
+				bonus = 0.5
+				uses = 2
+				category = srp_incendiary
+			}
+			set_country_flag = SAC_burn_teams
+			custom_effect_tooltip = SAC_burn_teams_tt
+		}
+	}
+
+	focus = {
+		id = SAC_forward_clearing_belt
+		icon = GFX_focus_SAC_forward_clearing_belt
+		relative_position_id = SAC_operacao_rocado
+		x = 0
+		y = 3
+		cost = 7
+		prerequisite = { focus = SAC_dry_season_burns }
+		prerequisite = { focus = SAC_jungle_warfare_centre }
+		available = {
+			has_country_flag = SAC_mats_in_sao_paulo
+			any_owned_state = { state = 501 }
+		}
+		ai_will_do = { base = 30 }
+		completion_reward = {
+			add_ideas = SAC_forward_belt_idea
+			set_country_flag = SAC_forward_belt
+			501 = {
+				add_building_construction = { type = bunker level = 2 province = 10513 instant_build = yes }
+				add_to_variable = { var = iris_infestation_level value = -20 }
+				clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+				SRP_refresh_infestation_state = yes
+			}
+		}
+	}
+
+
+	focus = {
+		id = SAC_flex_fuel
+		icon = GFX_focus_SAC_flex_fuel
+		relative_position_id = SAC_the_council
+		x = 2
+		y = 1
+		cost = 7
+		prerequisite = { focus = SAC_the_council }
+		completion_reward = {
+			501 = { add_resource = { type = oil amount = 6 } }
+		}
+	}
+
+	focus = {
+		id = SAC_food_stays_home
+		icon = GFX_focus_SAC_food_stays_home
+		relative_position_id = SAC_flex_fuel
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = SAC_flex_fuel }
+		available = {
+			has_country_flag = SAC_sea_lanes_closed
+		}
+		ai_will_do = { base = 15 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = SAC_uninsured_sea }
+				swap_ideas = { remove_idea = SAC_uninsured_sea add_idea = SAC_food_at_home }
+			}
+		}
+	}
+
+	focus = {
+		id = SAC_fertiliser_rationing
+		icon = GFX_focus_SAC_fertiliser_rationing
+		relative_position_id = SAC_food_stays_home
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = SAC_food_stays_home }
+		available = {
+			has_country_flag = SAC_fertiliser_short
+		}
+		ai_will_do = { base = 15 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = SAC_fertiliser_shortage }
+				swap_ideas = { remove_idea = SAC_fertiliser_shortage add_idea = SAC_fertiliser_rationed }
+			}
+		}
+	}
+
+	focus = {
+		id = SAC_iguacu_grid
+		icon = GFX_focus_SAC_iguacu_grid
+		relative_position_id = SAC_fertiliser_rationing
+		x = 0
+		y = 1
+		cost = 7
+		prerequisite = { focus = SAC_fertiliser_rationing }
+		completion_reward = {
+			944 = {
+				if = {
+					limit = { is_owned_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+				if = {
+					limit = {
+						is_owned_by = ROOT
+						free_building_slots = { building = industrial_complex size > 0 include_locked = no }
+					}
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				}
+			}
+			504 = {
+				if = {
+					limit = { is_owned_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+		}
+	}
+
+
+	focus = {
+		id = SAC_ha_do_brasil
+		icon = GFX_focus_SAC_ha_do_brasil
+		relative_position_id = SAC_the_council
+		x = 6
+		y = 1
+		cost = 5
+		prerequisite = { focus = SAC_the_council }
+		completion_reward = {
+			set_country_flag = SAC_ha_contracts
+			add_tech_bonus = {
+				name = SAC_ha_do_brasil
+				bonus = 0.5
+				uses = 1
+				category = nuclear
+			}
+		}
+	}
+
+	focus = {
+		id = SAC_resende_fuel_plant
+		icon = GFX_focus_SAC_resende_fuel_plant
+		relative_position_id = SAC_ha_do_brasil
+		x = 0
+		y = 1
+		cost = 7
+		prerequisite = { focus = SAC_ha_do_brasil }
+		completion_reward = {
+			500 = { add_resource = { type = fissile_material amount = 3 } }
+		}
+	}
+
+	focus = {
+		id = SAC_caetite_mine
+		icon = GFX_focus_SAC_caetite_mine
+		relative_position_id = SAC_resende_fuel_plant
+		x = 0
+		y = 1
+		cost = 7
+		prerequisite = { focus = SAC_resende_fuel_plant }
+		completion_reward = {
+			499 = { add_resource = { type = fissile_material amount = 4 } }
+		}
+	}
+
+	focus = {
+		id = SAC_count_the_ponds
+		icon = GFX_focus_SAC_count_the_ponds
+		relative_position_id = SAC_caetite_mine
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = SAC_caetite_mine }
+		completion_reward = {
+			set_country_flag = SAC_spent_fuel_counted
+			add_political_power = 25
+			278 = {
+				if = {
+					limit = { is_owned_by = ROOT }
+					add_resource = { type = fissile_material amount = 2 }
+				}
+			}
 		}
 	}
 }

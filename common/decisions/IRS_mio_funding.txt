@@ -1,9 +1,10 @@
-IRS_mio_funding = {
+IRS_hive = {
 
 	IRS_fund_beckon_genome = {
 		icon = generic_prepare_offensive
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			tag = IRS
 		}
 

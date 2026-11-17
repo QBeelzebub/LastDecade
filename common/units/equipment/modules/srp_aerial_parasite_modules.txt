@@ -85,7 +85,7 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 		add_equipment_type = cas
 		add_stats = {
-			air_attack = 12
+			air_attack = 6
 			build_cost_ic = 7
 			weight = 3
 		}
@@ -114,7 +114,7 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 		add_equipment_type = fighter
 		add_stats = {
-			air_attack = 16
+			air_attack = 12
 			build_cost_ic = 5
 			weight = 2
 		}
@@ -129,7 +129,7 @@ equipment_modules = {
 		parent = srp_wraith_nade_gland
 		add_equipment_type = fighter
 		add_stats = {
-			air_attack = 22
+			air_attack = 16
 			air_defence = -4
 			build_cost_ic = 7
 			weight = 3
@@ -221,7 +221,7 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 		add_equipment_type = cas
 		add_stats = {
-			air_attack = 16
+			air_attack = 28
 			build_cost_ic = 12
 			weight = 5
 		}
@@ -250,7 +250,7 @@ equipment_modules = {
 		parent = srp_draconite_saliva_jet
 		add_equipment_type = cas
 		add_stats = {
-			air_attack = 18
+			air_attack = 32
 			build_cost_ic = 15
 			weight = 7
 		}
@@ -319,8 +319,8 @@ equipment_modules = {
 		gui_category = srp_wraith_special
 		sfx = sfx_ui_sd_module_turret
 		add_stats = {
-			air_defence = 30
-			air_agility = 8
+			air_defence = 16
+			air_agility = 4
 			build_cost_ic = 6
 			weight = 2
 		}

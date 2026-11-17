@@ -198,6 +198,7 @@ script_enum_equipment_bonus_type = {
 	armored_support_vehicle_1
 	helicopter_equipment
 	helicopter_equipment_1
+	helicopter_equipment_2
 	mothership_equipment
 	mothership_equipment_0
 	strat_bomber_intercontinental_equipment
@@ -219,6 +220,7 @@ script_enum_equipment_bonus_type = {
 	anti_air_equipment_1
 	anti_air_equipment_2
 	anti_air_equipment_3
+	anti_air_equipment_4
 	anti_tank_equipment_1
 	anti_tank_equipment_2
 	anti_tank_equipment_3
@@ -230,9 +232,12 @@ script_enum_equipment_bonus_type = {
 	artillery_equipment_1
 	artillery_equipment_2
 	artillery_equipment_3
+	artillery_equipment_4
+	artillery_equipment_5
 	rocket_artillery_equipment
 	rocket_artillery_equipment_1
 	rocket_artillery_equipment_2
+	rocket_artillery_equipment_3
 	motorized_rocket_equipment
 	motorized_rocket_equipment_1
 	convoy_1
@@ -383,6 +388,7 @@ script_enum_equipment_bonus_type = {
 	support_equipment
 	support_equipment_1
 	support_equipment_2
+	support_equipment_3
 	light_tank_chassis
 	light_tank_chassis_0
 	light_tank_chassis_1
@@ -648,9 +654,11 @@ script_enum_equipment_bonus_type = {
 	srp_truck_equipment
 	srp_truck_equipment_1
 	srp_truck_equipment_2
+	srp_truck_equipment_3
 	srp_ifv_equipment
 	srp_ifv_equipment_1
 	srp_ifv_equipment_2
+	srp_ifv_equipment_3
 	srp_wheeled_ifv_equipment
 	srp_wheeled_ifv_equipment_1
 	srp_wheeled_ifv_equipment_2
@@ -659,10 +667,12 @@ script_enum_equipment_bonus_type = {
 	srp_atgm_equipment
 	srp_atgm_equipment_1
 	srp_atgm_equipment_2
+	srp_atgm_equipment_3
 	srp_fighter_airframe
 	srp_fighter_gen4_airframe
 	srp_fighter_gen45_airframe
 	srp_fighter_gen5_airframe
+	srp_fighter_gen6_airframe
 	srp_helicopter_airframe
 	srp_helicopter_legacy_airframe
 	srp_helicopter_modern_airframe
@@ -687,6 +697,7 @@ script_enum_equipment_bonus_type = {
 	srp_mbt_chassis2
 	srp_mbt_chassis3
 	srp_mbt_chassis4
+	srp_mbt_chassis5
 	srp_burrower_chassis
 	srp_burrower_chassis_1
 	srp_bolster_chassis
@@ -705,6 +716,7 @@ script_enum_equipment_bonus_type = {
 	srp_battleship_hull_1
 	srp_battleship_hull_2
 	srp_battleship_hull_3
+	srp_battleship_hull_4
 	basic_parasite_equipment
 	basic_parasite_equipment_1
 	pure_parasite_equipment
@@ -731,8 +743,10 @@ script_enum_equipment_bonus_type = {
 	paragon_equipment_1
 	vigilante_battery_equipment
 	vigilante_battery_equipment_1
+	vigilante_battery_equipment_2
 	monarch_hunter_equipment
 	monarch_hunter_equipment_1
+	monarch_hunter_equipment_2
 	host_parasite_equipment
 	host_parasite_equipment_1
 	hollower_equipment
@@ -745,16 +759,27 @@ script_enum_equipment_bonus_type = {
 	overseer_caller_equipment_1
 	haunter_titan_equipment
 	haunter_titan_equipment_1
+	haunter_titan_equipment_2
+	hibernal_equipment
+	hibernal_equipment_1
+	cordon_equipment
+	cordon_equipment_1
+	ancient_overlord_equipment
+	ancient_overlord_equipment_1
 	herd_parasite_equipment
 	herd_parasite_equipment_1
+	herd_parasite_equipment_2
 	scourer_equipment
 	scourer_equipment_1
+	scourer_equipment_2
 	culler_equipment
 	culler_equipment_1
+	culler_equipment_2
 	magistrate_equipment
 	magistrate_equipment_1
 	srp_marauder_equipment
 	srp_marauder_equipment_1
+	srp_marauder_equipment_2
 	srp_bolster_membrane
 	srp_bolster_membrane_1
 	srp_synaptic_ganglion
@@ -779,6 +804,7 @@ script_enum_equipment_bonus_type = {
 	srp_rtg_infantry_equipment_1
 	srp_strategic_bomber_airframe
 	srp_strategic_bomber_1_airframe
+	srp_strategic_bomber_2_airframe
 	srp_orbital_delivery_vehicle_equipment
 	srp_orbital_delivery_vehicle_equipment_1
 	srp_nuclear_artillery_eq
@@ -789,14 +815,17 @@ script_enum_equipment_bonus_type = {
 	srp_destroyer_hull_1
 	srp_destroyer_hull_2
 	srp_destroyer_hull_3
+	srp_destroyer_hull_4
 	srp_carrier_hull
 	srp_carrier_hull_1
 	srp_carrier_hull_2
 	srp_carrier_hull_3
+	srp_carrier_hull_4
 	srp_submarine_hull
 	srp_submarine_hull_1
 	srp_submarine_hull_2
 	srp_submarine_hull_3
+	srp_submarine_hull_4
 	IRS_devourer_hull
 	IRS_devourer_hull_1
 	IRS_devourer_hull_2
@@ -807,12 +836,17 @@ script_enum_equipment_bonus_type = {
 	srp_fpv_drone_equipment
 	srp_fpv_drone_equipment_1
 	srp_fpv_drone_equipment_2
+	srp_fpv_drone_equipment_3
 	infantry_equipment3
+	infantry_equipment4
+	infantry_equipment5
 	srp_rtg_infantry_equipment_2
+	srp_rtg_infantry_equipment_3
 	srp_ifv_equipment_apc
 	artillery_equipment_srp_incendiary
 	srp_ucav_equipment
 	srp_ucav_equipment_1
+	srp_ucav_equipment_2
 	srp_destroyer_hull_littoral
 	parasite_bio_rail_2
 }

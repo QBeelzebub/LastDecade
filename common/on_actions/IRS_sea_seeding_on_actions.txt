@@ -1,0 +1,26 @@
+on_actions = {
+	on_monthly_IRS = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = IRS_phase_2_full_complete
+					has_navy_size = { size > 49 }
+				}
+				every_state = {
+					limit = {
+						is_coastal = yes
+						NOT = { state_is_iris_bloc_controlled = yes }
+						NOT = { is_controlled_by = KNX }
+						controller = { has_war_with = IRS }
+						OR = {
+							controller = { has_capitulated = yes }
+							NOT = { any_neighbor_state = { always = yes } }
+						}
+					}
+					add_to_variable = { iris_infestation_level = 60 }
+					clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+				}
+			}
+		}
+	}
+}

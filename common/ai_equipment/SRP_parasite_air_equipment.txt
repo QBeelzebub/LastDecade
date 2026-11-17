@@ -94,13 +94,14 @@ SRP_yelloweye_equip = {
 			modules = {
 				fixed_main_weapon_slot = srp_skymaw_plasma_bile
 				fixed_auxiliary_weapon_slot_1 = srp_skymaw_great_maw
-				engine_type_slot = srp_yelloweye_propulsion_2
+				engine_type_slot = srp_yelloweye_propulsion_1
 				special_type_slot_1 = srp_skymaw_storm_wings
 				special_type_slot_2 = srp_skymaw_regenerative_hide
 			}
 		}
 
 		allowed_modules = {
+			srp_yelloweye_propulsion_1
 			srp_skymaw_plasma_bile
 			srp_skymaw_great_maw
 			srp_yelloweye_corrosive_spit
@@ -110,6 +111,212 @@ SRP_yelloweye_equip = {
 			srp_skymaw_regenerative_hide
 			srp_skymaw_dense_carapace
 			srp_skymaw_sensory_crown
+		}
+	}
+
+	srp_bogle = {
+		priority = {
+			factor = 300
+		}
+
+		enable = {
+			has_tech = preeminent_aerial_parasites
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 100
+			type = srp_bogle_airframe_1
+			modules = {
+				fixed_main_weapon_slot = srp_bogle_burst_sacs
+				engine_type_slot = srp_yelloweye_propulsion_1
+				special_type_slot_1 = srp_yelloweye_wing_membrane_1
+				special_type_slot_2 = srp_bogle_shimmer_hide
+			}
+		}
+
+		allowed_modules = {
+			srp_bogle_burst_sacs
+			srp_yelloweye_corrosive_spit
+			srp_yelloweye_propulsion_1
+			srp_yelloweye_propulsion_2
+			srp_yelloweye_wing_membrane_1
+			srp_yelloweye_wing_membrane_2
+			srp_bogle_shimmer_hide
+			srp_yelloweye_acid_glands
+		}
+	}
+
+	srp_draconite = {
+		priority = {
+			factor = 400
+		}
+
+		enable = {
+			has_tech = draconite_genesis
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 100
+			type = srp_draconite_airframe_1
+			modules = {
+				fixed_main_weapon_slot = srp_draconite_saliva_jet
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = srp_yelloweye_propulsion_1
+				special_type_slot_1 = srp_yelloweye_wing_membrane_1
+				special_type_slot_2 = srp_draconite_projection_shroud
+			}
+		}
+
+		allowed_modules = {
+			srp_draconite_saliva_jet
+			srp_draconite_sky_barrage
+			srp_bogle_burst_sacs
+			srp_yelloweye_propulsion_1
+			srp_yelloweye_propulsion_2
+			srp_yelloweye_wing_membrane_1
+			srp_yelloweye_wing_membrane_2
+			srp_draconite_projection_shroud
+		}
+	}
+}
+
+SRP_parasite_fighter_equip = {
+	category = air
+	available_for = {
+		IRS KNX TET
+	}
+	roles = {
+		air_fighter
+	}
+	priority = {
+		factor = 30
+	}
+
+	srp_wraith = {
+		priority = {
+			factor = 100
+		}
+
+		enable = {
+			has_tech = preeminent_aerial_parasites
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 100
+			type = srp_wraith_airframe_1
+			modules = {
+				fixed_main_weapon_slot = srp_wraith_nade_gland
+				engine_type_slot = srp_yelloweye_propulsion_1
+				special_type_slot_1 = srp_yelloweye_wing_membrane_1
+				special_type_slot_2 = empty
+				special_type_slot_3 = srp_wraith_phase_membrane
+			}
+		}
+
+		allowed_modules = {
+			srp_wraith_nade_gland
+			srp_wraith_contact_aura
+			srp_yelloweye_propulsion_1
+			srp_yelloweye_propulsion_2
+			srp_yelloweye_wing_membrane_1
+			srp_yelloweye_wing_membrane_2
+			srp_wraith_phase_membrane
+			srp_yelloweye_eye_cluster
+		}
+	}
+}
+
+SRP_parasite_tac_bomber_equip = {
+	category = air
+	available_for = {
+		IRS KNX TET
+	}
+	roles = {
+		air_tactical_bomber
+	}
+	priority = {
+		factor = 30
+	}
+
+	srp_spore_bomber = {
+		priority = {
+			factor = 100
+		}
+
+		enable = {
+			has_tech = pure_aerial_parasites
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 100
+			type = srp_light_bomber_airframe_1
+			modules = {
+				fixed_main_weapon_slot = srp_spore_bomb_sacs
+				engine_type_slot = srp_yelloweye_propulsion_1
+				special_type_slot_1 = srp_yelloweye_wing_membrane_1
+				special_type_slot_2 = empty
+			}
+		}
+
+		allowed_modules = {
+			srp_spore_bomb_sacs
+			srp_caustic_payload_sacs
+			srp_yelloweye_propulsion_1
+			srp_yelloweye_propulsion_2
+			srp_yelloweye_wing_membrane_1
+			srp_yelloweye_wing_membrane_2
+			srp_yelloweye_acid_glands
+		}
+	}
+}
+
+SRP_parasite_strat_bomber_equip = {
+	category = air
+	available_for = {
+		IRS KNX TET
+	}
+	roles = {
+		air_strategic_bomber
+	}
+	priority = {
+		factor = 30
+	}
+
+	srp_brood_bomber = {
+		priority = {
+			factor = 100
+		}
+
+		enable = {
+			has_tech = heavy_aerial_parasites
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 100
+			type = srp_heavy_bomber_airframe_1
+			modules = {
+				fixed_main_weapon_slot = srp_brood_bomb_sacs
+				engine_type_slot = srp_yelloweye_propulsion_1
+				special_type_slot_1 = srp_yelloweye_wing_membrane_1
+				special_type_slot_2 = empty
+				special_type_slot_3 = empty
+			}
+		}
+
+		allowed_modules = {
+			srp_brood_bomb_sacs
+			srp_broodling_payload
+			srp_yelloweye_propulsion_1
+			srp_yelloweye_propulsion_2
+			srp_yelloweye_wing_membrane_1
+			srp_yelloweye_wing_membrane_2
+			srp_succor_brood_pouch
+			srp_yelloweye_thick_hide
 		}
 	}
 }

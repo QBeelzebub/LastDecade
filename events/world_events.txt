@@ -419,6 +419,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
+	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|arrival" } }
+
 	option = {
 		name = world.30.a
 		trigger = { NOT = { tag = IRS } }

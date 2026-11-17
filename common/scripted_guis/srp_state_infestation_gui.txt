@@ -1,0 +1,11 @@
+scripted_gui = {
+	srp_state_infestation = {
+		context_type = selected_state_context
+		parent_window_token = selected_state_view
+		window_name = "srp_state_infestation_window"
+		visible = { check_variable = { iris_infestation_level > 0 } }
+		properties = {
+			srp_infest_ring = { frame = iris_infestation_frame }
+		}
+	}
+}

@@ -1,10 +1,11 @@
-IRS_evolution_points_category = {
+IRS_hive = {
 
 
 
 	IRS_ep_sacrifice_swarm = {
 		icon = generic_army_manpower
-		visible = { has_country_flag = IRS_phase_0_active }
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth } has_country_flag = IRS_phase_0_active }
 		available = {
 			NOT = { has_country_flag = IRS_ep_sacrifice_cooldown }
 			has_equipment = { rupter_equipment > 50 }
@@ -31,7 +32,8 @@ IRS_evolution_points_category = {
 
 	IRS_ep_evolutionary_surge = {
 		icon = generic_army_motorized
-		visible = { has_country_flag = IRS_phase_0_active }
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth } has_country_flag = IRS_phase_0_active }
 		available = {
 			check_variable = { IRS_evolution_points > 99 }
 			NOT = { has_country_flag = IRS_ep_surge_cooldown }
@@ -51,6 +53,90 @@ IRS_evolution_points_category = {
 			modifier = {
 				add = 50
 				check_variable = { IRS_evolution_points > 9999 }
+			}
+		}
+	}
+
+	IRS_ep_refine_swarm = {
+		icon = generic_army_motorized
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
+			has_country_flag = IRS_phase_0_active
+			has_tech = early_primitive_parasites
+		}
+		available = {
+			check_variable = { IRS_evolution_points > 149 }
+			NOT = { has_country_flag = IRS_ep_refine_cooldown }
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			add_to_variable = { IRS_evolution_points = -150 }
+			add_timed_idea = { idea = IRS_refined_swarm days = 90 }
+			set_country_flag = { flag = IRS_ep_refine_cooldown value = 1 days = 120 }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 40
+				has_war = yes
+				check_variable = { IRS_evolution_points > 4999 }
+			}
+		}
+	}
+
+	IRS_ep_refine_pure_line = {
+		icon = generic_army_motorized
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
+			has_country_flag = IRS_phase_0_active
+			has_tech = early_pure_parasites
+		}
+		available = {
+			check_variable = { IRS_evolution_points > 299 }
+			NOT = { has_country_flag = IRS_ep_refine_cooldown }
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			add_to_variable = { IRS_evolution_points = -300 }
+			add_timed_idea = { idea = IRS_refined_pure_line days = 90 }
+			set_country_flag = { flag = IRS_ep_refine_cooldown value = 1 days = 120 }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 40
+				has_war = yes
+				check_variable = { IRS_evolution_points > 9999 }
+			}
+		}
+	}
+
+	IRS_ep_refine_heavy_line = {
+		icon = generic_army_motorized
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
+			has_country_flag = IRS_phase_0_active
+			has_tech = late_preeminent_parasites
+		}
+		available = {
+			check_variable = { IRS_evolution_points > 799 }
+			NOT = { has_country_flag = IRS_ep_refine_cooldown }
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			add_to_variable = { IRS_evolution_points = -800 }
+			add_timed_idea = { idea = IRS_refined_heavy_line days = 90 }
+			set_country_flag = { flag = IRS_ep_refine_cooldown value = 1 days = 120 }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 40
+				has_war = yes
+				check_variable = { IRS_evolution_points > 19999 }
 			}
 		}
 	}
@@ -95,6 +181,7 @@ IRS_evolution_points_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			has_country_flag = IRS_phase_0_active
 			any_controlled_state = {
 				beckon_cluster > 0
@@ -181,6 +268,7 @@ IRS_evolution_points_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			has_country_flag = IRS_phase_0_active
 		}
 
@@ -231,7 +319,8 @@ IRS_evolution_points_category = {
 	IRS_ep_force_an_adaptation = {
 		icon = generic_research
 
-		visible = { has_country_flag = IRS_phase_0_active }
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth } has_country_flag = IRS_phase_0_active }
 
 		available = {
 			check_variable = { IRS_evolution_points > 79 }

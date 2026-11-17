@@ -75,6 +75,7 @@ TET_root_the_archipelago = {
 
 	ai_strategy = { type = building_target id = beckon_cluster value = 60 }
 	ai_strategy = { type = building_target id = naval_base     value = 6  }
+	ai_strategy = { type = building_target id = coastal_beckon value = 6  }
 }
 
 
@@ -108,6 +109,11 @@ TET_devourer_swarm = {
 	ai_strategy = { type = naval_convoy_raid_region id = 71 value = 250 }
 	ai_strategy = { type = naval_convoy_raid_region id = 75 value = 250 }
 
+	ai_strategy = { type = naval_dominance id = 78 value = 80 }
+	ai_strategy = { type = naval_convoy_raid_region id = 78 value = 300 }
+	ai_strategy = { type = naval_convoy_raid_region id = 80 value = 250 }
+	ai_strategy = { type = area_priority id = just_philippines value = 120 }
+
 	ai_strategy = { type = convoy_raiding_target id = OCE value = 300 }
 	ai_strategy = { type = convoy_raiding_target id = ASI value = 300 }
 	ai_strategy = { type = convoy_raiding_target id = CHN value = 250 }
@@ -121,8 +127,19 @@ TET_java_war = {
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = front_unit_request tag = CHN value = 300 }
-	ai_strategy = { type = naval_invasion_focus     value = 300 }
-	ai_strategy = { type = invade id = CHN          value = 375 }
+	ai_strategy = { type = naval_invasion_focus     value = 120 }
+	ai_strategy = { type = invade id = CHN          value = 200 }
+	ai_strategy = {
+		type = front_control
+		tag = CHN
+		ordertype = front
+		execution_type = careful
+		manual_attack = no
+		priority = 200
+		ratio = 0.4
+	}
+	ai_strategy = { type = garrison value = 300 }
+	ai_strategy = { type = force_concentration_factor value = -40 }
 
 	ai_strategy = { type = unit_ratio id = capital_ship value = 60 }
 	ai_strategy = { type = equipment_production_min_factories_archetype id = IRS_colossant_hull value = 1 }

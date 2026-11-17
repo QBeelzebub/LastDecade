@@ -1,9 +1,10 @@
-SRP_orbital_program = {
+SRP_space = {
 
 	SRP_launch_surveillance_satellite = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			OR = {
 				original_tag = EFH
 				original_tag = USA
@@ -47,6 +48,7 @@ SRP_orbital_program = {
 		icon = GFX_decision_generic_air
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			OR = {
 				original_tag = EFH
 				original_tag = USA
@@ -90,6 +92,7 @@ SRP_orbital_program = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
 			OR = {
 				original_tag = EFH
@@ -133,6 +136,7 @@ SRP_orbital_program = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
 			OR = {
 				original_tag = EFH
@@ -199,6 +203,7 @@ SRP_orbital_program = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
 			OR = {
 				original_tag = EFH
@@ -274,6 +279,7 @@ SRP_orbital_program = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
 			OR = {
 				original_tag = EFH
@@ -371,6 +377,7 @@ SRP_orbital_program = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			check_variable = { var = SRP_military_satellites value = 0 compare = greater_than }
 			OR = {
 				AND = {

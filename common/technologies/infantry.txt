@@ -326,7 +326,30 @@ technologies = {
 		planning_speed = 0.03
 
 		ai_will_do = { base = 2 }
+
+		path = {
+			leads_to_tech = srp_drone_support_tech_3
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_drone_support_tech_3 = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = infantry_folder
+			position = { x = 12 y = 21 }
+		}
+
+		categories = { srp_land_tech srp_electronics_tech }
+
+		enable_equipments = { srp_fpv_drone_equipment_3 }
+
+		ai_will_do = { base = 2 }
+	}
+
 
 
 	srp_rtg_program = {
@@ -373,6 +396,7 @@ technologies = {
 
 		enable_subunits = {
 			srp_rtg_infantry
+			srp_rtg_support
 		}
 
 		on_research_complete_limit = {
@@ -413,6 +437,11 @@ technologies = {
 		army_infantry_attack_factor = 0.04
 
 		ai_will_do = { base = 2 }
+
+		path = {
+			leads_to_tech = srp_exoskeleton_2
+			research_cost_coeff = 1
+		}
 	}
 
 	srp_rtg_contact_kit = {
@@ -432,7 +461,73 @@ technologies = {
 		srp_rtg_infantry = { breakthrough = 0.05 }
 
 		ai_will_do = { base = 2 }
+
+		path = {
+			leads_to_tech = srp_rtg_sealed_rounds
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_exoskeleton_2 = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 21 }
+		}
+
+		categories = { srp_incendiary infantry_weapons }
+
+		enable_equipments = { infantry_equipment4 }
+
+		army_infantry_attack_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_exoskeleton_3
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_exoskeleton_3 = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 3.0
+		start_year = 2031
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 24 }
+		}
+
+		categories = { srp_incendiary infantry_weapons }
+
+		enable_equipments = { infantry_equipment5 }
+
+		army_infantry_defence_factor = 0.03
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_rtg_sealed_rounds = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = infantry_folder
+			position = { x = 2 y = 21 }
+		}
+
+		categories = { infantry_weapons }
+
+		enable_equipments = { srp_rtg_infantry_equipment_3 }
+
+		ai_will_do = { base = 2 }
+	}
+
 
 	srp_hardened_perimeter_1 = {
 		allow = { NOT = { is_full_parasite = yes } }

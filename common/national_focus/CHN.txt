@@ -570,6 +570,7 @@ focus_tree = {
 			NOT = { has_global_flag = LD_panama_settled }
 			NOT = { has_global_flag = LD_panama_war_opened }
 			NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+			NOT = { has_global_flag = LD_atlantic_conventional_opened }
 			NOT = { has_global_flag = LD_first_atlantic_war_ended }
 			NOT = { has_global_flag = LD_second_atlantic_war_open }
 		}
@@ -592,6 +593,7 @@ focus_tree = {
 					NOT = { has_global_flag = LD_panama_settled }
 					NOT = { has_global_flag = LD_panama_war_opened }
 					NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+					NOT = { has_global_flag = LD_atlantic_conventional_opened }
 					NOT = { has_global_flag = LD_first_atlantic_war_ended }
 					NOT = { has_global_flag = LD_second_atlantic_war_open }
 				}

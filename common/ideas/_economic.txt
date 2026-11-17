@@ -1,251 +1,263 @@
 ideas = {
-
 	economy = {
 		law = yes
 		use_list_view = yes
-
 
 		srp_peacetime_economy = {
 			cost = 150
 			removal_cost = -1
 			default = yes
-
+			available = {
+				srp_law_economy_unlocked = yes
+			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = civilian_economy
-
 			modifier = {
 				consumer_goods_expected_value = 0.35
-				production_speed_industrial_complex_factor = -0.20
-				production_speed_arms_factory_factor = -0.20
+				production_speed_industrial_complex_factor = -0.2
+				production_speed_arms_factory_factor = -0.2
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_peacetime_economy"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_econ_0 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_peacetime_economy }
 			}
 		}
 
 		srp_crisis_mobilization = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_economy_unlocked = yes
 				has_war_support > 0.10
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = low_economic_mobilisation
-
 			modifier = {
 				consumer_goods_expected_value = 0.25
-				production_speed_industrial_complex_factor = -0.10
-				production_speed_arms_factory_factor = 0.05
+				production_speed_industrial_complex_factor = -0.1
+				production_speed_arms_factory_factor = 0.025
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_crisis_mobilization"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_econ_1 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_crisis_mobilization }
 			}
 		}
 
 		srp_wartime_direction = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_economy_unlocked = yes
 				has_war_support > 0.25
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = partial_economic_mobilisation
-
 			modifier = {
-				consumer_goods_expected_value = 0.20
-				production_speed_arms_factory_factor = 0.10
-				conversion_cost_civ_to_mil_factor = -0.10
+				consumer_goods_expected_value = 0.2
+				production_speed_arms_factory_factor = 0.05
+				conversion_cost_civ_to_mil_factor = -0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_wartime_direction"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_econ_2 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_wartime_direction }
 			}
 		}
 
 		srp_total_war_production = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_economy_unlocked = yes
 				has_war_support > 0.50
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = war_economy
-
 			modifier = {
-				consumer_goods_expected_value = 0.10
-				production_speed_arms_factory_factor = 0.20
-				industrial_capacity_factory = 0.10
-				stability_factor = -0.10
-				conversion_cost_civ_to_mil_factor = -0.20
+				consumer_goods_expected_value = 0.1
+				production_speed_arms_factory_factor = 0.1
+				industrial_capacity_factory = 0.05
+				stability_factor = -0.1
+				conversion_cost_civ_to_mil_factor = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_total_war_production"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_econ_3 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_total_war_production }
 			}
 		}
 
 		srp_nogov_salvage_economy = {
 			cost = 0
 			removal_cost = -1
-
-			visible = { has_idea = SRP_no_functioning_government }
-			available = { always = no }
-
+			visible = {
+				has_idea = SRP_no_functioning_government
+			}
+			available = {
+				srp_law_economy_unlocked = yes
+				always = no
+			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = civilian_economy
-
 			modifier = {
-				consumer_goods_expected_value = 0.10
-				industrial_capacity_factory = -0.30
+				consumer_goods_expected_value = 0.1
+				industrial_capacity_factory = -0.3
 				production_factory_max_efficiency_factor = -0.25
-				production_speed_buildings_factor = -0.50
+				production_speed_buildings_factor = -0.5
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_nogov_salvage_economy"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_nogov_salvage_economy }
 			}
 		}
 
 		srp_emergency_command_economy = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_economy_unlocked = yes
 				has_war_support > 0.70
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = tot_economic_mobilisation
-
 			modifier = {
 				consumer_goods_expected_value = 0.05
-				industrial_capacity_factory = 0.20
-				production_speed_arms_factory_factor = 0.30
-				production_speed_industrial_complex_factor = -0.30
-				stability_factor = -0.20
-				conversion_cost_civ_to_mil_factor = -0.30
+				industrial_capacity_factory = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = -0.3
+				stability_factor = -0.2
+				conversion_cost_civ_to_mil_factor = -0.15
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_emergency_command_economy"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_econ_4 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_emergency_command_economy }
 			}
 		}
-
 
 		IRS_passive_accumulation = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_economy_unlocked = yes
+			}
 			allowed = {
 				tag = IRS
 			}
-
 			picture = generic_production_bonus
-
 			modifier = {
-				production_speed_beckon_cluster_factor = 0.10
-				production_speed_biomass_pool_factor = 0.10
-				production_speed_nexus_hive_factor = 0.10
+				production_speed_beckon_cluster_factor = 0.1
+				production_speed_biomass_pool_factor = 0.1
+				production_speed_nexus_hive_factor = 0.1
 			}
-
 			equipment_bonus = {
 				basic_parasite_equipment = {
 					build_cost_ic = 0.10 instant = yes
 				}
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_passive_accumulation"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_passive = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_passive_accumulation }
 			}
 		}
 
 		IRS_cultivation_focus = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_economy_unlocked = yes
+			}
 			allowed = {
 				tag = IRS
 			}
-
 			picture = generic_research_bonus
-
 			modifier = {
 				production_speed_beckon_cluster_factor = 0.05
 				production_speed_biomass_pool_factor = 0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_cultivation_focus"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_cultivation = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_cultivation_focus }
 			}
 		}
 
 		IRS_surge_directive = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_economy_unlocked = yes
 				check_variable = { IRS_evolution_points > 49 }
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = war_economy
-
 			modifier = {
-				production_speed_beckon_cluster_factor = -0.10
+				production_speed_beckon_cluster_factor = -0.1
 			}
-
 			equipment_bonus = {
 				basic_parasite_equipment = {
 					build_cost_ic = -0.10 instant = yes
@@ -254,34 +266,34 @@ ideas = {
 					build_cost_ic = -0.08 instant = yes
 				}
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_surge_directive"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_surge = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_surge_directive }
 			}
 		}
 
 		IRS_apex_consumption = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_economy_unlocked = yes
 				check_variable = { IRS_evolution_points > 199 }
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = tot_economic_mobilisation
-
 			modifier = {
-				production_speed_beckon_cluster_factor = -0.20
+				production_speed_beckon_cluster_factor = -0.2
 				production_speed_biomass_pool_factor = -0.15
 			}
-
 			equipment_bonus = {
 				basic_parasite_equipment = {
 					build_cost_ic = -0.20 instant = yes
@@ -293,583 +305,630 @@ ideas = {
 					build_cost_ic = -0.10 instant = yes
 				}
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_apex_consumption"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_apex = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_apex_consumption }
 			}
 		}
-
 
 		KNX_hidden_reserve = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_economy_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = generic_spy_intel
-
 			modifier = {
-				political_power_gain = 0.20
-				war_support_factor = -0.10
+				political_power_gain = 0.2
+				war_support_factor = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_hidden_reserve"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_hidden = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_hidden_reserve }
 			}
 		}
 
 		KNX_opportunist_footing = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_economy_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = generic_political_advisor_europe_2
-
 			modifier = {
-				political_power_gain = 0.10
+				political_power_gain = 0.1
 				army_attack_factor = 0.03
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_opportunist_footing"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_opportunist = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_opportunist_footing }
 			}
 		}
 
 		KNX_active_expansion = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_economy_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = partial_economic_mobilisation
-
 			modifier = {
 				army_attack_factor = 0.06
 				production_speed_buildings_factor = 0.05
-				political_power_gain = -0.10
+				political_power_gain = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_active_expansion"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_active = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_active_expansion }
 			}
 		}
 
 		KNX_open_campaign = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_economy_unlocked = yes
 				has_war_support > 0.40
 			}
-
 			allowed = {
 				tag = KNX
 			}
-
 			picture = war_economy
-
 			modifier = {
-				army_attack_factor = 0.10
+				army_attack_factor = 0.1
 				breakthrough_factor = 0.08
 				war_support_factor = 0.15
-				political_power_gain = -0.20
+				political_power_gain = -0.2
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_open_campaign"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_open = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_open_campaign }
 			}
 		}
 
 		TET_brood_husbandry = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_economy_unlocked = yes
+			}
 			allowed = {
 				tag = TET
 			}
-
 			picture = generic_production_bonus
-
 			modifier = {
 				production_speed_beckon_cluster_factor = 0.08
 				production_speed_biomass_pool_factor = 0.08
 				consumer_goods_expected_value = -0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|TET_brood_husbandry"
+				srp_law_economy_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 1100
+				modifier = { add = 3000 has_country_flag = srp_ai_law_TET_brood_husbandry }
 			}
 		}
+
 	}
 
 	trade_laws = {
 		law = yes
 		use_list_view = yes
 
-
 		srp_open_global_market = {
 			cost = 150
 			removal_cost = -1
 			default = yes
-
+			available = {
+				srp_law_trade_laws_unlocked = yes
+			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = free_trade
-
 			modifier = {
-				min_export = 0.80
-				industrial_capacity_factory = 0.10
-				research_speed_factor = 0.05
+				min_export = 0.8
+				industrial_capacity_factory = 0.05
+				research_speed_factor = 0.025
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_open_global_market"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_trade_0 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_open_global_market }
 			}
 		}
 
 		srp_managed_imports = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_trade_laws_unlocked = yes
+			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = export_focus
-
 			modifier = {
-				min_export = 0.50
-				industrial_capacity_factory = 0.05
-				research_speed_factor = 0.02
+				min_export = 0.5
+				industrial_capacity_factory = 0.025
+				research_speed_factor = 0.01
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_managed_imports"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_trade_1 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_managed_imports }
 			}
 		}
 
 		srp_strategic_protectionism = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_trade_laws_unlocked = yes
+
 				OR = {
 					has_war = yes
 					has_war_support > 0.20
 				}
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = limited_exports
-
 			modifier = {
 				min_export = 0.25
-				production_speed_buildings_factor = 0.05
+				production_speed_buildings_factor = 0.025
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_strategic_protectionism"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_trade_2 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_strategic_protectionism }
 			}
 		}
 
 		srp_emergency_rationing = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_trade_laws_unlocked = yes
+
 				has_war = yes
 				has_war_support > 0.35
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = limited_exports
-
 			modifier = {
-				min_export = 0.10
-				consumer_goods_expected_value = -0.05
-				production_speed_buildings_factor = 0.10
+				min_export = 0.1
+				consumer_goods_expected_value = -0.025
+				production_speed_buildings_factor = 0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_emergency_rationing"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_trade_3 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_emergency_rationing }
 			}
 		}
 
 		srp_nogov_no_exports = {
 			cost = 0
 			removal_cost = -1
-
-			visible = { has_idea = SRP_no_functioning_government }
-			available = { always = no }
-
+			visible = {
+				has_idea = SRP_no_functioning_government
+			}
+			available = {
+				srp_law_trade_laws_unlocked = yes
+				always = no
+			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = isolation
-
-			modifier = {
-				min_export = 0
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_nogov_no_exports"
+				srp_law_trade_laws_changed = yes
 			}
-
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_nogov_no_exports }
 			}
 		}
 
 		srp_total_supply_lockdown = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_trade_laws_unlocked = yes
+
 				has_war = yes
 				has_war_support > 0.55
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = isolation
-
 			modifier = {
-				min_export = 0
-				consumer_goods_expected_value = -0.10
-				industrial_capacity_factory = 0.10
-				political_power_gain = -0.10
+				consumer_goods_expected_value = -0.05
+				industrial_capacity_factory = 0.05
+				political_power_gain = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_total_supply_lockdown"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_trade_4 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_total_supply_lockdown }
 			}
 		}
-
 
 		IRS_measured_digestion = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_trade_laws_unlocked = yes
+			}
 			allowed = {
 				tag = IRS
 			}
-
 			picture = free_trade
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				supply_consumption_factor = -0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_measured_digestion"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_digestion = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_measured_digestion }
 			}
 		}
 
 		IRS_aggressive_absorption = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_trade_laws_unlocked = yes
 				check_variable = { IRS_evolution_points > 49 }
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = limited_exports
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				supply_consumption_factor = -0.08
 				army_attack_factor = 0.03
 				production_speed_beckon_cluster_factor = -0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_aggressive_absorption"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_aggressive = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_aggressive_absorption }
 			}
 		}
 
 		IRS_total_assimilation = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_trade_laws_unlocked = yes
 				check_variable = { IRS_evolution_points > 149 }
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = isolation
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				supply_consumption_factor = -0.12
 				army_attack_factor = 0.06
 				stability_factor = -0.05
-				production_speed_beckon_cluster_factor = -0.10
+				production_speed_beckon_cluster_factor = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_total_assimilation"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_total = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_total_assimilation }
 			}
 		}
 
 		IRS_ecological_dominion = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_trade_laws_unlocked = yes
 				check_variable = { IRS_evolution_points > 299 }
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = tot_economic_mobilisation
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				supply_consumption_factor = -0.15
-				army_attack_factor = 0.10
+				army_attack_factor = 0.1
 				production_speed_beckon_cluster_factor = 0.15
-				stability_factor = -0.10
+				stability_factor = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_ecological_dominion"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_irs_dominion = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_ecological_dominion }
 			}
 		}
-
 
 		KNX_complete_isolation = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_trade_laws_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = isolation
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				research_speed_factor = -0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_complete_isolation"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_isolation = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_complete_isolation }
 			}
 		}
 
 		KNX_silent_observation = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_trade_laws_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = generic_spy_intel
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				research_speed_factor = 0.02
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_silent_observation"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_silent_observation }
 			}
 		}
 
 		KNX_selective_dialogue = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_trade_laws_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = generic_political_advisor_europe_2
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				research_speed_factor = 0.05
-				political_power_gain = 0.10
+				political_power_gain = 0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_selective_dialogue"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_dialogue = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_selective_dialogue }
 			}
 		}
 
 		KNX_strategic_alignment = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_trade_laws_unlocked = yes
 				has_war_support > 0.20
 			}
-
 			allowed = {
 				tag = KNX
 			}
-
 			picture = generic_political_advisor_europe_1
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				research_speed_factor = 0.08
-				political_power_gain = 0.20
+				political_power_gain = 0.2
 				army_attack_factor = 0.03
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_strategic_alignment"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_alignment = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_strategic_alignment }
 			}
 		}
 
 		TET_bound_supply = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_trade_laws_unlocked = yes
+			}
 			allowed = {
 				tag = TET
 			}
-
 			picture = isolation
-
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
 			}
-
 			modifier = {
 				min_export = 0
 				supply_consumption_factor = -0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|TET_bound_supply"
+				srp_law_trade_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 1100
+				modifier = { add = 3000 has_country_flag = srp_ai_law_TET_bound_supply }
 			}
 		}
+
 	}
+
 }

@@ -1,5 +1,5 @@
 
-USA_knox_clearance_category = {
+SRP_situation = {
 
 	USA_knox_containment_strike = {
 		icon = GFX_decision_generic_operation
@@ -27,6 +27,7 @@ USA_knox_clearance_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
 			original_tag = USA
 			has_country_flag = USA_knox_campaign_active
 		}
@@ -90,6 +91,7 @@ USA_knox_clearance_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
 			original_tag = USA
 			has_country_flag = USA_knox_cordon_active
 		}

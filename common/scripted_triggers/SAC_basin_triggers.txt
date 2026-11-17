@@ -1,0 +1,61 @@
+SAC_is_basin_state = {
+	OR = {
+		SAC_basin_wave_1 = yes
+		SAC_basin_wave_2 = yes
+		state = 489
+	}
+}
+
+SAC_basin_wave_1 = {
+	OR = {
+		state = 491
+		state = 486
+		state = 487
+		state = 490
+		state = 961
+		state = 962
+		state = 963
+		state = 964
+		state = 965
+		state = 966
+		state = 967
+		state = 968
+	}
+}
+
+SAC_basin_wave_2 = {
+	OR = {
+		state = 495
+		state = 494
+		state = 940
+		state = 942
+		state = 969
+		state = 496
+		state = 938
+		state = 939
+		state = 488
+		state = 309
+		state = 310
+		state = 687
+	}
+}
+
+SAC_amazon_dry_season = {
+	OR = {
+		AND = { date > 2020.6.30 date < 2020.11.1 }
+		AND = { date > 2021.6.30 date < 2021.11.1 }
+		AND = { date > 2022.6.30 date < 2022.11.1 }
+		AND = { date > 2023.6.30 date < 2023.11.1 }
+		AND = { date > 2024.6.30 date < 2024.11.1 }
+		AND = { date > 2025.6.30 date < 2025.11.1 }
+		AND = { date > 2026.6.30 date < 2026.11.1 }
+		AND = { date > 2027.6.30 date < 2027.11.1 }
+		AND = { date > 2028.6.30 date < 2028.11.1 }
+		AND = { date > 2029.6.30 date < 2029.11.1 }
+		AND = { date > 2030.6.30 date < 2030.11.1 }
+		AND = { date > 2031.6.30 date < 2031.11.1 }
+		AND = { date > 2032.6.30 date < 2032.11.1 }
+		AND = { date > 2033.6.30 date < 2033.11.1 }
+		AND = { date > 2034.6.30 date < 2034.11.1 }
+	}
+}

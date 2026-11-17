@@ -185,4 +185,28 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
+
+	srp_asw_rocket = {
+		abbreviation = "asr"
+		category = ship_depth_charge
+		sfx = sfx_ui_sd_module_turret
+		parent = srp_asw_drone
+		add_stats = {
+			sub_attack = 18
+			sub_detection = 2
+			build_cost_ic = 300
+		}
+		xp_cost = 3
+	}
+
+	srp_towed_sonar = {
+		abbreviation = "tws"
+		category = ship_sonar
+		sfx = sfx_ui_sd_module_sonar
+		add_stats = {
+			sub_detection = 15
+			build_cost_ic = 200
+		}
+		xp_cost = 2
+	}
 }

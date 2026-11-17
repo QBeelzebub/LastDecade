@@ -151,6 +151,7 @@ country_event = {
 				target = EFH
 				type = annex_everything
 			}
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|atlantic_war_usa" }
 		}
 	}
 

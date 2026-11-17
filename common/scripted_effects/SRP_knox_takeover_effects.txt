@@ -1,0 +1,41 @@
+SRP_claim_knox = {
+	if = {
+		limit = {
+			OR = {
+				has_global_flag = SRP_knox_claimed
+				NOT = { country_exists = KNX }
+				AND = {
+					country_exists = KNX
+					KNX = { is_ai = no }
+				}
+			}
+		}
+		country_event = knx.901
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = SRP_knox_claimed }
+			country_exists = KNX
+			KNX = { is_ai = yes }
+		}
+		set_global_flag = SRP_knox_claimed
+		KNX = { change_tag_from = ROOT }
+	}
+}
+
+SRP_offer_knox_to_players = {
+	if = {
+		limit = {
+			has_game_rule = { rule = srp_knox_takeover option = PLAYERS }
+			NOT = { has_global_flag = SRP_knox_claimed }
+		}
+		set_global_flag = { flag = SRP_knox_claim_open value = 1 days = 30 }
+		every_country = {
+			limit = {
+				is_ai = no
+				NOT = { original_tag = KNX }
+			}
+			country_event = { id = knx.900 days = 1 }
+		}
+	}
+}

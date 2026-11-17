@@ -1,0 +1,740 @@
+add_namespace = srp_combat
+
+
+country_event = {
+	id = srp_combat.1
+	title = srp_combat.1.t
+	desc = srp_combat.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.1.a
+		ai_chance = { base = 60 }
+		add_political_power = -25
+		add_timed_idea = { idea = srp_combat_incendiary_issue days = 180 }
+	}
+	option = {
+		name = srp_combat.1.b
+		ai_chance = { base = 40 }
+		army_experience = 10
+	}
+}
+
+country_event = {
+	id = srp_combat.2
+	title = srp_combat.2.t
+	desc = srp_combat.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.2.a
+		ai_chance = { base = 50 }
+		add_political_power = -35
+		add_timed_idea = { idea = srp_combat_leg_guards days = 180 }
+	}
+	option = {
+		name = srp_combat.2.b
+		ai_chance = { base = 50 }
+		add_political_power = -15
+		add_tech_bonus = {
+			name = srp_combat_2_bonus
+			bonus = 0.5
+			uses = 1
+			technology = tech_field_hospital_2
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.3
+	title = srp_combat.3.t
+	desc = srp_combat.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.3.a
+		ai_chance = { base = 55 }
+		add_political_power = -20
+		add_tech_bonus = {
+			name = srp_combat_3_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_atgm_2
+			technology = srp_atgm_3
+		}
+	}
+	option = {
+		name = srp_combat.3.b
+		ai_chance = { base = 45 }
+		army_experience = 15
+	}
+}
+
+country_event = {
+	id = srp_combat.4
+	title = srp_combat.4.t
+	desc = srp_combat.4.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.4.a
+		ai_chance = { base = 60 }
+		add_political_power = -20
+		add_timed_idea = { idea = srp_combat_dig_in_orders days = 180 }
+	}
+	option = {
+		name = srp_combat.4.b
+		ai_chance = { base = 40 }
+		add_war_support = -0.02
+		add_tech_bonus = {
+			name = srp_combat_4_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_burn_teams
+			technology = srp_root_burning_kits
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.5
+	title = srp_combat.5.t
+	desc = srp_combat.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.5.a
+		ai_chance = { base = 50 }
+		add_political_power = -25
+		add_timed_idea = { idea = srp_combat_ground_listening days = 180 }
+	}
+	option = {
+		name = srp_combat.5.b
+		ai_chance = { base = 50 }
+		add_political_power = -10
+		add_tech_bonus = {
+			name = srp_combat_5_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_hardened_perimeter_1
+			technology = srp_hardened_perimeter_2
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.6
+	title = srp_combat.6.t
+	desc = srp_combat.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.6.a
+		ai_chance = { base = 60 }
+		add_political_power = -20
+		add_timed_idea = { idea = srp_combat_counter_battery days = 180 }
+	}
+	option = {
+		name = srp_combat.6.b
+		ai_chance = { base = 40 }
+		add_war_support = -0.02
+		army_experience = 15
+	}
+}
+
+country_event = {
+	id = srp_combat.7
+	title = srp_combat.7.t
+	desc = srp_combat.7.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.7.a
+		ai_chance = { base = 55 }
+		add_political_power = -25
+		add_timed_idea = { idea = srp_combat_depth_reserves days = 180 }
+	}
+	option = {
+		name = srp_combat.7.b
+		ai_chance = { base = 45 }
+		add_war_support = 0.03
+	}
+}
+
+country_event = {
+	id = srp_combat.8
+	title = srp_combat.8.t
+	desc = srp_combat.8.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.8.a
+		ai_chance = { base = 50 }
+		add_political_power = -25
+		add_tech_bonus = {
+			name = srp_combat_8_bonus
+			bonus = 0.5
+			uses = 1
+			category = srp_artillery_tech
+		}
+	}
+	option = {
+		name = srp_combat.8.b
+		ai_chance = { base = 50 }
+		add_political_power = -30
+		add_equipment_to_stockpile = { type = srp_atgm_equipment_2 amount = 100 }
+	}
+}
+
+country_event = {
+	id = srp_combat.9
+	title = srp_combat.9.t
+	desc = srp_combat.9.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.9.a
+		ai_chance = { base = 55 }
+		add_political_power = -25
+		add_timed_idea = { idea = srp_combat_heavy_weapons days = 180 }
+	}
+	option = {
+		name = srp_combat.9.b
+		ai_chance = { base = 45 }
+		add_tech_bonus = {
+			name = srp_combat_9_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_mbt_chassis3
+			technology = srp_mbt_chassis4
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.10
+	title = srp_combat.10.t
+	desc = srp_combat.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.10.a
+		ai_chance = { base = 55 }
+		add_political_power = -35
+		add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 72 }
+	}
+	option = {
+		name = srp_combat.10.b
+		ai_chance = { base = 45 }
+		add_war_support = -0.03
+		army_experience = 25
+	}
+}
+
+country_event = {
+	id = srp_combat.11
+	title = srp_combat.11.t
+	desc = srp_combat.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.11.a
+		ai_chance = { base = 50 }
+		add_political_power = -20
+		add_timed_idea = { idea = srp_combat_air_watch days = 180 }
+	}
+	option = {
+		name = srp_combat.11.b
+		ai_chance = { base = 50 }
+		add_tech_bonus = {
+			name = srp_combat_11_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_aa_2
+			technology = srp_point_defence_laser
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.12
+	title = srp_combat.12.t
+	desc = srp_combat.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.12.a
+		ai_chance = { base = 55 }
+		add_political_power = -15
+		add_timed_idea = { idea = srp_combat_depot_air_cover days = 180 }
+	}
+	option = {
+		name = srp_combat.12.b
+		ai_chance = { base = 45 }
+		add_stability = -0.02
+		army_experience = 10
+	}
+}
+
+country_event = {
+	id = srp_combat.13
+	title = srp_combat.13.t
+	desc = srp_combat.13.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.13.a
+		ai_chance = { base = 45 }
+		air_experience = 30
+		add_tech_bonus = {
+			name = srp_combat_13_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_fighter_gen5
+			technology = srp_fighter_gen6
+		}
+	}
+	option = {
+		name = srp_combat.13.b
+		ai_chance = { base = 55 }
+		add_political_power = -20
+		add_timed_idea = { idea = srp_combat_squadron_rotation days = 180 }
+	}
+}
+
+country_event = {
+	id = srp_combat.14
+	title = srp_combat.14.t
+	desc = srp_combat.14.d
+	picture = GFX_report_event_usa_destroyers
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.14.a
+		ai_chance = { base = 55 }
+		add_political_power = -25
+		add_timed_idea = { idea = srp_combat_convoy_escort days = 180 }
+	}
+	option = {
+		name = srp_combat.14.b
+		ai_chance = { base = 45 }
+		navy_experience = 15
+		add_tech_bonus = {
+			name = srp_combat_14_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_asw_drones
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.15
+	title = srp_combat.15.t
+	desc = srp_combat.15.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.15.a
+		ai_chance = { base = 55 }
+		add_equipment_to_stockpile = { type = srp_rtg_infantry_equipment_1 amount = 250 }
+		add_timed_idea = { idea = srp_combat_fissile_to_rounds days = 180 }
+	}
+	option = {
+		name = srp_combat.15.b
+		ai_chance = { base = 45 }
+		add_equipment_to_stockpile = { type = srp_rtg_infantry_equipment_1 amount = 75 }
+		add_political_power = 20
+	}
+}
+
+country_event = {
+	id = srp_combat.16
+	title = srp_combat.16.t
+	desc = srp_combat.16.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.16.a
+		ai_chance = { base = 50 }
+		add_equipment_to_stockpile = { type = srp_atgm_equipment_2 amount = 150 }
+	}
+	option = {
+		name = srp_combat.16.b
+		ai_chance = { base = 50 }
+		add_equipment_to_stockpile = { type = armored_car_at_equipment amount = 40 }
+	}
+}
+
+country_event = {
+	id = srp_combat.17
+	title = srp_combat.17.t
+	desc = srp_combat.17.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.17.a
+		ai_chance = { base = 55 }
+		add_political_power = -30
+		add_equipment_to_stockpile = { type = motorized_rocket_equipment_1 amount = 48 }
+	}
+	option = {
+		name = srp_combat.17.b
+		ai_chance = { base = 45 }
+		army_experience = 20
+	}
+}
+
+country_event = {
+	id = srp_combat.18
+	title = srp_combat.18.t
+	desc = srp_combat.18.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.18.a
+		ai_chance = { base = 55 }
+		add_political_power = -20
+		add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 40 }
+	}
+	option = {
+		name = srp_combat.18.b
+		ai_chance = { base = 45 }
+		air_experience = 25
+	}
+}
+
+country_event = {
+	id = srp_combat.19
+	title = srp_combat.19.t
+	desc = srp_combat.19.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.19.a
+		ai_chance = { base = 55 }
+		add_tech_bonus = {
+			name = srp_combat_19_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_mbt_chassis3
+			technology = srp_mbt_chassis4
+		}
+	}
+	option = {
+		name = srp_combat.19.b
+		ai_chance = { base = 45 }
+		add_political_power = -10
+		add_tech_bonus = {
+			name = srp_combat_19b_bonus
+			bonus = 0.75
+			uses = 1
+			technology = srp_sealed_compartment_tech
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.20
+	title = srp_combat.20.t
+	desc = srp_combat.20.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.20.a
+		ai_chance = { base = 50 }
+		add_political_power = -15
+		add_equipment_to_stockpile = { type = anti_air_equipment_3 amount = 30 }
+	}
+	option = {
+		name = srp_combat.20.b
+		ai_chance = { base = 50 }
+		add_timed_idea = { idea = srp_combat_column_air_cover days = 180 }
+	}
+}
+
+country_event = {
+	id = srp_combat.21
+	title = srp_combat.21.t
+	desc = srp_combat.21.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.21.a
+		ai_chance = { base = 50 }
+		army_experience = 10
+		add_tech_bonus = {
+			name = srp_combat_21_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_root_burning_kits
+		}
+	}
+	option = {
+		name = srp_combat.21.b
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = srp_combat.21.b_tt
+		random_controlled_state = {
+			limit = {
+				is_owned_by = ROOT
+				check_variable = { iris_infestation_level > 0 }
+			}
+			add_to_variable = { var = iris_infestation_level value = -15 }
+			clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+			SRP_refresh_infestation_state = yes
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.22
+	title = srp_combat.22.t
+	desc = srp_combat.22.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.22.a
+		ai_chance = { base = 50 }
+		add_political_power = -30
+		add_equipment_to_stockpile = { type = srp_fpv_drone_equipment_1 amount = 150 }
+	}
+	option = {
+		name = srp_combat.22.b
+		ai_chance = { base = 50 }
+		add_tech_bonus = {
+			name = srp_combat_22_bonus
+			bonus = 0.5
+			uses = 1
+			technology = srp_drone_support_tech_2
+		}
+	}
+}
+
+country_event = {
+	id = srp_combat.23
+	title = srp_combat.23.t
+	desc = srp_combat.23.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.23.a
+		ai_chance = { base = 50 }
+		add_stability = 0.02
+		add_manpower = 2000
+	}
+	option = {
+		name = srp_combat.23.b
+		ai_chance = { base = 50 }
+		army_experience = 15
+	}
+}
+
+country_event = {
+	id = srp_combat.24
+	title = srp_combat.24.t
+	desc = srp_combat.24.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.24.a
+		ai_chance = { base = 50 }
+		army_experience = 25
+	}
+	option = {
+		name = srp_combat.24.b
+		ai_chance = { base = 50 }
+		add_war_support = 0.05
+		add_to_variable = { var = public_panic value = -25 }
+		SRP_recalculate_public_panic_effect = yes
+	}
+}
+
+country_event = {
+	id = srp_combat.26
+	title = srp_combat.26.t
+	desc = srp_combat.26.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.26.a
+		ai_chance = { base = 50 }
+		add_political_power = 20
+	}
+	option = {
+		name = srp_combat.26.b
+		ai_chance = { base = 50 }
+		army_experience = 15
+		add_manpower = -1500
+	}
+}
+
+country_event = {
+	id = srp_combat.25
+	title = srp_combat.25.t
+	desc = srp_combat.25.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.25.a
+		ai_chance = { base = 55 }
+		add_war_support = 0.03
+		army_experience = 10
+		country_event = { id = srp_combat.26 days = 60 }
+	}
+	option = {
+		name = srp_combat.25.b
+		ai_chance = { base = 45 }
+		add_timed_idea = { idea = srp_combat_fallback_line days = 180 }
+		country_event = { id = srp_combat.26 days = 60 }
+	}
+}
+
+country_event = {
+	id = srp_combat.27
+	title = srp_combat.27.t
+	desc = srp_combat.27.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.27.a
+		ai_chance = { base = 45 }
+		add_timed_idea = { idea = srp_combat_radio_discipline days = 180 }
+	}
+	option = {
+		name = srp_combat.27.b
+		ai_chance = { base = 55 }
+		add_political_power = -15
+		army_experience = 15
+	}
+}
+
+
+country_event = {
+	id = srp_combat.40
+	title = srp_combat.40.t
+	desc = srp_combat.40.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.40.a
+		ai_chance = { base = 50 }
+		add_manpower = 30000
+	}
+	option = {
+		name = srp_combat.40.b
+		ai_chance = { base = 50 }
+		add_timed_idea = { idea = IRS_srp_combat_denser_broods days = 120 }
+	}
+}
+
+country_event = {
+	id = srp_combat.41
+	title = srp_combat.41.t
+	desc = srp_combat.41.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.41.a
+		ai_chance = { base = 55 }
+		add_timed_idea = { idea = IRS_srp_combat_close_the_distance days = 120 }
+	}
+	option = {
+		name = srp_combat.41.b
+		ai_chance = { base = 45 }
+		custom_effect_tooltip = IRS_ep_gain_10_tt
+		add_to_variable = { IRS_evolution_points = 10 }
+	}
+}
+
+country_event = {
+	id = srp_combat.42
+	title = srp_combat.42.t
+	desc = srp_combat.42.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.42.a
+		ai_chance = { base = 55 }
+		add_tech_bonus = {
+			name = srp_combat_42_bonus
+			bonus = 0.5
+			uses = 1
+			technology = late_preeminent_parasites
+			technology = apex_preeminent_parasites
+		}
+	}
+	option = {
+		name = srp_combat.42.b
+		ai_chance = { base = 45 }
+		add_timed_idea = { idea = IRS_srp_combat_patient_pressure days = 120 }
+	}
+}
+
+country_event = {
+	id = srp_combat.43
+	title = srp_combat.43.t
+	desc = srp_combat.43.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.43.a
+		ai_chance = { base = 50 }
+		navy_experience = 25
+	}
+	option = {
+		name = srp_combat.43.b
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = IRS_ep_gain_10_tt
+		add_to_variable = { IRS_evolution_points = 10 }
+	}
+}
+
+country_event = {
+	id = srp_combat.44
+	title = srp_combat.44.t
+	desc = srp_combat.44.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = srp_combat.44.a
+		ai_chance = { base = 50 }
+		add_timed_idea = { idea = IRS_srp_combat_mass_assault days = 120 }
+	}
+	option = {
+		name = srp_combat.44.b
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = IRS_ep_gain_20_tt
+		add_to_variable = { IRS_evolution_points = 20 }
+	}
+}

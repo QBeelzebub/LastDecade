@@ -1,4 +1,4 @@
-srp_public_confidence = {
+SRP_situation = {
 
     srp_emergency_broadcast = {
         icon = generic_political_actions
@@ -6,6 +6,9 @@ srp_public_confidence = {
         allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { OR = { original_tag = EFH original_tag = USA original_tag = CHN } }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             NOT = { is_full_parasite = yes }
         }
 
@@ -45,6 +48,8 @@ srp_public_confidence = {
         allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             NOT = { is_full_parasite = yes }
         }
 
@@ -84,6 +89,8 @@ srp_public_confidence = {
         allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             NOT = { is_full_parasite = yes }
         }
 
@@ -123,6 +130,8 @@ srp_public_confidence = {
         allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
         visible = {
+            check_variable = { public_panic > 199 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             NOT = { is_full_parasite = yes }
         }
 
@@ -164,6 +173,9 @@ srp_public_confidence = {
         allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
         visible = {
+            check_variable = { public_panic > 199 }
+            NOT = { original_tag = CHN }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             NOT = { is_full_parasite = yes }
             NOT = { has_idea = srp_civil_society_intact }
         }

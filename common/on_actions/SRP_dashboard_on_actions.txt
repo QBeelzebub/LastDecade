@@ -1,0 +1,10 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { is_ai = no }
+				SRP_update_top_killers = yes
+			}
+		}
+	}
+}

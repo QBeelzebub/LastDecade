@@ -16,6 +16,17 @@ characters = {
 			cost = 150
 			ai_will_do = { base = 0 }
 		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_ashley_woods_hab
+			allowed = { original_tag = EFH }
+			available = { has_country_flag = EFH_hyperbiology_founded }
+			traits = { EFH_ha_controversial_researcher }
+			cost = 100
+			ai_will_do = { base = 1 }
+			on_add = { owner = { srp_cab_seated_EFH_ashley_woods_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_ashley_woods_hab = yes } }
+		}
 	}
 
 	EFH_reinhard_voss = {
@@ -32,6 +43,17 @@ characters = {
 			traits = { EFH_ha_institutional_shield }
 			cost = 150
 			ai_will_do = { base = 0 }
+		}
+		advisor = {
+			slot = srp_hab_director
+			idea_token = EFH_reinhard_voss_hab
+			allowed = { original_tag = EFH }
+			available = { has_country_flag = EFH_hyperbiology_founded }
+			traits = { EFH_ha_institutional_shield }
+			cost = 100
+			ai_will_do = { base = 1 }
+			on_add = { owner = { srp_cab_seated_EFH_reinhard_voss_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_reinhard_voss_hab = yes } }
 		}
 	}
 
@@ -684,6 +706,17 @@ characters = {
 			on_add = {
 				owner = { EFH_bop_low_ha_effect = yes }
 			}
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_matthias_kroger_hab
+			allowed = { original_tag = EFH }
+			available = { has_country_flag = EFH_hyperbiology_founded }
+			traits = { EFH_ha_liaison }
+			cost = 100
+			ai_will_do = { base = 1 }
+			on_add = { owner = { srp_cab_seated_EFH_matthias_kroger_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_matthias_kroger_hab = yes } }
 		}
 	}
 

@@ -223,7 +223,33 @@ technologies = {
 		ai_will_do = {
 			base = 2
 		}
+
+		path = {
+			leads_to_tech = srp_ifv_chassis_tech_3
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_ifv_chassis_tech_3 = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 12 y = 12 }
+		}
+
+		categories = {
+			srp_motorized_tech
+			srp_land_tech
+		}
+
+		enable_equipments = { srp_ifv_equipment_3 }
+
+		ai_will_do = { base = 2 }
+	}
+
 
 	srp_mbt_chassis3 = {
 		allow = { NOT = { is_full_parasite = yes } }
@@ -277,7 +303,32 @@ technologies = {
 		ai_will_do = {
 			base = 2
 		}
+
+		path = {
+			leads_to_tech = srp_mbt_chassis5
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_mbt_chassis5 = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 3.0
+		start_year = 2032
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 0 y = 14 }
+		}
+
+		categories = {
+			srp_armor_tech
+		}
+
+		enable_equipments = { srp_mbt_chassis5 }
+
+		ai_will_do = { base = 2 }
+	}
+
 
 	srp_era_plating = {
 		allow = { NOT = { is_full_parasite = yes } }

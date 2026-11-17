@@ -2,7 +2,7 @@ name="Overwinter: The Last Decade"
 tags={
 	"Total Conversion"
 }
-version="0.15.0"
+version="0.15.5"
 replace_path="common/military_industrial_organization"
 replace_path="common/military_industrial_organization/policies"
 replace_path="common/military_industrial_organization/organizations"

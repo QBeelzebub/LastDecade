@@ -1,8 +1,9 @@
-EFH_spaceplane = {
+SRP_space = {
 	EFH_laytheo_contractor_selection = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
 			original_tag = EFH
 			has_completed_focus = EFH_runway_to_orbit_feasibility
 			NOT = { has_country_flag = EFH_laytheo_contractor_selected }
@@ -26,11 +27,12 @@ EFH_spaceplane = {
 	}
 }
 
-EFH_summit = {
+SRP_situation = {
 	EFH_summit_convene = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_standoff }
 			original_tag = EFH
 			has_completed_focus = EFH_summit_position
 			NOT = { has_country_flag = EFH_summit_collapsed }
@@ -60,6 +62,7 @@ EFH_summit = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_standoff }
 			original_tag = EFH
 			has_country_flag = USA_summit_cooperative_posture
 			NOT = { has_war_with = USA }
@@ -93,7 +96,7 @@ EFH_summit = {
 	}
 }
 
-EFH_civilian_measures = {
+EFH_balance_of_power_category = {
 
 	EFH_long_peace_public_works = {
 		icon = generic_construction
@@ -252,7 +255,7 @@ EFH_civilian_measures = {
 
 }
 
-srp_public_confidence = {
+SRP_situation = {
 
     EFH_federal_solidarity_protocol = {
         icon = generic_political_actions
@@ -260,6 +263,8 @@ srp_public_confidence = {
         allowed = { tag = EFH }
 
         visible = {
+            check_variable = { public_panic > 99 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = EFH
             NOT = { is_full_parasite = yes }
         }
@@ -300,6 +305,8 @@ srp_public_confidence = {
         allowed = { tag = EFH }
 
         visible = {
+            check_variable = { public_panic > 199 }
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = EFH
             NOT = { is_full_parasite = yes }
         }
@@ -341,6 +348,7 @@ srp_public_confidence = {
         allowed = { tag = EFH }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = EFH
             NOT = { has_country_flag = EFH_armageddon_declared }
         }
@@ -399,6 +407,7 @@ srp_public_confidence = {
         allowed = { tag = EFH }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = EFH
             NOT = { is_full_parasite = yes }
             has_country_flag = EFH_parasite_threat_assessed
@@ -426,6 +435,7 @@ srp_public_confidence = {
         allowed = { tag = EFH }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = EFH
             NOT = { is_full_parasite = yes }
             has_completed_focus = EFH_federal_emergency_protocols
@@ -468,6 +478,7 @@ srp_public_confidence = {
         allowed = { tag = EFH }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = EFH
             NOT = { is_full_parasite = yes }
             has_completed_focus = EFH_joint_anti_parasite_command
@@ -495,6 +506,7 @@ srp_public_confidence = {
         allowed = { tag = EFH }
 
         visible = {
+            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = EFH
             NOT = { is_full_parasite = yes }
             has_completed_focus = EFH_joint_anti_parasite_command

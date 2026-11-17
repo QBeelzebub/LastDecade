@@ -22,6 +22,9 @@ parasite_no_human_buildings = {
 	ai_strategy = { type = building_target id = beckon_cluster value = 40 }
 
 	ai_strategy = { type = building_target id = nexus_hive value = 1 }
+
+	ai_strategy = { type = building_target id = dispatcher value = 12 }
+	ai_strategy = { type = building_target id = coastal_beckon value = 20 }
 }
 
 parasite_airfields = {

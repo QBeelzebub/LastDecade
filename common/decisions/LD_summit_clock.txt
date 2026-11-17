@@ -1,0 +1,317 @@
+
+SRP_situation = {
+
+	LD_second_summit_clock = {
+		icon = generic_political_actions
+		priority = 70
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		activation = {
+			has_global_flag = LD_summit_dated
+			date > 2021.8.31
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		available = { hidden_trigger = { always = no } }
+
+		visible = {
+			has_global_flag = LD_summit_dated
+			date > 2021.8.31
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 159
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				news_event = { id = efh.4 days = 0 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	LD_third_summit_clock = {
+		icon = generic_political_actions
+		priority = 70
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		activation = {
+			has_global_flag = LD_summit_3_booked
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		available = { hidden_trigger = { always = no } }
+
+		visible = {
+			has_global_flag = LD_summit_3_booked
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 150
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				news_event = { id = efh.4 days = 0 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	
+	LD_fourth_summit_clock = {
+		icon = generic_political_actions
+		priority = 70
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		activation = {
+			has_global_flag = LD_summit_4_booked
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		available = { hidden_trigger = { always = no } }
+
+		visible = {
+			has_global_flag = LD_summit_4_booked
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 150
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				news_event = { id = efh.4 days = 0 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	LD_fifth_summit_clock = {
+		icon = generic_political_actions
+		priority = 70
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		activation = {
+			has_global_flag = LD_summit_5_booked
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		available = { hidden_trigger = { always = no } }
+
+		visible = {
+			has_global_flag = LD_summit_5_booked
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 150
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				news_event = { id = efh.4 days = 0 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	LD_summit_prep_maritimes = {
+		icon = generic_political_actions
+		priority = 69
+
+		allowed = { original_tag = EFH }
+
+		visible = { has_active_mission = LD_second_summit_clock }
+
+		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+
+		cost = 50
+		days_remove = 60
+		fire_only_once = yes
+
+		complete_effect = { set_country_flag = LD_summit_prep_busy }
+
+		remove_effect = {
+			clr_country_flag = LD_summit_prep_busy
+			set_country_flag = LD_prep_maritimes_done
+			custom_effect_tooltip = LD_summit_prep_maritimes_tt
+		}
+
+		ai_will_do = {
+			base = 5
+		}
+	}
+
+	LD_summit_prep_evacuation = {
+		icon = generic_political_actions
+		priority = 69
+
+		allowed = { original_tag = EFH }
+
+		visible = { has_active_mission = LD_second_summit_clock }
+
+		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+
+		cost = 50
+		days_remove = 45
+		fire_only_once = yes
+
+		complete_effect = { set_country_flag = LD_summit_prep_busy }
+
+		remove_effect = {
+			clr_country_flag = LD_summit_prep_busy
+			set_country_flag = LD_prep_evacuation_done
+			custom_effect_tooltip = LD_summit_prep_evacuation_tt
+			add_stability = -0.02
+		}
+
+		ai_will_do = {
+			base = 3
+		}
+	}
+
+	
+	LD_summit_prep_canadian_line = {
+		icon = generic_political_actions
+		priority = 69
+
+		allowed = { original_tag = USA }
+
+		visible = { has_active_mission = LD_second_summit_clock }
+
+		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+
+		cost = 50
+		days_remove = 60
+		fire_only_once = yes
+
+		complete_effect = { set_country_flag = LD_summit_prep_busy }
+
+		remove_effect = {
+			clr_country_flag = LD_summit_prep_busy
+			set_country_flag = LD_prep_canadian_line_done
+			custom_effect_tooltip = LD_summit_prep_canadian_line_tt
+		}
+
+		ai_will_do = {
+			base = 5
+		}
+	}
+
+	LD_summit_prep_concede = {
+		icon = generic_political_actions
+		priority = 69
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		visible = { has_active_mission = LD_second_summit_clock }
+
+		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+
+		cost = 100
+		days_remove = 30
+		fire_only_once = yes
+
+		complete_effect = { set_country_flag = LD_summit_prep_busy }
+
+		remove_effect = {
+			clr_country_flag = LD_summit_prep_busy
+			SRP_deescalate_medium_effect = yes
+			add_stability = -0.03
+		}
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 0
+				srp_ai_story_mode = yes
+			}
+			modifier = {
+				factor = 4
+				check_variable = { EFH_USA_escalation > 64 }
+			}
+		}
+	}
+
+}

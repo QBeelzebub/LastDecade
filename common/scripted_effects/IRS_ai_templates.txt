@@ -1,0 +1,280 @@
+IRS_grant_ai_templates = {
+	if = {
+		limit = {
+			has_tech = early_primitive_parasites
+			NOT = { has_template = "Primitive Host" }
+		}
+		division_template = {
+			name = "Primitive Host"
+			force_allow_recruiting = yes
+			regiments = {
+				primitive_longarms = { x = 0 y = 0 }
+				primitive_longarms = { x = 0 y = 1 }
+				primitive_longarms = { x = 0 y = 2 }
+				primitive_longarms = { x = 0 y = 3 }
+				primitive_longarms = { x = 0 y = 4 }
+				primitive_reeker = { x = 1 y = 0 }
+				primitive_reeker = { x = 1 y = 1 }
+				primitive_reeker = { x = 1 y = 2 }
+				primitive_reeker = { x = 1 y = 3 }
+				rupter_pack = { x = 1 y = 4 }
+				rupter_pack = { x = 2 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = early_primitive_parasites
+			NOT = { has_template = "Landing Host" }
+		}
+		division_template = {
+			name = "Landing Host"
+			force_allow_recruiting = yes
+			regiments = {
+				primitive_longarms = { x = 0 y = 0 }
+				primitive_longarms = { x = 0 y = 1 }
+				primitive_longarms = { x = 0 y = 2 }
+				primitive_longarms = { x = 0 y = 3 }
+				primitive_reeker = { x = 0 y = 4 }
+				primitive_reeker = { x = 1 y = 0 }
+				primitive_reeker = { x = 1 y = 1 }
+				rupter_pack = { x = 1 y = 2 }
+				rupter_pack = { x = 1 y = 3 }
+				rupter_pack = { x = 1 y = 4 }
+				rupter_pack = { x = 2 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = early_pure_parasites
+			NOT = { has_template = "Pure Swarm" }
+		}
+		division_template = {
+			name = "Pure Swarm"
+			force_allow_recruiting = yes
+			regiments = {
+				vigilante_battery = { x = 0 y = 0 }
+				vigilante_battery = { x = 0 y = 1 }
+				vigilante_battery = { x = 0 y = 2 }
+				vigilante_battery = { x = 0 y = 3 }
+				primitive_tozoon = { x = 0 y = 4 }
+				primitive_tozoon = { x = 1 y = 0 }
+				primitive_tozoon = { x = 1 y = 1 }
+				primitive_tozoon = { x = 1 y = 2 }
+				primitive_tozoon = { x = 1 y = 3 }
+				primitive_tozoon = { x = 1 y = 4 }
+				primitive_tozoon = { x = 2 y = 0 }
+				primitive_tozoon = { x = 2 y = 1 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = assimilated_predators
+			NOT = { has_template = "Mangler Assault" }
+		}
+		division_template = {
+			name = "Mangler Assault"
+			force_allow_recruiting = yes
+			regiments = {
+				mangler_pack = { x = 0 y = 0 }
+				mangler_pack = { x = 0 y = 1 }
+				mangler_pack = { x = 0 y = 2 }
+				mangler_pack = { x = 0 y = 3 }
+				mangler_pack = { x = 0 y = 4 }
+				mangler_pack = { x = 1 y = 0 }
+				mangler_pack = { x = 1 y = 1 }
+				mangler_pack = { x = 1 y = 2 }
+				mangler_pack = { x = 1 y = 3 }
+				mangler_pack = { x = 1 y = 4 }
+				mangler_pack = { x = 2 y = 0 }
+				mangler_pack = { x = 2 y = 1 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = advanced_pure_parasites
+			NOT = { has_template = "Evolved Assault" }
+		}
+		division_template = {
+			name = "Evolved Assault"
+			force_allow_recruiting = yes
+			regiments = {
+				monarch_hunter = { x = 0 y = 0 }
+				monarch_hunter = { x = 0 y = 1 }
+				monarch_hunter = { x = 0 y = 2 }
+				monarch_hunter = { x = 0 y = 3 }
+				vigilante_battery = { x = 0 y = 4 }
+				vigilante_battery = { x = 1 y = 0 }
+				vigilante_battery = { x = 1 y = 1 }
+				vigilante_battery = { x = 1 y = 2 }
+				primitive_tozoon = { x = 1 y = 3 }
+				primitive_tozoon = { x = 1 y = 4 }
+				primitive_tozoon = { x = 2 y = 0 }
+				primitive_tozoon = { x = 2 y = 1 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = late_preeminent_parasites
+			NOT = { has_template = "Adapted Strike" }
+		}
+		division_template = {
+			name = "Adapted Strike"
+			force_allow_recruiting = yes
+			regiments = {
+				adapted_burrower = { x = 0 y = 0 }
+				adapted_burrower = { x = 0 y = 1 }
+				adapted_burrower = { x = 0 y = 2 }
+				adapted_burrower = { x = 0 y = 3 }
+				adapted_burrower = { x = 0 y = 4 }
+				adapted_burrower = { x = 1 y = 0 }
+				primitive_tozoon = { x = 1 y = 1 }
+				primitive_tozoon = { x = 1 y = 2 }
+			}
+			support = {
+				adapted_summoner = { x = 0 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = late_preeminent_parasites
+			NOT = { has_template = "Marauder Assault" }
+		}
+		division_template = {
+			name = "Marauder Assault"
+			force_allow_recruiting = yes
+			regiments = {
+				srp_marauder = { x = 0 y = 0 }
+				srp_marauder = { x = 0 y = 1 }
+				srp_marauder = { x = 0 y = 2 }
+				srp_marauder = { x = 0 y = 3 }
+				srp_marauder = { x = 0 y = 4 }
+				srp_marauder = { x = 1 y = 0 }
+				mangler_pack = { x = 1 y = 1 }
+				mangler_pack = { x = 1 y = 2 }
+				mangler_pack = { x = 1 y = 3 }
+				mangler_pack = { x = 1 y = 4 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = late_preeminent_parasites
+			NOT = { has_template = "Landing Vanguard" }
+		}
+		division_template = {
+			name = "Landing Vanguard"
+			force_allow_recruiting = yes
+			regiments = {
+				adapted_burrower = { x = 0 y = 0 }
+				adapted_burrower = { x = 0 y = 1 }
+				adapted_burrower = { x = 0 y = 2 }
+				adapted_burrower = { x = 0 y = 3 }
+				adapted_burrower = { x = 0 y = 4 }
+				primitive_tozoon = { x = 1 y = 0 }
+				primitive_tozoon = { x = 1 y = 1 }
+				primitive_tozoon = { x = 1 y = 2 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = late_preeminent_parasites
+			NOT = { has_template = "Adapted Phalanx" }
+		}
+		division_template = {
+			name = "Adapted Phalanx"
+			force_allow_recruiting = yes
+			regiments = {
+				adapted_warden = { x = 0 y = 0 }
+				adapted_warden = { x = 0 y = 1 }
+				adapted_bolster = { x = 0 y = 2 }
+				adapted_bolster = { x = 0 y = 3 }
+				adapted_burrower = { x = 0 y = 4 }
+				adapted_burrower = { x = 1 y = 0 }
+				adapted_burrower = { x = 1 y = 1 }
+			}
+			support = {
+				adapted_summoner = { x = 0 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = apex_preeminent_parasites
+			NOT = { has_template = "Apex Host" }
+		}
+		division_template = {
+			name = "Apex Host"
+			force_allow_recruiting = yes
+			regiments = {
+				overlord = { x = 0 y = 0 }
+				dreadnaut = { x = 0 y = 1 }
+				dreadnaut = { x = 0 y = 2 }
+				colony_carrier = { x = 1 y = 0 }
+			}
+			support = {
+				adapted_summoner = { x = 0 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = hibernal_genesis
+			NOT = { has_template = "Hibernal Line" }
+		}
+		division_template = {
+			name = "Hibernal Line"
+			force_allow_recruiting = yes
+			regiments = {
+				hibernal = { x = 0 y = 0 }
+				hibernal = { x = 0 y = 1 }
+				monarch_hunter = { x = 1 y = 0 }
+				monarch_hunter = { x = 1 y = 1 }
+				vigilante_battery = { x = 2 y = 0 }
+				vigilante_battery = { x = 2 y = 1 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = cordon_genesis
+			NOT = { has_template = "Cordon Line" }
+		}
+		division_template = {
+			name = "Cordon Line"
+			force_allow_recruiting = yes
+			regiments = {
+				cordon = { x = 0 y = 0 }
+				cordon = { x = 0 y = 1 }
+				monarch_hunter = { x = 1 y = 0 }
+				monarch_hunter = { x = 1 y = 1 }
+				vigilante_battery = { x = 2 y = 0 }
+				vigilante_battery = { x = 2 y = 1 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = ancient_overlord_genesis
+			NOT = { has_template = "Ancient Line" }
+		}
+		division_template = {
+			name = "Ancient Line"
+			force_allow_recruiting = yes
+			regiments = {
+				ancient_overlord = { x = 0 y = 0 }
+				ancient_overlord = { x = 0 y = 1 }
+				monarch_hunter = { x = 1 y = 0 }
+				monarch_hunter = { x = 1 y = 1 }
+				vigilante_battery = { x = 2 y = 0 }
+				vigilante_battery = { x = 2 y = 1 }
+			}
+		}
+	}
+}

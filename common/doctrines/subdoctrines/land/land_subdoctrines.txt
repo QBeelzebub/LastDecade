@@ -472,3 +472,155 @@ ld_parasite_dispatcher_grid = {
 		ld_parasite_reappearance_shock = { breakthrough_factor = 0.03 }
 	}
 }
+
+ld_parasite_carrier_waves = {
+	track = parasite_broods
+	name = LD_SUBDOCTRINE_PARASITE_CARRIER_WAVES
+	description = LD_SUBDOCTRINE_PARASITE_CARRIER_WAVES_DESC
+	icon = GFX_mobile_warfare_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	category_parasite_swarm = { soft_attack = 0.05 }
+	rewards = {
+		ld_parasite_brood_drop = { category_parasite_swarm = { breakthrough = 0.03 } }
+		ld_parasite_drop_cadence = { land_reinforce_rate = 0.01 }
+		ld_parasite_second_wave = { army_morale = 0.03 }
+		ld_parasite_wave_depth = { category_parasite_swarm = { max_organisation = 3 } }
+	}
+}
+
+ld_parasite_pure_infill = {
+	track = parasite_broods
+	name = LD_SUBDOCTRINE_PARASITE_PURE_INFILL
+	description = LD_SUBDOCTRINE_PARASITE_PURE_INFILL_DESC
+	icon = GFX_elastic_defence_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	category_parasite = { defense = 0.03 }
+	rewards = {
+		ld_parasite_battery_behind = { category_parasite = { soft_attack = 0.03 } }
+		ld_parasite_line_closure = { org_loss_at_low_org_factor = -0.04 }
+		ld_parasite_held_ground = { dig_in_speed_factor = 0.05 }
+		ld_parasite_rotation_by_mass = { land_reinforce_rate = 0.01 }
+	}
+}
+
+ld_parasite_membrane_hardening = {
+	track = parasite_organs
+	name = LD_SUBDOCTRINE_PARASITE_MEMBRANE_HARDENING
+	description = LD_SUBDOCTRINE_PARASITE_MEMBRANE_HARDENING_DESC
+	icon = GFX_prepared_defense_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	category_parasite = { defense = 0.05 }
+	rewards = {
+		ld_parasite_dense_front = { category_parasite_apex = { defense = 0.05 } }
+		ld_parasite_slow_bleed = { org_loss_at_low_org_factor = -0.05 }
+		ld_parasite_heat_tolerance = { attrition = -0.05 }
+		ld_parasite_layered_line = { max_dig_in_factor = 0.05 }
+	}
+}
+
+ld_parasite_relay_spacing = {
+	track = parasite_organs
+	name = LD_SUBDOCTRINE_PARASITE_RELAY_SPACING
+	description = LD_SUBDOCTRINE_PARASITE_RELAY_SPACING_DESC
+	icon = GFX_c3i_theory_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	coordination_bonus = 0.03
+	rewards = {
+		ld_parasite_node_interval = { planning_speed = 0.05 }
+		ld_parasite_redundant_relays = { army_morale = 0.03 }
+		ld_parasite_signal_depth = { max_planning = 0.05 }
+		ld_parasite_relay_repair = { land_reinforce_rate = 0.01 }
+	}
+}
+
+ld_parasite_apex_spearhead = {
+	track = parasite_warbeasts
+	name = LD_SUBDOCTRINE_PARASITE_APEX_SPEARHEAD
+	description = LD_SUBDOCTRINE_PARASITE_APEX_SPEARHEAD_DESC
+	icon = GFX_mechanised_offensive_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	category_parasite_apex = { breakthrough = 0.05 }
+	rewards = {
+		ld_parasite_apex_lead = { category_parasite_apex = { soft_attack = 0.05 } }
+		ld_parasite_swarm_follow = { category_parasite_swarm = { breakthrough = 0.03 } }
+		ld_parasite_gap_widening = { breakthrough_factor = 0.03 }
+		ld_parasite_apex_recovery = { category_parasite_apex = { max_organisation = 3 } }
+	}
+}
+
+ld_parasite_siege_pressure = {
+	track = parasite_warbeasts
+	name = LD_SUBDOCTRINE_PARASITE_SIEGE_PRESSURE
+	description = LD_SUBDOCTRINE_PARASITE_SIEGE_PRESSURE_DESC
+	icon = GFX_armored_operations_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	category_parasite_apex = { hard_attack = 0.05 }
+	rewards = {
+		ld_parasite_fort_contact = { category_parasite = { hard_attack = 0.03 } }
+		ld_parasite_corrosive_siege = { category_parasite_apex = { breakthrough = 0.03 } }
+		ld_parasite_ring_pressure = { army_morale = 0.03 }
+		ld_parasite_siege_supply = { supply_consumption_factor = -0.03 }
+	}
+}
+
+ld_parasite_beckon_relay_line = {
+	track = parasite_web
+	name = LD_SUBDOCTRINE_PARASITE_BECKON_RELAY_LINE
+	description = LD_SUBDOCTRINE_PARASITE_BECKON_RELAY_LINE_DESC
+	icon = GFX_grand_battle_plan_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	planning_speed = 0.05
+	rewards = {
+		ld_parasite_beckon_forward = { max_planning = 0.05 }
+		ld_parasite_relay_coverage = { coordination_bonus = 0.03 }
+		ld_parasite_line_learning = { army_morale = 0.03 }
+		ld_parasite_relay_supply = { supply_consumption_factor = -0.03 }
+	}
+}
+
+ld_parasite_eaten_ground = {
+	track = parasite_web
+	name = LD_SUBDOCTRINE_PARASITE_EATEN_GROUND
+	description = LD_SUBDOCTRINE_PARASITE_EATEN_GROUND_DESC
+	icon = GFX_tactical_control_medium
+	xp_cost = 100
+	xp_type = army
+	available = { is_parasite_nation = yes }
+	visible = { is_parasite_nation = yes }
+	ai_will_do = { base = 1 }
+	attrition = -0.05
+	rewards = {
+		ld_parasite_local_growth = { supply_consumption_factor = -0.04 }
+		ld_parasite_ground_memory = { out_of_supply_factor = -0.05 }
+		ld_parasite_root_feed = { no_supply_grace = 24 }
+		ld_parasite_eaten_front = { land_reinforce_rate = 0.01 }
+	}
+}

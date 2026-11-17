@@ -1,0 +1,117 @@
+scripted_gui = {
+
+	SRP_situation_ui = {
+		context_type = decision_category
+		window_name = "SRP_situation_ui_window"
+
+		visible = {
+			NOT = { is_full_parasite = yes }
+		}
+
+		triggers = {
+			SRP_fold_home_on_visible = { NOT = { has_country_flag = SRP_ui_hide_home } }
+			SRP_fold_home_off_visible = { has_country_flag = SRP_ui_hide_home }
+			SRP_fold_standoff_on_visible = { OR = { original_tag = EFH original_tag = USA } NOT = { has_country_flag = SRP_ui_hide_standoff } }
+			SRP_fold_standoff_off_visible = { OR = { original_tag = EFH original_tag = USA } has_country_flag = SRP_ui_hide_standoff }
+			SRP_fold_containment_on_visible = { NOT = { has_country_flag = SRP_ui_hide_containment } }
+			SRP_fold_containment_off_visible = { has_country_flag = SRP_ui_hide_containment }
+			SRP_fold_abroad_on_visible = { OR = { original_tag = EFH original_tag = USA } NOT = { has_country_flag = SRP_ui_hide_abroad } }
+			SRP_fold_abroad_off_visible = { OR = { original_tag = EFH original_tag = USA } has_country_flag = SRP_ui_hide_abroad }
+		}
+
+		effects = {
+			SRP_fold_home_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_home } }
+			SRP_fold_home_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_home } }
+			SRP_fold_standoff_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_standoff } }
+			SRP_fold_standoff_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_standoff } }
+			SRP_fold_containment_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_containment } }
+			SRP_fold_containment_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_containment } }
+			SRP_fold_abroad_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_abroad } }
+			SRP_fold_abroad_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_abroad } }
+		}
+
+		ai_enabled = { always = no }
+	}
+
+	SRP_space_ui = {
+		context_type = decision_category
+		window_name = "SRP_space_ui_window"
+
+		visible = {
+			OR = {
+				original_tag = EFH
+				original_tag = USA
+			}
+		}
+
+		triggers = {
+			SRP_fold_moon_on_visible = { NOT = { has_country_flag = SRP_ui_hide_moon } }
+			SRP_fold_moon_off_visible = { has_country_flag = SRP_ui_hide_moon }
+			SRP_fold_orbit_on_visible = { NOT = { has_country_flag = SRP_ui_hide_orbit } }
+			SRP_fold_orbit_off_visible = { has_country_flag = SRP_ui_hide_orbit }
+		}
+
+		effects = {
+			SRP_fold_moon_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_moon } }
+			SRP_fold_moon_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_moon } }
+			SRP_fold_orbit_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_orbit } }
+			SRP_fold_orbit_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_orbit } }
+		}
+
+		ai_enabled = { always = no }
+	}
+
+	SRP_hive_ui = {
+		context_type = decision_category
+		window_name = "SRP_hive_ui_window"
+
+		visible = {
+			tag = IRS
+		}
+
+		triggers = {
+			SRP_fold_growth_on_visible = { NOT = { has_country_flag = SRP_ui_hide_growth } }
+			SRP_fold_growth_off_visible = { has_country_flag = SRP_ui_hide_growth }
+			SRP_fold_spread_on_visible = { NOT = { has_country_flag = SRP_ui_hide_spread } }
+			SRP_fold_spread_off_visible = { has_country_flag = SRP_ui_hide_spread }
+			SRP_fold_sea_on_visible = { NOT = { has_country_flag = SRP_ui_hide_sea } }
+			SRP_fold_sea_off_visible = { has_country_flag = SRP_ui_hide_sea }
+		}
+
+		effects = {
+			SRP_fold_growth_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_growth } }
+			SRP_fold_growth_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_growth } }
+			SRP_fold_spread_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_spread } }
+			SRP_fold_spread_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_spread } }
+			SRP_fold_sea_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_sea } }
+			SRP_fold_sea_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_sea } }
+		}
+
+		ai_enabled = { always = no }
+	}
+
+	SRP_knox_ui = {
+		context_type = decision_category
+		window_name = "SRP_knox_ui_window"
+
+		visible = {
+			tag = KNX
+		}
+
+		triggers = {
+			SRP_fold_signal_on_visible = { NOT = { has_country_flag = SRP_ui_hide_signal } }
+			SRP_fold_signal_off_visible = { has_country_flag = SRP_ui_hide_signal }
+			SRP_fold_ground_on_visible = { NOT = { has_country_flag = SRP_ui_hide_ground } }
+			SRP_fold_ground_off_visible = { has_country_flag = SRP_ui_hide_ground }
+		}
+
+		effects = {
+			SRP_fold_signal_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_signal } }
+			SRP_fold_signal_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_signal } }
+			SRP_fold_ground_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_ground } }
+			SRP_fold_ground_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_ground } }
+		}
+
+		ai_enabled = { always = no }
+	}
+}

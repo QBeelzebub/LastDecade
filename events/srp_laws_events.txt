@@ -1,0 +1,19 @@
+add_namespace = srp_laws
+
+country_event = {
+	id = srp_laws.1
+	title = srp_laws.1.t
+	desc = srp_laws.1.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+
+	option = {
+		name = srp_laws.1.a
+		add_political_power = -25
+		add_opinion_modifier = { target = CHN modifier = srp_efh_chn_press_welcomed }
+		CHN = { add_opinion_modifier = { target = EFH modifier = srp_efh_chn_press_welcomed } }
+	}
+	option = {
+		name = srp_laws.1.b
+	}
+}

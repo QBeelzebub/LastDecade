@@ -1,0 +1,36 @@
+
+srp_combat_in_parasite_war = {
+	any_enemy_country = { is_full_parasite = yes }
+}
+
+srp_combat_reads_hive_reports = {
+	NOT = { is_full_parasite = yes }
+	OR = {
+		srp_combat_in_parasite_war = yes
+		is_major = yes
+	}
+}
+
+srp_combat_parasite_casualties_1k = {
+	OR = {
+		AND = { country_exists = IRS casualties_inflicted_by = { opponent = IRS thousands > 1 } }
+		AND = { country_exists = KNX casualties_inflicted_by = { opponent = KNX thousands > 1 } }
+		AND = { country_exists = TET casualties_inflicted_by = { opponent = TET thousands > 1 } }
+	}
+}
+
+srp_combat_parasite_casualties_20k = {
+	OR = {
+		AND = { country_exists = IRS casualties_inflicted_by = { opponent = IRS thousands > 20 } }
+		AND = { country_exists = KNX casualties_inflicted_by = { opponent = KNX thousands > 20 } }
+		AND = { country_exists = TET casualties_inflicted_by = { opponent = TET thousands > 20 } }
+	}
+}
+
+srp_combat_parasite_casualties_50k = {
+	OR = {
+		AND = { country_exists = IRS casualties_inflicted_by = { opponent = IRS thousands > 50 } }
+		AND = { country_exists = KNX casualties_inflicted_by = { opponent = KNX thousands > 50 } }
+		AND = { country_exists = TET casualties_inflicted_by = { opponent = TET thousands > 50 } }
+	}
+}

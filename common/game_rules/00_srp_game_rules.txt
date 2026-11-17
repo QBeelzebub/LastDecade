@@ -215,6 +215,21 @@ srp_ai_behaviour = {
 	}
 }
 
+srp_knox_takeover = {
+	name = "RULE_SRP_KNOX_TAKEOVER"
+	group = "RULE_GROUP_SRP_LAST_DECADE"
+	default = {
+		name = PLAYERS
+		text = "RULE_OPTION_SRP_KNOX_PLAYERS"
+		desc = "RULE_SRP_KNOX_TAKEOVER_PLAYERS_DESC"
+	}
+	option = {
+		name = AI_ONLY
+		text = "RULE_OPTION_SRP_KNOX_AI_ONLY"
+		desc = "RULE_SRP_KNOX_TAKEOVER_AI_ONLY_DESC"
+	}
+}
+
 srp_public_panic = {
 	name = "RULE_SRP_PUBLIC_PANIC"
 	group = "RULE_GROUP_SRP_LAST_DECADE"

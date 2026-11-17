@@ -1,0 +1,42 @@
+
+music_station = "ost"
+
+music = {
+	song = "ow_by_any_means"
+	chance = {
+		factor = 1
+	}
+}
+
+music = {
+	song = "ow_green_dot"
+	chance = {
+		factor = 1
+	}
+}
+
+music = {
+	song = "ow_i_like_it_here"
+	chance = {
+		factor = 0.25
+	}
+}
+
+
+music = {
+	song = "ow_knox_county"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { country_exists = KNX }
+		}
+	}
+}
+
+music = {
+	song = "ow_long_way_round"
+	chance = {
+		factor = 1
+	}
+}

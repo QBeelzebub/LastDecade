@@ -248,6 +248,29 @@ technologies = {
 		ai_will_do = {
 			base = 2
 		}
+
+		path = {
+			leads_to_tech = srp_logistics_transport_3
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_logistics_transport_3 = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2028
+
+		folder = {
+			name = infantry_folder
+			position = { x = 16 y = 21 }
+		}
+
+		categories = { srp_land_tech srp_motorized_tech }
+
+		enable_equipments = { srp_truck_equipment_3 }
+
+		ai_will_do = { base = 2 }
+	}
+
 
 }

@@ -31,7 +31,7 @@
 		}
 
 		can_upgrade_in_field = {
-			has_equipment = { light_tank_chassis < 500 }
+			has_equipment = { srp_mbt_chassis < 500 }
 		}
 
 		target_template = {
@@ -40,12 +40,12 @@
 				engineer = 1
 				mot_recon = 1
 				artillery = 1
-				anti_tank = 1
+				srp_atgm_support = 1
 			}
 
 			regiments = {
-				light_armor = 5
-				motorized = 4
+				modern_armor = 3
+				motorized = 6
 			}
 		}
 
@@ -77,9 +77,8 @@
 			}
 
 			regiments = {
-				medium_armor = 4
-				light_armor = 2
-				motorized = 4
+				modern_armor = 4
+				motorized = 6
 			}
 		}
 
@@ -109,8 +108,9 @@
 			}
 
 			regiments = {
-				medium_armor = 6
-				motorized = 4
+				modern_armor = 5
+				mechanized = 2
+				motorized = 3
 			}
 		}
 
@@ -134,16 +134,15 @@
 
 			support = {
 				engineer = 1
-				light_tank_recon = 1
+				armored_car_recon = 1
 				maintenance_company = 1
 				logistics_company = 1
-				signal_company = 1
+				srp_spg_brigade = 1
 			}
 
 			regiments = {
 				modern_armor = 6
 				mechanized = 4
-				modern_sp_artillery_brigade = 1
 			}
 		}
 	}
@@ -387,7 +386,7 @@ infantry_generic = {
 				recon = 1
 				logistics_company = 1
 				anti_air = 1
-				anti_tank = 1
+				srp_atgm_support = 1
 			}
 
 			regiments = {
@@ -419,7 +418,7 @@ infantry_generic = {
 				srp_burn_company = 1
 				recon = 1
 				logistics_company = 1
-				anti_tank = 1
+				srp_atgm_support = 1
 			}
 
 			regiments = {

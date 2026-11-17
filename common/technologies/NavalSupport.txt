@@ -16,6 +16,8 @@ technologies = {
 			asw_tech
 		}
 
+		enable_equipment_modules = { srp_towed_sonar }
+
 		naval_detection = 0.18
 		navy_anti_air_attack_factor = 0.05
 
@@ -41,7 +43,7 @@ technologies = {
 
 		categories = { srp_naval_tech asw_tech }
 
-		enable_equipment_modules = { srp_asw_drone }
+		enable_equipment_modules = { srp_asw_drone srp_asw_rocket }
 
 		naval_detection = 0.05
 

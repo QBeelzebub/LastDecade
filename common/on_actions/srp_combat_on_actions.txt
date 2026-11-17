@@ -1,0 +1,47 @@
+
+on_actions = {
+
+	on_monthly_IRS = {
+		effect = {
+			srp_combat_hive_tier_flags_effect = yes
+			srp_combat_hive_reports_effect = yes
+		}
+	}
+
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					exists = yes
+					has_global_flag = parasites_emerged
+					NOT = { is_full_parasite = yes }
+				}
+				srp_combat_human_reports_effect = yes
+			}
+		}
+	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					is_full_parasite = yes
+					FROM = {
+						exists = yes
+						NOT = { is_full_parasite = yes }
+						NOT = { has_country_flag = srp_combat_25_fired }
+						has_war_with = ROOT
+					}
+					FROM.FROM = { is_core_of = FROM }
+				}
+				FROM.FROM = { save_event_target_as = srp_combat_lost_state }
+				FROM = {
+					set_country_flag = srp_combat_25_fired
+					set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+					log = "SRPCOMBAT srp_combat.25 for [This.GetTag], [GetDateText]"
+					country_event = { id = srp_combat.25 }
+				}
+			}
+		}
+	}
+}

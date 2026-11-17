@@ -21,7 +21,7 @@ knx_irregular_deployment = {
 	enable = { has_tech = late_primitive_parasites }
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = build_army id = irregular_infantry value = 40 }
+	ai_strategy = { type = build_army id = irregular_infantry value = 60 }
 }
 
 
@@ -66,6 +66,7 @@ KNX_front_control_eaten_ground = {
 	allowed = { original_tag = KNX }
 	enable = {
 		has_war = yes
+		NOT = { has_war_with = USA }
 		has_army_size = { size > 30 }
 	}
 	abort_when_not_enabled = yes
@@ -104,8 +105,8 @@ KNX_joint_offensive = {
 		ordertype = front
 		execution_type = careful
 		manual_attack = no
-		priority = 200
-		ratio = 0.4
+		priority = 260
+		ratio = 0.6
 	}
 	ai_strategy = { type = force_concentration_factor value = -30 }
 	ai_strategy = { type = garrison value = 600 }

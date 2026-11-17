@@ -1,0 +1,677 @@
+
+defined_text = {
+	name = SRP_GetPhaseValue
+	text = {
+		trigger = {
+			IRS = { has_country_flag = IRS_phase_3_active }
+		}
+		localization_key = SRP_phase_3
+	}
+	text = {
+		trigger = {
+			IRS = { has_country_flag = IRS_phase_2_active }
+		}
+		localization_key = SRP_phase_2
+	}
+	text = {
+		trigger = {
+			IRS = { has_country_flag = IRS_phase_1_active }
+		}
+		localization_key = SRP_phase_1
+	}
+	text = {
+		trigger = {
+			IRS = { has_country_flag = IRS_phase_0_active }
+		}
+		localization_key = SRP_phase_0
+	}
+	text = { localization_key = SRP_phase_m1 }
+}
+
+defined_text = {
+	name = SRP_GetPanicBand
+	text = {
+		trigger = {
+			check_variable = { public_panic > 299 }
+		}
+		localization_key = SRP_panic_band_5
+	}
+	text = {
+		trigger = {
+			check_variable = { public_panic > 199 }
+		}
+		localization_key = SRP_panic_band_4
+	}
+	text = {
+		trigger = {
+			check_variable = { public_panic > 149 }
+		}
+		localization_key = SRP_panic_band_3
+	}
+	text = {
+		trigger = {
+			check_variable = { public_panic > 99 }
+		}
+		localization_key = SRP_panic_band_2
+	}
+	text = { localization_key = SRP_panic_band_1 }
+}
+
+defined_text = {
+	name = SRP_GetStandoffBand
+	text = {
+		trigger = {
+			has_idea = SRP_escalation_brink_idea
+		}
+		localization_key = SRP_band_brink
+	}
+	text = {
+		trigger = {
+			has_idea = SRP_escalation_coldwar_idea
+		}
+		localization_key = SRP_band_coldwar
+	}
+	text = {
+		trigger = {
+			has_idea = SRP_escalation_rivalry_idea
+		}
+		localization_key = SRP_band_rivalry
+	}
+	text = {
+		trigger = {
+			has_idea = SRP_escalation_standoff_idea
+		}
+		localization_key = SRP_band_standoff
+	}
+	text = {
+		trigger = {
+			has_idea = SRP_escalation_detente_idea
+		}
+		localization_key = SRP_band_detente
+	}
+	text = {
+		trigger = {
+			has_idea = SRP_escalation_entente_idea
+		}
+		localization_key = SRP_band_entente
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_GetWarheadValue
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
+		}
+		localization_key = SRP_row_warheads_reserve
+	}
+	text = {
+		trigger = {
+			num_of_nukes > 0
+		}
+		localization_key = SRP_row_warheads_ready
+	}
+	text = { localization_key = SRP_row_warheads_none }
+}
+
+defined_text = {
+	name = SRP_GetInfestationValue
+	text = {
+		trigger = {
+			has_global_flag = parasites_emerged
+		}
+		localization_key = SRP_row_infestation
+	}
+	text = { localization_key = SRP_row_infestation_none }
+}
+
+defined_text = {
+	name = SRP_GetDeadTotal
+	text = {
+		trigger = {
+			NOT = { casualties_k > 0 }
+		}
+		localization_key = SRP_dead_none
+	}
+	text = {
+		trigger = {
+			casualties_k > 999
+		}
+		localization_key = SRP_dead_5
+	}
+	text = {
+		trigger = {
+			casualties_k > 99
+		}
+		localization_key = SRP_dead_4
+	}
+	text = {
+		trigger = {
+			casualties_k > 9
+		}
+		localization_key = SRP_dead_3
+	}
+	text = {
+		trigger = {
+			casualties_k > 0.99
+		}
+		localization_key = SRP_dead_2
+	}
+	text = { localization_key = SRP_dead_1 }
+}
+
+defined_text = {
+	name = SRP_GetNextBeat
+	text = {
+		trigger = {
+			has_active_mission = LD_knox_intervention_window
+		}
+		localization_key = SRP_next_knox
+	}
+	text = {
+		trigger = {
+			has_active_mission = LD_truce_clock
+		}
+		localization_key = SRP_next_truce
+	}
+	text = {
+		trigger = {
+			has_active_mission = LD_second_summit_clock
+		}
+		localization_key = SRP_next_summit_2_clock
+	}
+	text = {
+		trigger = {
+			has_global_flag = LD_summit_dated
+			NOT = { has_global_flag = LD_summit_3_booked }
+			NOT = { has_global_flag = LD_summit_4_booked }
+			NOT = { has_global_flag = LD_summit_5_booked }
+			NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+			NOT = { has_global_flag = LD_atlantic_conventional_opened }
+			NOT = { has_global_flag = LD_summit_settled }
+			NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+		localization_key = SRP_next_summit_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_active_mission = LD_third_summit_clock
+				has_active_mission = LD_fourth_summit_clock
+				has_active_mission = LD_fifth_summit_clock
+			}
+		}
+		localization_key = SRP_next_summit_again_clock
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_global_flag = LD_summit_3_booked
+				has_global_flag = LD_summit_4_booked
+				has_global_flag = LD_summit_5_booked
+			}
+			NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+			NOT = { has_global_flag = LD_atlantic_conventional_opened }
+			NOT = { has_global_flag = LD_summit_settled }
+			NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+		localization_key = SRP_next_summit_again
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_active_mission = LD_laytheo_authorization_window
+				has_active_mission = LD_laytheo_launch_window
+				has_active_mission = LD_laytheo_climb_window
+			}
+		}
+		localization_key = SRP_next_laytheo
+	}
+	text = {
+		trigger = {
+			has_active_mission = LD_containment_failure
+		}
+		localization_key = SRP_next_containment
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_active_mission = EFH_first_federal_election_mission
+				has_active_mission = EFH_regular_federal_election_mission
+			}
+		}
+		localization_key = SRP_next_election
+	}
+	text = { localization_key = SRP_next_none }
+}
+
+defined_text = {
+	name = SRP_SpaceMoonLine
+	text = {
+		trigger = { has_country_flag = SRP_ui_hide_moon }
+		localization_key = SRP_blank
+	}
+	text = {
+		trigger = { has_country_flag = SRP_moon_base_active }
+		localization_key = SRP_space_moon_line
+	}
+	text = { localization_key = SRP_space_moon_none }
+}
+
+defined_text = {
+	name = SRP_SpaceOrbitLine
+	text = {
+		trigger = { has_country_flag = SRP_ui_hide_orbit }
+		localization_key = SRP_blank
+	}
+	text = {
+		trigger = { original_tag = USA }
+		localization_key = SRP_space_orbit_line_usa
+	}
+	text = { localization_key = SRP_space_orbit_line_efh }
+}
+
+defined_text = {
+	name = SRP_SpaceWarheadLine
+	text = {
+		trigger = {
+			NOT = { has_country_flag = SRP_ui_hide_orbit }
+			check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
+		}
+		localization_key = SRP_space_warhead_line
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_EFHPartyLine
+	text = {
+		trigger = { has_country_flag = EFH_party_system_initialized }
+		localization_key = EFH_federal_affairs_parties
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_GetStandoffLabel
+	text = {
+		trigger = {
+			original_tag = EFH
+		}
+		localization_key = SRP_row_standoff_label_efh
+	}
+	text = { localization_key = SRP_row_standoff_label_usa }
+}
+
+defined_text = {
+	name = SRP_Slot3Label
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_standoff_label
+	}
+	text = { localization_key = SRP_row_warheads_label }
+}
+
+defined_text = {
+	name = SRP_Slot3Value
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_standoff
+	}
+	text = { localization_key = SRP_row_warheads }
+}
+
+defined_text = {
+	name = SRP_Slot4Label
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_warheads_label
+	}
+	text = { localization_key = SRP_row_infestation_label }
+}
+
+defined_text = {
+	name = SRP_Slot4Value
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_warheads
+	}
+	text = { localization_key = SRP_row_infestation_value }
+}
+
+defined_text = {
+	name = SRP_Slot5Label
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_infestation_label
+	}
+	text = { localization_key = SRP_row_dead_label }
+}
+
+defined_text = {
+	name = SRP_Slot5Value
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_infestation_value
+	}
+	text = { localization_key = SRP_row_dead_1 }
+}
+
+defined_text = {
+	name = SRP_Slot6Label
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_dead_label
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_Slot6Value
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_dead_1
+	}
+	text = { localization_key = SRP_row_dead_2 }
+}
+
+defined_text = {
+	name = SRP_Slot7Label
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_blank
+	}
+	text = { localization_key = SRP_row_next_label }
+}
+
+defined_text = {
+	name = SRP_Slot7Value
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_dead_2
+	}
+	text = { localization_key = SRP_row_next }
+}
+
+defined_text = {
+	name = SRP_Slot8Label
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_next_label
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_Slot8Value
+	text = {
+		trigger = {
+			OR = { original_tag = EFH original_tag = USA }
+		}
+		localization_key = SRP_row_next
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_GetDeadRow1
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 0 }
+		}
+		localization_key = SRP_row_dead_killer_1
+	}
+	text = {
+		trigger = {
+			casualties_k > 0
+		}
+		localization_key = SRP_row_dead_few
+	}
+	text = { localization_key = SRP_dead_none }
+}
+
+defined_text = {
+	name = SRP_GetDeadRow2
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 0 }
+		}
+		localization_key = SRP_row_dead_killer_2
+	}
+	text = {
+		trigger = {
+			casualties_k > 0.99
+		}
+		localization_key = SRP_row_dead_total
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_GetKiller1Band
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 7 }
+		}
+		localization_key = SRP_dead_score_8
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 6 }
+		}
+		localization_key = SRP_dead_score_7
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 5 }
+		}
+		localization_key = SRP_dead_score_6
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 4 }
+		}
+		localization_key = SRP_dead_score_5
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 3 }
+		}
+		localization_key = SRP_dead_score_4
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 2 }
+		}
+		localization_key = SRP_dead_score_3
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_1_score > 1 }
+		}
+		localization_key = SRP_dead_score_2
+	}
+	text = { localization_key = SRP_dead_score_1 }
+}
+
+defined_text = {
+	name = SRP_GetKiller2Band
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 7 }
+		}
+		localization_key = SRP_dead_score_8
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 6 }
+		}
+		localization_key = SRP_dead_score_7
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 5 }
+		}
+		localization_key = SRP_dead_score_6
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 4 }
+		}
+		localization_key = SRP_dead_score_5
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 3 }
+		}
+		localization_key = SRP_dead_score_4
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 2 }
+		}
+		localization_key = SRP_dead_score_3
+	}
+	text = {
+		trigger = {
+			check_variable = { SRP_killer_2_score > 1 }
+		}
+		localization_key = SRP_dead_score_2
+	}
+	text = { localization_key = SRP_dead_score_1 }
+}
+
+defined_text = {
+	name = SRP_GetStandoffBandWorld
+	text = {
+		trigger = {
+			EFH = { has_idea = SRP_escalation_brink_idea }
+		}
+		localization_key = SRP_band_brink
+	}
+	text = {
+		trigger = {
+			EFH = { has_idea = SRP_escalation_coldwar_idea }
+		}
+		localization_key = SRP_band_coldwar
+	}
+	text = {
+		trigger = {
+			EFH = { has_idea = SRP_escalation_rivalry_idea }
+		}
+		localization_key = SRP_band_rivalry
+	}
+	text = {
+		trigger = {
+			EFH = { has_idea = SRP_escalation_standoff_idea }
+		}
+		localization_key = SRP_band_standoff
+	}
+	text = {
+		trigger = {
+			EFH = { has_idea = SRP_escalation_detente_idea }
+		}
+		localization_key = SRP_band_detente
+	}
+	text = {
+		trigger = {
+			EFH = { has_idea = SRP_escalation_entente_idea }
+		}
+		localization_key = SRP_band_entente
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = SRP_GetHiveHumans
+	text = {
+		trigger = {
+			country_exists = EFH
+			country_exists = USA
+		}
+		localization_key = SRP_hive_humans_meter
+	}
+	text = { localization_key = SRP_hive_humans_none }
+}
+
+defined_text = {
+	name = SRP_GetHiveGround
+	text = {
+		trigger = {
+			has_global_flag = parasites_emerged
+		}
+		localization_key = SRP_hive_ground_count
+	}
+	text = { localization_key = SRP_hive_ground_none }
+}
+
+defined_text = {
+	name = SRP_GetKnoxEFH
+	text = {
+		trigger = {
+			NOT = { country_exists = EFH }
+		}
+		localization_key = SRP_knox_gone
+	}
+	text = {
+		trigger = {
+			has_war_with = EFH
+		}
+		localization_key = SRP_knox_war
+	}
+	text = {
+		trigger = {
+			has_country_flag = KNX_efh_strategic_partner
+		}
+		localization_key = SRP_knox_efh_partner
+	}
+	text = {
+		trigger = {
+			has_country_flag = KNX_efh_channel_open
+		}
+		localization_key = SRP_knox_efh_channel
+	}
+	text = { localization_key = SRP_knox_no_contact }
+}
+
+defined_text = {
+	name = SRP_GetKnoxUSA
+	text = {
+		trigger = {
+			NOT = { country_exists = USA }
+		}
+		localization_key = SRP_knox_gone
+	}
+	text = {
+		trigger = {
+			has_war_with = USA
+		}
+		localization_key = SRP_knox_war
+	}
+	text = { localization_key = SRP_knox_usa_peace }
+}
+

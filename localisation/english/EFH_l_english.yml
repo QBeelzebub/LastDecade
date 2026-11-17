@@ -26,7 +26,7 @@
  EFH_bop_ha_total_idea: "Corporate Capture"
  EFH_bop_ha_total_idea_desc: "The line between the European Federation and H&A has all but disappeared. H&A acts as a driving force of progress."
 
- EFH_balance_of_power_category: "Federal-Corporate Balance"
+ EFH_balance_of_power_category: "Federal Affairs"
 
  EFH_assert_federal_authority: "Regulatory posturing"
  EFH_assert_federal_authority_desc: "Amsterdam makes the record clear. It will consistently favour its citizens rather than corporations. Maybe through a STRONGLY worded letter."
@@ -119,8 +119,6 @@
 
  EFH_edvard_lindstrom_desc: "A former judge who rose through crisis administration and never left. Manages the Federation as a problem of logistics and public order. Does not especially care what people think of him, which is, he says, why things work."
 
- EFH_party_politics: "Federal Parliament"
- EFH_party_politics_desc: "[GetEFHPartyCurrentGovernment]\n§YAstra Europa:§! [?EFH_party_astra|0]%\n§YVolt Europa:§! [?EFH_party_volt|0]%\n§YAve Europa:§! [?EFH_party_ave|0]%\n§YFederal Continuity Coalition:§! [?EFH_party_continuity|0]%\n§YSocial-Green Compact:§! [?EFH_party_social_green|0]%\n§YSovereigntist Restoration Front:§! [?EFH_party_sovereigntist|0]%\n\n§RSeparatist Pressure:§! [?EFH_separatist_pressure|0]"
  EFH_first_federal_election_mission: "Next Federal Election"
  EFH_first_federal_election_mission_desc: "The first federal election under the new parliamentary party system. The mission timer is the election countdown."
  EFH_regular_federal_election_mission: "Next Federal Election"
@@ -327,7 +325,7 @@
  EFH_northern_supply_groundwork_desc: "The northern frontier has one road worth the name and no depots behind it. Newfoundland's port is enlarged into a theatre terminal, rail is run west to Southern Ontario, and forward supply is dug in at Ottawa and Toronto."
 
  EFH_northern_war_authorization: "Northern Escalation Authorisation"
- EFH_northern_war_authorization_desc: "The second summit is over. The diplomatic track is no longer available. Authorisation to engage American forces in the northern theatre is issued."
+ EFH_northern_war_authorization_desc: "The diplomatic track is closing. Authorisation to engage American forces in the northern theatre is issued, to take effect if the summit fails."
 
  EFH_northern_air_campaign: "Northern Air Exercises"
  EFH_northern_air_campaign_desc: "A significant portion of Federation air strength is committed to the Canadian theatre. Sortie rates are high. Air dominance over the northern approaches is the operational priority."
@@ -442,8 +440,6 @@
  EFH_esa_timeline_penalty_desc: "ESA's institutional procurement processes are proceeding at their own pace. The programme will not be rushed."
 
 
- EFH_spaceplane: "Laytheo Programme"
- EFH_spaceplane_desc: "Decisions related to the Laytheo reusable spaceplane programme."
 
  EFH_laytheo_contractor_selection: "Laytheo Programme: Select Contractor"
  EFH_laytheo_contractor_selection_desc: "The feasibility study has concluded. The review board has identified three viable contractors. A selection must be made before prototype construction can be authorised."
@@ -483,7 +479,7 @@
 
 
  efh.20.t: "The Second Canadian Summit"
- efh.20.d: "The second Canadian summit convened on 15 November to discuss the Eastern territories. The Federation proposed a referendum in both halves of Canada on which power they belong to.\n\nThe American delegation refused to table it. Six hours in, the agenda has not moved past the first item, and the Federation delegation has stopped pretending it expects it to."
+ efh.20.d: "The Canadian summit convenes to discuss the Eastern territories. The Federation proposed a referendum in both halves of Canada on which power they belong to.\n\nThe American delegation refused to table it. Six hours in, the agenda has not moved past the first item, and the Federation delegation has stopped pretending it expects it to."
  efh.20.a: "§RThen somebody in the room fires.§!"
 
 
@@ -503,8 +499,6 @@
  EFH_esa_fissile_reduction_tt: "ESA programme management reduces fissile material costs on Laytheo-related decisions by 15."
 
 
- EFH_summit: "Summit Diplomacy"
- EFH_summit_desc: "Decisions relating to the Federation-American summit process."
 
  EFH_summit_convene: "Convene the Summit"
  EFH_summit_convene_desc: "The Federation has signalled its intent to negotiate. Formally convening the summit commits diplomatic capital and starts the clock."
@@ -1050,8 +1044,6 @@
  EFH_reservist_readiness_drill: "Reservist Readiness Drill"
  EFH_reservist_readiness_drill_desc: "Call up the reserves for a season of exercises. It costs political capital and a few headlines about the cost, and it keeps the mobilisation base sharp."
 
- EFH_containment_operations: "Containment Operations"
- EFH_containment_operations_desc: "The institutions the Federation built against the parasite ecology, put to work. Assessments, exercises, and the industrial reach that keeps the response funded."
  EFH_standing_threat_estimate: "Commission a Standing Threat Estimate"
  EFH_standing_threat_estimate_desc: "The first continental assessment is already out of date. Commission a revision: collation of field reports, updated distribution maps, and a classified annex on what the organisms did differently this season. The labs work faster when someone tells them where to look."
  EFH_joint_command_exercises: "Joint Command Field Exercises"
@@ -1371,8 +1363,8 @@
  efh.107.d: "The organisms now arriving at the front are shaped against the tactics used on the last generation. Whatever coordinates them is watching how the Federation fights. A countermeasure works for a season, so the directorate recommends rotating doctrine on a schedule."
  efh.107.a: "Rotate ahead of the loss."
 
- efh.22.t: "The Summit Holds"
- efh.22.d: "The second Canadian summit ends the way the first did. The Americans will not put the Eastern territories to a referendum, and the Federation will not concede them. The delegations leave with a communique, a photograph, and nothing settled."
+ efh.22.t: "Nothing Settled"
+ efh.22.d: "The Canadian summit ends the way the first one did. The Americans will not put the Eastern territories to a referendum, and the Federation will not concede them. The delegations leave with a communique, a photograph, and nothing settled. Another round is booked for five months from now."
  efh.22.a: "A cold peace will do."
  efh.22.b: "This is not over."
 
@@ -1459,7 +1451,6 @@
  EFH_sino_research_exchange_active_desc: "Joint laboratories and shared findings on parasite biology and containment. The exchange is temporary by design, renewed only while both governments find it useful."
 
 
- EFH_eurasian_coordination: "Eurasian Coordination"
 
  EFH_sino_logistics_corridor: "Open a Sino-European Logistics Corridor"
  EFH_sino_logistics_corridor_desc: "Route Chinese industrial output through the partnership to reinforce European production. Renewable while the corridor stays open."

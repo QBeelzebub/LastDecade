@@ -1,9 +1,10 @@
-IRS_devourer_operations = {
+IRS_hive = {
 
 	IRS_seed_feeding_grounds = {
 		icon = GFX_decision_generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_sea }
 			original_tag = IRS
 			has_tech = devourer_emergence
 		}
@@ -32,6 +33,8 @@ IRS_devourer_operations = {
 		icon = GFX_decision_generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_sea }
+			has_tech = devourer_emergence
 			original_tag = IRS
 			has_country_flag = IRS_swarm_hunger_completed
 			NOT = { has_country_flag = IRS_sea_colony_pacific }
@@ -87,6 +90,8 @@ IRS_devourer_operations = {
 		icon = GFX_decision_generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_sea }
+			has_tech = devourer_emergence
 			original_tag = IRS
 			has_country_flag = IRS_swarm_hunger_completed
 			NOT = { has_country_flag = IRS_sea_colony_indian_ocean }
@@ -142,6 +147,8 @@ IRS_devourer_operations = {
 		icon = GFX_decision_generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_sea }
+			has_tech = devourer_emergence
 			original_tag = IRS
 			has_country_flag = IRS_swarm_hunger_completed
 			NOT = { has_country_flag = IRS_sea_colony_mediterranean }
@@ -196,6 +203,8 @@ IRS_devourer_operations = {
 		icon = GFX_decision_generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_sea }
+			has_tech = devourer_emergence
 			original_tag = IRS
 			has_country_flag = IRS_swarm_hunger_completed
 			NOT = { has_country_flag = IRS_sea_colony_north_atlantic }
@@ -276,6 +285,7 @@ IRS_devourer_operations = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_sea }
 			always = no
 		}
 

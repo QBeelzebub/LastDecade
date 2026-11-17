@@ -74,6 +74,8 @@ news_event = {
 
 	is_triggered_only = yes
 
+	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|prologue_closed" } }
+
 	option = {
 		name = ldpro.10.a
 	}

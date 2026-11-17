@@ -1,5 +1,5 @@
 
-SRP_political_interference_category = {
+SRP_situation = {
 
 	USA_establish_transatlantic_desk = {
 		priority = 56
@@ -10,6 +10,7 @@ SRP_political_interference_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			country_exists = EFH
 			OR = {
@@ -67,6 +68,7 @@ SRP_political_interference_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = EFH_hemispheric_claim_detected
 			country_exists = EFH
@@ -110,6 +112,7 @@ SRP_political_interference_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = EFH_japan_pact_detected
 			country_exists = EFH
@@ -157,6 +160,7 @@ SRP_political_interference_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = EFH_china_trade_detected
 			country_exists = CHN
@@ -210,6 +214,7 @@ SRP_political_interference_category = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = USA_transatlantic_desk_active
 			country_exists = EFH

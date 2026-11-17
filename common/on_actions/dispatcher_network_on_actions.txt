@@ -1,0 +1,15 @@
+on_actions = {
+	on_weekly_IRS = {
+		effect = {
+			every_state = {
+				limit = {
+					OR = {
+						dispatcher > 0
+						has_dynamic_modifier = { modifier = dispatcher_parasite_network }
+					}
+				}
+				SRP_refresh_dispatcher_network = yes
+			}
+		}
+	}
+}

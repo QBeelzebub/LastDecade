@@ -1,5 +1,5 @@
 
-KNX_homeland_defense = {
+KNX_county = {
 
 	KNX_fortify_root_stronghold = {
 		icon = GFX_decision_generic_operation
@@ -27,6 +27,8 @@ KNX_homeland_defense = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_ground }
+			has_country_flag = KNX_emerged
 			tag = KNX
 			FROM = {
 				is_owned_by = KNX
@@ -62,4 +64,58 @@ KNX_homeland_defense = {
 		}
 	}
 
+	KNX_root_deeper = {
+		icon = GFX_decision_generic_operation
+
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_ground }
+			has_country_flag = KNX_emerged
+			tag = KNX
+			has_country_flag = KNX_emerged
+		}
+
+		available = {
+			has_war_with = USA
+			NOT = { has_idea = KNX_deep_roots }
+		}
+
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 150
+
+		complete_effect = {
+			add_timed_idea = { idea = KNX_deep_roots days = 120 }
+		}
+
+		ai_will_do = {
+			base = 50
+		}
+	}
+
+	KNX_release_the_cullers = {
+		icon = GFX_decision_generic_operation
+
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_ground }
+			has_country_flag = KNX_emerged
+			tag = KNX
+			has_tech = KNX_vagrant_unlock_culler
+		}
+
+		available = {
+			has_war = yes
+		}
+
+		cost = 75
+		fire_only_once = yes
+		days_remove = 30
+
+		remove_effect = {
+			add_equipment_to_stockpile = { type = culler_equipment_1 amount = 230 producer = KNX }
+		}
+
+		ai_will_do = {
+			base = 40
+		}
+	}
 }

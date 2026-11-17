@@ -17,6 +17,7 @@ country_event = {
 		NOT = { has_global_flag = LD_panama_settled }
 		NOT = { has_global_flag = LD_panama_war_opened }
 		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 		685 = { is_owned_by = USA is_controlled_by = USA }
 		CHN = {
 			has_country_flag = CHN_efh_trade_accepted
@@ -57,6 +58,7 @@ country_event = {
 		NOT = { has_global_flag = LD_panama_settled }
 		NOT = { has_global_flag = LD_panama_war_opened }
 		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 		685 = { is_owned_by = USA is_controlled_by = USA }
 		CHN = {
 			has_country_flag = CHN_efh_trade_accepted
@@ -106,6 +108,7 @@ country_event = {
 			target = EFH
 			type = annex_everything
 		}
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|russia_attacks" }
 		add_war_support = 0.10
 		add_ideas = LD_opportunist_offensive
 		EFH = { country_event = { id = ldwar.11 days = 1 } }
@@ -176,7 +179,9 @@ country_event = {
 		ai_chance = {
 			base = 60
 			modifier = { factor = 2 check_variable = { public_panic > 400 } }
+			modifier = { factor = 100 has_country_flag = LD_usa_offered_truce }
 		}
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|suspension" }
 		white_peace = EFH
 		set_global_flag = LD_first_atlantic_war_ended
 		add_named_threat = { threat = -8 name = SRP_threat_armed_truce }
@@ -198,6 +203,7 @@ country_event = {
 		ai_chance = {
 			base = 20
 			modifier = { factor = 0 EFH = { has_war_with = IRS } }
+			modifier = { factor = 0 has_country_flag = LD_usa_offered_truce }
 		}
 		add_war_support = 0.05
 		set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
@@ -244,6 +250,7 @@ country_event = {
 
 	option = {
 		name = ldwar.30.a
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|resumption" }
 		ai_chance = {
 			base = 50
 			modifier = { factor = 2 check_variable = { EFH_USA_escalation > 49 } }
@@ -372,6 +379,8 @@ news_event = {
 	is_triggered_only = yes
 	major = yes
 
+	immediate = { hidden_effect = { play_song = "ow_knox_county" } }
+
 	option = {
 		name = ldwar.34.a
 	}
@@ -393,6 +402,7 @@ country_event = {
 		NOT = { has_global_flag = LD_panama_settled }
 		NOT = { has_global_flag = LD_panama_war_opened }
 		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 		NOT = { has_country_flag = LD_panama_summit_active }
 		685 = { is_owned_by = USA is_controlled_by = USA }
 		CHN = {
@@ -422,6 +432,7 @@ country_event = {
 				NOT = { has_global_flag = LD_panama_settled }
 				NOT = { has_global_flag = LD_panama_war_opened }
 				NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+				NOT = { has_global_flag = LD_atlantic_conventional_opened }
 				685 = { is_owned_by = USA is_controlled_by = USA }
 				CHN = {
 					has_country_flag = CHN_efh_aligned
@@ -466,6 +477,7 @@ country_event = {
 		NOT = { has_global_flag = LD_panama_settled }
 		NOT = { has_global_flag = LD_panama_war_opened }
 		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 		685 = { is_owned_by = USA is_controlled_by = USA }
 		EFH = { has_country_flag = LD_panama_summit_active NOT = { has_war_with = CHN } }
 		CHN = {

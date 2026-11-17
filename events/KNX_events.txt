@@ -16,6 +16,8 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|knox_emerged" }
+		hidden_effect = { play_song = "ow_knox_county" }
 		hidden_effect = {
 			KNX = {
 				set_country_flag = KNX_emerged
@@ -27,6 +29,7 @@ country_event = {
 					knx_vagrant_one_manifestation = 1
 					nexus_flesh_refinement = 1
 					early_preeminent_parasites = 1
+					KNX_vagrant_unlock_culler = 1
 					popup = no
 				}
 				add_research_slot = 1
@@ -80,11 +83,19 @@ country_event = {
 				}
 				add_equipment_to_stockpile = {
 					type = rupter_equipment_1
-					amount = 25000
+					amount = 18000
 				}
 				add_equipment_to_stockpile = {
 					type = vigilante_battery_equipment_1
-					amount = 2500
+					amount = 3500
+				}
+				add_equipment_to_stockpile = {
+					type = monarch_hunter_equipment_1
+					amount = 1200
+				}
+				add_equipment_to_stockpile = {
+					type = primitive_longarms_equipment_1
+					amount = 1200
 				}
 				add_equipment_to_stockpile = {
 					type = primitive_manducater_equipment_1
@@ -97,6 +108,7 @@ country_event = {
 				USA = { country_event = { id = knx.2 days = 1 } }
 			}
 		}
+		hidden_effect = { SRP_offer_knox_to_players = yes }
 	}
 
 	option = {
@@ -295,5 +307,38 @@ country_event = {
 
 	option = {
 		name = knx.9.a
+	}
+}
+
+country_event = {
+	id = knx.900
+	title = knx.900.t
+	desc = knx.900.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = knx.900.a
+		trigger = {
+			NOT = { has_global_flag = SRP_knox_claimed }
+		}
+		custom_effect_tooltip = SRP_claim_knox_tt
+		hidden_effect = { SRP_claim_knox = yes }
+	}
+
+	option = {
+		name = knx.900.b
+	}
+}
+
+country_event = {
+	id = knx.901
+	title = knx.901.t
+	desc = knx.901.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = knx.901.a
 	}
 }

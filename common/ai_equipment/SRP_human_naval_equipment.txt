@@ -29,12 +29,12 @@ SRP_human_destroyers = {
 			type = srp_destroyer_hull_1
 			modules = {
 				fixed_ship_battery_slot = dp_light_battery_4
-				fixed_ship_anti_air_slot = srp_naval_sam_lr
+				fixed_ship_anti_air_slot = srp_naval_sam_sr
 				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
 				fixed_ship_radar_slot = ship_radar_4
-				fixed_ship_torpedo_slot = srp_surface_missile_launcher
+				fixed_ship_torpedo_slot = ship_torpedo_4
 				fixed_ship_engine_slot = light_ship_engine_4
-				mid_1_custom_slot = srp_naval_sam_md
+				mid_1_custom_slot = ship_depth_charge
 				rear_1_custom_slot = ship_anti_air_4
 			}
 		}
@@ -45,12 +45,142 @@ SRP_human_destroyers = {
 			srp_naval_sam_md
 			srp_naval_sam_sr
 			srp_surface_missile_launcher
-			srp_naval_ciws
+			ship_torpedo_4
 			ship_fire_control_system_3
 			ship_radar_4
 			light_ship_engine_4
 			ship_anti_air_4
 			ship_depth_charge_4
+			srp_asw_drone
+			srp_asw_rocket
+		}
+	}
+
+	srp_destroyer_2 = {
+		priority = {
+			factor = 140
+		}
+
+		enable = {
+			has_tech = srp_destroyer_hull_tech_2
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 140
+			type = srp_destroyer_hull_2
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery_4
+				fixed_ship_anti_air_slot = srp_naval_sam_md
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_torpedo_slot = srp_surface_missile_launcher
+				fixed_ship_engine_slot = light_ship_engine_4
+				mid_1_custom_slot = ship_depth_charge
+				rear_1_custom_slot = ship_anti_air_4
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery_4
+			srp_naval_sam_lr
+			srp_naval_sam_md
+			srp_naval_sam_sr
+			srp_surface_missile_launcher
+			ship_torpedo_4
+			ship_fire_control_system_3
+			ship_radar_4
+			light_ship_engine_4
+			ship_anti_air_4
+			ship_depth_charge_4
+			srp_asw_drone
+			srp_asw_rocket
+		}
+	}
+
+	srp_destroyer_3 = {
+		priority = {
+			factor = 180
+		}
+
+		enable = {
+			has_tech = srp_destroyer_hull_tech_3
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 180
+			type = srp_destroyer_hull_3
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery_4
+				fixed_ship_anti_air_slot = srp_naval_sam_lr
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_torpedo_slot = srp_surface_missile_launcher
+				fixed_ship_engine_slot = light_ship_engine_4
+				front_1_custom_slot = ship_depth_charge
+				mid_1_custom_slot = ship_depth_charge
+				rear_1_custom_slot = srp_naval_sam_md
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery_4
+			srp_naval_sam_lr
+			srp_naval_sam_md
+			srp_naval_sam_sr
+			srp_surface_missile_launcher
+			ship_torpedo_4
+			ship_fire_control_system_3
+			ship_radar_4
+			light_ship_engine_4
+			ship_anti_air_4
+			ship_depth_charge_4
+			srp_asw_drone
+			srp_asw_rocket
+		}
+	}
+
+	srp_destroyer_4 = {
+		priority = {
+			factor = 220
+		}
+
+		enable = {
+			has_tech = srp_destroyer_hull_tech_4
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 220
+			type = srp_destroyer_hull_4
+			modules = {
+				fixed_ship_battery_slot = dp_light_battery_4
+				fixed_ship_anti_air_slot = srp_naval_sam_lr
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_torpedo_slot = srp_surface_missile_launcher
+				fixed_ship_engine_slot = light_ship_engine_4
+				front_1_custom_slot = ship_depth_charge
+				mid_1_custom_slot = ship_depth_charge
+				rear_1_custom_slot = srp_naval_sam_md
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery_4
+			srp_naval_sam_lr
+			srp_naval_sam_md
+			srp_naval_sam_sr
+			srp_surface_missile_launcher
+			ship_torpedo_4
+			ship_fire_control_system_3
+			ship_radar_4
+			light_ship_engine_4
+			ship_anti_air_4
+			ship_depth_charge_4
+			srp_asw_drone
+			srp_asw_rocket
 		}
 	}
 }
@@ -96,8 +226,102 @@ SRP_human_submarines = {
 			ship_torpedo_sub_4
 			sub_ship_nuclear_engine_1
 			ship_anechoic_tile
+			ship_sub_snorkel_1
 			ship_radar_4
-			srp_surface_missile_launcher
+		}
+	}
+
+	srp_submarine_2 = {
+		priority = {
+			factor = 140
+		}
+
+		enable = {
+			has_tech = srp_submarine_hull_tech_2
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 140
+			type = srp_submarine_hull_2
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub_4
+				fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+				front_1_custom_slot = ship_torpedo_sub_4
+				mid_1_custom_slot = ship_anechoic_tile
+			}
+		}
+
+		allowed_modules = {
+			ship_torpedo_sub_4
+			sub_ship_nuclear_engine_1
+			ship_anechoic_tile
+			ship_sub_snorkel_1
+			ship_radar_4
+		}
+	}
+
+	srp_submarine_3 = {
+		priority = {
+			factor = 180
+		}
+
+		enable = {
+			has_tech = srp_submarine_hull_tech_3
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 180
+			type = srp_submarine_hull_3
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub_4
+				fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+				front_1_custom_slot = ship_torpedo_sub_4
+				mid_1_custom_slot = ship_anechoic_tile
+				rear_1_custom_slot = ship_torpedo_sub_4
+				rear_2_custom_slot = ship_torpedo_sub_4
+			}
+		}
+
+		allowed_modules = {
+			ship_torpedo_sub_4
+			sub_ship_nuclear_engine_1
+			ship_anechoic_tile
+			ship_sub_snorkel_1
+			ship_radar_4
+		}
+	}
+
+	srp_submarine_4 = {
+		priority = {
+			factor = 220
+		}
+
+		enable = {
+			has_tech = srp_submarine_hull_tech_4
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 220
+			type = srp_submarine_hull_4
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub_4
+				fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+				front_1_custom_slot = ship_torpedo_sub_4
+				mid_1_custom_slot = ship_anechoic_tile
+				rear_1_custom_slot = ship_torpedo_sub_4
+				rear_2_custom_slot = ship_torpedo_sub_4
+			}
+		}
+
+		allowed_modules = {
+			ship_torpedo_sub_4
+			sub_ship_nuclear_engine_1
+			ship_anechoic_tile
+			ship_sub_snorkel_1
+			ship_radar_4
 		}
 	}
 }
@@ -133,23 +357,150 @@ SRP_major_carriers = {
 			modules = {
 				fixed_ship_deck_slot_1 = ship_deck_space
 				fixed_ship_deck_slot_2 = ship_deck_space
-				fixed_ship_anti_air_slot = srp_naval_sam_md
+				fixed_ship_anti_air_slot = ship_anti_air_4
 				fixed_ship_radar_slot = ship_radar_4
 				fixed_ship_engine_slot = carrier_ship_nuclear_engine_1
-				fixed_ship_secondaries_slot = srp_naval_ciws
+				fixed_ship_secondaries_slot = dp_ship_secondaries_4
 				front_1_custom_slot = ship_deck_space
-				mid_1_custom_slot = srp_naval_ciws
+				mid_1_custom_slot = ship_deck_space
 			}
 		}
 
 		allowed_modules = {
 			ship_deck_space
+			srp_carrier_fuel_synthesis
+			ship_anti_air_4
 			srp_naval_sam_md
 			srp_naval_sam_lr
 			srp_naval_ciws
+			dp_ship_secondaries_4
 			ship_radar_4
 			carrier_ship_nuclear_engine_1
+			srp_carrier_fusion_engine
+		}
+	}
+
+	srp_carrier_2 = {
+		priority = {
+			factor = 140
+		}
+
+		enable = {
+			has_tech = srp_carrier_hull_tech_2
+			has_tech = srp_destroyer_hull_tech_2
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 140
+			type = srp_carrier_hull_2
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = srp_naval_sam_md
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_engine_slot = carrier_ship_nuclear_engine_1
+				fixed_ship_secondaries_slot = srp_naval_ciws
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = ship_deck_space
+				mid_2_custom_slot = ship_deck_space
+			}
+		}
+
+		allowed_modules = {
+			ship_deck_space
 			srp_carrier_fuel_synthesis
+			ship_anti_air_4
+			srp_naval_sam_md
+			srp_naval_sam_lr
+			srp_naval_ciws
+			dp_ship_secondaries_4
+			ship_radar_4
+			carrier_ship_nuclear_engine_1
+			srp_carrier_fusion_engine
+		}
+	}
+
+	srp_carrier_3 = {
+		priority = {
+			factor = 180
+		}
+
+		enable = {
+			has_tech = srp_carrier_hull_tech_3
+			has_tech = srp_destroyer_hull_tech_2
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 180
+			type = srp_carrier_hull_3
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = srp_naval_sam_md
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_engine_slot = carrier_ship_nuclear_engine_1
+				fixed_ship_secondaries_slot = srp_naval_ciws
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = ship_deck_space
+				mid_2_custom_slot = ship_deck_space
+				rear_1_custom_slot = ship_deck_space
+			}
+		}
+
+		allowed_modules = {
+			ship_deck_space
+			srp_carrier_fuel_synthesis
+			ship_anti_air_4
+			srp_naval_sam_md
+			srp_naval_sam_lr
+			srp_naval_ciws
+			dp_ship_secondaries_4
+			ship_radar_4
+			carrier_ship_nuclear_engine_1
+			srp_carrier_fusion_engine
+		}
+	}
+
+	srp_carrier_4 = {
+		priority = {
+			factor = 220
+		}
+
+		enable = {
+			has_tech = srp_carrier_hull_tech_4
+			has_tech = srp_destroyer_hull_tech_2
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 220
+			type = srp_carrier_hull_4
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = srp_naval_sam_md
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_engine_slot = carrier_ship_nuclear_engine_1
+				fixed_ship_secondaries_slot = srp_naval_ciws
+				front_1_custom_slot = ship_deck_space
+				mid_1_custom_slot = ship_deck_space
+				mid_2_custom_slot = ship_deck_space
+				rear_1_custom_slot = ship_deck_space
+			}
+		}
+
+		allowed_modules = {
+			ship_deck_space
+			srp_carrier_fuel_synthesis
+			ship_anti_air_4
+			srp_naval_sam_md
+			srp_naval_sam_lr
+			srp_naval_ciws
+			dp_ship_secondaries_4
+			ship_radar_4
+			carrier_ship_nuclear_engine_1
 			srp_carrier_fusion_engine
 		}
 	}
@@ -185,14 +536,16 @@ SRP_major_battleships = {
 			type = srp_battleship_hull_1
 			modules = {
 				fixed_ship_battery_slot = srp_naval_gun_155mm
-				fixed_ship_anti_air_slot = srp_naval_sam_md
+				fixed_ship_anti_air_slot = ship_anti_air_4
 				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
 				fixed_ship_radar_slot = ship_radar_4
 				fixed_ship_engine_slot = heavy_ship_engine_4
-				fixed_ship_secondaries_slot = srp_naval_ciws
-				fixed_ship_armor_slot = ship_armor_bb_1
-				front_1_custom_slot = srp_naval_sam_lr
-				mid_1_custom_slot = srp_naval_ciws
+				fixed_ship_secondaries_slot = dp_ship_secondaries_4
+				fixed_ship_armor_slot = ship_armor_bb_2
+				front_1_custom_slot = srp_naval_gun_155mm
+				mid_1_custom_slot = ship_anti_air_4
+				mid_2_custom_slot = ship_anti_air_4
+				rear_1_custom_slot = srp_naval_gun_155mm
 			}
 		}
 
@@ -200,13 +553,162 @@ SRP_major_battleships = {
 			dp_light_battery_4
 			srp_naval_gun_155mm
 			srp_naval_railgun_203mm
+			ship_anti_air_4
 			srp_naval_sam_md
 			srp_naval_sam_lr
+			srp_naval_sam_vls
 			srp_naval_ciws
+			dp_ship_secondaries_4
 			ship_fire_control_system_3
 			ship_radar_4
 			heavy_ship_engine_4
 			ship_armor_bb_1
+			ship_armor_bb_2
+			ship_armor_bb_3
+		}
+	}
+
+	srp_battleship_2 = {
+		priority = {
+			factor = 140
+		}
+
+		enable = {
+			has_tech = srp_battleship_hull_tech_2
+			has_tech = srp_destroyer_hull_tech_2
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 140
+			type = srp_battleship_hull_2
+			modules = {
+				fixed_ship_battery_slot = srp_naval_railgun_203mm
+				fixed_ship_anti_air_slot = srp_naval_sam_md
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_engine_slot = heavy_ship_engine_4
+				fixed_ship_secondaries_slot = srp_naval_ciws
+				fixed_ship_armor_slot = ship_armor_bb_3
+				front_1_custom_slot = srp_naval_gun_155mm
+				mid_1_custom_slot = srp_naval_ciws
+				mid_2_custom_slot = srp_naval_sam_vls
+				rear_1_custom_slot = srp_naval_gun_155mm
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery_4
+			srp_naval_gun_155mm
+			srp_naval_railgun_203mm
+			ship_anti_air_4
+			srp_naval_sam_md
+			srp_naval_sam_lr
+			srp_naval_sam_vls
+			srp_naval_ciws
+			dp_ship_secondaries_4
+			ship_fire_control_system_3
+			ship_radar_4
+			heavy_ship_engine_4
+			ship_armor_bb_1
+			ship_armor_bb_2
+			ship_armor_bb_3
+		}
+	}
+
+	srp_battleship_3 = {
+		priority = {
+			factor = 180
+		}
+
+		enable = {
+			has_tech = srp_battleship_hull_tech_3
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 180
+			type = srp_battleship_hull_3
+			modules = {
+				fixed_ship_battery_slot = srp_naval_railgun_203mm
+				fixed_ship_anti_air_slot = srp_naval_sam_lr
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_engine_slot = heavy_ship_engine_4
+				fixed_ship_secondaries_slot = srp_naval_ciws
+				fixed_ship_armor_slot = ship_armor_bb_3
+				front_1_custom_slot = srp_naval_railgun_203mm
+				mid_1_custom_slot = srp_naval_ciws
+				mid_2_custom_slot = srp_naval_sam_vls
+				mid_3_custom_slot = srp_naval_ciws
+				rear_1_custom_slot = srp_naval_gun_155mm
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery_4
+			srp_naval_gun_155mm
+			srp_naval_railgun_203mm
+			ship_anti_air_4
+			srp_naval_sam_md
+			srp_naval_sam_lr
+			srp_naval_sam_vls
+			srp_naval_ciws
+			dp_ship_secondaries_4
+			ship_fire_control_system_3
+			ship_radar_4
+			heavy_ship_engine_4
+			ship_armor_bb_1
+			ship_armor_bb_2
+			ship_armor_bb_3
+		}
+	}
+
+	srp_battleship_4 = {
+		priority = {
+			factor = 220
+		}
+
+		enable = {
+			has_tech = srp_battleship_hull_tech_4
+		}
+
+		history = yes
+		target_variant = {
+			match_value = 220
+			type = srp_battleship_hull_4
+			modules = {
+				fixed_ship_battery_slot = srp_naval_railgun_203mm
+				fixed_ship_anti_air_slot = srp_naval_sam_lr
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+				fixed_ship_radar_slot = ship_radar_4
+				fixed_ship_engine_slot = heavy_ship_engine_4
+				fixed_ship_secondaries_slot = srp_naval_ciws
+				fixed_ship_armor_slot = ship_armor_bb_3
+				front_1_custom_slot = srp_naval_railgun_203mm
+				mid_1_custom_slot = srp_naval_ciws
+				mid_2_custom_slot = srp_naval_sam_vls
+				mid_3_custom_slot = srp_naval_ciws
+				rear_1_custom_slot = srp_naval_gun_155mm
+			}
+		}
+
+		allowed_modules = {
+			dp_light_battery_4
+			srp_naval_gun_155mm
+			srp_naval_railgun_203mm
+			ship_anti_air_4
+			srp_naval_sam_md
+			srp_naval_sam_lr
+			srp_naval_sam_vls
+			srp_naval_ciws
+			dp_ship_secondaries_4
+			ship_fire_control_system_3
+			ship_radar_4
+			heavy_ship_engine_4
+			ship_armor_bb_1
+			ship_armor_bb_2
+			ship_armor_bb_3
 		}
 	}
 }

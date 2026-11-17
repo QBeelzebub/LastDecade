@@ -1,0 +1,397 @@
+scripted_gui = {
+	srp_pol_steel = {
+		context_type = player_context
+		window_name = "srp_pol_steel"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			NOT = { original_tag = EFH }
+			NOT = { original_tag = USA }
+			NOT = { original_tag = CHN }
+			NOT = { original_tag = ARU }
+			NOT = { original_tag = IND }
+			NOT = { original_tag = RSF }
+			NOT = { original_tag = SAC }
+			NOT = { original_tag = AFR }
+			NOT = { original_tag = ASI }
+			NOT = { original_tag = OCE }
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_efh = {
+		context_type = player_context
+		window_name = "srp_pol_efh"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = EFH
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_usa = {
+		context_type = player_context
+		window_name = "srp_pol_usa"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = USA
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_chn = {
+		context_type = player_context
+		window_name = "srp_pol_chn"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = CHN
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_aru = {
+		context_type = player_context
+		window_name = "srp_pol_aru"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = ARU
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_ind = {
+		context_type = player_context
+		window_name = "srp_pol_ind"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = IND
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_rsf = {
+		context_type = player_context
+		window_name = "srp_pol_rsf"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = RSF
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_sac = {
+		context_type = player_context
+		window_name = "srp_pol_sac"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = SAC
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_afr = {
+		context_type = player_context
+		window_name = "srp_pol_afr"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = AFR
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_asi = {
+		context_type = player_context
+		window_name = "srp_pol_asi"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = ASI
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_oce = {
+		context_type = player_context
+		window_name = "srp_pol_oce"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = OCE
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_pol_hive = {
+		context_type = player_context
+		window_name = "srp_pol_hive"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			is_full_parasite = yes
+			NOT = { original_tag = KNX }
+		}
+	}
+	srp_pol_knox = {
+		context_type = player_context
+		window_name = "srp_pol_knox"
+		parent_window_name = "srp_pol_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = KNX
+		}
+	}
+	srp_dec_steel = {
+		context_type = player_context
+		window_name = "srp_dec_steel"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			NOT = { original_tag = EFH }
+			NOT = { original_tag = USA }
+			NOT = { original_tag = CHN }
+			NOT = { original_tag = ARU }
+			NOT = { original_tag = IND }
+			NOT = { original_tag = RSF }
+			NOT = { original_tag = SAC }
+			NOT = { original_tag = AFR }
+			NOT = { original_tag = ASI }
+			NOT = { original_tag = OCE }
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_efh = {
+		context_type = player_context
+		window_name = "srp_dec_efh"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = EFH
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_usa = {
+		context_type = player_context
+		window_name = "srp_dec_usa"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = USA
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_chn = {
+		context_type = player_context
+		window_name = "srp_dec_chn"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = CHN
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_aru = {
+		context_type = player_context
+		window_name = "srp_dec_aru"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = ARU
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_ind = {
+		context_type = player_context
+		window_name = "srp_dec_ind"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = IND
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_rsf = {
+		context_type = player_context
+		window_name = "srp_dec_rsf"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = RSF
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_sac = {
+		context_type = player_context
+		window_name = "srp_dec_sac"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = SAC
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_afr = {
+		context_type = player_context
+		window_name = "srp_dec_afr"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = AFR
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_asi = {
+		context_type = player_context
+		window_name = "srp_dec_asi"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = ASI
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_oce = {
+		context_type = player_context
+		window_name = "srp_dec_oce"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = OCE
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dec_hive = {
+		context_type = player_context
+		window_name = "srp_dec_hive"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			is_full_parasite = yes
+			NOT = { original_tag = KNX }
+		}
+	}
+	srp_dec_knox = {
+		context_type = player_context
+		window_name = "srp_dec_knox"
+		parent_window_name = "srp_dec_anchor"
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = KNX
+		}
+	}
+	srp_dip_efh = {
+		context_type = selected_country_context
+		window_name = "srp_dip_efh"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = EFH
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_usa = {
+		context_type = selected_country_context
+		window_name = "srp_dip_usa"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = USA
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_chn = {
+		context_type = selected_country_context
+		window_name = "srp_dip_chn"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = CHN
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_aru = {
+		context_type = selected_country_context
+		window_name = "srp_dip_aru"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = ARU
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_ind = {
+		context_type = selected_country_context
+		window_name = "srp_dip_ind"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = IND
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_rsf = {
+		context_type = selected_country_context
+		window_name = "srp_dip_rsf"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = RSF
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_sac = {
+		context_type = selected_country_context
+		window_name = "srp_dip_sac"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = SAC
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_afr = {
+		context_type = selected_country_context
+		window_name = "srp_dip_afr"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = AFR
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_asi = {
+		context_type = selected_country_context
+		window_name = "srp_dip_asi"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = ASI
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_oce = {
+		context_type = selected_country_context
+		window_name = "srp_dip_oce"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = OCE
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	srp_dip_hive = {
+		context_type = selected_country_context
+		window_name = "srp_dip_hive"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			is_full_parasite = yes
+			NOT = { original_tag = KNX }
+		}
+	}
+	srp_dip_knox = {
+		context_type = selected_country_context
+		window_name = "srp_dip_knox"
+		parent_window_token = selected_country_view_diplomacy
+		ai_enabled = { always = no }
+		visible = {
+			original_tag = KNX
+		}
+	}
+}

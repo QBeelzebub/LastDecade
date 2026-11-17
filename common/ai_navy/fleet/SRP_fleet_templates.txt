@@ -8,6 +8,17 @@ SRP_human_patrol_fleet = {
 	}
 }
 
+SRP_human_battle_fleet = {
+	required_taskforces = {
+		SRP_human_strike_force = 1
+		SRP_small_patrol_destroyers = 1
+	}
+	optional_taskforces = {
+		SRP_human_strike_force = 1
+		SRP_small_patrol_destroyers = 2
+	}
+}
+
 SRP_human_escort_fleet = {
 	required_taskforces = {
 		SRP_convoy_escort_destroyers = 1
@@ -44,6 +55,7 @@ IRS_devourer_raiding_fleet = {
 	optional_taskforces = {
 		IRS_devourer_raiding_pack = 5
 		IRS_devourer_patrol_pack = 1
+		IRS_colossant_raiders = 1
 	}
 }
 
@@ -54,6 +66,37 @@ IRS_devourer_patrol_fleet = {
 	optional_taskforces = {
 		IRS_devourer_patrol_pack = 2
 		IRS_devourer_raiding_pack = 1
+	}
+}
+
+IRS_sea_control_fleet = {
+	required_taskforces = {
+		IRS_colossant_patrol = 1
+	}
+	optional_taskforces = {
+		IRS_colossant_patrol = 3
+		IRS_colossant_strike = 1
+	}
+}
+
+IRS_battle_fleet = {
+	required_taskforces = {
+		IRS_colossant_strike = 1
+		IRS_devourer_patrol_pack = 1
+	}
+	optional_taskforces = {
+		IRS_colossant_strike = 1
+		IRS_devourer_strike_pack = 2
+		IRS_devourer_patrol_pack = 3
+	}
+}
+
+IRS_escort_fleet = {
+	required_taskforces = {
+		IRS_convoy_escort_pack = 1
+	}
+	optional_taskforces = {
+		IRS_convoy_escort_pack = 2
 	}
 }
 

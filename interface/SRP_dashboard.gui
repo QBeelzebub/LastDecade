@@ -1,0 +1,736 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "SRP_situation_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 232 }
+
+		iconType = {
+			name = "SRP_situation_panel_bg"
+			spriteType = "GFX_srp_situation_panel"
+			position = { x = 4 y = 1 }
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "SRP_row_date_label"
+			position = { x = 16 y = 6 }
+			font = "hoi_16mbs"
+			text = ""
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_date_value"
+			position = { x = 136 y = 6 }
+			font = "hoi_16mbs"
+			text = "SRP_row_date"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_phase_label"
+			position = { x = 16 y = 26 }
+			font = "hoi_16mbs"
+			text = "SRP_row_phase_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_phase_value"
+			position = { x = 136 y = 26 }
+			font = "hoi_16mbs"
+			text = "SRP_row_phase"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_panic_label"
+			position = { x = 16 y = 46 }
+			font = "hoi_16mbs"
+			text = "SRP_row_panic_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_panic_value"
+			position = { x = 136 y = 46 }
+			font = "hoi_16mbs"
+			text = "SRP_row_panic"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot3_label"
+			position = { x = 16 y = 66 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_3_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot3_value"
+			position = { x = 136 y = 66 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_3_value"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot4_label"
+			position = { x = 16 y = 86 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_4_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot4_value"
+			position = { x = 136 y = 86 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_4_value"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot5_label"
+			position = { x = 16 y = 106 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_5_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot5_value"
+			position = { x = 136 y = 106 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_5_value"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot6_label"
+			position = { x = 16 y = 126 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_6_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot6_value"
+			position = { x = 136 y = 126 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_6_value"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot7_label"
+			position = { x = 16 y = 146 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_7_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot7_value"
+			position = { x = 136 y = 146 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_7_value"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot8_label"
+			position = { x = 16 y = 166 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_8_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_slot8_value"
+			position = { x = 136 y = 166 }
+			font = "hoi_16mbs"
+			text = "SRP_slot_8_value"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+
+		buttonType = {
+			name = "SRP_fold_home_on"
+			position = { x = 6 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_home"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_home_off"
+			position = { x = 6 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_home_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_standoff_on"
+			position = { x = 122 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_standoff"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_standoff_off"
+			position = { x = 122 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_standoff_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_containment_on"
+			position = { x = 238 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_containment"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_containment_off"
+			position = { x = 238 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_containment_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_abroad_on"
+			position = { x = 354 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_abroad"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_abroad_off"
+			position = { x = 354 y = 196 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_abroad_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+	}
+
+	containerWindowType = {
+		name = "SRP_space_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 40 }
+
+		buttonType = {
+			name = "SRP_fold_moon_on"
+			position = { x = 6 y = 4 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_moon"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_moon_off"
+			position = { x = 6 y = 4 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_moon_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_orbit_on"
+			position = { x = 122 y = 4 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_orbit"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_orbit_off"
+			position = { x = 122 y = 4 }
+			quadTextureSprite = "GFX_srp_fold_chip"
+			buttonText = "SRP_fold_orbit_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+	}
+
+	containerWindowType = {
+		name = "SRP_hive_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 192 }
+
+		iconType = {
+			name = "SRP_hive_panel_bg"
+			spriteType = "GFX_srp_hive_panel"
+			position = { x = 4 y = 1 }
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "SRP_row_hive_date_label"
+			position = { x = 16 y = 6 }
+			font = "hoi_16mbs"
+			text = ""
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_date_value"
+			position = { x = 136 y = 6 }
+			font = "hoi_16mbs"
+			text = "SRP_row_date"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_phase_label"
+			position = { x = 16 y = 26 }
+			font = "hoi_16mbs"
+			text = "SRP_row_phase_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_phase_value"
+			position = { x = 136 y = 26 }
+			font = "hoi_16mbs"
+			text = "SRP_row_phase"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_ep_label"
+			position = { x = 16 y = 46 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_ep_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_ep_value"
+			position = { x = 136 y = 46 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_ep"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+			pdx_tooltip = "SRP_hive_ep_tt"
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_ground_label"
+			position = { x = 16 y = 66 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_ground_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_ground_value"
+			position = { x = 136 y = 66 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_ground"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+			pdx_tooltip = "SRP_hive_ground_tt"
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_humans_label"
+			position = { x = 16 y = 86 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_humans_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_humans_value"
+			position = { x = 136 y = 86 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_humans"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_loss1_label"
+			position = { x = 16 y = 106 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_losses_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_loss1_value"
+			position = { x = 136 y = 106 }
+			font = "hoi_16mbs"
+			text = "SRP_row_dead_1"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_loss2_label"
+			position = { x = 16 y = 126 }
+			font = "hoi_16mbs"
+			text = ""
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_hive_loss2_value"
+			position = { x = 136 y = 126 }
+			font = "hoi_16mbs"
+			text = "SRP_row_dead_2"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+
+		buttonType = {
+			name = "SRP_fold_growth_on"
+			position = { x = 6 y = 154 }
+			quadTextureSprite = "GFX_srp_hive_chip"
+			buttonText = "SRP_fold_growth"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_growth_off"
+			position = { x = 6 y = 154 }
+			quadTextureSprite = "GFX_srp_hive_chip"
+			buttonText = "SRP_fold_growth_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_spread_on"
+			position = { x = 122 y = 154 }
+			quadTextureSprite = "GFX_srp_hive_chip"
+			buttonText = "SRP_fold_spread"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_spread_off"
+			position = { x = 122 y = 154 }
+			quadTextureSprite = "GFX_srp_hive_chip"
+			buttonText = "SRP_fold_spread_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_sea_on"
+			position = { x = 238 y = 154 }
+			quadTextureSprite = "GFX_srp_hive_chip"
+			buttonText = "SRP_fold_sea"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_sea_off"
+			position = { x = 238 y = 154 }
+			quadTextureSprite = "GFX_srp_hive_chip"
+			buttonText = "SRP_fold_sea_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+	}
+
+	containerWindowType = {
+		name = "SRP_knox_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 192 }
+
+		iconType = {
+			name = "SRP_knox_panel_bg"
+			spriteType = "GFX_srp_knox_panel"
+			position = { x = 4 y = 1 }
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "SRP_row_knox_date_label"
+			position = { x = 16 y = 6 }
+			font = "hoi_16mbs"
+			text = ""
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_date_value"
+			position = { x = 136 y = 6 }
+			font = "hoi_16mbs"
+			text = "SRP_row_date"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_ground_label"
+			position = { x = 16 y = 26 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_ground_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_ground_value"
+			position = { x = 136 y = 26 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_ground"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_efh_label"
+			position = { x = 16 y = 46 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_efh_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_efh_value"
+			position = { x = 136 y = 46 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_efh"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_usa_label"
+			position = { x = 16 y = 66 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_usa_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_usa_value"
+			position = { x = 136 y = 66 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_usa"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_army_label"
+			position = { x = 16 y = 86 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_army_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_army_value"
+			position = { x = 136 y = 86 }
+			font = "hoi_16mbs"
+			text = "SRP_knox_army"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_loss1_label"
+			position = { x = 16 y = 106 }
+			font = "hoi_16mbs"
+			text = "SRP_hive_losses_label"
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_loss1_value"
+			position = { x = 136 y = 106 }
+			font = "hoi_16mbs"
+			text = "SRP_row_dead_1"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_loss2_label"
+			position = { x = 16 y = 126 }
+			font = "hoi_16mbs"
+			text = ""
+			format = left
+			maxWidth = 118
+			maxHeight = 18
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "SRP_row_knox_loss2_value"
+			position = { x = 136 y = 126 }
+			font = "hoi_16mbs"
+			text = "SRP_row_dead_2"
+			format = left
+			maxWidth = 330
+			maxHeight = 18
+			fixedsize = yes
+		}
+
+		buttonType = {
+			name = "SRP_fold_signal_on"
+			position = { x = 6 y = 154 }
+			quadTextureSprite = "GFX_srp_knox_chip"
+			buttonText = "SRP_fold_signal"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_signal_off"
+			position = { x = 6 y = 154 }
+			quadTextureSprite = "GFX_srp_knox_chip"
+			buttonText = "SRP_fold_signal_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_ground_on"
+			position = { x = 122 y = 154 }
+			quadTextureSprite = "GFX_srp_knox_chip"
+			buttonText = "SRP_fold_ground"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_hide_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		buttonType = {
+			name = "SRP_fold_ground_off"
+			position = { x = 122 y = 154 }
+			quadTextureSprite = "GFX_srp_knox_chip"
+			buttonText = "SRP_fold_ground_off"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "SRP_fold_show_tt"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+	}
+}

@@ -1,8 +1,10 @@
-KNX_reading_group = {
+KNX_county = {
 	KNX_passive_listening = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_signal }
+			has_country_flag = KNX_emerged
 			tag = KNX
 			has_country_flag = KNX_passive_listening_unlocked
 		}
@@ -27,11 +29,14 @@ KNX_reading_group = {
 	}
 }
 
-KNX_transactional_diplomacy = {
+KNX_county = {
 	KNX_send_intelligence_summary_to_EFH = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_signal }
+			has_country_flag = KNX_emerged
+			has_country_flag = KNX_transactional_logic_active
 			tag = KNX
 			has_country_flag = KNX_efh_channel_open
 		}
@@ -66,6 +71,9 @@ KNX_transactional_diplomacy = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_signal }
+			has_country_flag = KNX_emerged
+			has_country_flag = KNX_transactional_logic_active
 			tag = KNX
 			has_country_flag = KNX_resource_exchange_terms_set
 		}
@@ -100,6 +108,9 @@ KNX_transactional_diplomacy = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_signal }
+			has_country_flag = KNX_emerged
+			has_country_flag = KNX_transactional_logic_active
 			tag = KNX
 			has_country_flag = KNX_selective_disclosure_active
 		}
@@ -134,6 +145,9 @@ KNX_transactional_diplomacy = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_signal }
+			has_country_flag = KNX_emerged
+			has_country_flag = KNX_transactional_logic_active
 			tag = KNX
 			has_country_flag = KNX_efh_strategic_partner
 		}
@@ -166,6 +180,9 @@ KNX_transactional_diplomacy = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_signal }
+			has_country_flag = KNX_emerged
+			has_country_flag = KNX_transactional_logic_active
 			tag = KNX
 			has_country_flag = KNX_hyperbiology_exchange_active
 		}
@@ -199,6 +216,9 @@ KNX_transactional_diplomacy = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_signal }
+			has_country_flag = KNX_emerged
+			has_country_flag = KNX_transactional_logic_active
 			tag = KNX
 			has_country_flag = KNX_efh_strategic_partner
 		}

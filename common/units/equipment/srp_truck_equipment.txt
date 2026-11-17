@@ -54,4 +54,17 @@ equipments = {
 		build_cost_ic = 3.0
 		fuel_consumption = 1.1
 	}
+
+	srp_truck_equipment_3 = {
+		year = 2028
+		archetype = srp_truck_equipment
+		parent = srp_truck_equipment_2
+		priority = 41
+		maximum_speed = 16
+		reliability = 0.92
+		hardness = 0.1
+		breakthrough = 3
+		build_cost_ic = 3.2
+		fuel_consumption = 1.0
+	}
 }

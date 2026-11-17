@@ -1,0 +1,22 @@
+SRP_refresh_dispatcher_network = {
+	if = {
+		limit = {
+			dispatcher > 0
+			owner = { is_full_parasite = yes }
+			controller = { is_full_parasite = yes }
+			NOT = { has_dynamic_modifier = { modifier = dispatcher_parasite_network } }
+		}
+		add_dynamic_modifier = { modifier = dispatcher_parasite_network }
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = dispatcher_parasite_network }
+			OR = {
+				NOT = { dispatcher > 0 }
+				owner = { NOT = { is_full_parasite = yes } }
+				controller = { NOT = { is_full_parasite = yes } }
+			}
+		}
+		remove_dynamic_modifier = { modifier = dispatcher_parasite_network }
+	}
+}

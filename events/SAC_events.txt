@@ -1,0 +1,348 @@
+add_namespace = sac
+
+
+country_event = {
+	id = sac.1
+	title = sac.1.t
+	desc = sac.1.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+
+	option = {
+		name = sac.1.a
+		ai_chance = { base = 60 }
+		add_tech_bonus = {
+			name = SAC_samples_to_ha
+			bonus = 0.5
+			uses = 1
+			category = srp_parasite_tech
+		}
+		set_country_flag = SAC_samples_to_ha
+	}
+
+	option = {
+		name = sac.1.b
+		ai_chance = { base = 40 }
+		add_political_power = 50
+		add_stability = 0.02
+	}
+}
+
+country_event = {
+	id = sac.2
+	title = sac.2.t
+	desc = sac.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = sac.2.a
+	}
+}
+
+country_event = {
+	id = sac.3
+	title = sac.3.t
+	desc = sac.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = sac.3.a
+		if = {
+			limit = {
+				NOT = { has_idea = SAC_uninsured_sea }
+				NOT = { has_idea = SAC_food_at_home }
+			}
+			add_ideas = SAC_uninsured_sea
+		}
+	}
+}
+
+country_event = {
+	id = sac.4
+	title = sac.4.t
+	desc = sac.4.d
+	picture = GFX_news_event_generic_rally
+	is_triggered_only = yes
+
+	option = {
+		name = sac.4.a
+		ai_chance = { base = 70 }
+		add_stability = 0.05
+		add_war_support = -0.03
+	}
+
+	option = {
+		name = sac.4.b
+		ai_chance = { base = 30 }
+		army_experience = 15
+		add_political_power = -25
+	}
+}
+
+country_event = {
+	id = sac.5
+	title = sac.5.t
+	desc = sac.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = sac.5.a
+		custom_effect_tooltip = sac.5.a_tt
+	}
+}
+
+country_event = {
+	id = sac.6
+	title = sac.6.t
+	desc = sac.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = sac.6.a
+		if = {
+			limit = {
+				NOT = { has_idea = SAC_fertiliser_shortage }
+				NOT = { has_idea = SAC_fertiliser_rationed }
+			}
+			add_ideas = SAC_fertiliser_shortage
+		}
+	}
+}
+
+country_event = {
+	id = sac.7
+	title = sac.7.t
+	desc = sac.7.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	immediate = {
+		every_owned_state = {
+			limit = {
+				OR = {
+					state = 307
+					state = 488
+					state = 489
+					state = 309
+					state = 687
+				}
+				NOT = { has_dynamic_modifier = { modifier = SAC_famine_modifier } }
+			}
+			add_dynamic_modifier = { modifier = SAC_famine_modifier days = 1095 }
+		}
+	}
+
+	option = {
+		name = sac.7.a
+		ai_chance = { base = 60 }
+		add_manpower = 25000
+		add_stability = -0.05
+	}
+
+	option = {
+		name = sac.7.b
+		ai_chance = { base = 40 }
+		add_stability = -0.02
+		add_war_support = 0.03
+		add_political_power = -25
+	}
+}
+
+country_event = {
+	id = sac.8
+	title = sac.8.t
+	desc = sac.8.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	immediate = {
+		310 = {
+			if = {
+				limit = { NOT = { has_dynamic_modifier = { modifier = SAC_abandoned_modifier } } }
+				add_dynamic_modifier = { modifier = SAC_abandoned_modifier }
+			}
+		}
+	}
+
+	option = {
+		name = sac.8.a
+	}
+}
+
+country_event = {
+	id = sac.9
+	title = sac.9.t
+	desc = sac.9.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	immediate = {
+		every_state = {
+			limit = {
+				SAC_basin_wave_1 = yes
+				NOT = { owner = { is_full_parasite = yes } }
+			}
+			set_variable = { sac_tide_seed = 35 }
+			if = {
+				limit = { state = 491 }
+				set_variable = { sac_tide_seed = 45 }
+			}
+			if = {
+				limit = { NOT = { state = 491 } NOT = { state = 486 } NOT = { state = 487 } NOT = { state = 490 } }
+				set_variable = { sac_tide_seed = 40 }
+			}
+			SAC_start_basin_tide = yes
+		}
+	}
+
+	option = {
+		name = sac.9.a
+		custom_effect_tooltip = sac.9.a_tt
+	}
+}
+
+country_event = {
+	id = sac.10
+	title = sac.10.t
+	desc = sac.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	immediate = {
+		every_state = {
+			limit = {
+				SAC_basin_wave_2 = yes
+				NOT = { owner = { is_full_parasite = yes } }
+			}
+			set_variable = { sac_tide_seed = 5 }
+			SAC_start_basin_tide = yes
+		}
+	}
+
+	option = {
+		name = sac.10.a
+		custom_effect_tooltip = sac.10.a_tt
+	}
+}
+
+country_event = {
+	id = sac.11
+	title = sac.11.t
+	desc = sac.11.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+
+	option = {
+		name = sac.11.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = sac.11.a_tt
+		hidden_effect = {
+			if = {
+				limit = {
+					event_target:sac_basin_state = { state = 491 }
+					NOT = { has_global_flag = SAC_iquitos_lost }
+				}
+				set_global_flag = SAC_iquitos_lost
+				news_event = { id = sac.12 days = 1 }
+				add_to_variable = { var = public_panic value = 50 }
+			}
+			event_target:sac_basin_state = {
+				if = {
+					limit = {
+						is_owned_by = ROOT
+						country_exists = IRS
+					}
+					SAC_lose_state_to_basin = yes
+				}
+				if = {
+					limit = {
+						OR = {
+							NOT = { is_owned_by = ROOT }
+							NOT = { country_exists = IRS }
+						}
+					}
+					clr_state_flag = SAC_basin_loss_pending
+				}
+			}
+		}
+	}
+
+	option = {
+		name = sac.11.b
+		ai_chance = { base = 0 }
+		if = {
+			limit = { SAC_amazon_dry_season = yes }
+			add_political_power = -100
+			add_stability = -0.03
+			custom_effect_tooltip = sac.11.b_tt_dry
+			hidden_effect = {
+				event_target:sac_basin_state = { set_variable = { iris_infestation_level = 70 } }
+			}
+		}
+		if = {
+			limit = { NOT = { SAC_amazon_dry_season = yes } }
+			add_political_power = -150
+			add_stability = -0.05
+			custom_effect_tooltip = sac.11.b_tt_wet
+			hidden_effect = {
+				event_target:sac_basin_state = { set_variable = { iris_infestation_level = 88 } }
+			}
+		}
+		hidden_effect = {
+			event_target:sac_basin_state = {
+				if = {
+					limit = { ROOT = { has_country_flag = SAC_burn_teams } }
+					add_to_variable = { var = iris_infestation_level value = -8 }
+				}
+				clr_state_flag = SAC_basin_loss_pending
+				if = {
+					limit = { infrastructure > 0 }
+					remove_building = { type = infrastructure level = 1 }
+				}
+				SRP_refresh_infestation_state = yes
+			}
+		}
+	}
+}
+
+news_event = {
+	id = sac.12
+	title = sac.12.t
+	desc = sac.12.d
+	picture = GFX_news_event_generic_ruins
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = sac.12.a
+		trigger = { tag = SAC }
+	}
+	option = {
+		name = sac.12.b
+		trigger = { NOT = { tag = SAC } }
+	}
+}
+
+country_event = {
+	id = sac.13
+	title = sac.13.t
+	desc = sac.13.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	immediate = {
+		501 = {
+			add_to_variable = { var = iris_infestation_level value = 20 }
+			SRP_refresh_infestation_state = yes
+		}
+	}
+
+	option = {
+		name = sac.13.a
+		custom_effect_tooltip = sac.13.a_tt
+	}
+}

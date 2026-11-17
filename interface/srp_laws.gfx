@@ -1,0 +1,87 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_srp_law_tile"
+		texturefile = "gfx/interface/government/srp_law_tile.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_law_header"
+		texturefile = "gfx/interface/government/srp_law_header.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_law_option"
+		texturefile = "gfx/interface/government/srp_law_option.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_law_option_current"
+		texturefile = "gfx/interface/government/srp_law_option_current.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_law_fold"
+		texturefile = "gfx/interface/government/srp_law_fold.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_srp_cab_row"
+		texturefile = "gfx/interface/government/srp_cab_row.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_law_button"
+		texturefile = "gfx/interface/government/srp_law_button.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_law_button_wide"
+		texturefile = "gfx/interface/government/srp_law_button_wide.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_srp_cab_seat"
+		texturefile = "gfx/interface/government/srp_cab_seat.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cab_empty"
+		texturefile = "gfx/interface/government/srp_cab_empty.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_cab_tape"
+		texturefile = "gfx/interface/government/srp_cab_tape.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_law_lock"
+		texturefile = "gfx/interface/government/srp_law_lock.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_scroll_up"
+		texturefile = "gfx/interface/government/srp_scroll_up.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_scroll_down"
+		texturefile = "gfx/interface/government/srp_scroll_down.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_scroll_drag"
+		texturefile = "gfx/interface/government/srp_scroll_drag.dds"
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_scroll_bg"
+		size = { x = 18 y = 156 }
+		textureFile = "gfx/interface/government/srp_scroll_bg.dds"
+		borderSize = { x = 0 y = 6 }
+		tilingCenter = yes
+	}
+	progressbartype = {
+		name = "GFX_srp_law_bar"
+		textureFile1 = "gfx/interface/government/srp_law_bar_fill.dds"
+		textureFile2 = "gfx/interface/government/srp_law_bar_empty.dds"
+		color = { 0.0 0.0 0.0 }
+		colortwo = { 0.0 0.0 0.0 }
+		size = { x = 176 y = 11 }
+		effectFile = "gfx/FX/progress.lua"
+		horizontal = yes
+	}
+}

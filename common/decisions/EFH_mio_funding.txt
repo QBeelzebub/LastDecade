@@ -1,4 +1,4 @@
-EFH_mio_funding = {
+EFH_balance_of_power_category = {
 
 	EFH_fund_hyperbiology = {
 		icon = generic_research
@@ -43,6 +43,7 @@ EFH_mio_funding = {
 		icon = generic_research
 
 		visible = {
+			has_country_flag = EFH_hyperbiology_founded
 			original_tag = EFH
 			has_country_flag = EFH_hyperbiology_expanded
 		}

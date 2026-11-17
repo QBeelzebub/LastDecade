@@ -200,7 +200,9 @@ SRP_human_navy_strategy = {
 
 	ai_strategy = { type = equipment_production_factor id = convoy value = -60 }
 
-	ai_strategy = { type = naval_mission_threshold id = MISSION_PATROL value = -100 }
+	ai_strategy = { type = naval_mission_threshold id = MISSION_PATROL value = -190 }
+	ai_strategy = { type = naval_mission_threshold id = MISSION_STRIKE_FORCE value = -190 }
+	ai_strategy = { type = naval_mission_threshold id = MISSION_CONVOY_RAIDING value = -190 }
 	ai_strategy = { type = naval_mission_threshold id = MISSION_NAVAL_INVASION_SUPPORT value = -100 }
 }
 
@@ -233,9 +235,56 @@ SRP_human_navy_wartime = {
 	ai_strategy = { type = equipment_production_factor id = screen_ship value = 120 }
 	ai_strategy = { type = equipment_production_factor id = convoy value = 40 }
 
-	ai_strategy = { type = naval_mission_threshold id = MISSION_PATROL value = -100 }
+	ai_strategy = { type = naval_mission_threshold id = MISSION_PATROL value = -190 }
+	ai_strategy = { type = naval_mission_threshold id = MISSION_STRIKE_FORCE value = -190 }
+	ai_strategy = { type = naval_mission_threshold id = MISSION_CONVOY_RAIDING value = -190 }
 	ai_strategy = { type = naval_mission_threshold id = MISSION_CONVOY_ESCORT value = -100 }
 	ai_strategy = { type = naval_mission_threshold id = MISSION_NAVAL_INVASION_SUPPORT value = -100 }
+}
+
+SRP_human_convoys_enough = {
+	allowed = {
+		OR = {
+			original_tag = AFR
+			original_tag = ASI
+			original_tag = IND
+			original_tag = ARU
+			original_tag = CHN
+			original_tag = EFH
+			original_tag = JAP
+			original_tag = OCE
+			original_tag = RSF
+			original_tag = SAC
+			original_tag = SWR
+			original_tag = USA
+		}
+	}
+	enable = { has_equipment = { convoy > 799 } }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_factor id = convoy value = -500 }
+	ai_strategy = { type = unit_ratio id = convoy value = -50 }
+}
+
+SRP_major_power_navy_wartime = {
+	allowed = {
+		OR = {
+			original_tag = CHN
+			original_tag = EFH
+			original_tag = JAP
+			original_tag = RSF
+			original_tag = USA
+		}
+	}
+	enable = { has_war = yes }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = unit_ratio id = carrier      value = 20 }
+	ai_strategy = { type = unit_ratio id = capital_ship value = 15 }
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_carrier_hull    value = 4 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_battleship_hull value = 6 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_destroyer_hull  value = 20 }
 }
 
 SRP_major_power_navy = {
@@ -372,12 +421,12 @@ SAC_personality = {
 	enable = { always = yes }
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = ai_wanted_divisions_factor value = 70 }
+	ai_strategy = { type = ai_wanted_divisions_factor value = 40 }
 	ai_strategy = { type = area_priority id = south_america value = 500 }
 	ai_strategy = { type = area_priority id = north_america value = 80  }
 	ai_strategy = { type = area_priority id = europe        value = -150 }
 	ai_strategy = { type = added_military_to_civilian_factory_ratio value = 35 }
-	ai_strategy = { type = build_army id = infantry value = 100 }
+	ai_strategy = { type = build_army id = infantry value = 70 }
 }
 
 SAC_pernambuco_defence = {
@@ -390,9 +439,9 @@ SAC_pernambuco_defence = {
 	}
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = area_priority id = irs_pernambuco_landing value = 550 }
-	ai_strategy = { type = front_unit_request area = irs_pernambuco_landing value = 150 }
-	ai_strategy = { type = garrison value = 300 }
+	ai_strategy = { type = area_priority id = irs_pernambuco_landing value = 400 }
+	ai_strategy = { type = front_unit_request area = irs_pernambuco_landing value = 80 }
+	ai_strategy = { type = garrison value = 150 }
 	ai_strategy = { type = garrison_reinforcement_priority value = 150 }
 	ai_strategy = { type = strategic_air_importance id = 286 value = 30000 }
 	ai_strategy = { type = strategic_air_importance id = 125 value = 24000 }

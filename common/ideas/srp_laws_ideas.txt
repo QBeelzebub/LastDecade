@@ -1,0 +1,2633 @@
+ideas = {
+	srp_emergency_powers = {
+		law = yes
+		use_list_view = yes
+
+		srp_civil_society_intact = {
+			cost = 200
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_emergency_powers_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = civilian_economy
+			modifier = {
+				political_power_gain = 0.075
+				stability_factor = 0.025
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_civil_society_intact"
+				srp_law_srp_emergency_powers_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_civil_society_intact }
+			}
+		}
+
+		srp_emergency_legislation = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_emergency_legislation
+				}
+			}
+			available = {
+				srp_law_srp_emergency_powers_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = low_economic_mobilisation
+			modifier = {
+				production_speed_buildings_factor = 0.025
+				political_power_gain = 0.025
+				war_support_factor = 0.025
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_emergency_legislation"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					add_to_variable = { public_panic = 20 }
+					SRP_recalculate_public_panic_effect = yes
+				}
+				srp_law_srp_emergency_powers_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_emergency_legislation }
+			}
+		}
+
+		srp_security_state = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_security_state
+				}
+			}
+			available = {
+				srp_law_srp_emergency_powers_unlocked = yes
+				has_war_support > 0.20
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = limited_conscription
+			modifier = {
+				stability_factor = -0.03
+				war_support_factor = 0.04
+				army_org_factor = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_security_state"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_low_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_very_low_ef_effect = yes }
+					add_to_variable = { public_panic = 40 }
+					SRP_recalculate_public_panic_effect = yes
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_crackdown } }
+				}
+				srp_law_srp_emergency_powers_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_security_state }
+			}
+		}
+
+		srp_martial_law = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_martial_law
+				}
+			}
+			available = {
+				srp_law_srp_emergency_powers_unlocked = yes
+				has_war_support > 0.35
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = service_by_requirement
+			modifier = {
+				consumer_goods_expected_value = -0.025
+				war_support_factor = 0.06
+				stability_factor = -0.08
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_martial_law"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_medium_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_low_ef_effect = yes }
+					add_to_variable = { public_panic = 60 }
+					SRP_recalculate_public_panic_effect = yes
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_crackdown } }
+				}
+				srp_law_srp_emergency_powers_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_martial_law }
+			}
+		}
+
+		srp_total_emergency_regime = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_total_emergency_regime
+				}
+			}
+			available = {
+				srp_law_srp_emergency_powers_unlocked = yes
+
+				has_war = yes
+				has_war_support > 0.50
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = tot_economic_mobilisation
+			modifier = {
+				consumer_goods_expected_value = -0.05
+				industrial_capacity_factory = 0.05
+				stability_factor = -0.15
+				war_support_factor = 0.075
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_total_emergency_regime"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_high_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_medium_ef_effect = yes }
+					add_to_variable = { public_panic = 100 }
+					SRP_recalculate_public_panic_effect = yes
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_crackdown } }
+				}
+				srp_law_srp_emergency_powers_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_total_emergency_regime }
+			}
+		}
+
+	}
+
+	srp_suppression = {
+		law = yes
+		use_list_view = yes
+
+		srp_suppression_none = {
+			cost = 75
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_suppression_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_economic_increase
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_suppression_none"
+				srp_law_srp_suppression_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_suppression_none }
+			}
+		}
+
+		controlled_burns_doctrine = {
+			cost = 75
+			removal_cost = -1
+			available = {
+				srp_law_srp_suppression_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_economic_increase
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|controlled_burns_doctrine"
+				srp_law_srp_suppression_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_controlled_burns_doctrine }
+			}
+		}
+
+		chemical_suppression_doctrine = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_suppression_unlocked = yes
+
+				has_tech = srp_chemical_suppression
+				check_variable = { public_panic > 149 }
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_economic_increase
+			modifier = {
+				weekly_manpower = -2000
+				stability_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|chemical_suppression_doctrine"
+				srp_law_srp_suppression_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_chemical_suppression_doctrine }
+			}
+		}
+
+		dirty_bomb_doctrine = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_suppression_unlocked = yes
+
+				has_tech = srp_rtg_program
+				check_variable = { public_panic > 299 }
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_economic_increase
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.05
+				supply_consumption_factor = 0.1
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|dirty_bomb_doctrine"
+				srp_law_srp_suppression_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_dirty_bomb_doctrine }
+			}
+		}
+
+	}
+
+	srp_fiscal_policy = {
+		law = yes
+		use_list_view = yes
+
+		srp_laissez_faire = {
+			cost = 200
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_fiscal_policy_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = free_trade
+			modifier = {
+				political_power_gain = 0.05
+				consumer_goods_expected_value = 0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_laissez_faire"
+				srp_law_srp_fiscal_policy_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_laissez_faire }
+			}
+		}
+
+		srp_keynesian_intervention = {
+			cost = 200
+			removal_cost = -1
+			available = {
+				srp_law_srp_fiscal_policy_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = export_focus
+			modifier = {
+				production_speed_buildings_factor = 0.025
+				stability_factor = 0.015
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_keynesian_intervention"
+				srp_law_srp_fiscal_policy_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_keynesian_intervention }
+			}
+		}
+
+		srp_social_democracy = {
+			cost = 200
+			removal_cost = -1
+			available = {
+				srp_law_srp_fiscal_policy_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = limited_exports
+			modifier = {
+				research_speed_factor = 0.01
+				stability_factor = 0.025
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_social_democracy"
+				srp_law_srp_fiscal_policy_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_social_democracy }
+			}
+		}
+
+		srp_austerity_measures = {
+			cost = 200
+			removal_cost = -1
+			available = {
+				srp_law_srp_fiscal_policy_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = war_economy
+			modifier = {
+				industrial_capacity_factory = 0.025
+				consumer_goods_expected_value = -0.025
+				stability_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_austerity_measures"
+				srp_law_srp_fiscal_policy_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_austerity_measures }
+			}
+		}
+
+		srp_war_socialism = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_war_socialism
+				}
+			}
+			available = {
+				srp_law_srp_fiscal_policy_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = isolation
+			modifier = {
+				research_speed_factor = 0.025
+				industrial_capacity_factory = 0.05
+				consumer_goods_expected_value = -0.05
+				stability_factor = -0.1
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_war_socialism"
+				srp_law_srp_fiscal_policy_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_war_socialism }
+			}
+		}
+
+	}
+
+	srp_machine_intelligence = {
+		law = yes
+		use_list_view = yes
+
+		srp_mi_prohibited = {
+			cost = 250
+			removal_cost = -1
+			available = {
+				srp_law_srp_machine_intelligence_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = -0.05
+				stability_factor = 0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_mi_prohibited"
+				srp_law_srp_machine_intelligence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_mi_prohibited }
+			}
+		}
+
+		srp_mi_restricted = {
+			cost = 200
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_machine_intelligence_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_research_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_mi_restricted"
+				srp_law_srp_machine_intelligence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_mi_restricted }
+			}
+		}
+
+		srp_mi_licensed = {
+			cost = 200
+			removal_cost = -1
+			available = {
+				srp_law_srp_machine_intelligence_unlocked = yes
+				has_tech = srp_compute_2
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.02
+				stability_factor = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_mi_licensed"
+				srp_law_srp_machine_intelligence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_mi_licensed }
+			}
+		}
+
+		srp_mi_integrated = {
+			cost = 200
+			removal_cost = -1
+			available = {
+				srp_law_srp_machine_intelligence_unlocked = yes
+				has_tech = srp_compute_3
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.02
+				stability_factor = -0.05
+				war_support_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_mi_integrated"
+				srp_law_srp_machine_intelligence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_mi_integrated }
+			}
+		}
+
+		srp_mi_unrestricted = {
+			cost = 250
+			removal_cost = -1
+			available = {
+				srp_law_srp_machine_intelligence_unlocked = yes
+				has_tech = srp_compute_4
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.07
+				production_factory_max_efficiency_factor = 0.02
+				stability_factor = -0.1
+				war_support_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_mi_unrestricted"
+				srp_law_srp_machine_intelligence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_mi_unrestricted }
+			}
+		}
+
+	}
+
+	srp_press = {
+		law = yes
+		use_list_view = yes
+
+		srp_press_free = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_press_unlocked = yes
+				OR = { has_government = democratic has_stability > 0.50 }
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				research_speed_factor = 0.01
+				stability_factor = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_press_free"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_liberalised } }
+					if = { limit = { original_tag = CHN NOT = { has_country_flag = srp_chn_press_opened } } set_country_flag = srp_chn_press_opened if = { limit = { country_exists = EFH } EFH = { country_event = { id = srp_laws.1 days = 3 } } } }
+				}
+				srp_law_srp_press_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_press_free }
+			}
+		}
+
+		srp_press_emergency_broadcast = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_press_emergency_broadcast
+				}
+			}
+			available = {
+				srp_law_srp_press_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_intel_bonus
+			modifier = {
+				research_speed_factor = -0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_press_emergency_broadcast"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = CHN NOT = { has_country_flag = srp_chn_press_opened } } set_country_flag = srp_chn_press_opened if = { limit = { country_exists = EFH } EFH = { country_event = { id = srp_laws.1 days = 3 } } } }
+				}
+				srp_law_srp_press_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_press_emergency_broadcast }
+			}
+		}
+
+		srp_press_censorship = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = { srp_law_crisis = yes has_idea = srp_press_censorship NOT = { has_government = democratic } }
+			}
+			available = {
+				srp_law_srp_press_unlocked = yes
+
+				OR = {
+					NOT = { has_government = democratic }
+					has_idea = srp_emergency_legislation
+					has_idea = srp_security_state
+					has_idea = srp_martial_law
+					has_idea = srp_total_emergency_regime
+				}
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_spy_political
+			modifier = {
+				research_speed_factor = -0.02
+				war_support_factor = 0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_press_censorship"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_low_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_very_low_ef_effect = yes }
+					if = { limit = { original_tag = CHN NOT = { has_country_flag = srp_chn_press_opened } } set_country_flag = srp_chn_press_opened if = { limit = { country_exists = EFH } EFH = { country_event = { id = srp_laws.1 days = 3 } } } }
+				}
+				srp_law_srp_press_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_press_censorship }
+			}
+		}
+
+		srp_press_state_media = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = { srp_law_crisis = yes has_idea = srp_press_state_media NOT = { has_government = democratic } }
+			}
+			available = {
+				srp_law_srp_press_unlocked = yes
+
+				OR = {
+					NOT = { has_government = democratic }
+					has_idea = srp_security_state
+					has_idea = srp_martial_law
+					has_idea = srp_total_emergency_regime
+				}
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_secret_police
+			modifier = {
+				research_speed_factor = -0.04
+				stability_factor = -0.03
+				war_support_factor = 0.04
+				political_power_gain = 0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_press_state_media"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_medium_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_low_ef_effect = yes }
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_crackdown } }
+				}
+				srp_law_srp_press_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_press_state_media }
+			}
+		}
+
+	}
+
+	srp_movement = {
+		law = yes
+		use_list_view = yes
+
+		srp_move_free = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_movement_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_local_self_management
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_move_free"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_liberalised } }
+				}
+				srp_law_srp_movement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_move_free }
+			}
+		}
+
+		srp_move_registration = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_movement_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_spy_intel
+			modifier = {
+				enemy_operative_detection_chance_factor = 0.05
+				required_garrison_factor = -0.05
+				stability_factor = -0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_move_registration"
+				srp_law_srp_movement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_move_registration }
+			}
+		}
+
+		srp_move_curfews = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_move_curfews
+				}
+			}
+			available = {
+				srp_law_srp_movement_unlocked = yes
+
+				OR = {
+					has_idea = srp_emergency_legislation
+					has_idea = srp_security_state
+					has_idea = srp_martial_law
+					has_idea = srp_total_emergency_regime
+				}
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_oppression
+			modifier = {
+				enemy_operative_detection_chance_factor = 0.1
+				required_garrison_factor = -0.05
+				war_support_factor = 0.02
+				stability_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_move_curfews"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_low_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_very_low_ef_effect = yes }
+					add_to_variable = { public_panic = 20 }
+					SRP_recalculate_public_panic_effect = yes
+				}
+				srp_law_srp_movement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_move_curfews }
+			}
+		}
+
+		srp_move_internal_passports = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				NOT = { original_tag = EFH }
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_move_internal_passports
+				}
+			}
+			available = {
+				srp_law_srp_movement_unlocked = yes
+
+				OR = {
+					has_idea = srp_security_state
+					has_idea = srp_martial_law
+					has_idea = srp_total_emergency_regime
+				}
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_secret_police
+			modifier = {
+				enemy_operative_detection_chance_factor = 0.15
+				required_garrison_factor = -0.1
+				war_support_factor = 0.03
+				stability_factor = -0.06
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_move_internal_passports"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_medium_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_low_ef_effect = yes }
+					add_to_variable = { public_panic = 40 }
+					SRP_recalculate_public_panic_effect = yes
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_crackdown } }
+				}
+				srp_law_srp_movement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_move_internal_passports }
+			}
+		}
+
+	}
+
+	srp_draft_exemptions = {
+		law = yes
+		use_list_view = yes
+
+		srp_exempt_none = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_exempt_none
+				}
+			}
+			available = {
+				srp_law_srp_draft_exemptions_unlocked = yes
+				has_war_support > 0.50
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.01
+				research_speed_factor = -0.03
+				industrial_capacity_factory = -0.02
+				stability_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_exempt_none"
+				srp_law_srp_draft_exemptions_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_exempt_none }
+			}
+		}
+
+		srp_exempt_reserved = {
+			cost = 100
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_exempt_reserved
+				}
+			}
+			available = {
+				srp_law_srp_draft_exemptions_unlocked = yes
+				has_war_support > 0.20
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_production_bonus
+			modifier = {
+				conscription = 0.005
+				research_speed_factor = -0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_exempt_reserved"
+				srp_law_srp_draft_exemptions_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_exempt_reserved }
+			}
+		}
+
+		srp_exempt_standard = {
+			cost = 100
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_draft_exemptions_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_reserve_divisions
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_exempt_standard"
+				srp_law_srp_draft_exemptions_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_exempt_standard }
+			}
+		}
+
+		srp_exempt_scientific = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_draft_exemptions_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.01
+				conscription = -0.0025
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_exempt_scientific"
+				srp_law_srp_draft_exemptions_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_exempt_scientific }
+			}
+		}
+
+		srp_exempt_generous = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_draft_exemptions_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_goods_red_bonus
+			modifier = {
+				stability_factor = 0.02
+				industrial_capacity_factory = 0.01
+				conscription = -0.005
+				war_support_factor = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_exempt_generous"
+				srp_law_srp_draft_exemptions_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_exempt_generous }
+			}
+		}
+
+	}
+
+	srp_training = {
+		law = yes
+		use_list_view = yes
+
+		srp_train_extended = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_training_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_army_war_college
+			modifier = {
+				training_time_army_factor = 0.15
+				army_org_factor = 0.03
+				experience_loss_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_train_extended"
+				srp_law_srp_training_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_train_extended }
+			}
+		}
+
+		srp_train_standard = {
+			cost = 100
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_training_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_infantry_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_train_standard"
+				srp_law_srp_training_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_train_standard }
+			}
+		}
+
+		srp_train_shortened = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_training_unlocked = yes
+				has_war = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_war_preparation
+			modifier = {
+				training_time_army_factor = -0.1
+				army_org_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_train_shortened"
+				srp_law_srp_training_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_train_shortened }
+			}
+		}
+
+		srp_train_basic_only = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_training_unlocked = yes
+
+				has_war = yes
+				has_war_support > 0.40
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_manpower_bonus
+			modifier = {
+				training_time_army_factor = -0.2
+				army_org_factor = -0.08
+				experience_loss_factor = 0.1
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_train_basic_only"
+				srp_law_srp_training_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_train_basic_only }
+			}
+		}
+
+	}
+
+	srp_rules_of_engagement = {
+		law = yes
+		use_list_view = yes
+
+		srp_roe_restrictive = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_rules_of_engagement_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				stability_factor = 0.02
+				army_attack_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_roe_restrictive"
+				srp_law_srp_rules_of_engagement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_roe_restrictive }
+			}
+		}
+
+		srp_roe_standard = {
+			cost = 100
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_rules_of_engagement_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_morale_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_roe_standard"
+				srp_law_srp_rules_of_engagement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_roe_standard }
+			}
+		}
+
+		srp_roe_permissive = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_rules_of_engagement_unlocked = yes
+				has_war = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_armor
+			modifier = {
+				army_attack_factor = 0.02
+				stability_factor = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_roe_permissive"
+				srp_law_srp_rules_of_engagement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_roe_permissive }
+			}
+		}
+
+		srp_roe_free_fire = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_rules_of_engagement_unlocked = yes
+				any_enemy_country = { is_full_parasite = yes }
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_deal_with_the_devil
+			modifier = {
+				army_attack_factor = 0.04
+				breakthrough_factor = 0.03
+				stability_factor = -0.06
+				war_support_factor = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_roe_free_fire"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_low_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_very_low_ef_effect = yes }
+				}
+				srp_law_srp_rules_of_engagement_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_roe_free_fire }
+			}
+		}
+
+	}
+
+	srp_rationing = {
+		law = yes
+		use_list_view = yes
+
+		srp_ration_none = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_rationing_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = free_trade
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_ration_none"
+				srp_law_srp_rationing_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_ration_none }
+			}
+		}
+
+		srp_ration_fuel = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_ration_fuel
+				}
+			}
+			available = {
+				srp_law_srp_rationing_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_exploit_mines
+			modifier = {
+				fuel_gain_factor = 0.05
+				stability_factor = -0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_ration_fuel"
+				srp_law_srp_rationing_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_ration_fuel }
+			}
+		}
+
+		srp_ration_points = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_ration_points
+				}
+			}
+			available = {
+				srp_law_srp_rationing_unlocked = yes
+				has_war_support > 0.20
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = can_wartime_prices_and_trade_board
+			modifier = {
+				consumer_goods_expected_value = -0.01
+				fuel_gain_factor = 0.05
+				stability_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_ration_points"
+				srp_law_srp_rationing_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_ration_points }
+			}
+		}
+
+		srp_ration_total = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_ration_total
+				}
+			}
+			available = {
+				srp_law_srp_rationing_unlocked = yes
+
+				has_war = yes
+				has_war_support > 0.40
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = raj_risk_of_famine
+			modifier = {
+				consumer_goods_expected_value = -0.03
+				fuel_gain_factor = 0.1
+				war_support_factor = 0.02
+				stability_factor = -0.08
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_ration_total"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					add_to_variable = { public_panic = 30 }
+					SRP_recalculate_public_panic_effect = yes
+				}
+				srp_law_srp_rationing_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_ration_total }
+			}
+		}
+
+	}
+
+	srp_labour = {
+		law = yes
+		use_list_view = yes
+
+		srp_labour_free = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_labour_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_local_self_management
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_labour_free"
+				srp_law_srp_labour_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_labour_free }
+			}
+		}
+
+		srp_labour_extended_hours = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_labour_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.02
+				stability_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_labour_extended_hours"
+				srp_law_srp_labour_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_labour_extended_hours }
+			}
+		}
+
+		srp_labour_essential_work = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_labour_essential_work
+				}
+			}
+			available = {
+				srp_law_srp_labour_unlocked = yes
+				has_war_support > 0.25
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_central_management
+			modifier = {
+				industrial_capacity_factory = 0.03
+				production_speed_buildings_factor = 0.03
+				stability_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_labour_essential_work"
+				srp_law_srp_labour_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_labour_essential_work }
+			}
+		}
+
+		srp_labour_conscription = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_labour_conscription
+				}
+			}
+			available = {
+				srp_law_srp_labour_unlocked = yes
+
+				OR = {
+					has_idea = srp_martial_law
+					has_idea = srp_total_emergency_regime
+				}
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_oppression
+			modifier = {
+				industrial_capacity_factory = 0.06
+				production_speed_buildings_factor = 0.08
+				conscription = -0.005
+				stability_factor = -0.1
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_labour_conscription"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_medium_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_low_ef_effect = yes }
+					add_to_variable = { public_panic = 30 }
+					SRP_recalculate_public_panic_effect = yes
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_crackdown } }
+				}
+				srp_law_srp_labour_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_labour_conscription }
+			}
+		}
+
+	}
+
+	srp_medical = {
+		law = yes
+		use_list_view = yes
+
+		srp_med_civilian_first = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_medical_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_goods_red_bonus
+			modifier = {
+				stability_factor = 0.02
+				monthly_population = 0.1
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_med_civilian_first"
+				srp_law_srp_medical_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_med_civilian_first }
+			}
+		}
+
+		srp_med_shared = {
+			cost = 100
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_medical_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_pp_unity_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_med_shared"
+				srp_law_srp_medical_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_med_shared }
+			}
+		}
+
+		srp_med_military_first = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_medical_unlocked = yes
+				has_war = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_morale_bonus
+			modifier = {
+				army_org_regain = 0.03
+				experience_loss_factor = -0.05
+				stability_factor = -0.03
+				monthly_population = -0.1
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_med_military_first"
+				srp_law_srp_medical_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_med_military_first }
+			}
+		}
+
+		srp_med_triage = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_medical_unlocked = yes
+
+				has_war = yes
+				has_war_support > 0.40
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_manpower_bonus
+			modifier = {
+				army_org_regain = 0.06
+				experience_loss_factor = -0.1
+				stability_factor = -0.07
+				monthly_population = -0.2
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_med_triage"
+				srp_law_srp_medical_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_med_triage }
+			}
+		}
+
+	}
+
+	srp_displaced = {
+		law = yes
+		use_list_view = yes
+
+		srp_dp_open = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_displaced_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_pp_unity_bonus
+			modifier = {
+				conscription = 0.005
+				monthly_population = 0.1
+				consumer_goods_expected_value = 0.02
+				stability_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_dp_open"
+				srp_law_srp_displaced_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_dp_open }
+			}
+		}
+
+		srp_dp_vetted = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_displaced_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = ast_classify_aliens
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_dp_vetted"
+				srp_law_srp_displaced_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_dp_vetted }
+			}
+		}
+
+		srp_dp_camps = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_dp_camps
+				}
+			}
+			available = {
+				srp_law_srp_displaced_unlocked = yes
+				has_war_support > 0.20
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_wall_line
+			modifier = {
+				conscription = 0.0025
+				industrial_capacity_factory = 0.01
+				consumer_goods_expected_value = 0.01
+				stability_factor = -0.04
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_dp_camps"
+				srp_law_srp_displaced_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_dp_camps }
+			}
+		}
+
+		srp_dp_closed = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_displaced_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_fortify_the_borders
+			modifier = {
+				stability_factor = 0.01
+				war_support_factor = 0.01
+				monthly_population = -0.1
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_dp_closed"
+				srp_law_srp_displaced_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_dp_closed }
+			}
+		}
+
+	}
+
+	srp_civil_defence = {
+		law = yes
+		use_list_view = yes
+
+		srp_cd_minimal = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_civil_defence_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_build_infrastructure
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_cd_minimal"
+				srp_law_srp_civil_defence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_cd_minimal }
+			}
+		}
+
+		srp_cd_wardens = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_civil_defence_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = ast_volunteer_defence_corps
+			modifier = {
+				static_anti_air_damage_factor = 0.05
+				consumer_goods_expected_value = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_cd_wardens"
+				srp_law_srp_civil_defence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_cd_wardens }
+			}
+		}
+
+		srp_cd_drills = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_cd_drills
+				}
+			}
+			available = {
+				srp_law_srp_civil_defence_unlocked = yes
+				has_war_support > 0.20
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_war_preparation
+			modifier = {
+				static_anti_air_damage_factor = 0.1
+				war_support_factor = 0.02
+				consumer_goods_expected_value = 0.02
+				stability_factor = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_cd_drills"
+				srp_law_srp_civil_defence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_cd_drills }
+			}
+		}
+
+		srp_cd_total = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_cd_total
+				}
+			}
+			available = {
+				srp_law_srp_civil_defence_unlocked = yes
+				has_war_support > 0.35
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = stiff_upper_lip
+			modifier = {
+				static_anti_air_damage_factor = 0.15
+				war_support_factor = 0.03
+				consumer_goods_expected_value = 0.03
+				stability_factor = -0.04
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_cd_total"
+				srp_law_srp_civil_defence_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_cd_total }
+			}
+		}
+
+	}
+
+	srp_lgbt_rights = {
+		law = yes
+		use_list_view = yes
+
+		srp_lgbt_criminalised = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_lgbt_rights_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_oppression
+			modifier = {
+				political_power_gain = 0.05
+				research_speed_factor = -0.03
+				stability_factor = -0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lgbt_criminalised"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_crackdown } }
+				}
+				srp_law_srp_lgbt_rights_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lgbt_criminalised }
+			}
+		}
+
+		srp_lgbt_unrecognised = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_lgbt_rights_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_disjointed_gov
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lgbt_unrecognised"
+				srp_law_srp_lgbt_rights_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lgbt_unrecognised }
+			}
+		}
+
+		srp_lgbt_civil_unions = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_lgbt_rights_unlocked = yes
+
+				NOT = { has_idea = srp_lgbt_criminalised }
+				has_stability > 0.40
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = -0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lgbt_civil_unions"
+				srp_law_srp_lgbt_rights_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lgbt_civil_unions }
+			}
+		}
+
+		srp_lgbt_equal_marriage = {
+			cost = 200
+			removal_cost = -1
+			available = {
+				srp_law_srp_lgbt_rights_unlocked = yes
+
+				has_government = democratic
+				has_idea = srp_lgbt_civil_unions
+				has_stability > 0.50
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				stability_factor = -0.03
+				research_speed_factor = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lgbt_equal_marriage"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_liberalised } }
+				}
+				srp_law_srp_lgbt_rights_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lgbt_equal_marriage }
+			}
+		}
+
+		srp_lgbt_full_equality = {
+			cost = 250
+			removal_cost = -1
+			available = {
+				srp_law_srp_lgbt_rights_unlocked = yes
+
+				has_government = democratic
+				has_idea = srp_lgbt_equal_marriage
+				has_stability > 0.60
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				stability_factor = -0.05
+				research_speed_factor = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lgbt_full_equality"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					every_other_country = { limit = { exists = yes has_government = democratic NOT = { is_full_parasite = yes } } add_opinion_modifier = { target = ROOT modifier = srp_law_liberalised } }
+				}
+				srp_law_srp_lgbt_rights_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lgbt_full_equality }
+			}
+		}
+
+	}
+
+	srp_women_service = {
+		law = yes
+		use_list_view = yes
+
+		srp_women_excluded = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_women_service_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_disjointed_gov
+			modifier = {
+				conscription = -0.005
+				stability_factor = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_women_excluded"
+				srp_law_srp_women_service_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_women_excluded }
+			}
+		}
+
+		srp_women_support_roles = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_women_service_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_army_war_college
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_women_support_roles"
+				srp_law_srp_women_service_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_women_support_roles }
+			}
+		}
+
+		srp_women_combat_roles = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_women_service_unlocked = yes
+
+				NOT = { has_idea = srp_women_excluded }
+				has_stability > 0.40
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_infantry_bonus
+			modifier = {
+				conscription = 0.0025
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_women_combat_roles"
+				srp_law_srp_women_service_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_women_combat_roles }
+			}
+		}
+
+		srp_women_universal_service = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_women_universal_service
+				}
+			}
+			available = {
+				srp_law_srp_women_service_unlocked = yes
+
+				has_idea = srp_women_combat_roles
+				has_war_support > 0.30
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.01
+				stability_factor = -0.03
+				industrial_capacity_factory = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_women_universal_service"
+				srp_law_srp_women_service_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_women_universal_service }
+			}
+		}
+
+	}
+
+	srp_education = {
+		law = yes
+		use_list_view = yes
+
+		srp_edu_public = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_education_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_research_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_edu_public"
+				srp_law_srp_education_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_edu_public }
+			}
+		}
+
+		srp_edu_free_higher = {
+			cost = 200
+			removal_cost = -1
+			available = {
+				srp_law_srp_education_unlocked = yes
+				has_stability > 0.50
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_air_research
+			modifier = {
+				research_speed_factor = 0.01
+				consumer_goods_expected_value = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_edu_free_higher"
+				srp_law_srp_education_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_edu_free_higher }
+			}
+		}
+
+		srp_edu_technical_priority = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_edu_technical_priority
+				}
+			}
+			available = {
+				srp_law_srp_education_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_production_bonus
+			modifier = {
+				research_speed_factor = 0.02
+				production_factory_efficiency_gain_factor = 0.02
+				stability_factor = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_edu_technical_priority"
+				srp_law_srp_education_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_edu_technical_priority }
+			}
+		}
+
+		srp_edu_schools_closed = {
+			cost = 200
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_edu_schools_closed
+				}
+			}
+			available = {
+				srp_law_srp_education_unlocked = yes
+
+				has_war = yes
+				has_war_support > 0.50
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.005
+				industrial_capacity_factory = 0.02
+				research_speed_factor = -0.05
+				stability_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_edu_schools_closed"
+				srp_law_srp_education_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_edu_schools_closed }
+			}
+		}
+
+	}
+
+	srp_penal = {
+		law = yes
+		use_list_view = yes
+
+		srp_penal_rehabilitation = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_penal_unlocked = yes
+				has_stability > 0.50
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				stability_factor = 0.01
+				consumer_goods_expected_value = 0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_penal_rehabilitation"
+				srp_law_srp_penal_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_penal_rehabilitation }
+			}
+		}
+
+		srp_penal_incarceration = {
+			cost = 150
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_penal_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_secret_police
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_penal_incarceration"
+				srp_law_srp_penal_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_penal_incarceration }
+			}
+		}
+
+		srp_penal_labour = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_penal_labour
+				}
+			}
+			available = {
+				srp_law_srp_penal_unlocked = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_exploit_mines
+			modifier = {
+				industrial_capacity_factory = 0.01
+				stability_factor = -0.02
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_penal_labour"
+				srp_law_srp_penal_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_penal_labour }
+			}
+		}
+
+		srp_penal_battalions = {
+			cost = 150
+			removal_cost = -1
+			visible = {
+				OR = {
+					srp_law_crisis = yes
+					has_idea = srp_penal_battalions
+				}
+			}
+			available = {
+				srp_law_srp_penal_unlocked = yes
+				has_war = yes
+			}
+			allowed = {
+				NOT = { is_full_parasite = yes }
+			}
+			picture = generic_reserve_divisions
+			modifier = {
+				conscription = 0.0025
+				army_org_factor = -0.02
+				stability_factor = -0.03
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_penal_battalions"
+				if = {
+					limit = { has_country_flag = srp_laws_ready }
+					if = { limit = { original_tag = USA } USA_trust_low_loss_effect = yes }
+					if = { limit = { original_tag = EFH } EFH_bop_very_low_ef_effect = yes }
+				}
+				srp_law_srp_penal_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_penal_battalions }
+			}
+		}
+
+	}
+
+	srp_relay_density = {
+		law = yes
+		use_list_view = yes
+
+		srp_relay_sparse = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_relay_density_unlocked = yes
+			}
+			allowed = {
+				is_full_parasite = yes
+			}
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.01
+				army_org_factor = -0.05
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_relay_sparse"
+				srp_law_srp_relay_density_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_relay_sparse }
+			}
+		}
+
+		srp_relay_even = {
+			cost = 100
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_relay_density_unlocked = yes
+			}
+			allowed = {
+				is_full_parasite = yes
+			}
+			picture = generic_intel_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_relay_even"
+				srp_law_srp_relay_density_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_relay_even }
+			}
+		}
+
+		srp_relay_dense = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_relay_density_unlocked = yes
+			}
+			allowed = {
+				is_full_parasite = yes
+			}
+			picture = generic_morale_bonus
+			modifier = {
+				army_org_factor = 0.02
+				army_attack_factor = 0.01
+				conscription = -0.01
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_relay_dense"
+				srp_law_srp_relay_density_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_relay_dense }
+			}
+		}
+
+		srp_relay_saturated = {
+			cost = 150
+			removal_cost = -1
+			available = {
+				srp_law_srp_relay_density_unlocked = yes
+				has_war = yes
+			}
+			allowed = {
+				is_full_parasite = yes
+			}
+			picture = generic_armor
+			modifier = {
+				army_org_factor = 0.04
+				army_attack_factor = 0.03
+				breakthrough_factor = 0.02
+				conscription = -0.02
+				production_speed_buildings_factor = -0.15
+			}
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_relay_saturated"
+				srp_law_srp_relay_density_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_relay_saturated }
+			}
+		}
+
+	}
+
+	srp_lineage_priority = {
+		law = yes
+		use_list_view = yes
+
+		srp_lineage_none = {
+			cost = 100
+			removal_cost = -1
+			default = yes
+			available = {
+				srp_law_srp_lineage_priority_unlocked = yes
+			}
+			allowed = {
+				original_tag = IRS
+			}
+			picture = generic_research_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_none"
+				srp_law_srp_lineage_priority_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lineage_none }
+			}
+		}
+
+		srp_lineage_iris = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_lineage_priority_unlocked = yes
+			}
+			allowed = {
+				original_tag = IRS
+			}
+			picture = generic_production_bonus
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_iris"
+				srp_law_srp_lineage_priority_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lineage_iris }
+			}
+		}
+
+		srp_lineage_vitreous = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_lineage_priority_unlocked = yes
+				has_completed_focus = IRS_vitreous_contact
+			}
+			allowed = {
+				original_tag = IRS
+			}
+			picture = generic_exploit_mines
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_vitreous"
+				srp_law_srp_lineage_priority_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lineage_vitreous }
+			}
+		}
+
+		srp_lineage_tromos = {
+			cost = 100
+			removal_cost = -1
+			available = {
+				srp_law_srp_lineage_priority_unlocked = yes
+				has_completed_focus = IRS_tromos_contact
+			}
+			allowed = {
+				original_tag = IRS
+			}
+			picture = generic_fortify_the_borders
+			modifier = { }
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_tromos"
+				srp_law_srp_lineage_priority_changed = yes
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_lineage_tromos }
+			}
+		}
+
+	}
+
+}

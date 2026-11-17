@@ -140,3 +140,13 @@ IRS_dormancy_adaptation = {
     production_speed_beckon_cluster_factor = IRS_adapt_centre
     army_speed_factor = IRS_adapt_thin
 }
+
+dispatcher_parasite_network = {
+    icon = "GFX_goal_generic_secret_weapon"
+
+    supply_factor = 0.50
+    local_supplies_for_controller = 1.0
+    truck_attrition_factor = -0.50
+    army_speed_factor_for_controller = 0.20
+    land_bunker_effectiveness_factor = 0.30
+}

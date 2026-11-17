@@ -291,6 +291,63 @@ focus_tree = {
 		}
 	}
 
+	focus = {
+		id = KNX_layered_ring
+		icon = GFX_goal_generic_construct_mil_factory
+		relative_position_id = KNX_appalachian_claim
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = KNX_appalachian_claim }
+		ai_will_do = { base = 30 modifier = { factor = 3 has_war_with = USA } }
+		completion_reward = {
+			369 = {
+				if = {
+					limit = { is_owned_by = ROOT }
+					set_building_level = {
+						type = bunker
+						level = 10
+						province = {
+							all_provinces = yes
+							level < 10
+						}
+					}
+				}
+			}
+			KNX_grow_hive_forts_effect = yes
+		}
+	}
+
+	focus = {
+		id = KNX_deep_larder
+		icon = GFX_goal_generic_trade
+		relative_position_id = KNX_food_sovereignty
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = KNX_food_sovereignty }
+		ai_will_do = { base = 30 modifier = { factor = 3 has_war_with = USA } }
+		completion_reward = {
+			add_ideas = KNX_deep_larder_ns
+		}
+	}
+
+	focus = {
+		id = KNX_ring_drill
+		icon = GFX_goal_generic_army_doctrines
+		relative_position_id = KNX_hive_construction_phase_2
+		x = 0
+		y = 3
+		cost = 5
+		prerequisite = { focus = KNX_layered_ring }
+		prerequisite = { focus = KNX_deep_larder }
+		ai_will_do = { base = 30 modifier = { factor = 3 has_war_with = USA } }
+		completion_reward = {
+			army_experience = 30
+			add_timed_idea = { idea = KNX_deep_roots days = 180 }
+		}
+	}
+
 
 	focus = {
 		id = KNX_vagrant_goes_to_canada

@@ -1,0 +1,67 @@
+equipments = {
+
+	helicopter_equipment = {
+		year = 2018
+
+		is_archetype = yes
+		picture = archetype_helicopter_equipment
+		is_buildable = no
+		type = {
+			infantry
+			motorized
+			support
+		}
+		group_by = archetype
+
+		interface_category = interface_category_land
+
+		maximum_speed = 12
+		reliability = 0.8
+
+		defense 		= 8
+		breakthrough 	= 10
+		hardness 		= 0.40
+		armor_value 	= 5
+
+		ap_attack = 12
+		air_attack = 0
+
+		lend_lease_cost = 3
+
+		build_cost_ic = 9
+		resources = {
+			aluminium = 2
+			steel = 1
+		}
+
+		fuel_consumption = 1.8
+	}
+
+	helicopter_equipment_1 = {
+		year = 2018
+
+		archetype = helicopter_equipment
+		priority = 15
+	}
+
+	helicopter_equipment_2 = {
+		year = 2023
+
+		archetype = helicopter_equipment
+		parent = helicopter_equipment_1
+		priority = 20
+
+		maximum_speed = 16
+		reliability = 0.85
+		defense 		= 10
+		breakthrough 	= 12
+		armor_value 	= 6
+		ap_attack = 14
+
+		build_cost_ic = 11
+		resources = {
+			aluminium = 3
+			steel = 1
+		}
+	}
+}

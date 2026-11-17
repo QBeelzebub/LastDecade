@@ -1,223 +1,235 @@
 ideas = {
-
 	mobilization_laws = {
 		law = yes
 		use_list_view = yes
-
 
 		srp_professional_force = {
 			cost = 150
 			removal_cost = -1
 			default = yes
-
+			available = {
+				srp_law_mobilization_laws_unlocked = yes
+			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = volunteer_only
-
 			modifier = {
-				conscription = 0.015
-				training_time_factor = -0.10
-				army_org_factor = 0.05
+				conscription = 0.0075
+				training_time_factor = -0.05
+				army_org_factor = 0.025
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_professional_force"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_mob_0 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_professional_force }
 			}
 		}
 
 		srp_selective_service = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_war_support > 0.10
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = limited_conscription
-
 			modifier = {
-				conscription = 0.03
-				training_time_factor = -0.05
-				army_org_factor = 0.02
+				conscription = 0.015
+				training_time_factor = -0.025
+				army_org_factor = 0.01
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_selective_service"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_mob_1 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_selective_service }
 			}
 		}
 
 		srp_national_service_requirement = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_war_support > 0.25
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = extensive_conscription
-
 			modifier = {
-				conscription = 0.05
+				conscription = 0.025
 				stability_factor = -0.03
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_national_service_requirement"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_mob_2 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_national_service_requirement }
 			}
 		}
 
 		srp_universal_conscription = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_war_support > 0.40
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = service_by_requirement
-
 			modifier = {
-				conscription = 0.10
+				conscription = 0.05
 				stability_factor = -0.05
 				training_time_factor = 0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_universal_conscription"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_mob_3 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_universal_conscription }
 			}
 		}
 
 		srp_nogov_every_hand_armed = {
 			cost = 0
 			removal_cost = -1
-
-			visible = { has_idea = SRP_no_functioning_government }
-			available = { always = no }
-
+			visible = {
+				has_idea = SRP_no_functioning_government
+			}
+			available = {
+				srp_law_mobilization_laws_unlocked = yes
+				always = no
+			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = all_adults_serve
-
 			modifier = {
-				conscription = 0.25
+				conscription = 0.125
 				training_time_factor = 0.25
 				army_org_factor = -0.15
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_nogov_every_hand_armed"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_nogov_every_hand_armed }
 			}
 		}
 
 		srp_desperate_enlistment = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_war_support > 0.60
 			}
-
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-
 			picture = all_adults_serve
-
 			modifier = {
-				conscription = 0.20
-				stability_factor = -0.10
+				conscription = 0.1
+				stability_factor = -0.1
 				training_time_factor = 0.15
-				army_org_factor = -0.10
+				army_org_factor = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_desperate_enlistment"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_mob_4 = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_srp_desperate_enlistment }
 			}
 		}
-
 
 		IRS_dormant_emergence = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_mobilization_laws_unlocked = yes
+			}
 			allowed = {
 				tag = IRS
 			}
-
 			picture = volunteer_only
-
 			modifier = {
 				conscription = 0.045
 				army_org_factor = -0.08
 				army_defence_factor = 0.08
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_dormant_emergence"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 1200
 				modifier = {
 					factor = 0
 					has_country_flag = IRS_phase_1_active
 				}
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_dormant_emergence }
 			}
 		}
 
 		IRS_coordinated_brood = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_country_flag = IRS_phase_1_active
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = limited_conscription
-
 			modifier = {
 				army_org_factor = 0.05
 				army_attack_factor = 0.03
 				conscription = 0.09
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_coordinated_brood"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = {
@@ -225,33 +237,34 @@ ideas = {
 					has_country_flag = IRS_phase_1_active
 					NOT = { has_country_flag = IRS_phase_2_active }
 				}
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_coordinated_brood }
 			}
 		}
 
 		IRS_hive_convergence = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_country_flag = IRS_phase_2_active
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = service_by_requirement
-
 			modifier = {
-				army_org_factor = 0.10
+				army_org_factor = 0.1
 				army_attack_factor = 0.07
 				breakthrough_factor = 0.05
 				conscription = 0.15
 				stability_factor = -0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_hive_convergence"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = {
@@ -259,164 +272,184 @@ ideas = {
 					has_country_flag = IRS_phase_2_active
 					NOT = { has_country_flag = IRS_phase_3_active }
 				}
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_hive_convergence }
 			}
 		}
 
 		IRS_total_swarm_state = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_country_flag = IRS_phase_3_active
 			}
-
 			allowed = {
 				tag = IRS
 			}
-
 			picture = all_adults_serve
-
 			modifier = {
 				army_org_factor = 0.15
 				army_attack_factor = 0.12
-				breakthrough_factor = 0.10
-				conscription = 0.30
-				stability_factor = -0.10
+				breakthrough_factor = 0.1
+				conscription = 0.3
+				stability_factor = -0.1
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_total_swarm_state"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = {
 					add = 2000
 					has_country_flag = IRS_phase_3_active
 				}
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_IRS_total_swarm_state }
 			}
 		}
-
 
 		KNX_minimal_strain = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_mobilization_laws_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = volunteer_only
-
 			modifier = {
 				conscription = 0.015
 				army_org_factor = 0.08
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_minimal_strain"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_minimal = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_minimal_strain }
 			}
 		}
 
 		KNX_selective_cultivation = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_mobilization_laws_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = limited_conscription
-
 			modifier = {
 				conscription = 0.03
 				army_org_factor = 0.05
 				army_attack_factor = 0.03
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_selective_cultivation"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_selective = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_selective_cultivation }
 			}
 		}
 
 		KNX_full_brood_expansion = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_mobilization_laws_unlocked = yes
+			}
 			allowed = {
 				tag = KNX
 			}
-
 			picture = service_by_requirement
-
 			modifier = {
 				conscription = 0.07
 				army_org_factor = 0.02
 				army_attack_factor = 0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_full_brood_expansion"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_brood = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_full_brood_expansion }
 			}
 		}
 
 		KNX_emergency_spawning = {
 			cost = 150
 			removal_cost = -1
-
 			available = {
+				srp_law_mobilization_laws_unlocked = yes
 				has_war_support > 0.40
 			}
-
 			allowed = {
 				tag = KNX
 			}
-
 			picture = all_adults_serve
-
 			modifier = {
 				conscription = 0.12
 				army_org_factor = -0.05
 				army_attack_factor = 0.08
 				stability_factor = -0.08
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|KNX_emergency_spawning"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 0
 				modifier = { add = 2000 SRP_law_want_knx_emergency = yes }
+
+				modifier = { add = 3000 has_country_flag = srp_ai_law_KNX_emergency_spawning }
 			}
 		}
 
 		TET_brood_spawning = {
 			cost = 150
 			removal_cost = -1
-
+			available = {
+				srp_law_mobilization_laws_unlocked = yes
+			}
 			allowed = {
 				tag = TET
 			}
-
 			picture = limited_conscription
-
 			modifier = {
 				conscription = 0.06
 				army_org_factor = -0.05
 				army_defence_factor = 0.05
 			}
-
+			on_add = {
+				log = "LAWLOG|[GetDate]|[Root.GetTag]|TET_brood_spawning"
+				srp_law_mobilization_laws_changed = yes
+			}
 			cancel_if_invalid = no
-
 			ai_will_do = {
 				factor = 1100
+				modifier = { add = 3000 has_country_flag = srp_ai_law_TET_brood_spawning }
 			}
 		}
+
 	}
+
 }

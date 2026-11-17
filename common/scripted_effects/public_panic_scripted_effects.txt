@@ -70,6 +70,10 @@ SRP_recalculate_public_panic_effect = {
             multiply_temp_variable = { panic_delta = 1.5 }
         }
         if = {
+            limit = { has_country_flag = srp_laws_ready }
+            multiply_temp_variable = { panic_delta = srp_laws_panic_mult }
+        }
+        if = {
             limit = { has_country_flag = EFH_attenborough_in_office }
             multiply_temp_variable = { panic_delta = 0.9 }
         }

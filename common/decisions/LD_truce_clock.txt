@@ -1,0 +1,107 @@
+
+SRP_situation = {
+
+	LD_truce_clock = {
+		icon = generic_political_actions
+		priority = 70
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		activation = {
+			has_global_flag = LD_truce_clock_run
+			NOT = { has_global_flag = LD_truce_offered_early }
+			NOT = { has_global_flag = LD_first_atlantic_war_ended }
+			OR = {
+				AND = { original_tag = EFH has_war_with = USA }
+				AND = { original_tag = USA has_war_with = EFH }
+			}
+		}
+
+		available = { hidden_trigger = { always = no } }
+
+		visible = {
+			has_global_flag = LD_truce_clock_run
+			NOT = { has_global_flag = LD_truce_offered_early }
+			NOT = { has_global_flag = LD_first_atlantic_war_ended }
+			OR = {
+				AND = { original_tag = EFH has_war_with = USA }
+				AND = { original_tag = USA has_war_with = EFH }
+			}
+		}
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 90
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|truce_clock_ends" }
+				set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
+				country_event = { id = ldwar.20 days = 1 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	LD_truce_early_efh = {
+		icon = generic_political_actions
+		priority = 69
+
+		allowed = { original_tag = EFH }
+
+		visible = { has_active_mission = LD_truce_clock }
+
+		cost = 25
+		fire_only_once = yes
+
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|beat|truce_offered_early" }
+			set_global_flag = LD_truce_offered_early
+			set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
+			USA = { country_event = { id = ldwar.21 days = 3 } }
+			custom_effect_tooltip = LD_truce_offered_tt
+		}
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 0
+				srp_ai_story_mode = yes
+			}
+		}
+	}
+
+	LD_truce_early_usa = {
+		icon = generic_political_actions
+		priority = 69
+
+		allowed = { original_tag = USA }
+
+		visible = { has_active_mission = LD_truce_clock }
+
+		cost = 25
+		fire_only_once = yes
+
+		complete_effect = {
+			set_global_flag = LD_truce_offered_early
+			set_country_flag = LD_usa_offered_truce
+			EFH = {
+				set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
+				country_event = { id = ldwar.20 days = 3 }
+			}
+			custom_effect_tooltip = LD_truce_early_usa_tt
+		}
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 0
+				srp_ai_story_mode = yes
+			}
+		}
+	}
+}

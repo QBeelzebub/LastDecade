@@ -1,10 +1,12 @@
 
-EFH_containment_operations = {
+SRP_situation = {
 
 	EFH_standing_threat_estimate = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
+			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_parasite_threat_assessed
 		}
@@ -39,6 +41,8 @@ EFH_containment_operations = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
+			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_completed_focus = EFH_joint_anti_parasite_command
 		}
@@ -73,6 +77,8 @@ EFH_containment_operations = {
 		icon = generic_industry
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
+			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_SAC_infrastructure_built
 		}
@@ -114,6 +120,8 @@ EFH_containment_operations = {
 		icon = generic_political_actions
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
+			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_containment_exercise_authorized
 		}
@@ -153,6 +161,8 @@ EFH_containment_operations = {
 		icon = generic_research
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
+			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_harvesting_groundwork
 		}

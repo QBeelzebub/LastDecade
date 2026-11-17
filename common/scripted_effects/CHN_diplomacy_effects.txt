@@ -202,6 +202,7 @@ CHN_resolve_canal_effect = {
 			NOT = { has_global_flag = LD_panama_settled }
 			NOT = { has_global_flag = LD_panama_war_opened }
 			NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+			NOT = { has_global_flag = LD_atlantic_conventional_opened }
 			685 = { is_owned_by = USA is_controlled_by = USA }
 			EFH = {
 				has_country_flag = LD_panama_summit_active

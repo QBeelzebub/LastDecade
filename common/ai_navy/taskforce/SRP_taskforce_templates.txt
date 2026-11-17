@@ -130,6 +130,41 @@ SRP_human_invasion_escort = {
 	}
 }
 
+SRP_human_strike_force = {
+	allowed = {
+		OR = {
+			original_tag = AFR
+			original_tag = ASI
+			original_tag = IND
+			original_tag = ARU
+			original_tag = CHN
+			original_tag = EFH
+			original_tag = JAP
+			original_tag = OCE
+			original_tag = RSF
+			original_tag = SAC
+			original_tag = SWR
+			original_tag = USA
+		}
+	}
+
+	ai_will_do = {
+		factor = 7
+	}
+
+	keep_updated = yes
+
+	mission = { naval_strike }
+	min_composition = {
+		destroyer = { amount = 2 }
+	}
+	optimal_composition = {
+		battleship = { amount = 2 }
+		carrier = { amount = 1 }
+		destroyer = { amount = 8 }
+	}
+}
+
 IRS_devourer_raiding_pack = {
 	allowed = {
 		original_tag = IRS
@@ -170,6 +205,111 @@ IRS_devourer_patrol_pack = {
 	}
 }
 
+
+IRS_colossant_patrol = {
+	allowed = {
+		original_tag = IRS
+	}
+
+	ai_will_do = {
+		factor = 10
+	}
+
+	keep_updated = yes
+
+	mission = { naval_patrol }
+	min_composition = {
+		colossant_capital = { amount = 1 }
+	}
+	optimal_composition = {
+		colossant_capital = { amount = 6 }
+		devourer_submarine = { amount = 6 }
+	}
+}
+
+IRS_colossant_strike = {
+	allowed = {
+		original_tag = IRS
+	}
+
+	ai_will_do = {
+		factor = 8
+	}
+
+	keep_updated = yes
+
+	mission = { naval_strike }
+	min_composition = {
+		colossant_capital = { amount = 1 }
+	}
+	optimal_composition = {
+		colossant_capital = { amount = 4 }
+		devourer_submarine = { amount = 8 }
+	}
+}
+
+IRS_devourer_strike_pack = {
+	allowed = {
+		original_tag = IRS
+	}
+
+	ai_will_do = {
+		factor = 7
+	}
+
+	keep_updated = yes
+
+	mission = { naval_strike }
+	min_composition = {
+		devourer_submarine = { amount = 4 }
+	}
+	optimal_composition = {
+		devourer_submarine = { amount = 12 }
+		abyssant_submarine = { amount = 4 }
+	}
+}
+
+IRS_colossant_raiders = {
+	allowed = {
+		original_tag = IRS
+	}
+
+	ai_will_do = {
+		factor = 5
+	}
+
+	keep_updated = yes
+
+	mission = { convoy_raiding }
+	min_composition = {
+		colossant_capital = { amount = 1 }
+	}
+	optimal_composition = {
+		colossant_capital = { amount = 2 }
+		devourer_submarine = { amount = 8 }
+	}
+}
+
+IRS_convoy_escort_pack = {
+	allowed = {
+		original_tag = IRS
+	}
+
+	ai_will_do = {
+		factor = 6
+	}
+
+	keep_updated = yes
+
+	mission = { convoy_escort }
+	min_composition = {
+		devourer_submarine = { amount = 2 }
+	}
+	optimal_composition = {
+		devourer_submarine = { amount = 6 }
+		colossant_capital = { amount = 1 }
+	}
+}
 
 IRS_colossant_line = {
 	allowed = {

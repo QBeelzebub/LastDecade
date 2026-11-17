@@ -1,4 +1,4 @@
-infestation_decision = {
+SRP_situation = {
 	uproot_beckon_cluster = {
 		icon = GFX_decision_generic_operation
 
@@ -27,6 +27,7 @@ infestation_decision = {
 		}
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { is_full_parasite = yes }
 		}
 

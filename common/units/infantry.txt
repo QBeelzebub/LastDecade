@@ -156,7 +156,10 @@ sub_units = {
 		weight = 0.8
 		supply_consumption = 0.12
 
-		need = { srp_wheeled_ifv_equipment = 100 }
+		need = {
+			infantry_equipment = 100
+			srp_wheeled_ifv_equipment = 40
+		}
 	}
 
 	mechanized = {
@@ -187,7 +190,10 @@ sub_units = {
 		weight = 1.2
 		supply_consumption = 0.20
 
-		need = { srp_ifv_equipment = 50 }
+		need = {
+			infantry_equipment = 100
+			srp_ifv_equipment = 40
+		}
 	}
 
 	srp_atgm_brigade = {
@@ -253,6 +259,44 @@ sub_units = {
 		same_support_type = srp_atgm_support
 
 		need = { srp_atgm_equipment = 12 }
+	}
+
+	srp_rtg_support = {
+		abbreviation = "RTS"
+		sprite = infantry
+		map_icon_category = infantry
+
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = { infantry support }
+		group = support
+
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+
+		combat_width = 0
+		max_strength = 2
+		max_organisation = 20
+		default_morale = 0.3
+		manpower = 300
+		training_time = 120
+		weight = 0.1
+		supply_consumption = 0.05
+
+		defense = -0.5
+
+		same_support_type = srp_rtg_support
+
+		need = {
+			srp_rtg_infantry_equipment = 20
+			support_equipment = 10
+		}
 	}
 
 	srp_drone_support = {

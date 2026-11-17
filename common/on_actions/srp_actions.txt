@@ -143,6 +143,15 @@ on_actions = {
                         add_to_variable = { var = infest_growth_delta value = 0.25 }
                     }
 
+                    if = {
+                        limit = {
+                            has_dynamic_modifier = { modifier = SAC_basin_tide_modifier }
+                            NOT = { state_is_iris_bloc_controlled = yes }
+                            NOT = { is_controlled_by = KNX }
+                        }
+                        add_to_variable = { var = infest_growth_delta value = 0.25 }
+                    }
+
                     multiply_variable = { var = infest_growth_delta value = global.srp_infest_growth_mult }
                     add_to_variable = { var = iris_infestation_level value = infest_growth_delta }
 
@@ -165,30 +174,30 @@ on_actions = {
                             }
                             NOT = { has_dynamic_modifier = { modifier = spore_burst_contamination } }
                             NOT = { has_dynamic_modifier = { modifier = IRS_tethysic_tide_modifier } }
+                            NOT = { has_dynamic_modifier = { modifier = SAC_basin_tide_modifier } }
                             check_variable = { iris_infestation_level > 0 }
                         }
                         set_variable = { var = infest_decay_delta value = 0 }
 
+                        set_temp_variable = { srp_doctrine_extra = 0 }
+                        set_temp_variable = { srp_doctrine_enf = 0 }
                         if = {
                             limit = { controller = { has_idea = dirty_bomb_doctrine } }
-                            add_to_variable = { var = infest_decay_delta value = -5.5 }
+                            set_temp_variable = { srp_doctrine_extra = -4.0 }
                         }
                         if = {
                             limit = { controller = { has_idea = chemical_suppression_doctrine } }
-                            add_to_variable = { var = infest_decay_delta value = -3.5 }
+                            set_temp_variable = { srp_doctrine_extra = -2.0 }
                         }
                         if = {
                             limit = { controller = { has_idea = controlled_burns_doctrine } }
-                            add_to_variable = { var = infest_decay_delta value = -2.0 }
+                            set_temp_variable = { srp_doctrine_extra = -0.5 }
                         }
-                        if = {
-                            limit = {
-                                NOT = { controller = { has_idea = dirty_bomb_doctrine } }
-                                NOT = { controller = { has_idea = chemical_suppression_doctrine } }
-                                NOT = { controller = { has_idea = controlled_burns_doctrine } }
-                            }
-                            add_to_variable = { var = infest_decay_delta value = -1.5 }
-                        }
+                        controller = { set_temp_variable = { srp_doctrine_enf = srp_law_srp_suppression_eff } }
+                        multiply_temp_variable = { srp_doctrine_extra = srp_doctrine_enf }
+                        divide_temp_variable = { srp_doctrine_extra = 100 }
+                        add_to_variable = { var = infest_decay_delta value = -1.5 }
+                        add_to_variable = { var = infest_decay_delta value = srp_doctrine_extra }
                         if = {
                             limit = { srp_containment_node > 0 }
                             add_to_variable = { var = infest_decay_delta value = -1.0 }

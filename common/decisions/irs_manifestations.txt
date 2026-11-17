@@ -1,8 +1,9 @@
-irs_manifestation_decisions = {
+IRS_hive = {
 	manifest_overlord_wake = {
 		icon = GFX_goal_generic_construct_civ_factory
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			tag = IRS
 			has_tech = ancient_manifestation
 		}
@@ -40,6 +41,7 @@ irs_manifestation_decisions = {
 		icon = GFX_decision_generic_air
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
 			tag = IRS
 			has_tech = ancient_manifestation
 		}

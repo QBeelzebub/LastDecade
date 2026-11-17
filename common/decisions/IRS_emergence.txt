@@ -1,4 +1,4 @@
-IRS_emergence_operations = {
+IRS_hive = {
 
 	IRS_emerge_to_mainland = {
 		icon = GFX_decision_generic_prepare_civil_war
@@ -6,6 +6,7 @@ IRS_emergence_operations = {
 		fire_only_once = yes
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			tag = IRS
 			is_ai = yes
 			NOT = { has_country_flag = IRS_emerged }
@@ -36,6 +37,7 @@ IRS_emergence_operations = {
 		icon = GFX_decision_generic_operation
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			tag = IRS
 			has_global_flag = before_the_storm
 			NOT = { has_country_flag = IRS_emerged }
@@ -62,6 +64,7 @@ IRS_emergence_operations = {
 		icon = GFX_decision_generic_operation
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			tag = IRS
 			has_global_flag = before_the_storm
 			NOT = { has_country_flag = IRS_emerged }
@@ -88,6 +91,7 @@ IRS_emergence_operations = {
 		icon = GFX_decision_generic_operation
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			tag = IRS
 			has_global_flag = before_the_storm
 			NOT = { has_country_flag = IRS_emerged }
@@ -115,6 +119,7 @@ IRS_emergence_operations = {
 		icon = GFX_decision_generic_construction
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			tag = IRS
 			has_global_flag = before_the_storm
 			NOT = { has_country_flag = IRS_emerged }
@@ -166,6 +171,7 @@ IRS_emergence_operations = {
 		icon = GFX_decision_generic_political_discourse
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_spread }
 			tag = IRS
 			has_global_flag = before_the_storm
 			NOT = { has_country_flag = IRS_emerged }

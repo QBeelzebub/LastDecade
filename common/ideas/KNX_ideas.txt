@@ -13,6 +13,17 @@ ideas = {
 			}
 		}
 
+		KNX_deep_roots = {
+			picture = idea_MAN
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.10
+				land_reinforce_rate = 0.04
+				max_dig_in = 2
+			}
+		}
+
 		KNX_transactional_logic = {
 			picture = GER_attack_usa
 			allowed = { always = no }
@@ -38,19 +49,29 @@ ideas = {
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
-				army_defence_factor = 2.00
+				army_defence_factor = 1.60
+				army_org_factor = 0.15
 				supply_consumption_factor = -0.60
 				out_of_supply_factor = -0.40
 				no_supply_grace = 240
 				air_defence_factor = 0.35
 				enemy_army_bonus_air_superiority_factor = -0.50
 				factory_energy_consumption = -1.0
-				land_reinforce_rate = 0.06
+				land_reinforce_rate = 0.10
 				max_dig_in = 8
 				max_dig_in_factor = 1.5
 				dig_in_speed_factor = 0.5
 				land_bunker_effectiveness_factor = 0.75
 				production_speed_buildings_factor = 0.15
+			}
+		}
+
+		KNX_county_closes = {
+			picture = idea_MAN
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 2.00
 			}
 		}
 
@@ -172,6 +193,16 @@ ideas = {
 			modifier = {
 				stability_factor = 0.05
 				war_support_factor = 0.05
+			}
+		}
+
+		KNX_deep_larder_ns = {
+			picture = idea_MAN
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.10
+				attrition = -0.05
 			}
 		}
 

@@ -184,4 +184,36 @@ TET_tethysic_mio = {
 
 		ai_will_do = { base = 5 }
 	}
+
+	trait = {
+		token = TET_tethysic_t5a
+		name = TET_tethysic_t5a
+		icon = GFX_srp_mio_department_icon_ship_capital_ship
+
+		position = { x = -1 y = 1 }
+		relative_position_id = TET_tethysic_abyssant_genesis
+		all_parents = { TET_tethysic_abyssant_genesis }
+
+		equipment_bonus = {
+			torpedo_attack = 0.06
+			sub_visibility = -0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = TET_tethysic_t5b
+		name = TET_tethysic_t5b
+		icon = GFX_srp_mio_department_icon_ship_capital_ship
+
+		position = { x = 1 y = 1 }
+		relative_position_id = TET_tethysic_abyssant_genesis
+		all_parents = { TET_tethysic_abyssant_genesis }
+
+		equipment_bonus = {
+			naval_range = 0.1
+			reliability = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
 }

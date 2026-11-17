@@ -22,3 +22,18 @@ defined_text = {
 		localization_key = BECKON_STAGE_NONE
 	}
 }
+
+defined_text = {
+	name = GetBeckonActiveSide
+	text = {
+		trigger = { has_dynamic_modifier = { modifier = beckon_iris_buff } }
+		localization_key = BECKON_SIDE_HIVE
+	}
+	text = {
+		trigger = { has_dynamic_modifier = { modifier = beckon_hostile_debuff } }
+		localization_key = BECKON_SIDE_HUMAN
+	}
+	text = {
+		localization_key = BECKON_SIDE_NONE
+	}
+}

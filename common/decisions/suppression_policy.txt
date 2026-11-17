@@ -1,30 +1,25 @@
 
-infestation_suppression_policy = {
+SRP_situation = {
 
 	adopt_controlled_burns = {
 		icon = GFX_decision_generic_operation
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { has_country_flag = is_parasite_nation }
+			is_ai = yes
 		}
 
 		available = {
 			NOT = { has_idea = controlled_burns_doctrine }
-			hidden_trigger = { NOT = { has_country_flag = SRP_suppression_doctrine_locked } }
-			custom_trigger_tooltip = {
-				tooltip = SRP_suppression_lockout_tt
-				NOT = { has_country_flag = SRP_suppression_doctrine_locked }
-			}
+			srp_law_srp_suppression_unlocked = yes
 		}
 
 		cost = 50
 		fire_only_once = no
 
 		complete_effect = {
-			remove_ideas = chemical_suppression_doctrine
-			remove_ideas = dirty_bomb_doctrine
 			add_ideas = controlled_burns_doctrine
-			set_country_flag = { flag = SRP_suppression_doctrine_locked value = 1 days = 90 }
 		}
 
 		ai_will_do = {
@@ -40,28 +35,23 @@ infestation_suppression_policy = {
 		icon = GFX_decision_generic_operation
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { has_country_flag = is_parasite_nation }
+			is_ai = yes
 			has_tech = srp_chemical_suppression
 		}
 
 		available = {
 			NOT = { has_idea = chemical_suppression_doctrine }
 			check_variable = { public_panic > 149 }
-			hidden_trigger = { NOT = { has_country_flag = SRP_suppression_doctrine_locked } }
-			custom_trigger_tooltip = {
-				tooltip = SRP_suppression_lockout_tt
-				NOT = { has_country_flag = SRP_suppression_doctrine_locked }
-			}
+			srp_law_srp_suppression_unlocked = yes
 		}
 
 		cost = 75
 		fire_only_once = no
 
 		complete_effect = {
-			remove_ideas = controlled_burns_doctrine
-			remove_ideas = dirty_bomb_doctrine
 			add_ideas = chemical_suppression_doctrine
-			set_country_flag = { flag = SRP_suppression_doctrine_locked value = 1 days = 90 }
 		}
 
 		ai_will_do = {
@@ -82,28 +72,23 @@ infestation_suppression_policy = {
 		icon = GFX_decision_generic_operation
 
 		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { has_country_flag = is_parasite_nation }
+			is_ai = yes
 			has_tech = srp_rtg_program
 		}
 
 		available = {
 			NOT = { has_idea = dirty_bomb_doctrine }
 			check_variable = { public_panic > 299 }
-			hidden_trigger = { NOT = { has_country_flag = SRP_suppression_doctrine_locked } }
-			custom_trigger_tooltip = {
-				tooltip = SRP_suppression_lockout_tt
-				NOT = { has_country_flag = SRP_suppression_doctrine_locked }
-			}
+			srp_law_srp_suppression_unlocked = yes
 		}
 
 		cost = 100
 		fire_only_once = no
 
 		complete_effect = {
-			remove_ideas = controlled_burns_doctrine
-			remove_ideas = chemical_suppression_doctrine
 			add_ideas = dirty_bomb_doctrine
-			set_country_flag = { flag = SRP_suppression_doctrine_locked value = 1 days = 90 }
 		}
 
 		ai_will_do = {

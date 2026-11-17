@@ -32,6 +32,8 @@
  beckon: "Beckon"
  beckon_desc: "A rooted parasite structure, a physical appendage of the Source sent from underground. Infests the surrounding territory with biomass, spawning Iris forces and making occupation deeply hostile to any non-Iris presence. Fire remains its primary weakness."
 
+ dispatcher_parasite_network: "Dispatcher Network"
+ dispatcher_parasite_network_desc: "A Dispatcher holds this state. Its body stores the hive's organisms and moves them underground, so supply reaches further and the swarm moves faster here."
  beckon_iris_buff: "Beckon Root Network"
  beckon_iris_buff_desc: "Beckon root systems are present in this state, bolstering parasite rejuvenation, improving soil nutrition and accelerating territorial infestation. Citizens are dying (75/day)."
  beckon_hostile_debuff: "Infested Territory"
@@ -52,10 +54,6 @@
  irs.1.d: "The dominant powers of this world have turned on one another. Attention is divided. Defences are fractured. The infestation can spread further while they bleed."
  irs.1.a: "Expand."
 
- irs_root_beckon_discovery_desc: "Decisions for locating and unlocking Earth-adapted root beckon genomes."
- infestation_decision: "Infestation Operations"
- infestation_decision_desc: "Coordinated efforts to contain, damage, or eradicate Iris Beckon structures.\n\n§YContested states:§! [?LD_contested_states|0]\n§YContainment standing:§! [GetLDContainmentTier]\n\nA state is contested once its infestation passes 25, which is the point at which it begins seeding the states next to it."
- EFH_civilian_measures: "Civilian Decisions"
  EFH_put_boomers_into_fissile_plants: "Put Boomers into white slavery"
  EFH_put_boomers_into_fissile_plants_desc: "Boomers are useless people who nowadays just collect pensions. This is not sustainable in the apocalypse. We will reassign able-bodied ones to work around dangerous radioactive material."
  EFH_boomer_fissile_plant_shift: "White boomer slavery"
@@ -67,6 +65,10 @@
  BECKON_INFESTATION_TITLE: "Iris Infestation"
 
  BECKON_INFESTATION_DYNAMIC: "Beckon Infestation"
+ BECKON_INFESTATION_TT: "§YIris infestation:§! [?iris_infestation_level|0] / 100, [GetBeckonStageLabel]\nContested at 25: from there the state seeds its neighbours.\n\n[GetBeckonActiveSide]\n\n§GFor the hive here:§!\nSupply: [?iris_infestation_supply|+%0]\nSupply factor: [?iris_infestation_supply_factor|+%0]\nEnemy supply: [?iris_infestation_enemy_supply|+%0]\nEnemy attrition: [?iris_infestation_bonus|+%1]\nBiomass: [?iris_infestation_biomass|+1]\nResistance: [?iris_infestation_suppression|+%0]\n\n§RFor humans here:§!\nLocal supplies: [?iris_infestation_penalty|+%1]\nAttrition and manpower: [?iris_infestation_attrition|+%1]"
+ BECKON_SIDE_HIVE: "Working §Gfor the hive§!: the hive holds this ground."
+ BECKON_SIDE_HUMAN: "Working §Ragainst the owner§!: humans hold this ground."
+ BECKON_SIDE_NONE: "Not doing anything yet."
 
  BECKON_STAGE_IV: "Stage IV: Biome Catalyst"
  BECKON_STAGE_III: "Stage III: Advanced"
@@ -199,8 +201,6 @@
  nexus_hive_desc: "A late-stage gestation nexus producing rare, dense tissue for elite parasite warforms."
  nexus_hive_plural: "Nexus Hives"
 
- irs_manifestation_decisions: "Ancient Manifestations"
- irs_manifestation_decisions_desc: "Late-stage projects through which the Iris concentrates nexus growth into world-shaping parasite expressions."
  manifest_overlord_wake: "Manifest the Overlord's Wake"
  manifest_overlord_wake_desc: "Gather nexus tissue and mature Beckon infrastructure into a lingering field presence, the residual wake of an Overlord-class manifestation."
  manifest_dreadnaut_wake: "Manifest the Dreadnaut's Wake"
@@ -209,12 +209,8 @@
  overlord_wake_presence_desc: "The lingering field hardens the swarm and pushes it forward on signal alone."
  dreadnaut_wake_presence: "Dreadnaut's Wake"
  dreadnaut_wake_presence_desc: "The lingering resonance quickens everything within its radius."
- irs_assimilation: "Territorial Absorption"
- irs_assimilation_desc: "States fully consumed by the infestation can be drawn into the root network as permanent Iris territory."
  irs_absorb_state: "Absorb [FROM.GetName]"
  irs_absorb_state_desc: "The infestation in [FROM.GetName] has reached total saturation. What remains of its population is being consumed. The root network is ready to claim this ground permanently."
- irs_nexus_relocation: "Nexus Relocation"
- irs_nexus_relocation_desc: "The Iris can shift its central presence to any fully consumed state. Relocating the nexus core is an act of deep biological commitment and cannot be done again for 90 days."
  irs_relocate_nexus: "Shift Nexus Core to [FROM.GetName]"
  irs_relocate_nexus_desc: "The root network does not need a fixed heart. The Iris can withdraw its central mass and re-anchor in [FROM.GetName], binding the nexus core to already-consumed ground."
 
@@ -354,8 +350,6 @@
  IRS_abyssant_echolocation_sac: "Echolocation Sac"
  IRS_abyssant_echolocation_sac_desc: "Active echolocation for target acquisition balanced against acoustic concealment. Versatile hunting profile."
 
- IRS_devourer_operations: "Devourer Operations"
- IRS_devourer_operations_desc: "Direct the deployment of aquatic parasite swarms against maritime targets."
 
  IRS_seed_feeding_grounds: "Seed Feeding Grounds"
  IRS_seed_feeding_grounds_desc: "Dispatch coordinated devourer tides into active shipping lanes. The swarms self-propagate along trade routes, consuming crew and cargo alike. Global shipping loss is the point."
@@ -388,6 +382,8 @@
  IRS_tethysic_deep_adaptation_desc: "Pressure tolerance, range, and acoustic concealment are all improved. The ocean becomes familiar territory."
  IRS_tethysic_swarm_hunger: "Swarm Hunger"
  IRS_tethysic_swarm_hunger_desc: "The feeding drive is honed to its limit. Devourer schools sustain attack longer and hit harder on every pass."
+ IRS_tethysic_tidal_beckons: "Tidal Beckons"
+ IRS_tethysic_tidal_beckons_desc: "Beckons take root on the shoreline. Unlocks the Coastal Beckon for the Iris and the Brood."
  IRS_tethysic_ocean_mastery: "Ocean Mastery"
  IRS_tethysic_ocean_mastery_desc: "Devourer tides reach any shipping lane, surfacing without warning from depth."
  IRS_tethysic_abyssant_genesis: "Abyssant Genesis"
@@ -443,8 +439,6 @@
  IRS_ep_cost_200_tt: "§R-200 Evolution Points§!"
 
 
- IRS_evolution_points_category: "Evolution"
- IRS_evolution_points_category_desc: "The Iris advances by consuming, infesting, and assimilating. Evolution Points accumulate through biological pressure and actions. They are required to pass into new phases, and the phase gates read the running total without ever spending it. Anything bought here is paid for in phase progress. \nCurrent Evolution Points: [?IRS_evolution_points]"
 
 
 
@@ -453,6 +447,18 @@
 
  IRS_ep_evolutionary_surge: "Evolutionary Surge"
  IRS_ep_evolutionary_surge_desc: "Burn 100 Evolution Points to trigger a 30-day surge of accelerated development."
+ IRS_ep_refine_swarm: "Refine the Swarm"
+ IRS_ep_refine_swarm_desc: "Spend 150 Evolution Points. For 90 days, Rupters, Manglers, Carriers and Summoners are grown from the strains that lived longest in contact."
+ IRS_ep_refine_pure_line: "Refine the Pure Line"
+ IRS_ep_refine_pure_line_desc: "Spend 300 Evolution Points. For 90 days, the Pure line and the late primitive forms are grown from their most successful strains."
+ IRS_ep_refine_heavy_line: "Refine the Heavy Line"
+ IRS_ep_refine_heavy_line_desc: "Spend 800 Evolution Points. For 90 days, the heavy and designable organisms are grown from their most successful strains."
+ IRS_refined_swarm: "Refined Swarm"
+ IRS_refined_swarm_desc: "The swarm is grown from the strains that survived contact longest."
+ IRS_refined_pure_line: "Refined Pure Line"
+ IRS_refined_pure_line_desc: "The Pure line is grown from its most successful strains."
+ IRS_refined_heavy_line: "Refined Heavy Line"
+ IRS_refined_heavy_line_desc: "The heavy organisms are grown from their most successful strains."
 
  IRS_ep_quicken_the_beckon: "Quicken the Beckon: [FROM.GetName] ([FROM.GetBeckonStageLabel])"
  IRS_ep_quicken_the_beckon_desc: "§YInfestation in [FROM.GetName]:§! [FROM.GetBeckonStageLabel], [?FROM.iris_infestation_level|0] / 100\n\nAdaptation is spent locally instead of banked. The Beckon in the target state raises its luxsynthetic output and the ground around it saturates faster. Costs 60 Evolution Points, adds 25 infestation to a controlled state holding a Beckon cluster. 30-day cooldown."
@@ -531,8 +537,6 @@
  proto_supreme_beckon: "Proto-Supreme Beckon"
  proto_supreme_beckon_desc: "A Beckon grown large enough to threaten an entire region. Deep inside it sits an Assecula Bulbus, drawing light and soil into typed biomass on a scale no field structure matches. It cannot be brought down by bombing. Only a direct strike that exposes and destroys the bulb will end it."
 
- proto_supreme_raid_decisions: "Proto-Supreme Raids"
- proto_supreme_raid_decisions_desc: "A Proto-Supreme Beckon stands. Mount a strike to expose and destroy its bulb."
 
  raid_proto_supreme: "Raid the Proto-Supreme Beckon"
  raid_proto_supreme_desc: "Commit a combined strike to expose and destroy the bulb: a nuclear detonation, a strategic bomber wing, and fighter cover. The first assault has slim odds, but each failed attempt wears the structure down and improves the next. Costs 2 nuclear weapons, 20 strategic bombers, 40 fighters, and 300 political power per attempt."
@@ -558,8 +562,6 @@
  IRS_seeding_ops_unlock_tt: "Unlocks the §YBeckon Seeding Operations§! decision category: force beckon clusters to push infestation deeper into occupied territory."
  IRS_emergence_ops_unlock_tt: "Unlocks the §YEmergence Drive§! decision in the Beckon Seeding Operations category: accelerate organism maturation across held ground."
 
- IRS_emergence_operations: "The Approach"
- IRS_emergence_operations_desc: "The Iris is still on its way. Everything it decides before landfall arrives with it."
  IRS_emerge_to_mainland: "Emerge: Claim the Mainland"
  IRS_emerge_to_mainland_desc: "The crossing is over. West Africa is chosen ground: seven states that will serve as the foundation of the parasite's first true continental foothold. Emergence cannot be undone."
 
@@ -579,6 +581,8 @@
  IRS_vector_atlantic_spirit: "Oceanic Ambition"
  IRS_vector_atlantic_spirit_desc: "The hive's hunger has turned toward the far shore. It husbands its strength for the long crossing still to come, disciplined by a patience it did not have before."
 
+ IRS_hive_ascendant: "The Hive Ascendant"
+ IRS_hive_ascendant_desc: "Every line it loses is rebuilt larger, and every organism it grows replaces one that was worse at the work."
  IRS_lineage_iris_refined_spirit: "Iris Lineage, Refined"
  IRS_lineage_iris_refined_spirit_desc: "The balanced expression sharpens further. Small, even gains in both the strike and the hold, with nothing given up to gain them."
  IRS_lineage_vitreous_refined_spirit: "Vitreous Lineage, Refined"
@@ -617,8 +621,6 @@
  irs_transit.4.d: "The planet fills the forward dark now. Oceans, cloud, the small hard glitter of cities on the night side. Seed broods condense along the descent axis and wait, patient in a way nothing alive down there is patient. Less than a year remains of the world below. Nothing on it knows."
  irs_transit.4.a: "Begin."
 
- IRS_phase0_operations: "Phase 0 Operations"
- IRS_phase0_operations_desc: "Early parasite operations unlocked by the initial Phase 0 focus chain."
 
  IRS_phase0_infestation_surge: "Infestation Surge: [FROM.GetName] ([FROM.GetBeckonStageLabel])"
  IRS_phase0_infestation_surge_desc: "§YInfestation in [FROM.GetName]:§! [FROM.GetBeckonStageLabel], [?FROM.iris_infestation_level|0] / 100\n\nDrive the beckon cluster in [FROM.GetName] to push its root systems deeper and faster than natural growth allows. The burst exhausts itself quickly and advances the infestation significantly. 30-day cooldown."

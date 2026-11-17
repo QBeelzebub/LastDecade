@@ -92,6 +92,58 @@ generic_sentinel_arms = {
 		}
 		ai_will_do = { base = 3 }
 	}
+
+	trait = {
+		token = generic_sentinel_t4a
+		name = generic_sentinel_t4a
+		icon = GFX_generic_mio_department_icon_infantry_quality
+
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_sentinel_t3
+		all_parents = { generic_sentinel_t3 }
+
+		equipment_bonus = {
+			ap_attack = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_sentinel_t4b
+		name = generic_sentinel_t4b
+		icon = GFX_generic_mio_department_icon_infantry_quality
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_sentinel_t3
+		all_parents = { generic_sentinel_t3 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.04
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_sentinel_t5
+		name = generic_sentinel_t5
+		icon = GFX_generic_mio_department_icon_infantry_quality
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_sentinel_t4a
+		all_parents = { generic_sentinel_t4a generic_sentinel_t4b }
+
+		special_trait_background = yes
+
+		equipment_bonus = {
+			soft_attack = 0.08
+		}
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 3 }
+	}
 }
 
 
@@ -183,6 +235,58 @@ generic_rampart_heavy = {
 			breakthrough = 0.05
 			reliability = 0.04
 		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 3 }
+	}
+
+	trait = {
+		token = generic_rampart_t4a
+		name = generic_rampart_t4a
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_rampart_t3
+		all_parents = { generic_rampart_t3 }
+
+		equipment_bonus = {
+			hard_attack = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_rampart_t4b
+		name = generic_rampart_t4b
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_rampart_t3
+		all_parents = { generic_rampart_t3 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.04
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_rampart_t5
+		name = generic_rampart_t5
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_rampart_t4a
+		all_parents = { generic_rampart_t4a generic_rampart_t4b }
+
+		special_trait_background = yes
+
+		equipment_bonus = {
+			hard_attack = 0.08
+		}
+
 		production_bonus = {
 			production_efficiency_cap_factor = 0.05
 		}
@@ -284,6 +388,58 @@ generic_meridian_aerospace = {
 		}
 		ai_will_do = { base = 3 }
 	}
+
+	trait = {
+		token = generic_meridian_t4a
+		name = generic_meridian_t4a
+		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_meridian_t3
+		all_parents = { generic_meridian_t3 }
+
+		equipment_bonus = {
+			air_superiority = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_meridian_t4b
+		name = generic_meridian_t4b
+		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_meridian_t3
+		all_parents = { generic_meridian_t3 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			maximum_speed = 0.03
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_meridian_t5
+		name = generic_meridian_t5
+		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_meridian_t4a
+		all_parents = { generic_meridian_t4a generic_meridian_t4b }
+
+		special_trait_background = yes
+
+		equipment_bonus = {
+			air_agility = 0.08
+		}
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 3 }
+	}
 }
 
 
@@ -380,6 +536,58 @@ generic_trident_naval = {
 		}
 		ai_will_do = { base = 3 }
 	}
+
+	trait = {
+		token = generic_trident_t4a
+		name = generic_trident_t4a
+		icon = GFX_srp_mio_department_icon_ship_capital_ship
+
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_trident_t3
+		all_parents = { generic_trident_t3 }
+
+		equipment_bonus = {
+			sub_detection = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_trident_t4b
+		name = generic_trident_t4b
+		icon = GFX_srp_mio_department_icon_ship_capital_ship
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_trident_t3
+		all_parents = { generic_trident_t3 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			naval_range = 0.06
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_trident_t5
+		name = generic_trident_t5
+		icon = GFX_srp_mio_department_icon_ship_capital_ship
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_trident_t4a
+		all_parents = { generic_trident_t4a generic_trident_t4b }
+
+		special_trait_background = yes
+
+		equipment_bonus = {
+			naval_speed = 0.08
+		}
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 3 }
+	}
 }
 
 
@@ -470,6 +678,58 @@ generic_ironwall_munitions = {
 			soft_attack = 0.06
 			breakthrough = 0.05
 		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 3 }
+	}
+
+	trait = {
+		token = generic_ironwall_t4a
+		name = generic_ironwall_t4a
+		icon = GFX_generic_mio_department_icon_artillery
+
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_ironwall_t3
+		all_parents = { generic_ironwall_t3 }
+
+		equipment_bonus = {
+			soft_attack = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_ironwall_t4b
+		name = generic_ironwall_t4b
+		icon = GFX_generic_mio_department_icon_artillery
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_ironwall_t3
+		all_parents = { generic_ironwall_t3 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.04
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = generic_ironwall_t5
+		name = generic_ironwall_t5
+		icon = GFX_generic_mio_department_icon_artillery
+
+		position = { x = 1 y = 1 }
+		relative_position_id = generic_ironwall_t4a
+		all_parents = { generic_ironwall_t4a generic_ironwall_t4b }
+
+		special_trait_background = yes
+
+		equipment_bonus = {
+			soft_attack = 0.08
+		}
+
 		production_bonus = {
 			production_efficiency_cap_factor = 0.05
 		}

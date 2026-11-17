@@ -215,8 +215,6 @@
  public_panic_modifier: "Public Panic"
  public_panic_modifier_desc: "A measure of how the civilian population is responding to the parasite crisis. Elevated panic reduces stability, political power generation, and war support as the scale of the threat becomes harder to suppress."
 
- srp_public_confidence: "Public Confidence"
- srp_public_confidence_desc: "Current panic level: [?ROOT.public_panic] / 1000.\n\nElevated public panic reduces stability, political power generation, and war support. Infestation of major population centres will drive panic higher. Use the decisions below to manage it."
 
  srp_emergency_broadcast: "Emergency Public Address"
  srp_emergency_broadcast_desc: "Government channels issue guidance and reassurance directly to the population. Reduces panic by 80."
@@ -392,9 +390,9 @@
  world.18.a: "The city must not be written off."
  world.18.b: "The financial centre is no longer functioning as one."
 
- world.19.t: "UN Emergency Session: New York Dark"
- world.19.d: "The United Nations General Assembly has gone into indefinite recess. A final communique was released at 14:00 calling for a coordinated global response. Aerial observation of Manhattan shows growth extending above the roofline of buildings across the lower island. There is no further communication from within the cordon."
- world.19.a: "Then the world responds without a centre."
+ world.19.t: "New York: City Hall Dark"
+ world.19.d: "The city government has stopped answering. Its last statement was released at 14:00 and asked for a coordinated federal response. Aerial observation of Manhattan shows growth extending above the roofline of buildings across the lower island. There is no further communication from within the cordon."
+ world.19.a: "Then the response goes on without the city."
  world.19.b: "The infrastructure holds. The people were the variable."
 
 
@@ -607,6 +605,12 @@
  RULE_SRP_AI_BEHAVIOUR_STORY_DESC: "The intended behaviour. Some wars are held back so the decade plays out as written. The first Atlantic war ends in a draw, Washington besieges Knox County instead of storming it, and the Iris takes the south and China before it turns on Europe."
  RULE_SRP_AI_BEHAVIOUR_PLAY_TO_WIN_DESC: "No nation holds back for the story. A side that can finish a war will try to, the Iris goes wherever the line is thinnest, and the decade can come apart years ahead of schedule."
 
+ RULE_SRP_KNOX_TAKEOVER: "Taking Over Knox"
+ RULE_OPTION_SRP_KNOX_PLAYERS: "Open to Players"
+ RULE_OPTION_SRP_KNOX_AI_ONLY: "AI Only"
+ RULE_SRP_KNOX_TAKEOVER_PLAYERS_DESC: "When Knox emerges, every player is offered command of it for 30 days. The first to accept gets it and their old country goes to the AI. The AI never takes it."
+ RULE_SRP_KNOX_TAKEOVER_AI_ONLY_DESC: "Knox always stays with the AI."
+
  RULE_SRP_PUBLIC_PANIC: "Public Panic"
  RULE_SRP_PUBLIC_PANIC_DESC: "How hard each shock hits the public. This scales how fast panic rises, never how fast it falls, and never the floor that world tension and lost ground hold it at."
  RULE_SRP_PUBLIC_PANIC_LOW_DESC: "Half the rise. People take the decade more calmly than they have any right to, and governments get longer to act before panic starts setting their agenda."
@@ -676,8 +680,6 @@
  SRP_escalation_brink_idea: "On the Brink"
  SRP_escalation_brink_idea_desc: "One incident away from open war. Mobilisation, fear and propaganda run hot, and the parasite front pays the price."
 
- SRP_escalation_category: "EF-US Standoff"
- SRP_escalation_category_desc: "Current EF-US Escalation: [?EFH_USA_escalation|0] / 100. Below 30 the powers cooperate and free resources for the parasite war. Below 16, with the parasites already out, they may share a faction. Above 80 the next Canadian summit ends in open, nuclear war."
 
  SRP_diplomatic_outreach: "Quiet Diplomacy"
  SRP_diplomatic_outreach_desc: "Open a back channel and lower the temperature. Spends political capital to ease the standoff a step toward cooperation."
@@ -851,6 +853,15 @@
  generic_sentinel_t3: "Combat-Proven Doctrine"
  generic_sentinel_t3_desc: "Sentinel Arms incorporates feedback from active combat zones into its production line. The result is a weapons family that performs consistently under the worst possible conditions."
 
+ generic_sentinel_t4a: "Penetrator Lots"
+ generic_sentinel_t4a_desc: "Sentinel Arms sets aside a ball lot with hardened cores for units that meet parasites. The lot is labelled and issued in separate crates."
+
+ generic_sentinel_t4b: "Bulk Procurement"
+ generic_sentinel_t4b_desc: "Orders are pooled across ministries into one annual contract. The unit price falls and the rejection rate with it."
+
+ generic_sentinel_t5: "Standing Contract"
+ generic_sentinel_t5_desc: "The ministry signs Sentinel Arms to a standing contract with no expiry date. The weapons keep coming and nobody reopens the tender."
+
  generic_rampart_heavy: "Rampart Heavy Industries"
  generic_rampart_heavy_desc: "An armoured vehicle manufacturer that builds for durability over innovation. Rampart's tanks prioritise long service life over impressive specifications, staying useful after newer platforms have been stripped for parts."
 
@@ -868,6 +879,15 @@
 
  generic_rampart_t3: "Battlefield Supremacy"
  generic_rampart_t3_desc: "Rampart combines its protection and firepower research into a unified platform upgrade. The resulting vehicle outperforms every earlier production run."
+
+ generic_rampart_t4a: "Dense Core Penetrators"
+ generic_rampart_t4a_desc: "Rampart switches the main gun to a dense-core round. Crews report that things which used to bounce now stop moving."
+
+ generic_rampart_t4b: "Common Hull Tooling"
+ generic_rampart_t4b_desc: "Every Rampart variant is welded on the same jigs. Parts are interchangeable between hulls and the spares list gets shorter."
+
+ generic_rampart_t5: "Heavy Division Standard"
+ generic_rampart_t5_desc: "The army adopts Rampart's vehicle as the standard for its heavy divisions. Orders are placed years ahead and the line never idles."
 
  generic_meridian_aerospace: "Meridian Aerospace"
  generic_meridian_aerospace_desc: "A mid-sized aerospace manufacturer with contracts in several countries. Meridian Aerospace builds practical jets that work, can be maintained outside of a factory environment, and keep the confidence of their pilots."
@@ -887,6 +907,15 @@
  generic_meridian_t3: "Theatre Dominance"
  generic_meridian_t3_desc: "Meridian Aerospace incorporates lessons from deployed operations into a comprehensive airframe upgrade. The result is a faster, more agile aircraft with improved survivability in contested airspace."
 
+ generic_meridian_t4a: "Radar Fire Control"
+ generic_meridian_t4a_desc: "A newer radar goes into the nose and the fire control computer is rewritten to match. Pilots spend less time guessing and more time shooting."
+
+ generic_meridian_t4b: "Shared Airframe Tooling"
+ generic_meridian_t4b_desc: "Meridian builds its variants on one set of jigs and one engine mount. Production costs drop and the aircraft fly a little faster."
+
+ generic_meridian_t5: "Air Defence Integration"
+ generic_meridian_t5_desc: "Meridian's fighters are tied into the national air defence net and tasked from the ground. Pilots fly the intercept the controllers chose for them."
+
  generic_trident_naval: "Trident Naval Group"
  generic_trident_naval_desc: "A naval shipbuilder with experience in destroyer escorts, submarine design, and carrier modifications. Trident Naval Group builds reliable hulls for clients who cannot afford to wait for cutting-edge vessels."
 
@@ -905,6 +934,15 @@
  generic_trident_t3: "Blue-Water Capability"
  generic_trident_t3_desc: "Trident Naval Group consolidates its endurance and survivability research into a unified hull upgrade programme. The resulting vessels are capable of sustained deep-ocean operations against any threat."
 
+ generic_trident_t4a: "Pattern Sonar Fits"
+ generic_trident_t4a_desc: "Every hull leaves the yard with the same sonar suite in the same compartment. Operators transfer between ships without retraining."
+
+ generic_trident_t4b: "Slipway Standardisation"
+ generic_trident_t4b_desc: "Trident reduces its slipways to a single hull family and a single fuel plan. Ships cost less to build and travel further between depots."
+
+ generic_trident_t5: "Fleet Replacement Plan"
+ generic_trident_t5_desc: "The navy publishes a thirty-year replacement plan and Trident holds most of it. The yards run at full tide."
+
  generic_ironwall_munitions: "Ironwall Munitions"
  generic_ironwall_munitions_desc: "An artillery and ordnance manufacturer serving states that need reliable indirect fire capability without the cost of a premium contractor. Ironwall Munitions builds shells, howitzers, and rocket systems that do what they are supposed to do, every time."
 
@@ -922,6 +960,15 @@
 
  generic_ironwall_t3: "Saturation Fire"
  generic_ironwall_t3_desc: "Ironwall Munitions combines its range and production improvements into a unified fire support doctrine. Artillery concentrations get larger and last longer."
+
+ generic_ironwall_t4a: "Counter-Battery Tables"
+ generic_ironwall_t4a_desc: "Ironwall issues firing tables built from recorded fire missions. Batteries hit the first time more often."
+
+ generic_ironwall_t4b: "Shell Lot Pooling"
+ generic_ironwall_t4b_desc: "Propellant and fuze lots are pooled between factories before filling. Fewer shells are rejected at the depot."
+
+ generic_ironwall_t5: "Barrage Planning Office"
+ generic_ironwall_t5_desc: "Ironwall seconds planners to every army group and writes the barrage orders itself. The guns arrive and the shells follow."
 
  RULE_SRP_PLACEHOLDER_DEFAULT: "Default"
  RULE_OPTION_SRP_CAUTIOUS: "Cautious"

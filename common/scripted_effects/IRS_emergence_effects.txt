@@ -2,6 +2,11 @@
 SRP_recompute_infestation_derived = {
 	clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
 
+	set_variable = { var = iris_infestation_frame value = iris_infestation_level }
+	divide_variable = { var = iris_infestation_frame value = 5 }
+	round_variable = iris_infestation_frame
+	add_to_variable = { var = iris_infestation_frame value = 1 }
+
 	set_variable = { var = iris_infestation_bonus value = iris_infestation_level }
 	multiply_variable = { var = iris_infestation_bonus value = 0.005 }
 
@@ -335,6 +340,19 @@ IRS_perform_emergence = {
 
 		news_event = { id = world.30 days = 1 }
 		add_named_threat = { threat = 5 name = SRP_threat_iris_arrival }
+		if = {
+			limit = {
+				country_exists = EFH
+				country_exists = USA
+				EFH = { NOT = { has_war_with = USA } }
+			}
+			EFH = {
+				set_country_flag = { flag = LD_six_weeks value = 1 days = 42 }
+				add_timed_idea = { idea = LD_six_weeks_cooperation days = 42 }
+				news_event = { id = efh.28 days = 43 }
+			}
+			USA = { add_timed_idea = { idea = LD_six_weeks_cooperation days = 42 } }
+		}
 		hidden_effect = {
 			every_country = {
 				limit = {

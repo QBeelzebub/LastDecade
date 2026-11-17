@@ -1,0 +1,26 @@
+SRP_situation = {
+
+	SRP_take_command_of_knox = {
+		icon = generic_political_actions
+		priority = 90
+
+		visible = {
+			is_ai = no
+			NOT = { original_tag = KNX }
+			has_global_flag = SRP_knox_claim_open
+			NOT = { has_global_flag = SRP_knox_claimed }
+			country_exists = KNX
+		}
+
+		available = {
+			KNX = { is_ai = yes }
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = SRP_claim_knox_tt
+			hidden_effect = { SRP_claim_knox = yes }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+}

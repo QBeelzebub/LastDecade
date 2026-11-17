@@ -150,7 +150,39 @@ technologies = {
 		ai_will_do = {
 			base = 2
 		}
+
+		path = {
+			leads_to_tech = srp_destroyer_hull_tech_4
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_destroyer_hull_tech_4 = {
+		allow = { NOT = { is_full_parasite = yes } }
+
+		enable_equipments = {
+			srp_destroyer_hull_4
+		}
+
+		research_cost = 2.5
+		start_year = 2032
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 8 y = 0 }
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			srp_naval_tech
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
 
 
 	srp_carrier_hull_tech_1 = {
@@ -251,7 +283,39 @@ technologies = {
 		ai_will_do = {
 			base = 1
 		}
+
+		path = {
+			leads_to_tech = srp_carrier_hull_tech_4
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_carrier_hull_tech_4 = {
+		allow = { NOT = { is_full_parasite = yes } }
+
+		enable_equipments = {
+			srp_carrier_hull_4
+		}
+
+		research_cost = 2.5
+		start_year = 2032
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 6 y = 0 }
+		}
+
+		categories = {
+			naval_equipment
+			cv_tech
+			srp_naval_tech
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
 
 
 	srp_submarine_hull_tech_1 = {
@@ -351,7 +415,39 @@ technologies = {
 		ai_will_do = {
 			base = 2
 		}
+
+		path = {
+			leads_to_tech = srp_submarine_hull_tech_4
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_submarine_hull_tech_4 = {
+		allow = { NOT = { is_full_parasite = yes } }
+
+		enable_equipments = {
+			srp_submarine_hull_4
+		}
+
+		research_cost = 2.5
+		start_year = 2032
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 6 y = 0 }
+		}
+
+		categories = {
+			naval_equipment
+			ss_tech
+			srp_naval_tech
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
 
 
 	srp_battleship_hull_tech_1 = {
@@ -463,5 +559,37 @@ technologies = {
 		ai_will_do = {
 			base = 1
 		}
+
+		path = {
+			leads_to_tech = srp_battleship_hull_tech_4
+			research_cost_coeff = 1
+		}
 	}
+
+	srp_battleship_hull_tech_4 = {
+		allow = { NOT = { is_full_parasite = yes } }
+
+		enable_equipments = {
+			srp_battleship_hull_4
+		}
+
+		research_cost = 2.5
+		start_year = 2032
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 6 y = 0 }
+		}
+
+		categories = {
+			naval_equipment
+			bb_tech
+			srp_naval_tech
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
 }

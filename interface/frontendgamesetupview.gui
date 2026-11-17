@@ -1,5 +1,4 @@
 guiTypes = {
-
 	containerWindowType = {
 		name ="proxy_window"
 		position = { x=0 y =0}
@@ -248,14 +247,14 @@ guiTypes = {
 
 		iconType = {
 			name ="menu"
-			spriteType = "GFX_load_save_top_screen"
+			spriteType = "GFX_srp_load_top"
 			position = { x= 0 y = 60 }
 			Orientation = "UPPER_LEFT"
 		}
 
 		iconType = {
 			name ="menu_bottom"
-			spriteType = "GFX_load_save_bottom_screen"
+			spriteType = "GFX_srp_load_bottom_screen"
 			position = { x= 0 y = 446 }
 			Orientation = "UPPER_LEFT"
 		}
@@ -275,7 +274,7 @@ guiTypes = {
 		checkboxType = {
 			name = "localgames_tab"
 			position = { x = 30  y = 84 }
-			quadTextureSprite ="GFX_save_load_file_btn"
+			quadTextureSprite ="GFX_srp_save_file_tab"
 			Orientation = "UPPER_LEFT"
 			clicksound = click_checkbox
 		}
@@ -283,7 +282,7 @@ guiTypes = {
 		checkboxType = {
 			name = "remotegames_tab"
 			position = { x = 180 y = 84 }
-			quadTextureSprite ="GFX_save_load_file_btn"
+			quadTextureSprite ="GFX_srp_save_file_tab"
 			Orientation = "UPPER_LEFT"
 			clicksound = click_checkbox
 		}
@@ -326,7 +325,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite ="GFX_no_frame_special_bg"
+				quadTextureSprite ="GFX_srp_tile_window"
 			}
 
 			gridBoxType = {
@@ -348,14 +347,14 @@ guiTypes = {
 
 		iconType={
 			name ="menu"
-			spriteType = "GFX_load_save_top_screen"
+			spriteType = "GFX_srp_load_top"
 			position = { x= 76 y = 60 }
 			Orientation = "UPPER_LEFT"
 		}
 
 		iconType={
 			name ="menu_bottom"
-			spriteType = "GFX_load_save_bottom_screen"
+			spriteType = "GFX_srp_load_bottom_screen"
 			position = { x= 76 y = 466 }
 			Orientation = "UPPER_LEFT"
 		}
@@ -394,7 +393,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite ="GFX_no_frame_special_bg"
+				quadTextureSprite ="GFX_srp_tile_window"
 			}
 		}
 
@@ -407,7 +406,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite ="GFX_no_frame_special_bg"
+				quadTextureSprite ="GFX_srp_tile_window"
 			}
 
 			gridBoxType = {
@@ -423,14 +422,14 @@ guiTypes = {
 		checkboxType = {
 			name = "localgames_tab"
 			position = { x = 105  y = 124 }
-			quadTextureSprite ="GFX_save_load_file_btn"
+			quadTextureSprite ="GFX_srp_save_file_tab"
 			Orientation = "UPPER_LEFT"
 		}
 
 		checkboxType = {
 			name = "remotegames_tab"
 			position = { x = 262 y = 124 }
-			quadTextureSprite ="GFX_save_load_file_btn"
+			quadTextureSprite ="GFX_srp_save_file_tab"
 			Orientation = "UPPER_LEFT"
 		}
 
@@ -510,7 +509,7 @@ guiTypes = {
 		buttonType = {
 			name = "back_button"
 			position = { x = 100 y = 523 }
-			quadTextureSprite ="GFX_button_148x34"
+			quadTextureSprite ="GFX_srp_lobby_button_red_148"
 			buttonText = "BACK"
 			buttonFont = "hoi_20b"
 			Orientation = "UPPER_LEFT"
@@ -522,7 +521,7 @@ guiTypes = {
 		buttonType = {
 			name = "start_button"
 			position = { x = 245 y = 523 }
-			quadTextureSprite ="GFX_button_148x34"
+			quadTextureSprite ="GFX_srp_lobby_button_green_148"
 			buttonText = "MENU_BAR_SAVE_PLAY"
 			buttonFont = "hoi_20b"
 			Orientation = "UPPER_LEFT"
@@ -967,7 +966,7 @@ guiTypes = {
 
 				background = {
 					name = "Background"
-					quadTextureSprite ="GFX_tiled_window_1b_thin_border"
+					quadTextureSprite ="GFX_srp_tile_window"
 				}
 
 				gridBoxType = {
@@ -1010,62 +1009,43 @@ guiTypes = {
 
 	containerWindowType = {
 		name ="gamesetup_country_details"
-		position = { x=20 y =-490}
-		show_position = { x=20 y =90}
+		position = { x=-600 y =-420}
+		show_position = { x=-600 y =120}
 		animation_type = decelerated
 		animation_time = 1000
-		size = { width=492 height=301}
+		size = { width=600 height=380}
 		Orientation = upper_right
-		origo = upper_right
+		origo = upper_left
 		show_sound = menu_open_window
 		hide_sound = menu_close_window
 
 		background={
 			name ="background"
-			spriteType = "GFX_lobby_right_sidepanel_bg"
+			quadTextureSprite = "GFX_srp_cs_column"
 		}
 
 		iconType = {
 			name = "country_leader"
 			quadTextureSprite ="GFX_leader_unknown"
-			position = { x = 30 y = 20 }
-			scale=0.4
+			position = { x = 36 y = 20 }
 		}
 
 		iconType = {
 			name = "country_leader_frame"
-			quadTextureSprite ="GFX_naval_unit_leader_frame"
-			position = { x = 27 y = 15 }
+			quadTextureSprite ="GFX_srp_cs_portrait_edge"
+			position = { x = 35 y = 19 }
 		}
 
 		iconType ={
 			name ="pol_faction_icon"
 			spriteType = "GFX_pol_factions_strip"
-			position = { x= 105 y = 30 }
+			position = { x= 414 y = 150 }
 			frame = 1
-		}
-
-		gridboxtype = {
-			name = "spirit_grid"
-			position = { x = 253 y = 30 }
-			size = { width = 300 height = 68 }
-			slotsize = { width = 60 height = 68 }
-			max_slots = { x = 5 y = 1 }
-			format = "UPPER_LEFT"
-		}
-
-		gridboxtype = {
-			name = "spirit_grid_over_defined"
-			position = { x = 253 y = 28 }
-			size = { width = 330 height = 68 }
-			slotsize = { width = 33 height = 34 }
-			max_slots = { x = 6 y = 2 }
-			format = "UPPER_LEFT"
 		}
 
 		containerWindowType = {
 			name = "political_pie_chart"
-			position = { x= 185 y = 40 }
+			position = { x= 508 y = 161 }
 			size = { width=100 height=100 }
 			clipping = no
 
@@ -1090,109 +1070,145 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "info"
-			position = { x = 30 y = 140 }
+			position = { x = 220 y = 20 }
 
 			instantTextBoxType = {
 				name = "leader_label"
-				position = { x = 6 y = 3 }
-				font = "hoi_20bs"
+				position = { x = 0 y = 0 }
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
-				text = "LEADER"
+				text = "SRP_CS_LEADER"
 				maxWidth = 340
 				format = left
 			}
 
 			instantTextBoxType = {
 				name = "leader"
-				position = { x = 72 y = 3 }
+				position = { x = 0 y = 16 }
 				font = "hoi_20bs"
 				borderSize = {x = 0 y = 0}
 				maxWidth = 340
-				format = right
+				format = left
 			}
 
 			instantTextBoxType = {
 				name = "ideology_label"
-				position = { x = 6 y = 27 }
-				font = "hoi_20bs"
+				position = { x = 0 y = 42 }
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
-				text = "IDEOLOGY"
+				text = "SRP_CS_IDEOLOGY"
 				maxWidth = 340
 				format = left
 			}
 
 			instantTextBoxType = {
 				name = "ideology"
-				position = { x = 72 y = 27 }
+				position = { x = 0 y = 58 }
 				font = "hoi_20bs"
 				borderSize = {x = 0 y = 0}
 				maxWidth = 340
-				format = right
+				format = left
 			}
 
 			instantTextBoxType = {
 				name = "government_label"
-				position = { x = 6 y = 51 }
-				font = "hoi_20bs"
+				position = { x = 0 y = 84 }
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
-				text = "GOVERNMENT"
+				text = "SRP_CS_GOVERNMENT"
 				maxWidth = 340
 				format = left
 			}
 
 			instantTextBoxType = {
 				name = "government"
-				position = { x = 72 y = 51 }
+				position = { x = 0 y = 100 }
 				textureFile = ""
 				font = "hoi_20bs"
 				borderSize = {x = 0 y = 0}
 				maxWidth = 340
-				format = right
+				format = left
 			}
 
 			instantTextBoxType = {
 				name = "elections_label"
-				position = { x = 6 y = 75 }
+				position = { x = 0 y = 126 }
 				textureFile = ""
-				font = "hoi_20bs"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
-				text = "POLITICS_NEXTELECTION"
-				maxWidth = 340
+				text = "SRP_CS_ELECTION"
+				maxWidth = 180
 				format = left
 			}
 
 			instantTextBoxType = {
 				name = "elections"
-				position = { x = 72 y = 75 }
+				position = { x = 0 y = 142 }
 				textureFile = ""
 				font = "hoi_20bs"
 				borderSize = {x = 0 y = 0}
-				maxWidth = 340
-				format = right
+				maxWidth = 180
+				maxHeight = 20
+				fixedsize = yes
+				format = left
 			}
 
 			instantTextBoxType = {
 				name = "party_label"
-				position = { x = 6 y = 99 }
+				position = { x = 0 y = 168 }
 				textureFile = ""
-				font = "hoi_20bs"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
-				text = "RULING_PARTY"
-				maxWidth = 340
+				text = "SRP_CS_PARTY"
+				maxWidth = 180
 				format = left
 			}
 
 			instantTextBoxType = {
 				name = "party"
-				position = { x = 148 y = 99 }
+				position = { x = 0 y = 184 }
 				textureFile = ""
 				font = "hoi_20bs"
 				borderSize = {x = 0 y = 0}
-				maxWidth = 264
+				maxWidth = 180
 				maxHeight = 20
 				fixedsize = yes
-				format = right
+				format = left
 			}
+		}
+
+		instantTextBoxType = {
+			name = "srp_cs_spirits_label"
+			position = { x = 36 y = 254 }
+			font = "hoi_16mbs"
+			borderSize = {x = 0 y = 0}
+			text = "SRP_CS_SPIRITS"
+			maxWidth = 400
+			format = left
+		}
+
+		iconType = {
+			name = "srp_cs_spirits_rule"
+			spriteType = "GFX_srp_cs_rule"
+			position = { x = 36 y = 274 }
+		}
+
+		gridboxtype = {
+			name = "spirit_grid"
+			position = { x = 36 y = 288 }
+			size = { width = 528 height = 68 }
+			slotsize = { width = 60 height = 68 }
+			max_slots = { x = 8 y = 1 }
+			format = "UPPER_LEFT"
+		}
+
+		gridboxtype = {
+			name = "spirit_grid_over_defined"
+			position = { x = 36 y = 286 }
+			size = { width = 528 height = 68 }
+			slotsize = { width = 33 height = 34 }
+			max_slots = { x = 16 y = 2 }
+			format = "UPPER_LEFT"
 		}
 	}
 
@@ -1226,7 +1242,7 @@ guiTypes = {
 		checkboxType = {
 			name = "hotjoin_cb"
 			position = { x=365 y=49}
-			quadTextureSprite ="GFX_generic_checkbox"
+			quadTextureSprite ="GFX_srp_settings_checkbox"
 			clicksound = click_checkbox
 		}
 
@@ -1244,7 +1260,7 @@ guiTypes = {
 		checkboxType = {
 			name = "coop_cb"
 			position = { x=365 y=18}
-			quadTextureSprite ="GFX_generic_checkbox"
+			quadTextureSprite ="GFX_srp_settings_checkbox"
 			clicksound = click_checkbox
 		}
 	}
@@ -1263,7 +1279,7 @@ guiTypes = {
 
 		background = {
 			name = "Background"
-			quadTextureSprite = "GFX_tiled_window2_1b_border"
+			quadTextureSprite = "GFX_srp_tile_window"
 		}
 
 		containerWindowType = {
@@ -1294,7 +1310,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite = "GFX_tiled_window_transparent"
+				quadTextureSprite = "GFX_srp_tile_thin"
 			}
 
 			instantTextBoxType={
@@ -1312,7 +1328,7 @@ guiTypes = {
 			checkboxType = {
 				name = "include_interesting_majors_cb"
 				position = { x = 300 y = 10}
-				quadTextureSprite ="GFX_generic_checkbox"
+				quadTextureSprite ="GFX_srp_settings_checkbox"
 				clicksound = click_checkbox
 			}
 
@@ -1331,7 +1347,7 @@ guiTypes = {
 			checkboxType = {
 				name = "include_interesting_minors_cb"
 				position = { x = 300 y = 40}
-				quadTextureSprite ="GFX_generic_checkbox"
+				quadTextureSprite ="GFX_srp_settings_checkbox"
 				clicksound = click_checkbox
 			}
 
@@ -1350,7 +1366,7 @@ guiTypes = {
 			checkboxType = {
 				name = "include_other_countries_cb"
 				position = { x = 300 y = 70}
-				quadTextureSprite ="GFX_generic_checkbox"
+				quadTextureSprite ="GFX_srp_settings_checkbox"
 				clicksound = click_checkbox
 			}
 		}
@@ -1363,7 +1379,7 @@ guiTypes = {
 			buttonType = {
 				name = "close_button"
 				position = { x = 10 y = -40}
-				quadTextureSprite ="GFX_button_123x34"
+				quadTextureSprite ="GFX_srp_lobby_button_red_123"
 				orientation = "LOWER_LEFT"
 				buttonText = "RANDOMIZE_COUNTRY_BACK"
 				buttonFont = "hoi_18mbs"
@@ -1384,7 +1400,7 @@ guiTypes = {
 			buttonType = {
 				name = "pick_random_button"
 				position = { x = -135 y = -40 }
-				quadTextureSprite ="GFX_button_123x34"
+				quadTextureSprite ="GFX_srp_lobby_button_green_123"
 				orientation = "LOWER_RIGHT"
 				buttonText = "RANDOMIZE_COUNTRY_PICK"
 				buttonFont = "hoi_18mbs"
@@ -1407,7 +1423,7 @@ guiTypes = {
 
 		background = {
 			name = "Background"
-			quadTextureSprite = "GFX_tiled_window2_1b_border"
+			quadTextureSprite = "GFX_srp_tile_window"
 		}
 
 		containerWindowType = {
@@ -1439,7 +1455,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite = "GFX_tiled_window_transparent"
+				quadTextureSprite = "GFX_srp_tile_thin"
 			}
 
 			gridBoxType = {
@@ -1459,7 +1475,7 @@ guiTypes = {
 			buttonType = {
 				name = "close_button"
 				position = { x = 10 y = -39}
-				quadTextureSprite ="GFX_button_123x34"
+				quadTextureSprite ="GFX_srp_lobby_button_green_123"
 				orientation = "LOWER_LEFT"
 				buttonText = "SM_APPLY"
 				buttonFont = "hoi_18mbs"
@@ -1469,7 +1485,7 @@ guiTypes = {
 			buttonType = {
 				name = "revert_button"
 				position = { x = -393 y = -39 }
-				quadTextureSprite ="GFX_button_123x34"
+				quadTextureSprite ="GFX_srp_lobby_button_amber_123"
 				orientation = "LOWER_RIGHT"
 				buttonText = "CUSTOM_GAME_SETTINGS_REVERT"
 				buttonFont = "hoi_18mbs"
@@ -1479,7 +1495,7 @@ guiTypes = {
 			buttonType = {
 				name = "load_button"
 				position = { x = -264 y = -39 }
-				quadTextureSprite ="GFX_button_123x34"
+				quadTextureSprite ="GFX_srp_lobby_button_blue_123"
 				orientation = "LOWER_RIGHT"
 				buttonText = "CUSTOM_GAME_SETTINGS_LOAD"
 				buttonFont = "hoi_18mbs"
@@ -1489,7 +1505,7 @@ guiTypes = {
 			buttonType = {
 				name = "save_button"
 				position = { x = -135 y = -39 }
-				quadTextureSprite ="GFX_button_123x34"
+				quadTextureSprite ="GFX_srp_lobby_button_darkgreen_123"
 				orientation = "LOWER_RIGHT"
 				buttonText = "CUSTOM_GAME_SETTINGS_SAVE"
 				buttonFont = "hoi_18mbs"
@@ -1504,7 +1520,7 @@ guiTypes = {
 
 		background = {
 			name = "group_header_bg"
-			quadTextureSprite = "GFX_tiled_header_1"
+			quadTextureSprite = "GFX_srp_tile_box"
 			clicksound = click_default
 		}
 
@@ -1543,7 +1559,7 @@ guiTypes = {
 
 		background = {
 			name = "background"
-			quadTextureSprite ="GFX_tiled_generic_bg_1"
+			quadTextureSprite ="GFX_srp_tile_box"
 		}
 
 
@@ -1578,7 +1594,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite = "GFX_custom_setting_slider_bg"
+				quadTextureSprite = "GFX_srp_rules_slider_bg"
 				position = { x= -1 y = -4 }
 			}
 
@@ -1597,14 +1613,14 @@ guiTypes = {
 
 			decreaseButton = {
 				name = "Decrease"
-				quadTextureSprite = "yearslider_leftbutton"
+				quadTextureSprite = "GFX_srp_settings_slider_left"
 				position = { x = 3 y = 1 }
 				clicksound = click_scroll
 			}
 
 			increaseButton = {
 				name = "Increase"
-				quadTextureSprite = "yearslider_rightbutton"
+				quadTextureSprite = "GFX_srp_settings_slider_right"
 				position = { x = -23 y = -17 }
 				clicksound = click_scroll
 			}
@@ -1634,7 +1650,7 @@ guiTypes = {
 
 		background = {
 			name = "Background"
-			quadTextureSprite ="GFX_tiled_generic_bg_1"
+			quadTextureSprite ="GFX_srp_tile_box"
 		}
 
 		instantTextboxType = {
@@ -1666,7 +1682,7 @@ guiTypes = {
 
 		background = {
 			name = "background"
-			quadTextureSprite ="GFX_tiled_generic_bg_1"
+			quadTextureSprite ="GFX_srp_tile_box"
 		}
 
 		iconType = {
@@ -1698,7 +1714,7 @@ guiTypes = {
 
 				background = {
 					name = "background"
-					quadTextureSprite = "GFX_tiled_decisions_bg_small"
+					quadTextureSprite = "GFX_srp_tile_box"
 				}
 
 				instantTextboxType = {
@@ -1741,7 +1757,7 @@ guiTypes = {
 
 				background = {
 					name = "background"
-					quadTextureSprite ="GFX_tiled_window_1b_thin_border"
+					quadTextureSprite ="GFX_srp_tile_window"
 					position = { x = 0 y = 0 }
 				}
 
@@ -1773,102 +1789,78 @@ guiTypes = {
 
 	containerWindowType = {
 		name ="gamesetup_gameplay_settings_window"
-		position = { x=0 y=196}
-		show_position = { x=5 y =-85}
+		position = { x=-600 y=0}
+		show_position = { x=-600 y =-1510}
 		animation_type = decelerated
 		animation_time = 1000
 
-		size = {width=598 height=196}
+		size = {width=600 height=1400}
 		orientation = lower_right
-		origo = lower_right
+		origo = upper_left
 
 		Background = {
 			name = "game_settings_bg"
-			quadTextureSprite = "GFX_lobby_lower_right_sidepanel_bg"
-		}
-
-
-		buttonType = {
-			name = "custom_settings_btn"
-			position = { x = 357 y = 12 }
-			quadTextureSprite ="GFX_custom_set_button_2"
-			pdx_tooltip = FE_CUSTOM_DIFFUCULTY
+			quadTextureSprite = "GFX_srp_cs_column"
 		}
 
 		instantTextBoxType={
-			position = { x = 362 y = 18 }
-			name = "custom_text"
-			font = "hoi_20b"
-			borderSize = {x = 0 y = 0}
-			maxWidth = 230
-			maxHeight = 16
-			text = "FE_DIFFICULTY_CUSTOM_BTN"
-			format = centre
-			alwaystransparent = yes
-		}
-
-		instantTextBoxType={
-			position = {x = 9 y = 12 }
+			position = {x = 36 y = 1110 }
 			name = "difficulty_text"
-			font = "hoi_24header"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 348
+			maxWidth = 400
 			maxHeight = 16
-			text = "FE_DIFFICULTY"
-			format = center
+			text = "SRP_CS_DIFFICULTY"
+			format = left
+		}
+
+		iconType = {
+			name = "srp_cs_difficulty_rule"
+			spriteType = "GFX_srp_cs_rule"
+			position = { x = 36 y = 1132 }
 		}
 
 		checkboxType = {
 			name = "very_easy_cb"
-			position = { x=9 y=47}
-			quadTextureSprite ="GFX_difficulty_button_civilian"
-			buttonText = "FE_DIFFICULTY_EASY"
-			buttonFont = "hoi_20b"
+			position = { x=36 y=1146}
+			quadTextureSprite ="GFX_srp_cs_diff_containment"
 			clicksound = click_checkbox
 		}
 
 		checkboxType = {
 			name = "easy_cb"
-			position = { x=125 y=47}
-			quadTextureSprite ="GFX_difficulty_button_recruit"
-			buttonText = "FE_DIFFICULTY_EASY"
-			buttonFont = "hoi_20b"
+			position = { x=143 y=1146}
+			quadTextureSprite ="GFX_srp_cs_diff_breach"
 			clicksound = click_checkbox
 		}
 
 		checkboxType = {
 			name = "normal_cb"
-			position = { x=241 y=47}
-			quadTextureSprite ="GFX_difficulty_button_regular"
+			position = { x=250 y=1146}
+			quadTextureSprite ="GFX_srp_cs_diff_open_war"
 			clicksound = click_checkbox
-			buttonText = "FE_DIFFICULTY_NORMAL"
-			buttonFont = "hoi_20b"
 		}
 
 		checkboxType = {
 			name = "hard_cb"
-			position = { x=357 y=47}
-			quadTextureSprite ="GFX_difficulty_button_veteran"
-			buttonText = "FE_DIFFICULTY_HARD"
-			buttonFont = "hoi_20b"
+			position = { x=357 y=1146}
+			quadTextureSprite ="GFX_srp_cs_diff_collapse"
 			clicksound = click_checkbox
 		}
 
 		checkboxType = {
 			name = "very_hard_cb"
-			position = { x=473 y=47}
-			quadTextureSprite ="GFX_difficulty_button_elite"
-			buttonText = "FE_DIFFICULTY_VERY_HARD"
-			buttonFont = "hoi_20b"
+			position = { x=464 y=1146}
+			quadTextureSprite ="GFX_srp_cs_diff_telotic"
 			clicksound = click_checkbox
 		}
 
 		instantTextBoxType={
-			position = {x=18 y=53 }
+			position = {x=36 y=1222 }
 			name = "civilian_text"
-			font = "hoi_20b"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 115
+			maxWidth = 100
 			maxHeight = 16
 			text = "FE_DIFFICULTY_VERY_EASY"
 			format = centre
@@ -1876,11 +1868,11 @@ guiTypes = {
 		}
 
 		instantTextBoxType={
-			position = {x=133 y=53 }
+			position = {x=143 y=1222 }
 			name = "beginner_text"
-			font = "hoi_20b"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 115
+			maxWidth = 100
 			maxHeight = 16
 			text = "FE_DIFFICULTY_EASY"
 			format = centre
@@ -1888,11 +1880,11 @@ guiTypes = {
 		}
 
 		instantTextBoxType={
-			position = {x=250 y=53 }
+			position = {x=250 y=1222 }
 			name = "normal_text"
-			font = "hoi_20b"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 115
+			maxWidth = 100
 			maxHeight = 16
 			text = "FE_DIFFICULTY_NORMAL"
 			format = centre
@@ -1900,11 +1892,11 @@ guiTypes = {
 		}
 
 		instantTextBoxType={
-			position = {x=368 y=53 }
+			position = {x=357 y=1222 }
 			name = "hard_text"
-			font = "hoi_20b"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 115
+			maxWidth = 100
 			maxHeight = 16
 			text = "FE_DIFFICULTY_HARD"
 			format = centre
@@ -1912,23 +1904,30 @@ guiTypes = {
 		}
 
 		instantTextBoxType={
-			position = {x=480 y=53 }
+			position = {x=464 y=1222 }
 			name = "very_hard_text"
-			font = "hoi_20b"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 115
+			maxWidth = 100
 			maxHeight = 16
 			text = "FE_DIFFICULTY_VERY_HARD"
 			format = centre
 			alwaystransparent = yes
 		}
 
+		iconType = {
+			name = "srp_cs_ironman_row"
+			spriteType = "GFX_srp_cs_row"
+			position = { x = 36 y = 1260 }
+			alwaystransparent = yes
+		}
+
 		instantTextBoxType={
-			position = {x = 30 y = 103 }
+			position = {x = 52 y = 1268 }
 			name = "ironman_text"
 			font = "hoi_24header"
-			maxWidth = 370
-			maxHeight = 16
+			maxWidth = 440
+			maxHeight = 20
 			text = "FE_IRONMAN"
 			pdx_tooltip = "FE_IRONMAN_TOOLTIP"
 			format = left
@@ -1937,17 +1936,24 @@ guiTypes = {
 
 		checkboxType = {
 			name = "ironman_cb"
-			position = { x=530 y =101}
-			quadTextureSprite ="GFX_generic_checkbox"
+			position = { x=524 y =1264}
+			quadTextureSprite ="GFX_srp_settings_checkbox"
 			clicksound = click_checkbox
 		}
 
+		iconType = {
+			name = "srp_cs_historical_row"
+			spriteType = "GFX_srp_cs_row"
+			position = { x = 36 y = 1306 }
+			alwaystransparent = yes
+		}
+
 		instantTextBoxType={
-			position = {x = 30 y = 148 }
+			position = {x = 52 y = 1314 }
 			name = "historical_text"
 			font = "hoi_24header"
-			maxWidth = 370
-			maxHeight = 16
+			maxWidth = 440
+			maxHeight = 20
 			text = "FE_HISTORICAL"
 			pdx_tooltip = "FE_HISTORICAL_TOOLTIP"
 			format = left
@@ -1956,9 +1962,28 @@ guiTypes = {
 
 		checkboxType = {
 			name = "historical_cb"
-			position = { x=530 y =145}
-			quadTextureSprite ="GFX_generic_checkbox"
+			position = { x=524 y =1310}
+			quadTextureSprite ="GFX_srp_settings_checkbox"
 			clicksound = click_checkbox
+		}
+
+		buttonType = {
+			name = "custom_settings_btn"
+			position = { x = 36 y = 1356 }
+			quadTextureSprite ="GFX_srp_lobby_button_grey_528"
+			pdx_tooltip = FE_CUSTOM_DIFFUCULTY
+		}
+
+		instantTextBoxType={
+			position = { x = 36 y = 1366 }
+			name = "custom_text"
+			font = "hoi_20b"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 528
+			maxHeight = 16
+			text = "FE_DIFFICULTY_CUSTOM_BTN"
+			format = centre
+			alwaystransparent = yes
 		}
 	}
 
@@ -1977,7 +2002,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				spriteType ="GFX_tiled_bg"
+				spriteType ="GFX_srp_tile_window"
 			}
 
 			instantTextBoxType = {
@@ -2000,6 +2025,27 @@ guiTypes = {
 		size = { width=100% height =100%}
 		clipping = no
 
+		iconType = {
+			name = "srp_cs_vig_left"
+			spriteType = "GFX_srp_cs_vig_left"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_cs_vig_top"
+			spriteType = "GFX_srp_cs_vig_top"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_cs_vig_bottom"
+			spriteType = "GFX_srp_cs_vig_bottom"
+			position = { x = 0 y = -110 }
+			Orientation = "LOWER_LEFT"
+			alwaystransparent = yes
+		}
+
+
 		containerWindowType = {
 			name ="top"
 			position = { x=0 y = -80}
@@ -2015,9 +2061,21 @@ guiTypes = {
                 Background =
                 {
                     name ="top_bg"
-                    spriteType = "GFX_tiled_frontend_upper_bar"
+                    spriteType = "GFX_srp_blank"
                     position = { x=-10 y=0 }
                 }
+			}
+
+			containerWindowType = {
+				name = "srp_cs_column_top"
+				position = { x = -600 y = -10 }
+				size = { width = 600 height = 160 }
+				Orientation = UPPER_RIGHT
+				clipping = no
+				background = {
+					name = "srp_cs_column_top_bg"
+					quadTextureSprite = "GFX_srp_cs_column"
+				}
 			}
 
 			containerWindowType = {
@@ -2031,14 +2089,14 @@ guiTypes = {
 
 				iconType ={
 					name ="menu_top_date_bg"
-					spriteType = "GFX_menu_top_bg_bg"
-					position = { x= -196 y = 54 }
+					spriteType = "GFX_srp_cs_scenario"
+					position = { x= -230 y = 60 }
 				}
 
 				instantTextBoxType = {
 					name = "date"
-					position = { x = -184 y = 65 }
-					font = "hoi_24header"
+					position = { x = -180 y = 74 }
+					font = "hoi_18mbs"
 					borderSize = {x = 4 y = 4}
 					text = "Pikku Saippuakauppias Itkee!!"
 					maxWidth = 360
@@ -2048,7 +2106,7 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "name"
-					position = { x = -184 y = 85 }
+					position = { x = -180 y = 100 }
 					font = "hoi_24header"
 					borderSize = {x = 4 y = 4}
 					text = "Pikku Saippuakauppias Itkee!!"
@@ -2060,17 +2118,17 @@ guiTypes = {
 
 				ButtonType = {
 					name = "scenario_button"
-					position = { x = -135 y = 115 }
-					quadTextureSprite ="GFX_button_261x34"
+					position = { x = -100 y = 144 }
+					quadTextureSprite ="GFX_srp_lobby_button_purple_200"
 					buttonText = "FE_CHANGE_SCENARIO"
-					buttonFont = "hoi_20b"
+					buttonFont = "hoi_18mbs"
 					clicksound = click_ok
 					shortcut = "c"
 				}
 
 				buttonType = {
 					name = "mapmode_button_1"
-					position = { x=-40 y=185 }
+					position = { x=-40 y=225 }
 					quadTextureSprite ="GFX_lobby_country_mapmode_strip"
 					clicksound = land_mapmode
 					shortcut = "F1"
@@ -2081,7 +2139,7 @@ guiTypes = {
 				}
 				buttonType = {
 					name = "mapmode_button_1_s"
-					position = { x=-40 y=185 }
+					position = { x=-40 y=225 }
 					quadTextureSprite ="GFX_lobby_country_mapmode_strip_selected"
 					shortcut = "F1"
 					pdx_tooltip = "MAPMODE_DEFAULT"
@@ -2092,7 +2150,7 @@ guiTypes = {
 
 				buttonType = {
 					name = "mapmode_button_2"
-					position = { x=30 y=185 }
+					position = { x=30 y=225 }
 					quadTextureSprite ="GFX_lobby_country_mapmode_strip"
 					clicksound = land_mapmode
 					shortcut = "F2"
@@ -2102,7 +2160,7 @@ guiTypes = {
 				}
 				buttonType = {
 					name = "mapmode_button_2_s"
-					position = { x=30 y=185 }
+					position = { x=30 y=225 }
 					quadTextureSprite ="GFX_lobby_country_mapmode_strip_selected"
 					shortcut = "F2"
 					pdx_tooltip = "MAPMODE_PLAYERS"
@@ -2114,8 +2172,8 @@ guiTypes = {
 
 			ButtonType = {
 				name = "interesting_countries_button"
-				position = { x = 40 y = 40 }
-				quadTextureSprite ="GFX_button_261x34"
+				position = { x = 24 y = 54 }
+				quadTextureSprite ="GFX_srp_lobby_button_teal_261"
 				buttonText = "FE_INTERESTING_COUNTRIES"
 				buttonFont = "hoi_20b"
 				Orientation = "UPPER_LEFT"
@@ -2126,8 +2184,8 @@ guiTypes = {
 
 			ButtonType = {
 				name = "randomize_country_button"
-				position = { x = 40 y = 75 }
-				quadTextureSprite ="GFX_button_261x34"
+				position = { x = 24 y = 96 }
+				quadTextureSprite ="GFX_srp_lobby_button_amber_261"
 				buttonText = "FE_RANDOMIZE_COUNTRY"
 				buttonFont = "hoi_20b"
 				Orientation = "UPPER_LEFT"
@@ -2138,7 +2196,7 @@ guiTypes = {
 
 			ButtonType = {
 				name = "observer_button"
-				position = { x = 320 y = 49 }
+				position = { x = 300 y = 62 }
 				quadTextureSprite ="GFX_observer_button"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_default
@@ -2149,14 +2207,14 @@ guiTypes = {
 			iconType ={
 				name ="observer_button_overlay"
 				spriteType = "GFX_observer_button_overlay"
-				position = { x = 320 y = 49 }
+				position = { x = 300 y = 62 }
 				Orientation = "UPPER_LEFT"
 				scale = 0.8
 				alwaystransparent = yes
 			}
 
 			ButtonType = {
-				position = { x= -449 y = 48 }
+				position = { x= -564 y = 60 }
 				name = "player_shield"
 				quadTextureSprite ="GFX_player_flag"
 				Orientation = "UPPER_RIGHT"
@@ -2164,36 +2222,43 @@ guiTypes = {
 
 			iconType ={
 				name ="large_flag_frame"
-				spriteType = "GFX_large_flag_frame"
-				position = { x= -454 y = 45 }
+				spriteType = "GFX_srp_cs_flag_edge"
+				position = { x= -565 y = 59 }
 				Orientation = "UPPER_RIGHT"
 			}
 
 			iconType ={
 				name ="selected_nation_label_bg"
-				spriteType = "GFX_generic_bg"
+				spriteType = "GFX_srp_blank"
 				position = { x= -342 y = 46 }
 				Orientation = "UPPER_RIGHT"
 			}
 
 			instantTextBoxType = {
 				name = "selected_nation_label"
-				position = { x = -337 y = 55 }
+				position = { x = -460 y = 72 }
 				textureFile = ""
-				font = "hoi_20bs"
+				font = "hoi_36header"
 				borderSize = {x = 0 y = 0}
 				text = "FE_NO_COUNTRY_SELECTED"
-				maxWidth = 258
-				maxHeight = 40
+				maxWidth = 380
+				maxHeight = 34
 				fixedsize = yes
-				format = centre
+				format = left
 				Orientation = "UPPER_RIGHT"
 			}
 
 			ButtonType = {
-				position = { x= -59 y = 45 }
+				position = { x= -72 y = 70 }
 				name = "extended_country_button"
-				quadTextureSprite ="GFX_extended_country_button"
+				quadTextureSprite ="GFX_srp_cs_extend"
+				Orientation = "UPPER_RIGHT"
+			}
+
+			iconType = {
+				name = "srp_cs_header_rule"
+				spriteType = "GFX_srp_cs_rule_head"
+				position = { x = -564 y = 136 }
 				Orientation = "UPPER_RIGHT"
 			}
 
@@ -2213,15 +2278,43 @@ guiTypes = {
                 size = { width=102% height=100% }
                 Background ={
                     name ="bottom_win"
-                    spriteType = "GFX_tiled_frontend_lower_bar"
+                    spriteType = "GFX_srp_blank"
                     position = { x=-10 y =0}
                 }
+			}
+
+			containerWindowType = {
+				name = "srp_cs_column_bottom"
+				position = { x = -600 y = -140 }
+				size = { width = 600 height = 140 }
+				Orientation = LOWER_RIGHT
+				clipping = no
+				background = {
+					name = "srp_cs_column_bottom_bg"
+					quadTextureSprite = "GFX_srp_cs_column"
+				}
+			}
+
+			iconType = {
+				name = "srp_cs_corner_growth"
+				spriteType = "GFX_srp_cs_corner_growth"
+				position = { x = 0 y = -468 }
+				Orientation = "LOWER_LEFT"
+				alwaystransparent = yes
+			}
+
+			iconType = {
+				name = "srp_cs_edge_growth"
+				spriteType = "GFX_srp_cs_edge_growth"
+				position = { x = -760 y = -788 }
+				Orientation = "LOWER_RIGHT"
+				alwaystransparent = yes
 			}
 
 			ButtonType = {
 				name = "back_button"
 				position = { x = 20 y = 40 }
-				quadTextureSprite ="GFX_button_148x34"
+				quadTextureSprite ="GFX_srp_lobby_button_red_148"
 				buttonText = "MAIN_MENU_BACK"
 				buttonFont = "hoi_20b"
 				Orientation = "UPPER_LEFT"
@@ -2233,7 +2326,7 @@ guiTypes = {
 			ButtonType = {
 				name = "load_button"
 				position = { x = 180 y = 40 }
-				quadTextureSprite ="GFX_button_148x34"
+				quadTextureSprite ="GFX_srp_lobby_button_blue_148"
 				buttonText = "MENU_BAR_LOAD"
 				buttonFont = "hoi_20b"
 				Orientation = "UPPER_LEFT"
@@ -2245,7 +2338,7 @@ guiTypes = {
 			ButtonType = {
 				name = "options_button"
 				position = { x = 340 y = 40 }
-				quadTextureSprite ="GFX_button_148x34"
+				quadTextureSprite ="GFX_srp_lobby_button_grey_148"
 				buttonText = "OPTIONS"
 				buttonFont = "hoi_20b"
 				Orientation = "UPPER_LEFT"
@@ -2256,15 +2349,15 @@ guiTypes = {
 
 			iconType = {
 				name = "enabled_achievement_icons"
-				position = { x = -344 y = -115 }
+				position = { x = -564 y = -135 }
 				quadTextureSprite ="GFX_enabled_achievement_icons"
 				Orientation = "LOWER_RIGHT"
 			}
 
 			ButtonType = {
 				name = "play_button"
-				position = { x = -262 y = -100 }
-				quadTextureSprite ="GFX_play_button"
+				position = { x = -480 y = -124 }
+				quadTextureSprite ="GFX_srp_cs_start"
 				buttonText = "FE_START"
 				buttonFont = "hoi_30header"
 				Orientation = "LOWER_RIGHT"
@@ -2273,23 +2366,29 @@ guiTypes = {
 
 			ButtonType = {
 				name = "play_button_ready"
-				position = { x = -262 y = -100 }
-				spriteType ="GFX_play_button_ready"
+				position = { x = -480 y = -124 }
+				spriteType ="GFX_srp_cs_start"
 				buttonText = "READY"
 				buttonFont = "hoi_30header"
 				Orientation = "LOWER_RIGHT"
 				shortcut = "RETURN"
-				frame = 1
 			}
 
 			iconType = {
 				name = "play_button_checkbox"
-				position = { x = -74 y = -85 }
-				quadTextureSprite ="GFX_generic_checkbox2"
+				position = { x = -80 y = -107 }
+				quadTextureSprite ="GFX_srp_settings_checkbox"
 				Orientation = "LOWER_RIGHT"
 				alwaystransparent = yes
 			}
 
+		}
+
+		iconType = {
+			name = "srp_cs_grain"
+			spriteType = "GFX_srp_cs_grain"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
 		}
 	}
 }
