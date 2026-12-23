@@ -33,6 +33,20 @@ SRP_recompute_infestation_derived = {
 
 	set_variable = { var = iris_infestation_decay value = iris_infestation_level }
 	multiply_variable = { var = iris_infestation_decay value = 0.008 }
+
+	set_variable = { var = iris_beckon_idle value = 0 }
+	set_temp_variable = { beckon_made = building_level@beckon_cluster }
+	multiply_temp_variable = { beckon_made = 3 }
+	add_to_temp_variable = { beckon_made = building_level@coastal_beckon }
+	if = {
+		limit = { check_variable = { beckon_made > 0 } }
+		set_temp_variable = { all_made = beckon_made }
+		add_to_temp_variable = { all_made = building_level@industrial_complex }
+		add_to_temp_variable = { all_made = building_level@arms_factory }
+		add_to_temp_variable = { all_made = building_level@dockyard }
+		subtract_from_variable = { var = iris_beckon_idle value = beckon_made }
+		divide_variable = { var = iris_beckon_idle value = all_made }
+	}
 }
 
 SRP_restamp_infestation_modifier = {
@@ -168,6 +182,7 @@ IRS_stamp_lineage_by_difficulty = {
 		add_ideas = IRS_archetype_telotic_spirit
 	}
 	set_country_flag = IRS_lineage_resolved
+	mark_focus_tree_layout_dirty = yes
 
 	if = {
 		limit = { has_country_flag = IRS_archetype_telotic }
@@ -227,6 +242,8 @@ IRS_resolve_lineage = {
 		add_ideas = IRS_archetype_tromos_spirit
 		set_country_flag = IRS_lineage_resolved
 	}
+	mark_focus_tree_layout_dirty = yes
+
 	if = {
 		limit = { NOT = { has_country_flag = IRS_lineage_resolved } }
 		set_country_flag = IRS_archetype_iris
@@ -256,6 +273,7 @@ IRS_perform_emergence = {
 			}
 			IRS_resolve_lineage = yes
 		}
+		SRP_hive_starting_doctrine = yes
 
 		transfer_state = 274
 		transfer_state = 558
@@ -272,8 +290,32 @@ IRS_perform_emergence = {
 		add_state_core = 901
 		add_state_core = 902
 
-		set_capital = { state = 274 }
+		set_capital = {
+			state = 274
+			remember_old_capital = no
+		}
 
+		if = {
+			limit = { NOT = { has_template = "Inborn Swarm" } }
+			division_template = {
+				name = "Inborn Swarm"
+				force_allow_recruiting = yes
+				regiments = {
+					rupter_pack = { x = 0 y = 0 }
+					rupter_pack = { x = 0 y = 1 }
+					rupter_pack = { x = 0 y = 2 }
+					rupter_pack = { x = 0 y = 3 }
+					rupter_pack = { x = 1 y = 0 }
+					rupter_pack = { x = 1 y = 1 }
+					rupter_pack = { x = 1 y = 2 }
+					rupter_pack = { x = 1 y = 3 }
+					rupter_pack = { x = 2 y = 0 }
+					rupter_pack = { x = 2 y = 1 }
+					rupter_pack = { x = 2 y = 2 }
+					rupter_pack = { x = 2 y = 3 }
+				}
+			}
+		}
 		load_oob = "IRS_2020"
 
 		if = {
@@ -338,7 +380,9 @@ IRS_perform_emergence = {
 			902 = { add_building_construction = { type = beckon_cluster level = 1 instant_build = yes } }
 		}
 
-		news_event = { id = world.30 days = 1 }
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|arrival" }
+		set_temp_variable = { srp_super_id = 1 }
+		SRP_super_event = yes
 		add_named_threat = { threat = 5 name = SRP_threat_iris_arrival }
 		if = {
 			limit = {

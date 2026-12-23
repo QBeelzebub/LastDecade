@@ -1,0 +1,35 @@
+add_namespace = srp_cyber
+
+country_event = {
+	id = srp_cyber.1
+	title = srp_cyber.1.t
+	desc = srp_cyber.1.d
+	picture = GFX_report_event_ow_ai
+	is_triggered_only = yes
+
+	option = {
+		name = srp_cyber.1.a
+		ai_chance = { base = 60 }
+		add_stability = -0.01
+	}
+	option = {
+		name = srp_cyber.1.b
+		ai_chance = { base = 40 }
+		add_political_power = -15
+		FROM = { add_opinion_modifier = { target = ROOT modifier = srp_cyber_accused } }
+		add_opinion_modifier = { target = FROM modifier = srp_cyber_accused }
+	}
+}
+
+country_event = {
+	id = srp_cyber.2
+	title = srp_cyber.2.t
+	desc = srp_cyber.2.d
+	picture = GFX_report_event_ow_ai
+	is_triggered_only = yes
+
+	option = {
+		name = srp_cyber.2.a
+		add_opinion_modifier = { target = FROM modifier = srp_cyber_accused }
+	}
+}

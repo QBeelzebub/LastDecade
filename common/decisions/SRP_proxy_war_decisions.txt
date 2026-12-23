@@ -3,17 +3,24 @@ SRP_situation = {
 
 	USA_stoke_ef_separatism = {
 		priority = 58
-		icon = generic_political_actions
+		icon = GFX_decision_srp_unrest
 
 		allowed = {
 			original_tag = USA
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			country_exists = EFH
 			NOT = { has_war_with = EFH }
+			OR = {
+				has_active_mission = LD_second_summit_clock
+				has_active_mission = LD_third_summit_clock
+				has_active_mission = LD_fourth_summit_clock
+				has_active_mission = LD_fifth_summit_clock
+				check_variable = { EFH_USA_escalation > 37 }
+				check_variable = { EFH_USA_escalation < 33 }
+			}
 		}
 
 		available = {
@@ -60,14 +67,13 @@ SRP_situation = {
 
 	USA_fund_ha_lobbying_external = {
 		priority = 57
-		icon = generic_political_actions
+		icon = GFX_decision_srp_company
 
 		allowed = {
 			original_tag = USA
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			country_exists = EFH
 			NOT = { has_war_with = EFH }
@@ -104,14 +110,13 @@ SRP_situation = {
 
 	EFH_back_us_credibility = {
 		priority = 58
-		icon = generic_political_actions
+		icon = GFX_decision_srp_podium
 
 		allowed = {
 			original_tag = EFH
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			country_exists = USA
 			NOT = { has_war_with = USA }
@@ -148,18 +153,25 @@ SRP_situation = {
 
 	EFH_undermine_us_narrative = {
 		priority = 57
-		icon = generic_political_actions
+		icon = GFX_decision_srp_outcry
 
 		allowed = {
 			original_tag = EFH
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			country_exists = USA
 			NOT = { has_war_with = USA }
 			NOT = { has_country_flag = USA_summit_cooperative_posture }
+			OR = {
+				has_active_mission = LD_second_summit_clock
+				has_active_mission = LD_third_summit_clock
+				has_active_mission = LD_fourth_summit_clock
+				has_active_mission = LD_fifth_summit_clock
+				check_variable = { EFH_USA_escalation > 37 }
+				check_variable = { EFH_USA_escalation < 33 }
+			}
 		}
 
 		available = {
@@ -195,14 +207,13 @@ SRP_situation = {
 
 	EFH_establish_atlantic_network = {
 		priority = 56
-		icon = generic_political_actions
+		icon = GFX_decision_srp_spy
 
 		allowed = {
 			original_tag = EFH
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_us_intel_ops_unlocked
 			country_exists = USA
@@ -249,14 +260,13 @@ SRP_situation = {
 
 	EFH_intel_procurement_espionage = {
 		priority = 55
-		icon = generic_political_actions
+		icon = GFX_decision_srp_steal
 
 		allowed = {
 			original_tag = EFH
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_atlantic_network_active
 			country_exists = USA
@@ -307,14 +317,13 @@ SRP_situation = {
 
 	EFH_intel_canadian_listening_posts = {
 		priority = 54
-		icon = generic_political_actions
+		icon = GFX_decision_srp_geophone
 
 		allowed = {
 			original_tag = EFH
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_atlantic_network_active
 			has_country_flag = EFH_northern_intel_groundwork
@@ -349,10 +358,21 @@ SRP_situation = {
 
 	SRP_diplomatic_outreach = {
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_standoff }
+			OR = {
+				AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+			}
+			OR = {
+				has_active_mission = LD_second_summit_clock
+				has_active_mission = LD_third_summit_clock
+				has_active_mission = LD_fourth_summit_clock
+				has_active_mission = LD_fifth_summit_clock
+				check_variable = { EFH_USA_escalation > 37 }
+				check_variable = { EFH_USA_escalation < 33 }
+			}
 		}
 		priority = 60
-		icon = generic_political_actions
+		icon = GFX_decision_srp_channel
 
 		allowed = {
 			OR = { original_tag = EFH original_tag = USA }
@@ -400,10 +420,21 @@ SRP_situation = {
 
 	SRP_proxy_theater = {
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_standoff }
+			OR = {
+				AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+			}
+			OR = {
+				has_active_mission = LD_second_summit_clock
+				has_active_mission = LD_third_summit_clock
+				has_active_mission = LD_fourth_summit_clock
+				has_active_mission = LD_fifth_summit_clock
+				check_variable = { EFH_USA_escalation > 37 }
+				check_variable = { EFH_USA_escalation < 33 }
+			}
 		}
 		priority = 60
-		icon = generic_political_actions
+		icon = GFX_decision_srp_volunteer
 
 		allowed = {
 			OR = { original_tag = EFH original_tag = USA }
@@ -439,10 +470,21 @@ SRP_situation = {
 
 	SRP_economic_pressure = {
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_standoff }
+			OR = {
+				AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+			}
+			OR = {
+				has_active_mission = LD_second_summit_clock
+				has_active_mission = LD_third_summit_clock
+				has_active_mission = LD_fourth_summit_clock
+				has_active_mission = LD_fifth_summit_clock
+				check_variable = { EFH_USA_escalation > 37 }
+				check_variable = { EFH_USA_escalation < 33 }
+			}
 		}
 		priority = 60
-		icon = generic_political_actions
+		icon = GFX_decision_srp_slump
 
 		allowed = {
 			OR = { original_tag = EFH original_tag = USA }

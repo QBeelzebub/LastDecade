@@ -1,0 +1,17 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = {
+					is_ai = no
+					NOT = { has_country_flag = LD_briefing_seen }
+				}
+				set_country_flag = LD_briefing_seen
+				set_variable = { LD_briefing_tab = 1 }
+				set_variable = { LD_briefing_entry = 1 }
+				LD_briefing_refresh_frames = yes
+				set_country_flag = LD_briefing_open
+			}
+		}
+	}
+}

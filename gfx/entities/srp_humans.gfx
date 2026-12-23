@@ -1,0 +1,209 @@
+objectTypes = {
+	pdxmesh = {
+		name = "srp_mbt_mesh"
+		file = "gfx/models/srp/mbt2.mesh"
+		animation = { id = "idle"	type = "srp_mbt_idle_animation" }
+		animation = { id = "move"	type = "srp_mbt_move_animation" }
+		animation = { id = "attack"	type = "srp_mbt_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_ifv_mesh"
+		file = "gfx/models/srp/ifv2.mesh"
+		animation = { id = "idle"	type = "srp_ifv_idle_animation" }
+		animation = { id = "move"	type = "srp_ifv_move_animation" }
+		animation = { id = "attack"	type = "srp_ifv_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_truck_mesh"
+		file = "gfx/models/srp/truck2.mesh"
+		animation = { id = "idle"	type = "srp_truck_idle_animation" }
+		animation = { id = "move"	type = "srp_truck_move_animation" }
+		animation = { id = "attack"	type = "srp_truck_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_spg_mesh"
+		file = "gfx/models/srp/spg.mesh"
+		animation = { id = "idle"	type = "srp_spg_idle_animation" }
+		animation = { id = "move"	type = "srp_spg_move_animation" }
+		animation = { id = "attack"	type = "srp_spg_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_armoured_car_mesh"
+		file = "gfx/models/srp/armoured_car.mesh"
+		animation = { id = "idle"	type = "srp_armoured_car_idle_animation" }
+		animation = { id = "move"	type = "srp_armoured_car_move_animation" }
+		animation = { id = "attack"	type = "srp_armoured_car_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_mlrs_mesh"
+		file = "gfx/models/srp/mlrs.mesh"
+		animation = { id = "idle"	type = "srp_mlrs_idle_animation" }
+		animation = { id = "move"	type = "srp_mlrs_move_animation" }
+		animation = { id = "attack"	type = "srp_mlrs_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_air_defence_mesh"
+		file = "gfx/models/srp/air_defence.mesh"
+		animation = { id = "idle"	type = "srp_air_defence_idle_animation" }
+		animation = { id = "move"	type = "srp_air_defence_move_animation" }
+		animation = { id = "attack"	type = "srp_air_defence_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_howitzer_mesh"
+		file = "gfx/models/srp/howitzer.mesh"
+		animation = { id = "idle"	type = "srp_howitzer_idle_animation" }
+		animation = { id = "attack"	type = "srp_howitzer_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_soldier_mesh"
+		file = "gfx/models/srp/soldier2.mesh"
+		animation = { id = "idle"	type = "GER_infantry_rifle_idle_animation" }
+		animation = { id = "attack"	type = "GER_infantry_rifle_attack_animation" }
+		animation = { id = "support_attack"	type = "GER_infantry_rifle_support_attack_animation" }
+		animation = { id = "charge_rifle"	type = "GER_infantry_rifle_charge_animation" }
+		animation = { id = "charge_rifle_shoot"	type = "GER_infantry_rifle_charge_shoot_animation" }
+		animation = { id = "move"	type = "GER_infantry_rifle_moving_animation" }
+		animation = { id = "march_move"	type = "GER_infantry_rifle_march_animation" }
+		animation = { id = "retreat"	type = "GER_infantry_rifle_retreat_animation" }
+		animation = { id = "death"	type = "GER_infantry_rifle_death_animation" }
+		animation = { id = "long_idle02"	type = "GER_infantry_rifle_long_idle_02_animation" }
+		animation = { id = "long_idle04"	type = "GER_infantry_rifle_long_idle_04_animation" }
+		animation = { id = "training"	type = "GER_infantry_idle_training_animation" }
+		animation = { id = "jumping_jacks"	type = "GER_infantry_jumping_jacks_animation" }
+		animation = { id = "pushup"	type = "GER_infantry_pushup_animation" }
+		animation = { id = "guard_rifle"	type = "GER_infantry_guard_rifle_animation" }
+		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_soldier_rifle_mesh"
+		file = "gfx/models/srp/soldier2_rifle.mesh"
+	}
+
+	pdxmesh = {
+		name = "srp_double_mesh"
+		file = "gfx/models/srp/double.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_darkbird_mesh"
+		file = "gfx/models/srp/darkbird.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_hurricane_mesh"
+		file = "gfx/models/srp/hurricane.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_gunship_mesh"
+		file = "gfx/models/srp/gunship2.mesh"
+		animation = { id = "idle"	type = "srp_gunship_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_utility_mesh"
+		file = "gfx/models/srp/utility.mesh"
+		animation = { id = "idle"	type = "srp_utility_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_bomber_mesh"
+		file = "gfx/models/srp/bomber.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_ucav_mesh"
+		file = "gfx/models/srp/ucav.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_airlifter_mesh"
+		file = "gfx/models/srp/airlifter.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_crane_mesh"
+		file = "gfx/models/srp/crane.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_raider_mesh"
+		file = "gfx/models/srp/raider2.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_eagle_mesh"
+		file = "gfx/models/srp/eagle.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_long_mesh"
+		file = "gfx/models/srp/long.mesh"
+		animation = { id = "idle"	type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_destroyer_mesh"
+		file = "gfx/models/srp/destroyer2.mesh"
+		animation = { id = "idle"	type = "generic_destroyer_idle_animation" }
+		animation = { id = "attack"	type = "generic_destroyer_attack_animation" }
+		animation = { id = "defend"	type = "generic_destroyer_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_destroyer_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_destroyer_defend_animation" }
+		animation = { id = "death"	type = "generic_destroyer_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_battleship_ship_mesh"
+		file = "gfx/models/srp/battleship_ship2.mesh"
+		animation = { id = "idle"	type = "generic_battleship_idle_animation" }
+		animation = { id = "attack"	type = "generic_battleship_attack_animation" }
+		animation = { id = "defend"	type = "generic_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_battleship_defend_animation" }
+		animation = { id = "death"	type = "generic_battleship_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_attack_sub_mesh"
+		file = "gfx/models/srp/attack_sub.mesh"
+		animation = { id = "idle"	type = "ship_hull_cruiser_submarine_idle_animation" }
+		animation = { id = "attack"	type = "ship_hull_cruiser_submarine_attack_animation" }
+		animation = { id = "defend"	type = "ship_hull_cruiser_submarine_defend_animation" }
+		animation = { id = "damaged_attack"	type = "ship_hull_cruiser_submarine_attack_animation" }
+		animation = { id = "damaged_defend"	type = "ship_hull_cruiser_submarine_defend_animation" }
+		animation = { id = "death"	type = "ship_hull_cruiser_submarine_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_carrier_ship_mesh"
+		file = "gfx/models/srp/carrier_ship2.mesh"
+		animation = { id = "idle"	type = "ship_hull_super_carrier_idle_animation" }
+		animation = { id = "death"	type = "ship_hull_super_carrier_death_animation" }
+	}
+}

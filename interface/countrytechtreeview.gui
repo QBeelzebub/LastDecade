@@ -229,7 +229,7 @@ guiTypes = {
 			}
 
 			gridboxtype = {
-				name = "srp_ap_suppression_tree"
+				name = "srp_chemical_suppression_tree"
 				position = { x = 140 y = 170 }
 				size = { width = 1890 height = 45 }
 				slotsize = { width = 70 height = 45 }
@@ -237,7 +237,7 @@ guiTypes = {
 			}
 
 			gridboxtype = {
-				name = "srp_drone_infantry_tree"
+				name = "srp_drone_infantry_1_tree"
 				position = { x = 140 y = 170 }
 				size = { width = 1890 height = 45 }
 				slotsize = { width = 70 height = 45 }
@@ -1571,65 +1571,13 @@ guiTypes = {
 			}
 
 				instantTextBoxType = {
-					name = "naval_year1"
-					position = { x = 210 y = 20 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "2018"
-					maxWidth = 170
-					maxHeight = 32
-					format = left
-					Orientation = "UPPER_LEFT"
-				}
-
-				instantTextBoxType = {
-					name = "naval_year2"
-					position = { x = 630 y = 20 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "2021"
-					maxWidth = 170
-					maxHeight = 32
-					format = left
-					Orientation = "UPPER_LEFT"
-				}
-
-				instantTextBoxType = {
-					name = "naval_year3"
-					position = { x = 1050 y = 20 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "2023"
-					maxWidth = 170
-					maxHeight = 32
-					format = left
-					Orientation = "UPPER_LEFT"
-				}
-
-				instantTextBoxType = {
-					name = "naval_year4"
-					position = { x = 1470 y = 20 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "2027"
-					maxWidth = 170
-					maxHeight = 32
-					format = left
-					Orientation = "UPPER_LEFT"
-				}
-
-				instantTextBoxType = {
 					name = "naval_subtitle_destroyer"
-					position = { x = 30 y = 55 }
+					position = { x = 26 y = 104 }
 					textureFile = ""
-					font = "hoi_33"
+					font = "hoi_24header"
 					borderSize = {x = 0 y = 4}
 					text = "NAVAL_TITLE_DESTROYERS"
-					maxWidth = 600
+					maxWidth = 330
 					maxHeight = 62
 					format = left
 					Orientation = "UPPER_LEFT"
@@ -1637,41 +1585,13 @@ guiTypes = {
 				}
 
 				instantTextBoxType = {
-					name = "naval_subtitle_cruiser"
-					position = { x = 30 y = 310 }
-					textureFile = ""
-					font = "hoi_33"
-					borderSize = {x = 0 y = 4}
-					text = "NAVAL_TITLE_CRUISERS"
-					maxWidth = 600
-					maxHeight = 62
-					format = left
-					Orientation = "UPPER_LEFT"
-					pdx_tooltip = "both_cruisers_desc"
-				}
-
-				instantTextBoxType = {
-					name = "naval_subtitle_armor"
-					position = { x = 30 y = 425 }
-					textureFile = ""
-					font = "hoi_33"
-					borderSize = {x = 0 y = 4}
-					text = "NAVAL_TITLE_ARMOR"
-					maxWidth = 600
-					maxHeight = 62
-					format = left
-					Orientation = "UPPER_LEFT"
-					pdx_tooltip = "armor_desc"
-				}
-
-				instantTextBoxType = {
 					name = "naval_subtitle_battleship"
-					position = { x = 30 y = 545 }
+					position = { x = 1376 y = 104 }
 					textureFile = ""
-					font = "hoi_33"
+					font = "hoi_24header"
 					borderSize = {x = 0 y = 4}
 					text = "NAVAL_TITLE_BATTLESHIPS"
-					maxWidth = 600
+					maxWidth = 330
 					maxHeight = 62
 					format = left
 					Orientation = "UPPER_LEFT"
@@ -1680,12 +1600,12 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "naval_subtitle_carrier"
-					position = { x = 30 y = 660 }
+					position = { x = 476 y = 104 }
 					textureFile = ""
-					font = "hoi_33"
+					font = "hoi_24header"
 					borderSize = {x = 0 y = 4}
 					text = "NAVAL_TITLE_CARRIERS"
-					maxWidth = 600
+					maxWidth = 330
 					maxHeight = 62
 					format = left
 					Orientation = "UPPER_LEFT"
@@ -1694,12 +1614,12 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "naval_subtitle_sub"
-					position = { x = 30 y = 835 }
+					position = { x = 926 y = 104 }
 					textureFile = ""
-					font = "hoi_33"
+					font = "hoi_24header"
 					borderSize = {x = 0 y = 4}
 					text = "NAVAL_TITLE_SUBMARINES"
-					maxWidth = 600
+					maxWidth = 330
 					maxHeight = 62
 					format = left
 					Orientation = "UPPER_LEFT"
@@ -3103,7 +3023,7 @@ guiTypes = {
 			buttonType = {
 				position = { x = 823 y = 0 }
 				name = "parasite_folder_tab"
-				quadTextureSprite = "GFX_industry_folder_tab"
+				quadTextureSprite = "GFX_parasite_folder_tab"
 				frame = 1
 				clicksound = ui_research_tab_industry
 			}
@@ -3118,7 +3038,7 @@ guiTypes = {
 			buttonType = {
 				position = { x = 912 y = 0 }
 				name = "parasite_industry_folder_tab"
-				quadTextureSprite = "GFX_industry_folder_tab"
+				quadTextureSprite = "GFX_parasite_industry_folder_tab"
 				frame = 1
 				clicksound = ui_research_tab_industry
 			}
@@ -3231,7 +3151,7 @@ guiTypes = {
 				name = "tech_info_special_description"
 				position = { x = 0 y = 0 }
 				textureFile = ""
-				font = "hoi4_typewriter16_inverted"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = "BABALKBLLALBLAL"
 				maxWidth = 495
@@ -3248,7 +3168,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite ="GFX_tiled_paper_bg"
+				quadTextureSprite ="GFX_tiled_paper_bg2"
 			}
 
 		}
@@ -3399,7 +3319,7 @@ guiTypes = {
 			instantTextboxType = {
 				name = "tech_info_special_description"
 				position = { x = 10 y = 14 }
-				font = "hoi4_typewriter16_inverted"
+				font = "hoi_16mbs"
 				maxWidth = 464
 			}
 
@@ -3410,7 +3330,7 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite ="GFX_tiled_paper_bg"
+				quadTextureSprite ="GFX_tiled_paper_bg2"
 			}
 
 		}
@@ -5194,7 +5114,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "label"
 			position = { x = 10 y = 5 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			text = ""
 			maxWidth = 200
 			maxHeight = 20
@@ -5244,7 +5164,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "label"
 			position = { x = 10 y = 5 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			text = ""
 			maxWidth = 200
 			maxHeight = 20
@@ -5294,7 +5214,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "label"
 			position = { x = 10 y = 5 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			text = ""
 			maxWidth = 200
 			maxHeight = 20
@@ -5311,7 +5231,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "subunit_name"
 			position = { x = 160 y = 25 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			text = "Where is the name?"
 			maxWidth = 300
 			maxHeight = 20
@@ -5359,7 +5279,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "label"
 			position = { x = 55 y = 25 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			text = ""
 			maxWidth = 380
 			maxHeight = 20
@@ -5409,7 +5329,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "label"
 			position = { x = 120 y = -20 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			text = ""
 			maxWidth = 200
 			maxHeight = 20
@@ -5446,7 +5366,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "name"
 			position = { x = -5 y = 12 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			text = "name"
 			maxWidth = 160
 			maxHeight = 20
@@ -5457,7 +5377,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "amount"
 			position = { x = 110 y = 12 }
-			font = "hoi4_typewriter16_inverted"
+			font = "hoi_16mbs"
 			text = ""
 			maxWidth = 100
 			maxHeight = 20
@@ -5467,7 +5387,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "diff"
 			position = { x = 195 y = 0 }
-			font = "hoi4_typewriter16_inverted"
+			font = "hoi_16mbs"
 			text = ""
 			maxWidth = 100
 			maxHeight = 20
@@ -5485,7 +5405,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "name"
 			position = { x = 100 y = 10 }
-			font = "hoi4_typewriter16_inverted"
+			font = "hoi_16mbs"
 			text = "name"
 			maxWidth = 350
 			maxHeight = 20
@@ -5509,7 +5429,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "name"
 			position = { x = 120 y = 10 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			text = "name"
 			maxWidth = 300
 			maxHeight = 20
@@ -5538,7 +5458,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "name"
 			position = { x = -30 y = 2 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			text = "name"
 			maxWidth = 290
 			maxHeight = 20
@@ -5549,7 +5469,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "amount"
 			position = { x = 220 y = 2 }
-			font = "hoi4_typewriter16_inverted"
+			font = "hoi_16mbs"
 			text = ""
 			maxWidth = 100
 			maxHeight = 20
@@ -5572,7 +5492,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "name"
 			position = { x = -5 y = 12 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			text = "name"
 			maxWidth = 165
 			maxHeight = 20
@@ -5583,7 +5503,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "amount"
 			position = { x = 110 y = 12 }
-			font = "hoi4_typewriter16_inverted"
+			font = "hoi_16mbs"
 			text = ""
 			maxWidth = 100
 			maxHeight = 20
@@ -5593,7 +5513,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "diff"
 			position = { x = 195 y = 0 }
-			font = "hoi4_typewriter16_inverted"
+			font = "hoi_16mbs"
 			text = ""
 			maxWidth = 100
 			maxHeight = 20
@@ -5656,7 +5576,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "name"
 			position = { x = -30 y = 2 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			text = "name"
 			maxWidth = 290
 			maxHeight = 20
@@ -5666,7 +5586,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "amount"
 			position = { x = 220 y = 2 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			text = ""
 			maxWidth = 100
 			maxHeight = 20
@@ -5684,7 +5604,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "header"
 			position = { x = 130 y = 18 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			text = "category:"
 			maxWidth = 201
 			maxHeight = 20

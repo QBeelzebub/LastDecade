@@ -2,7 +2,7 @@
 SRP_situation = {
 
 	raid_proto_supreme = {
-		icon = GFX_decision_generic_army_attack
+		icon = GFX_decision_srp_weakpoint
 
 		state_target = yes
 		targets = { 529 }
@@ -15,7 +15,6 @@ SRP_situation = {
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			check_variable = { global.proto_supreme_count > 0 }
 			NOT = { is_parasite_nation = yes }
 		}

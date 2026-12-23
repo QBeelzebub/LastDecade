@@ -1,0 +1,135 @@
+ideas = {
+
+	country = {
+
+		AFR_many_armies = {
+			picture = srp_council
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.05
+				political_power_factor = -0.05
+			}
+		}
+
+		AFR_common_army_idea = {
+			picture = srp_council
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.03
+				land_reinforce_rate = 0.01
+			}
+		}
+
+		AFR_amsterdam_contract = {
+			picture = srp_contract
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.10
+				consumer_goods_factor = -0.02
+			}
+		}
+
+		AFR_open_market = {
+			picture = srp_contract
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				trade_opinion_factor = -0.05
+			}
+		}
+
+		AFR_light_columns_idea = {
+			picture = srp_ready
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.08
+				army_infantry_defence_factor = 0.05
+			}
+		}
+
+		AFR_the_register = {
+			picture = srp_road
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+			}
+		}
+
+		AFR_bread_ration_idea = {
+			picture = srp_ration
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+				stability_factor = 0.03
+			}
+		}
+
+		AFR_famine = {
+			picture = srp_harvest
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.05
+				conscription_factor = -0.10
+			}
+		}
+
+		AFR_ward_rules = {
+			picture = srp_clinic
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				experience_loss_factor = -0.10
+				stability_factor = -0.02
+			}
+		}
+
+		AFR_nile_idea = {
+			picture = srp_redoubt
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.08
+				max_dig_in = 5
+			}
+		}
+
+		AFR_atlas_idea = {
+			picture = srp_redoubt
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.05
+				surrender_limit = 0.05
+			}
+		}
+
+		AFR_cape_idea = {
+			picture = srp_redoubt
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				army_core_defence_factor = 0.03
+			}
+		}
+
+		AFR_no_line_idea = {
+			picture = srp_unrest
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				army_org_factor = -0.05
+			}
+		}
+	}
+}

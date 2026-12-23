@@ -1,0 +1,37 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_srp_credits_bg"
+		texturefile = "gfx/interface/frontend/srp_credits_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_credits_earth_still"
+		texturefile = "gfx/interface/frontend/srp_credits_earth_still.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_srp_credits_fade"
+		texturefile = "gfx/interface/frontend/srp_credits_fade.dds"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_srp_credits_earth"
+		texturefile = "gfx/interface/frontend/srp_credits_earth.dds"
+		noOfFrames = 6
+		animation_rate_fps = 0.15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		alwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+}
+
+bitmapfonts = {
+	bitmapfont = {
+		name = "srp_credits_head"
+		fontfiles = {
+			"gfx/fonts/hoi_16mbs"
+			"gfx/fonts/hoi_16mbs_cryllic"
+		}
+		color = 0xffa0b0c8
+	}
+}

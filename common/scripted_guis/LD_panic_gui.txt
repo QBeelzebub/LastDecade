@@ -1,0 +1,41 @@
+scripted_gui = {
+	LD_panic_panel = {
+		context_type = player_context
+		window_name = "LD_panic_window"
+		ai_enabled = { always = no }
+
+		visible = {
+			has_country_flag = LD_panic_open
+			NOT = { is_full_parasite = yes }
+		}
+
+		effects = {
+			panic_btn_1_click = { LD_panic_choose_1 = yes }
+			panic_btn_2_click = { LD_panic_choose_2 = yes }
+			panic_btn_3_click = { LD_panic_choose_3 = yes }
+		}
+
+		triggers = {
+			panic_btn_1_click_enabled = { LD_panic_can_1 = yes }
+			panic_btn_2_click_enabled = { LD_panic_can_2 = yes }
+			panic_btn_3_click_enabled = { LD_panic_can_3 = yes }
+		}
+
+		properties = {
+			panic_accent = { frame = LD_panic_window_band }
+			panic_scene = { frame = LD_panic_window_band }
+			panic_cover = { x = LD_panic_cover_x y = LD_panic_zero }
+			panic_now_needle = { x = LD_panic_now_x y = LD_panic_needle_y }
+			panic_floor_line = { x = LD_panic_floor_x y = LD_panic_needle_y }
+			panic_opt_icon_1 = { frame = LD_panic_icon_1 }
+			panic_land_cover_1 = { x = LD_panic_land_1_c y = LD_panic_zero }
+			panic_land_needle_1 = { x = LD_panic_land_1_x y = LD_panic_land_y }
+			panic_opt_icon_2 = { frame = LD_panic_icon_2 }
+			panic_land_cover_2 = { x = LD_panic_land_2_c y = LD_panic_zero }
+			panic_land_needle_2 = { x = LD_panic_land_2_x y = LD_panic_land_y }
+			panic_opt_icon_3 = { frame = LD_panic_icon_3 }
+			panic_land_cover_3 = { x = LD_panic_land_3_c y = LD_panic_zero }
+			panic_land_needle_3 = { x = LD_panic_land_3_x y = LD_panic_land_y }
+		}
+	}
+}

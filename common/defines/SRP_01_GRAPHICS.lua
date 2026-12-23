@@ -1,0 +1,23 @@
+NDefines_Graphics.NGraphics.COUNTRY_COLOR_HUE_MODIFIER = 0.0
+NDefines_Graphics.NGraphics.COUNTRY_COLOR_SATURATION_MODIFIER = 0.52
+NDefines_Graphics.NGraphics.COUNTRY_COLOR_BRIGHTNESS_MODIFIER = 0.65
+
+NDefines_Graphics.NGraphics.SUN_INTENSITY = 0.78
+NDefines_Graphics.NGraphics.SUN_SPECULAR_INTENSITY = 0.60
+
+NDefines_Graphics.NGraphics.BORDER_WIDTH = 0.85
+
+NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_R = 0.55
+NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_G = 0.78
+NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_B = 0.95
+NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_A = 1.0
+
+NDefines_Graphics.NGraphics.TRADE_ROUTE_BAD_EFFICIENCY_ROUTE_COLOR = { 0.70, 0.46, 0.28, 0.55 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_BAD_EFFICIENCY_HOTSPOT_COLOR = { 0.80, 0.14, 0.10, 0.60 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_PRODUCTION_TRANSFER_COLOR = { 0.24, 0.34, 0.46, 0.45 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_SUPPLIES_TRANSFER_COLOR = { 0.55, 0.60, 0.66, 0.25 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_RESOURCE_EXPORT_COLOR = { 0.36, 0.46, 0.36, 0.45 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_RESOURCE_IMPORT_COLOR = { 0.28, 0.42, 0.50, 0.45 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_LEND_LEASE_EXPORT_COLOR = { 0.44, 0.48, 0.28, 0.45 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_LEND_LEASE_IMPORT_COLOR = { 0.44, 0.48, 0.28, 0.45 }
+NDefines_Graphics.NGraphics.TRADE_ROUTE_INTERNATIONAL_MARKET_COLOR = { 0.32, 0.48, 0.38, 0.45 }

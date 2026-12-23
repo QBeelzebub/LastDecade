@@ -8,7 +8,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_council_of_twelve
-		icon = GFX_focus_SWR_council_of_twelve
+		icon = GFX_srp_focus_seats
 		x = 4  y = 0
 		cost = 7.5
 		completion_reward = {
@@ -20,7 +20,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_peoples_defense_force
-		icon = GFX_focus_generic_manpower
+		icon = GFX_srp_focus_volunteer
 		relative_position_id = SWR_council_of_twelve
 		x = -2  y = 1
 		cost = 7.5
@@ -33,7 +33,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_propaganda_machine
-		icon = GFX_focus_generic_political_support
+		icon = GFX_srp_focus_horn
 		relative_position_id = SWR_council_of_twelve
 		x = 2  y = 1
 		cost = 7.5
@@ -47,7 +47,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_volunteer_recruitment
-		icon = GFX_focus_generic_manpower
+		icon = GFX_srp_focus_school
 		relative_position_id = SWR_peoples_defense_force
 		x = -2  y = 1
 		cost = 7.5
@@ -60,7 +60,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_strategic_redoubt
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_redoubt
 		relative_position_id = SWR_propaganda_machine
 		x = -2  y = 1
 		cost = 7.5
@@ -73,7 +73,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_revolutionary_courts
-		icon = GFX_focus_generic_war_communism
+		icon = GFX_srp_focus_scales
 		relative_position_id = SWR_propaganda_machine
 		x = 0  y = 1
 		cost = 7.5
@@ -87,7 +87,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_iron_solidarity
-		icon = GFX_focus_SWR_iron_solidarity
+		icon = GFX_srp_focus_council
 		relative_position_id = SWR_volunteer_recruitment
 		x = 2  y = 1
 		cost = 7.5
@@ -101,7 +101,7 @@ focus_tree = {
 
 	focus = {
 		id = SWR_against_all_fronts
-		icon = GFX_focus_SWR_against_all_fronts
+		icon = GFX_srp_focus_arms
 		relative_position_id = SWR_strategic_redoubt
 		x = 0  y = 1
 		cost = 7.5

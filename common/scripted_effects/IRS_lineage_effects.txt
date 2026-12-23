@@ -1,0 +1,126 @@
+IRS_advance_daughters = {
+	if = {
+		limit = {
+			has_completed_focus = IRS_vitreous_auto_3
+			NOT = { has_completed_focus = IRS_vitreous_auto_4 }
+			NOT = { has_country_flag = IRS_vitreous_auto_4_in_progress }
+			OR = {
+				has_country_flag = IRS_archetype_vitreous
+				has_completed_focus = IRS_graft
+			}
+		}
+		activate_shine_on_focus = IRS_vitreous_auto_4
+		set_country_flag = { flag = IRS_vitreous_auto_4_in_progress days = 71 value = 1 }
+		country_event = { id = irs_lineage.44 days = 70 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_vitreous_auto_4
+			NOT = { has_completed_focus = IRS_vitreous_auto_5 }
+			NOT = { has_country_flag = IRS_vitreous_auto_5_in_progress }
+			OR = {
+				has_country_flag = IRS_archetype_vitreous
+				has_completed_focus = IRS_graft
+			}
+		}
+		activate_shine_on_focus = IRS_vitreous_auto_5
+		set_country_flag = { flag = IRS_vitreous_auto_5_in_progress days = 85 value = 1 }
+		country_event = { id = irs_lineage.45 days = 84 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_vitreous_auto_5
+			NOT = { has_completed_focus = IRS_vitreous_auto_6 }
+			NOT = { has_country_flag = IRS_vitreous_auto_6_in_progress }
+			has_country_flag = IRS_archetype_vitreous
+		}
+		activate_shine_on_focus = IRS_vitreous_auto_6
+		set_country_flag = { flag = IRS_vitreous_auto_6_in_progress days = 99 value = 1 }
+		country_event = { id = irs_lineage.46 days = 98 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_vitreous_auto_6
+			NOT = { has_completed_focus = IRS_vitreous_auto_7 }
+			NOT = { has_country_flag = IRS_vitreous_auto_7_in_progress }
+			has_country_flag = IRS_archetype_vitreous
+			has_completed_focus = IRS_rootstock
+		}
+		activate_shine_on_focus = IRS_vitreous_auto_7
+		set_country_flag = { flag = IRS_vitreous_auto_7_in_progress days = 99 value = 1 }
+		country_event = { id = irs_lineage.47 days = 98 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_vitreous_auto_7
+			NOT = { has_completed_focus = IRS_vitreous_auto_8 }
+			NOT = { has_country_flag = IRS_vitreous_auto_8_in_progress }
+			has_country_flag = IRS_archetype_vitreous
+		}
+		activate_shine_on_focus = IRS_vitreous_auto_8
+		set_country_flag = { flag = IRS_vitreous_auto_8_in_progress days = 113 value = 1 }
+		country_event = { id = irs_lineage.48 days = 112 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_tromos_auto_3
+			NOT = { has_completed_focus = IRS_tromos_auto_4 }
+			NOT = { has_country_flag = IRS_tromos_auto_4_in_progress }
+			OR = {
+				has_country_flag = IRS_archetype_tromos
+				has_completed_focus = IRS_graft
+			}
+		}
+		activate_shine_on_focus = IRS_tromos_auto_4
+		set_country_flag = { flag = IRS_tromos_auto_4_in_progress days = 71 value = 1 }
+		country_event = { id = irs_lineage.54 days = 70 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_tromos_auto_4
+			NOT = { has_completed_focus = IRS_tromos_auto_5 }
+			NOT = { has_country_flag = IRS_tromos_auto_5_in_progress }
+			OR = {
+				has_country_flag = IRS_archetype_tromos
+				has_completed_focus = IRS_graft
+			}
+		}
+		activate_shine_on_focus = IRS_tromos_auto_5
+		set_country_flag = { flag = IRS_tromos_auto_5_in_progress days = 85 value = 1 }
+		country_event = { id = irs_lineage.55 days = 84 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_tromos_auto_5
+			NOT = { has_completed_focus = IRS_tromos_auto_6 }
+			NOT = { has_country_flag = IRS_tromos_auto_6_in_progress }
+			has_country_flag = IRS_archetype_tromos
+		}
+		activate_shine_on_focus = IRS_tromos_auto_6
+		set_country_flag = { flag = IRS_tromos_auto_6_in_progress days = 99 value = 1 }
+		country_event = { id = irs_lineage.56 days = 98 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_tromos_auto_6
+			NOT = { has_completed_focus = IRS_tromos_auto_7 }
+			NOT = { has_country_flag = IRS_tromos_auto_7_in_progress }
+			has_country_flag = IRS_archetype_tromos
+			has_completed_focus = IRS_rootstock
+		}
+		activate_shine_on_focus = IRS_tromos_auto_7
+		set_country_flag = { flag = IRS_tromos_auto_7_in_progress days = 99 value = 1 }
+		country_event = { id = irs_lineage.57 days = 98 }
+	}
+	if = {
+		limit = {
+			has_completed_focus = IRS_tromos_auto_7
+			NOT = { has_completed_focus = IRS_tromos_auto_8 }
+			NOT = { has_country_flag = IRS_tromos_auto_8_in_progress }
+			has_country_flag = IRS_archetype_tromos
+		}
+		activate_shine_on_focus = IRS_tromos_auto_8
+		set_country_flag = { flag = IRS_tromos_auto_8_in_progress days = 113 value = 1 }
+		country_event = { id = irs_lineage.58 days = 112 }
+	}
+}

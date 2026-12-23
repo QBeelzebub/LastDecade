@@ -204,6 +204,7 @@ SRP_human_cas_multirole = {
 
 		enable = {
 			has_tech = srp_fighter_gen4
+			has_tech = srp_cas_1
 		}
 
 		history = yes
@@ -261,6 +262,7 @@ SRP_human_naval_strike_multirole = {
 
 		enable = {
 			has_tech = srp_fighter_gen4
+			has_tech = srp_cas_1
 		}
 
 		history = yes
@@ -328,7 +330,7 @@ SRP_major_strategic_bomber = {
 			modules = {
 				fixed_main_weapon_slot = srp_bomb_bay
 				engine_type_slot = srp_strategic_engine
-				special_type_slot_1 = srp_wing_delta
+				special_type_slot_1 = srp_wing_conventional
 				special_type_slot_2 = srp_bomb_sights
 				special_type_slot_3 = empty
 			}
@@ -376,7 +378,7 @@ SRP_major_early_nuclear_strat = {
 				engine_type_slot = srp_strategic_engine
 				special_type_slot_1 = srp_wing_conventional
 				special_type_slot_2 = srp_bomb_sights
-				special_type_slot_3 = srp_stealth_coating
+				special_type_slot_3 = srp_ground_radar
 			}
 		}
 

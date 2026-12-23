@@ -1,0 +1,17 @@
+defined_text = {
+	name = GetSRPCombatAbroadLead
+	text = {
+		trigger = { NOT = { srp_combat_in_parasite_war = yes } }
+		localization_key = srp_combat_abroad_lead
+	}
+	text = { localization_key = SRP_blank }
+}
+
+defined_text = {
+	name = GetSRPCombatAbroadClose
+	text = {
+		trigger = { NOT = { srp_combat_in_parasite_war = yes } }
+		localization_key = srp_combat_abroad_close
+	}
+	text = { localization_key = SRP_blank }
+}

@@ -1,0 +1,160 @@
+
+ideas = {
+	country = {
+
+		LD24_descent_ships = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.03
+				stability_factor = 0.03
+			}
+		}
+
+		LD24_ration_audit = {
+			picture = srp_ration
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.02
+			}
+		}
+
+		LD24_ration_slack = {
+			picture = srp_ration
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		LD24_flight_schedules = {
+			picture = srp_intel
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.15
+			}
+		}
+
+		LD24_ring_survey = {
+			picture = srp_intel
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = KNX
+				attack_bonus_against = 0.10
+			}
+		}
+
+		LD24_federal_conscription = {
+			picture = srp_volunteer
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.10
+				training_time_army_factor = -0.05
+				stability_factor = -0.03
+			}
+		}
+
+		LD24_contract_garrisons = {
+			picture = srp_contract
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.03
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		LD24_farm_leave = {
+			picture = srp_harvest
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.05
+				consumer_goods_factor = -0.03
+			}
+		}
+
+		LD24_no_farm_leave = {
+			picture = srp_ready
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.03
+			}
+		}
+
+		LD24_windfall_levy = {
+			picture = srp_slump
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = -0.03
+			}
+		}
+
+		LD24_board_fight = {
+			picture = srp_council
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.03
+			}
+		}
+
+		LD24_directorate_terms = {
+			picture = srp_company
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.03
+				research_speed_factor = 0.03
+			}
+		}
+
+		LD24_summer_attack = {
+			picture = srp_warplan
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				supply_consumption_factor = 0.10
+			}
+		}
+
+		LD24_summer_hold = {
+			picture = srp_redoubt
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.05
+				max_dig_in = 2
+			}
+		}
+
+		LD24_long_light_broods = {
+			picture = srp_h_feed
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.08
+				land_reinforce_rate = 0.02
+			}
+		}
+
+		LD24_long_light_coast = {
+			picture = srp_h_sea
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				amphibious_invasion = 0.15
+				invasion_preparation = -0.25
+			}
+		}
+	}
+}

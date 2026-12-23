@@ -5,7 +5,13 @@ scripted_gui = {
 		window_name = "LD_beckon_globe_window"
 		parent_window_token = top_bar
 
-		visible = { always = yes }
+		visible = { NOT = { has_country_flag = ow_set_globe_hidden } }
+
+		effects = {
+			LD_beckon_globe_icon_click = {
+				LDE_poke_the_globe = yes
+			}
+		}
 
 		properties = {
 			LD_beckon_globe_icon = {

@@ -2,7 +2,7 @@ ideas = {
 	country = {
 
 		srp_combat_incendiary_issue = {
-			picture = generic_army_support
+			picture = srp_fire
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -11,7 +11,7 @@ ideas = {
 		}
 
 		srp_combat_leg_guards = {
-			picture = generic_army_support
+			picture = srp_ready
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -20,7 +20,7 @@ ideas = {
 		}
 
 		srp_combat_dig_in_orders = {
-			picture = generic_fortify_the_borders
+			picture = srp_redoubt
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -30,7 +30,7 @@ ideas = {
 		}
 
 		srp_combat_fallback_line = {
-			picture = generic_fortify_the_borders
+			picture = srp_redoubt
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -40,7 +40,7 @@ ideas = {
 		}
 
 		srp_combat_ground_listening = {
-			picture = generic_intel_bonus
+			picture = srp_geophone
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -50,7 +50,7 @@ ideas = {
 		}
 
 		srp_combat_counter_battery = {
-			picture = generic_army_tank
+			picture = srp_guns
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -59,7 +59,7 @@ ideas = {
 		}
 
 		srp_combat_depth_reserves = {
-			picture = generic_fortify_the_borders
+			picture = srp_ready
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -69,7 +69,7 @@ ideas = {
 		}
 
 		srp_combat_heavy_weapons = {
-			picture = generic_army_tank
+			picture = srp_armour
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -79,7 +79,7 @@ ideas = {
 		}
 
 		srp_combat_air_watch = {
-			picture = generic_air_bonus
+			picture = srp_wing
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -88,7 +88,7 @@ ideas = {
 		}
 
 		srp_combat_column_air_cover = {
-			picture = generic_air_bonus
+			picture = srp_lasers
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -97,7 +97,7 @@ ideas = {
 		}
 
 		srp_combat_depot_air_cover = {
-			picture = generic_air_bonus
+			picture = srp_wing
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -106,7 +106,7 @@ ideas = {
 		}
 
 		srp_combat_squadron_rotation = {
-			picture = generic_air_bonus
+			picture = srp_wing
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -116,7 +116,7 @@ ideas = {
 		}
 
 		srp_combat_convoy_escort = {
-			picture = generic_navy_bonus
+			picture = srp_convoy
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -126,7 +126,7 @@ ideas = {
 		}
 
 		srp_combat_fissile_to_rounds = {
-			picture = generic_production_bonus
+			picture = srp_round
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -135,7 +135,7 @@ ideas = {
 		}
 
 		srp_combat_radio_discipline = {
-			picture = generic_intel_bonus
+			picture = srp_intel
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -145,7 +145,7 @@ ideas = {
 		}
 
 		srp_world_municipal_clearance = {
-			picture = generic_political_support
+			picture = srp_doctrine
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -154,7 +154,7 @@ ideas = {
 		}
 
 		IRS_srp_combat_denser_broods = {
-			picture = generic_army_support
+			picture = srp_h_biomass
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -163,7 +163,7 @@ ideas = {
 		}
 
 		IRS_srp_combat_close_the_distance = {
-			picture = generic_army_tank
+			picture = srp_h_drive
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -172,7 +172,7 @@ ideas = {
 		}
 
 		IRS_srp_combat_patient_pressure = {
-			picture = generic_morale_bonus
+			picture = srp_h_night
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -182,7 +182,7 @@ ideas = {
 		}
 
 		IRS_srp_combat_mass_assault = {
-			picture = generic_army_tank
+			picture = srp_h_drive
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -192,7 +192,7 @@ ideas = {
 		}
 
 		EFH_srp_federal_escort = {
-			picture = generic_navy_bonus
+			picture = srp_convoy
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -201,7 +201,7 @@ ideas = {
 		}
 
 		EFH_srp_ha_convoy_contract = {
-			picture = generic_navy_bonus
+			picture = srp_contract
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -211,7 +211,7 @@ ideas = {
 		}
 
 		USA_srp_selective_service = {
-			picture = generic_manpower_bonus
+			picture = srp_volunteer
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {

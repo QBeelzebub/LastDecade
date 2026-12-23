@@ -141,16 +141,34 @@ IRS_logistics_strategy = {
 	enable = { always = yes }
 	abort_when_not_enabled = yes
 
+	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_bio_rail value = 2 }
+}
+
+IRS_logistics_enough_rail = {
+	allowed = { original_tag = IRS }
+	enable = { has_equipment = { parasite_bio_rail > 249 } }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_factor  id = train  value = -95 }
+}
+
+IRS_logistics_swarm = {
+	allowed = { original_tag = IRS }
+	enable = { NOT = { has_equipment = { parasite_supply_swarm > 7999 } } }
+	abort_when_not_enabled = yes
+
 	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_supply_swarm value = 4 }
-	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_bio_rail     value = 2 }
 }
 
 IRS_logistics_scale = {
 	allowed = { original_tag = IRS }
-	enable = { num_of_military_factories > 99 }
+	enable = {
+		num_of_military_factories > 99
+		NOT = { has_equipment = { parasite_supply_swarm > 7999 } }
+	}
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_supply_swarm value = 6  }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_supply_swarm value = 6 }
 }
 
 IRS_logistics_rail = {
@@ -177,7 +195,10 @@ IRS_logistics_rail_large = {
 
 IRS_logistics_scale_large = {
 	allowed = { original_tag = IRS }
-	enable = { num_of_military_factories > 399 }
+	enable = {
+		num_of_military_factories > 399
+		NOT = { has_equipment = { parasite_supply_swarm > 7999 } }
+	}
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_production_min_factories_archetype id = parasite_supply_swarm value = 10 }
@@ -236,6 +257,7 @@ IRS_better_parasites_mangler = {
 	enable = {
 		has_tech = assimilated_predators
 		NOT = { has_tech = late_preeminent_parasites }
+		NOT = { has_equipment = { mangler_equipment > 1999 } }
 		num_of_military_factories > 59
 	}
 	abort_when_not_enabled = yes
@@ -252,9 +274,20 @@ IRS_better_parasites_adapted = {
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_burrower_chassis value = 15 }
-	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_marauder_equipment value = 10 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_marauder_equipment value = 18 }
 	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_warden_chassis value = 14 }
 	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_bolster_chassis value = 14 }
+}
+
+IRS_better_parasites_membrane = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = late_preeminent_parasites
+		NOT = { has_equipment = { srp_bolster_membrane > 999 } }
+		num_of_military_factories > 149
+	}
+	abort_when_not_enabled = yes
+
 	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_bolster_membrane value = 10 }
 }
 
@@ -302,4 +335,173 @@ IRS_better_parasites_ancient_overlord_genesis = {
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_production_min_factories_archetype id = ancient_overlord_equipment value = 6 }
+}
+
+
+IRS_heavy_deployment = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = late_preeminent_parasites
+		has_tech = deterrent_parasites
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = build_army id = heavy_armor value = 800 }
+}
+
+IRS_brood_deployment = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = late_primitive_parasites
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = build_army id = parasite_brood_role value = 800 }
+}
+
+IRS_lineage_deployment = {
+	allowed = { original_tag = IRS }
+	enable = {
+		OR = {
+			has_tech = IRS_vitreous_unlock_host
+			has_tech = IRS_tromos_unlock_hollower
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = build_army id = parasite_lineage_role value = 600 }
+}
+
+IRS_better_parasites_manducater = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = late_primitive_parasites
+		NOT = { has_equipment = { primitive_manducater_equipment > 1999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_manducater_equipment value = 12 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_summoner_equipment value = 3 }
+}
+
+IRS_better_parasites_longarms_late = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = advanced_pure_parasites
+		NOT = { has_equipment = { primitive_longarms_equipment > 1999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_longarms_equipment value = 4 }
+}
+
+IRS_better_parasites_reeker_late = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = advanced_pure_parasites
+		NOT = { has_equipment = { primitive_reeker_equipment > 1999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_reeker_equipment value = 4 }
+}
+
+IRS_better_parasites_haunter = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = advanced_preeminent_parasites
+		has_tech = deterrent_parasites
+		NOT = { has_equipment = { haunter_titan_equipment > 999 } }
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = haunter_titan_equipment value = 14 }
+}
+
+IRS_better_parasites_summoner_support = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = late_preeminent_parasites
+		NOT = { has_equipment = { srp_summoner_support_chassis > 999 } }
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_summoner_support_chassis value = 8 }
+}
+
+IRS_better_parasites_overseer = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = pure_overseer_parasites
+		NOT = { has_equipment = { overseer_caller_equipment > 499 } }
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = overseer_caller_equipment value = 6 }
+}
+
+IRS_better_parasites_ganglion = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = pure_overseer_parasites
+		NOT = { has_equipment = { srp_synaptic_ganglion > 499 } }
+		num_of_military_factories > 99
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = srp_synaptic_ganglion value = 6 }
+}
+
+IRS_better_parasites_vitreous = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = IRS_vitreous_unlock_host
+		NOT = { has_equipment = { host_parasite_equipment > 1999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = host_parasite_equipment value = 8 }
+}
+
+IRS_better_parasites_vitreous_herd = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = IRS_vitreous_unlock_herd
+		NOT = { has_equipment = { herd_parasite_equipment > 999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = herd_parasite_equipment value = 8 }
+}
+
+IRS_better_parasites_tromos = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = IRS_tromos_unlock_hollower
+		NOT = { has_equipment = { hollower_equipment > 1999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = hollower_equipment value = 8 }
+}
+
+IRS_better_parasites_tromos_scourer = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_tech = IRS_tromos_unlock_scourer
+		NOT = { has_equipment = { scourer_equipment > 999 } }
+		num_of_military_factories > 59
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = scourer_equipment value = 8 }
 }

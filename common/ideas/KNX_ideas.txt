@@ -1,10 +1,13 @@
 ideas = {
 	country = {
 		KNX_anomalous_infestation = {
-			picture = idea_nuclear_development
+			picture = srp_k_county
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
+				air_ace_generation_chance_factor = -1
+				air_attack_factor = 0.02
+				air_agility_factor = 0.02
 				stability_factor = 0.05
 				defence = 0.10
 				decryption_factor = 0.10
@@ -14,7 +17,7 @@ ideas = {
 		}
 
 		KNX_deep_roots = {
-			picture = idea_MAN
+			picture = srp_k_roots
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -25,7 +28,7 @@ ideas = {
 		}
 
 		KNX_transactional_logic = {
-			picture = GER_attack_usa
+			picture = srp_k_accord
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -35,7 +38,7 @@ ideas = {
 		}
 
 		KNX_civilization_project = {
-			picture = idea_MAN
+			picture = srp_k_build
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -45,7 +48,7 @@ ideas = {
 		}
 
 		KNX_dug_in_homeland = {
-			picture = idea_MAN
+			picture = srp_k_county
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -67,7 +70,7 @@ ideas = {
 		}
 
 		KNX_county_closes = {
-			picture = idea_MAN
+			picture = srp_k_county
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -76,7 +79,7 @@ ideas = {
 		}
 
 		KNX_dispatcher_inheritance_ns = {
-			picture = idea_nuclear_development
+			picture = srp_k_signal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -86,7 +89,7 @@ ideas = {
 		}
 
 		KNX_perimeter_reading = {
-			picture = GER_attack_usa
+			picture = srp_k_signal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -96,7 +99,7 @@ ideas = {
 		}
 
 		KNX_hive_construction_phase_1_ns = {
-			picture = idea_MAN
+			picture = srp_k_build
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -105,7 +108,7 @@ ideas = {
 		}
 
 		KNX_us_invisibility = {
-			picture = GER_attack_usa
+			picture = srp_k_veil
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -115,7 +118,7 @@ ideas = {
 		}
 
 		EFH_knox_intelligence_summary = {
-			picture = GER_attack_usa
+			picture = srp_k_signal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -125,7 +128,7 @@ ideas = {
 		}
 
 		USA_knox_exclusion_zone = {
-			picture = GER_attack_usa
+			picture = srp_cordon
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -136,7 +139,7 @@ ideas = {
 
 
 		KNX_loyal_strain_ns = {
-			picture = GER_attack_usa
+			picture = srp_k_lineage
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -146,7 +149,7 @@ ideas = {
 		}
 
 		KNX_loyal_strain_matured_ns = {
-			picture = GER_attack_usa
+			picture = srp_k_lineage
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -156,7 +159,7 @@ ideas = {
 		}
 
 		KNX_personal_guard_ns = {
-			picture = GER_attack_usa
+			picture = srp_k_guard
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -166,7 +169,7 @@ ideas = {
 		}
 
 		KNX_brood_expansion_ns = {
-			picture = GER_attack_usa
+			picture = srp_k_brood
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -177,7 +180,7 @@ ideas = {
 
 
 		KNX_hive_phase_2_ns = {
-			picture = idea_MAN
+			picture = srp_k_build
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -187,7 +190,7 @@ ideas = {
 		}
 
 		KNX_food_sovereignty_ns = {
-			picture = idea_MAN
+			picture = srp_k_larder
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -197,7 +200,7 @@ ideas = {
 		}
 
 		KNX_deep_larder_ns = {
-			picture = idea_MAN
+			picture = srp_k_larder
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -207,7 +210,7 @@ ideas = {
 		}
 
 		KNX_appalachian_claim_ns = {
-			picture = idea_MAN
+			picture = srp_k_county
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -218,7 +221,7 @@ ideas = {
 
 
 		KNX_first_accord_ns = {
-			picture = GER_attack_usa
+			picture = srp_k_accord
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -228,7 +231,7 @@ ideas = {
 		}
 
 		KNX_ef_formal_recognition_ns = {
-			picture = GER_attack_usa
+			picture = srp_k_accord
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -239,7 +242,7 @@ ideas = {
 		}
 
 		EFH_knx_partner_ns = {
-			picture = GER_attack_usa
+			picture = srp_k_accord
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -250,7 +253,7 @@ ideas = {
 
 
 		EFH_knx_resource_exchange = {
-			picture = GER_attack_usa
+			picture = srp_k_accord
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -260,7 +263,7 @@ ideas = {
 		}
 
 		EFH_knx_deep_intelligence = {
-			picture = GER_attack_usa
+			picture = srp_k_signal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -270,7 +273,7 @@ ideas = {
 		}
 
 		EFH_knx_hyperbiology_exchange = {
-			picture = generic_research_bonus
+			picture = srp_k_accord
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -279,7 +282,7 @@ ideas = {
 		}
 
 		EFH_knx_strain_data = {
-			picture = generic_research_bonus
+			picture = srp_k_accord
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {

@@ -1,0 +1,45 @@
+add_namespace = srp_ow_settings
+
+country_event = {
+	id = srp_ow_settings.1
+	title = srp_ow_settings.1.t
+	desc = srp_ow_settings.1.d
+	picture = GFX_report_event_generic_parliament
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = ow_set_stingers_off } }
+				scoped_sound_effect = "diplomatic_notification"
+			}
+		}
+	}
+
+	option = {
+		name = srp_ow_settings.1.a
+	}
+}
+
+country_event = {
+	id = srp_ow_settings.2
+	title = srp_ow_settings.2.t
+	desc = srp_ow_settings.2.d
+	picture = GFX_report_event_ow_company
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = ow_set_stingers_off } }
+				scoped_sound_effect = "diplomatic_notification"
+			}
+		}
+	}
+
+	option = {
+		name = srp_ow_settings.2.a
+	}
+}

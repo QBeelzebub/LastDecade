@@ -1,0 +1,16 @@
+defined_text = {
+	name = SRP_GetHiveParty
+	text = {
+		trigger = { original_tag = IRS }
+		localization_key = IRS_srp_hive_party
+	}
+	text = {
+		trigger = { original_tag = KNX }
+		localization_key = KNX_srp_hive_party
+	}
+	text = {
+		trigger = { original_tag = TET }
+		localization_key = TET_srp_hive_party
+	}
+	text = { localization_key = srp_hive }
+}

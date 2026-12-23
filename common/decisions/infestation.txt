@@ -1,6 +1,6 @@
 SRP_situation = {
 	uproot_beckon_cluster = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_uproot
 
 		state_target = yes
 		on_map_mode = map_and_decisions_view
@@ -27,7 +27,6 @@ SRP_situation = {
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { is_full_parasite = yes }
 		}
 
@@ -73,6 +72,96 @@ SRP_situation = {
 
 				add_to_variable = { var = iris_infestation_level value = -10 }
 				SRP_refresh_infestation_state = yes
+			}
+			if = {
+				limit = { has_country_flag = SRP_uproot_crews }
+				custom_effect_tooltip = SRP_uproot_crews_tt
+				add_political_power = 30
+				army_experience = 3
+				hidden_effect = {
+					FROM = {
+						add_to_variable = { var = iris_infestation_level value = -15 }
+						clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+						SRP_refresh_infestation_state = yes
+					}
+				}
+			}
+			custom_effect_tooltip = srp_panic_uproot_tt
+			hidden_effect = {
+				add_to_variable = { var = public_panic value = -30 }
+				SRP_recalculate_public_panic_effect = yes
+			}
+		}
+	}
+
+	srp_containment_sweep = {
+		icon = GFX_decision_srp_cordon
+
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+
+		highlight_states = {
+			highlight_states_trigger = {
+				is_controlled_by = ROOT
+				check_variable = { iris_infestation_level > 49 }
+			}
+		}
+
+		target_root_trigger = {
+			NOT = { is_full_parasite = yes }
+			OR = {
+				AND = { tag = EFH has_completed_focus = EFH_federal_emergency_protocols }
+				AND = { tag = USA has_idea = USA_continental_containment_command }
+			}
+			any_controlled_state = {
+				check_variable = { iris_infestation_level > 49 }
+			}
+		}
+
+		target_trigger = {
+			FROM = {
+				is_controlled_by = ROOT
+				check_variable = { iris_infestation_level > 49 }
+			}
+		}
+
+		visible = {
+			NOT = { is_full_parasite = yes }
+		}
+
+		available = {
+			NOT = { has_country_flag = srp_containment_sweep_cd }
+			FROM = { is_controlled_by = ROOT }
+		}
+
+		cancel_trigger = {
+			FROM = { NOT = { is_controlled_by = ROOT } }
+		}
+
+		cost = 40
+		days_remove = 7
+
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 20
+				check_variable = { public_panic > 199 }
+			}
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = srp_containment_sweep_cd value = 1 days = 30 }
+		}
+
+		remove_effect = {
+			FROM = {
+				add_to_variable = { var = iris_infestation_level value = -10 }
+				SRP_refresh_infestation_state = yes
+			}
+			custom_effect_tooltip = srp_panic_sweep_tt
+			hidden_effect = {
+				add_to_variable = { var = public_panic value = -60 }
+				SRP_recalculate_public_panic_effect = yes
 			}
 		}
 	}

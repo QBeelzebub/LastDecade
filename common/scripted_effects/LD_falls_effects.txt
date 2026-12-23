@@ -1,0 +1,81 @@
+
+LDF_arab_columns = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = LDF_21_fired }
+			EFH = {
+				exists = yes
+				has_capitulated = no
+			}
+		}
+		set_global_flag = LDF_21_fired
+		log = "LDASIA|ldfall.21|EFH|[GetDateText]"
+		EFH = { country_event = { id = ldfall.21 days = 9 } }
+	}
+}
+
+LDF_indian_passes = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = LDF_22_fired }
+			CHN = {
+				exists = yes
+				has_capitulated = no
+			}
+		}
+		set_global_flag = LDF_22_fired
+		log = "LDASIA|ldfall.22|CHN|[GetDateText]"
+		CHN = { country_event = { id = ldfall.22 days = 12 } }
+	}
+}
+
+LDF_shanghai_boats = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = LDF_23_fired }
+			JAP = {
+				exists = yes
+				has_capitulated = no
+			}
+		}
+		set_global_flag = LDF_23_fired
+		log = "LDASIA|ldfall.23|JAP|[GetDateText]"
+		JAP = { country_event = { id = ldfall.23 days = 7 } }
+	}
+}
+
+LDF_american_shelves = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = LDF_24_fired }
+			USA = {
+				exists = yes
+				has_capitulated = no
+			}
+		}
+		set_global_flag = LDF_24_fired
+		log = "LDASIA|ldfall.24|USA|[GetDateText]"
+		USA = { country_event = { id = ldfall.24 days = 20 } }
+	}
+}
+
+LDF_test_all = {
+	news_event = { id = ldfall.1 }
+	news_event = { id = ldfall.2 }
+	news_event = { id = ldfall.3 }
+	news_event = { id = ldfall.4 }
+	news_event = { id = ldfall.5 }
+	news_event = { id = ldfall.6 }
+	news_event = { id = ldfall.7 }
+	news_event = { id = ldfall.11 }
+	news_event = { id = ldfall.12 }
+	news_event = { id = ldfall.13 }
+	news_event = { id = ldfall.14 }
+	news_event = { id = ldfall.15 }
+	news_event = { id = ldfall.16 }
+	news_event = { id = ldfall.17 }
+	EFH = { country_event = { id = ldfall.21 } }
+	CHN = { country_event = { id = ldfall.22 } }
+	JAP = { country_event = { id = ldfall.23 } }
+	USA = { country_event = { id = ldfall.24 } }
+}

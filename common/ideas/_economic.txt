@@ -13,7 +13,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = civilian_economy
+			picture = srp_law_srp_peacetime_economy
 			modifier = {
 				consumer_goods_expected_value = 0.35
 				production_speed_industrial_complex_factor = -0.2
@@ -42,7 +42,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = low_economic_mobilisation
+			picture = srp_law_srp_crisis_mobilization
 			modifier = {
 				consumer_goods_expected_value = 0.25
 				production_speed_industrial_complex_factor = -0.1
@@ -71,7 +71,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = partial_economic_mobilisation
+			picture = srp_law_srp_wartime_direction
 			modifier = {
 				consumer_goods_expected_value = 0.2
 				production_speed_arms_factory_factor = 0.05
@@ -100,7 +100,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = war_economy
+			picture = srp_law_srp_total_war_production
 			modifier = {
 				consumer_goods_expected_value = 0.1
 				production_speed_arms_factory_factor = 0.1
@@ -134,7 +134,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = civilian_economy
+			picture = srp_law_srp_nogov_salvage_economy
 			modifier = {
 				consumer_goods_expected_value = 0.1
 				industrial_capacity_factory = -0.3
@@ -162,7 +162,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = tot_economic_mobilisation
+			picture = srp_law_srp_emergency_command_economy
 			modifier = {
 				consumer_goods_expected_value = 0.05
 				industrial_capacity_factory = 0.1
@@ -193,7 +193,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = generic_production_bonus
+			picture = srp_law_IRS_passive_accumulation
 			modifier = {
 				production_speed_beckon_cluster_factor = 0.1
 				production_speed_biomass_pool_factor = 0.1
@@ -226,7 +226,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = generic_research_bonus
+			picture = srp_law_IRS_cultivation_focus
 			modifier = {
 				production_speed_beckon_cluster_factor = 0.05
 				production_speed_biomass_pool_factor = 0.05
@@ -254,7 +254,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = war_economy
+			picture = srp_law_IRS_surge_directive
 			modifier = {
 				production_speed_beckon_cluster_factor = -0.1
 			}
@@ -289,7 +289,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = tot_economic_mobilisation
+			picture = srp_law_IRS_apex_consumption
 			modifier = {
 				production_speed_beckon_cluster_factor = -0.2
 				production_speed_biomass_pool_factor = -0.15
@@ -327,7 +327,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = generic_spy_intel
+			picture = srp_law_KNX_hidden_reserve
 			modifier = {
 				political_power_gain = 0.2
 				war_support_factor = -0.1
@@ -354,7 +354,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = generic_political_advisor_europe_2
+			picture = srp_law_KNX_opportunist_footing
 			modifier = {
 				political_power_gain = 0.1
 				army_attack_factor = 0.03
@@ -381,7 +381,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = partial_economic_mobilisation
+			picture = srp_law_KNX_active_expansion
 			modifier = {
 				army_attack_factor = 0.06
 				production_speed_buildings_factor = 0.05
@@ -410,7 +410,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = war_economy
+			picture = srp_law_KNX_open_campaign
 			modifier = {
 				army_attack_factor = 0.1
 				breakthrough_factor = 0.08
@@ -439,7 +439,7 @@ ideas = {
 			allowed = {
 				tag = TET
 			}
-			picture = generic_production_bonus
+			picture = srp_law_TET_brood_husbandry
 			modifier = {
 				production_speed_beckon_cluster_factor = 0.08
 				production_speed_biomass_pool_factor = 0.08
@@ -472,7 +472,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = free_trade
+			picture = srp_law_srp_open_global_market
 			modifier = {
 				min_export = 0.8
 				industrial_capacity_factory = 0.05
@@ -500,7 +500,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = export_focus
+			picture = srp_law_srp_managed_imports
 			modifier = {
 				min_export = 0.5
 				industrial_capacity_factory = 0.025
@@ -533,7 +533,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = limited_exports
+			picture = srp_law_srp_strategic_protectionism
 			modifier = {
 				min_export = 0.25
 				production_speed_buildings_factor = 0.025
@@ -563,7 +563,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = limited_exports
+			picture = srp_law_srp_emergency_rationing
 			modifier = {
 				min_export = 0.1
 				consumer_goods_expected_value = -0.025
@@ -595,7 +595,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = isolation
+			picture = srp_law_srp_nogov_no_exports
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_nogov_no_exports"
@@ -620,7 +620,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = isolation
+			picture = srp_law_srp_total_supply_lockdown
 			modifier = {
 				consumer_goods_expected_value = -0.05
 				industrial_capacity_factory = 0.05
@@ -648,7 +648,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = free_trade
+			picture = srp_law_IRS_measured_digestion
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -680,7 +680,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = limited_exports
+			picture = srp_law_IRS_aggressive_absorption
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -714,7 +714,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = isolation
+			picture = srp_law_IRS_total_assimilation
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -749,7 +749,7 @@ ideas = {
 			allowed = {
 				tag = IRS
 			}
-			picture = tot_economic_mobilisation
+			picture = srp_law_IRS_ecological_dominion
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -783,7 +783,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = isolation
+			picture = srp_law_KNX_complete_isolation
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -814,7 +814,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = generic_spy_intel
+			picture = srp_law_KNX_silent_observation
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -843,7 +843,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = generic_political_advisor_europe_2
+			picture = srp_law_KNX_selective_dialogue
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -876,7 +876,7 @@ ideas = {
 			allowed = {
 				tag = KNX
 			}
-			picture = generic_political_advisor_europe_1
+			picture = srp_law_KNX_strategic_alignment
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy
@@ -909,7 +909,7 @@ ideas = {
 			allowed = {
 				tag = TET
 			}
-			picture = isolation
+			picture = srp_law_TET_bound_supply
 			rule = {
 				can_access_market = no
 				desc = can_not_access_market_closed_economy

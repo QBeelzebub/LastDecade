@@ -1,0 +1,36 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_srp_briefing_bg"
+		texturefile = "gfx/interface/ld_briefing/ld_briefing_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_srp_briefing_accent_strip"
+		texturefile = "gfx/interface/ld_briefing/ld_briefing_accent_strip.dds"
+		noOfFrames = 9
+	}
+
+	spriteType = {
+		name = "GFX_srp_briefing_tab_btn"
+		texturefile = "gfx/interface/ld_briefing/ld_briefing_tab_btn.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_srp_briefing_entry_btn"
+		texturefile = "gfx/interface/ld_briefing/ld_briefing_entry_btn.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_srp_briefing_close_btn"
+		texturefile = "gfx/interface/ld_briefing/ld_briefing_close_btn.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	spriteType = {
+		name = "GFX_srp_briefing_topbar_btn"
+		texturefile = "gfx/interface/ld_briefing/ld_briefing_topbar_btn.dds"
+	}
+}

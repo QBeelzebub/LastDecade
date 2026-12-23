@@ -1,0 +1,262 @@
+
+add_namespace = ldegg
+
+country_event = {
+	id = ldegg.1
+	title = ldegg.1.t
+	desc = ldegg.1.d
+	picture = GFX_report_event_ow_hive
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.1.a
+		ai_chance = { base = 50 }
+		add_ideas = LDE_the_cat
+	}
+
+	option = {
+		name = ldegg.1.b
+		ai_chance = { base = 50 }
+		add_ideas = LDE_the_cat
+		add_political_power = 1
+	}
+}
+
+country_event = {
+	id = ldegg.2
+	title = ldegg.2.t
+	desc = ldegg.2.d
+	picture = GFX_report_event_ow_hive_spread
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.2.a
+		ai_chance = { base = 50 }
+		add_stability = 0.01
+	}
+
+	option = {
+		name = ldegg.2.b
+		ai_chance = { base = 50 }
+		add_war_support = 0.01
+	}
+}
+
+country_event = {
+	id = ldegg.3
+	title = ldegg.3.t
+	desc = ldegg.3.d
+	picture = GFX_report_event_ow_america
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.3.a
+		ai_chance = { base = 50 }
+		add_stability = 0.01
+	}
+
+	option = {
+		name = ldegg.3.b
+		ai_chance = { base = 50 }
+		set_country_flag = LDE_nothing_there
+		add_political_power = 5
+	}
+
+	option = {
+		name = ldegg.3.c
+		ai_chance = { base = 0 }
+		add_political_power = -5
+		add_stability = 0.02
+	}
+}
+
+country_event = {
+	id = ldegg.4
+	title = ldegg.4.t
+	desc = ldegg.4.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.4.a
+		ai_chance = { base = 50 }
+		add_political_power = -5
+		add_stability = 0.01
+	}
+
+	option = {
+		name = ldegg.4.b
+		ai_chance = { base = 50 }
+		add_political_power = 5
+		add_stability = -0.01
+	}
+
+	option = {
+		name = ldegg.4.c
+		ai_chance = { base = 0 }
+		add_political_power = -1
+	}
+}
+
+country_event = {
+	id = ldegg.5
+	title = ldegg.5.t
+	desc = ldegg.5.d
+	picture = GFX_report_event_ow_spy
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.5.a
+		ai_chance = { base = 50 }
+		add_stability = 0.01
+	}
+
+	option = {
+		name = ldegg.5.b
+		ai_chance = { base = 50 }
+		add_political_power = 5
+		add_war_support = 0.01
+	}
+
+	option = {
+		name = ldegg.5.c
+		ai_chance = { base = 0 }
+		add_political_power = 1
+	}
+}
+
+country_event = {
+	id = ldegg.6
+	title = ldegg.6.t
+	desc = {
+		trigger = {
+			has_country_flag = LDE_nothing_there
+		}
+		text = ldegg.6.d_told
+	}
+	desc = {
+		trigger = {
+			NOT = { has_country_flag = LDE_nothing_there }
+		}
+		text = ldegg.6.d
+	}
+	picture = GFX_report_event_ow_hive
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.6.a
+		ai_chance = { base = 50 }
+		army_experience = 5
+	}
+
+	option = {
+		name = ldegg.6.b
+		ai_chance = { base = 50 }
+		add_stability = 0.01
+		add_political_power = 5
+	}
+}
+
+country_event = {
+	id = ldegg.11
+	title = ldegg.11.t
+	desc = ldegg.11.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.11.a
+		ai_chance = { base = 100 }
+		add_political_power = 1
+	}
+}
+
+country_event = {
+	id = ldegg.12
+	title = ldegg.12.t
+	desc = ldegg.12.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.12.a
+		ai_chance = { base = 100 }
+		add_political_power = 1
+	}
+}
+
+country_event = {
+	id = ldegg.13
+	title = ldegg.13.t
+	desc = ldegg.13.d
+	picture = GFX_report_event_ow_hive_spread
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.13.a
+		ai_chance = { base = 100 }
+		add_political_power = 1
+	}
+}
+
+country_event = {
+	id = ldegg.14
+	title = ldegg.14.t
+	desc = ldegg.14.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.14.a
+		ai_chance = { base = 100 }
+		add_political_power = 1
+	}
+}
+
+country_event = {
+	id = ldegg.15
+	title = ldegg.15.t
+	desc = ldegg.15.d
+	picture = GFX_report_event_ow_space
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.15.a
+		ai_chance = { base = 100 }
+		add_political_power = 1
+	}
+}
+
+country_event = {
+	id = ldegg.21
+	title = ldegg.21.t
+	desc = ldegg.21.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.21.a
+		ai_chance = { base = 50 }
+		add_war_support = 0.01
+	}
+
+	option = {
+		name = ldegg.21.b
+		ai_chance = { base = 50 }
+		add_stability = 0.01
+	}
+}
+
+country_event = {
+	id = ldegg.22
+	title = ldegg.22.t
+	desc = ldegg.22.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.22.a
+		ai_chance = { base = 100 }
+		add_political_power = -1
+	}
+}

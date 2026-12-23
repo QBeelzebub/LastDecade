@@ -1,6 +1,6 @@
 
 srp_generic_drone_mio = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_srp_generic_drone_mio
 
 	allowed = { NOT = { is_full_parasite = yes } }
 
@@ -17,7 +17,7 @@ srp_generic_drone_mio = {
 	trait = {
 		token = srp_drone_root
 		name = srp_drone_root
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_armsworks
 
 		position = { x = 2 y = 0 }
 
@@ -31,7 +31,7 @@ srp_generic_drone_mio = {
 	trait = {
 		token = srp_drone_t2a
 		name = srp_drone_t2a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_kamikaze_charge
 
 		position = { x = -1 y = 1 }
 		relative_position_id = srp_drone_root
@@ -47,7 +47,7 @@ srp_generic_drone_mio = {
 	trait = {
 		token = srp_drone_t2b
 		name = srp_drone_t2b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_drop_tanks
 
 		position = { x = 1 y = 1 }
 		relative_position_id = srp_drone_root
@@ -63,7 +63,7 @@ srp_generic_drone_mio = {
 	trait = {
 		token = srp_drone_t3
 		name = srp_drone_t3
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_bomb_sights
 
 		position = { x = 1 y = 1 }
 		relative_position_id = srp_drone_t2a
@@ -81,7 +81,7 @@ srp_generic_drone_mio = {
 	trait = {
 		token = srp_drone_t4
 		name = srp_drone_t4
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_crate
 
 		position = { x = 0 y = 1 }
 		relative_position_id = srp_drone_t3

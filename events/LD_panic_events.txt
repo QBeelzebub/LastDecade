@@ -1,0 +1,11 @@
+add_namespace = ldpanic
+
+country_event = {
+	id = ldpanic.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		SRP_recalculate_public_panic_effect = yes
+	}
+}

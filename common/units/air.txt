@@ -1,6 +1,6 @@
 sub_units = {
 	fighter = {
-		sprite = light_plane
+		sprite = srp_fighter_4
 		priority = 1
 		active = yes
 		type = { fighter cas naval_bomber }
@@ -18,7 +18,7 @@ sub_units = {
 		land_air_wing_size = 1
 	}
 	strategic_bomber = {
-		sprite = heavy_plane
+		sprite = srp_stealth_bomber
 		priority = 1
 		active = yes
 		type = { strategic_bomber cas }
@@ -27,7 +27,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	helicopter = {
-		sprite = light_plane
+		sprite = srp_gunship
 		priority = 1
 		active = yes
 		type = { cas naval_bomber scout_plane air_transport }
@@ -36,7 +36,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	yelloweye_swarm = {
-		sprite = light_plane
+		sprite = srp_yelloweye_flier
 		priority = 1
 		active = yes
 		type = { cas }
@@ -45,7 +45,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	skymaw_wing = {
-		sprite = light_plane
+		sprite = srp_skymaw_flier
 		priority = 1
 		active = yes
 		type = { cas }
@@ -54,7 +54,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	light_bomber_swarm = {
-		sprite = medium_plane
+		sprite = srp_light_bomber_flier
 		priority = 1
 		active = yes
 		type = { tactical_bomber cas }
@@ -63,7 +63,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	bogle_flight = {
-		sprite = light_plane
+		sprite = srp_bogle_flier
 		priority = 1
 		active = yes
 		type = { cas }
@@ -72,7 +72,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	wraith_flight = {
-		sprite = light_plane
+		sprite = srp_wraith_flier
 		priority = 1
 		active = yes
 		type = { fighter }
@@ -81,7 +81,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	heavy_bomber_wing = {
-		sprite = heavy_plane
+		sprite = srp_heavy_bomber_flier
 		priority = 1
 		active = yes
 		type = { strategic_bomber cas }
@@ -90,7 +90,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	draconite_wing = {
-		sprite = light_plane
+		sprite = srp_draconite_flier
 		priority = 1
 		active = yes
 		type = { cas }
@@ -99,7 +99,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	transport_plane = {
-		sprite = heavy_plane
+		sprite = srp_airlifter
 		priority = 6
 		active = yes
 		type = { air_transport }
@@ -107,7 +107,7 @@ sub_units = {
 		land_air_wing_size = 100
 	}
 	srp_ucav = {
-		sprite = light_plane
+		sprite = srp_ucav_drone
 		priority = 2
 		active = yes
 		type = { cas }

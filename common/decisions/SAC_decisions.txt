@@ -1,7 +1,7 @@
 SAC_basin_category = {
 
 	SAC_rocado_clear_state = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_harvest
 
 		state_target = yes
 		on_map_mode = map_and_decisions_view
@@ -101,7 +101,7 @@ SAC_basin_category = {
 	}
 
 	SAC_evacuate_river_towns = {
-		icon = GFX_decision_generic_civil_support
+		icon = GFX_decision_srp_evacuate
 
 		state_target = yes
 		on_map_mode = map_and_decisions_view

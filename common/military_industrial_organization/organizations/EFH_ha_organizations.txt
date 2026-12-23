@@ -1,7 +1,7 @@
 
 
 EFH_ha_land_mio = {
-	icon = GFX_idea_generic_tank_manufacturer_2
+	icon = GFX_idea_srp_logo_EFH_ha_land_mio
 
 	allowed = { original_tag = EFH }
 
@@ -18,7 +18,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_root
 		name = EFH_ha_land_root
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_gears
 
 		position = { x = 2 y = 0 }
 
@@ -38,7 +38,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t2a
 		name = EFH_ha_land_t2a
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_composite_armor
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_land_root
@@ -54,7 +54,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t2b
 		name = EFH_ha_land_t2b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_road
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_land_root
@@ -70,7 +70,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t3a
 		name = EFH_ha_land_t3a
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_aps
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_land_t2a
@@ -94,7 +94,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t3b
 		name = EFH_ha_land_t3b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_advanced_optics
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_land_t2b
@@ -118,7 +118,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t4
 		name = EFH_ha_land_t4
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_armour
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_land_t3a
@@ -146,7 +146,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t5a
 		name = EFH_ha_land_t5a
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_nanocomposite
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_land_t4
@@ -162,7 +162,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t5b
 		name = EFH_ha_land_t5b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_120mm_smoothbore
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_land_t4
@@ -178,7 +178,7 @@ EFH_ha_land_mio = {
 	trait = {
 		token = EFH_ha_land_t6
 		name = EFH_ha_land_t6
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_orders
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_land_t5a
@@ -201,7 +201,7 @@ EFH_ha_land_mio = {
 
 
 EFH_ha_naval_mio = {
-	icon = GFX_idea_generic_naval_manufacturer_2
+	icon = GFX_idea_srp_logo_EFH_ha_naval_mio
 
 	allowed = { original_tag = EFH }
 	equipment_type = { srp_carrier_hull srp_submarine_hull srp_destroyer_hull srp_battleship_hull }
@@ -217,7 +217,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_root
 		name = EFH_ha_naval_root
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_research
 
 		position = { x = 2 y = 0 }
 
@@ -238,7 +238,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t2a
 		name = EFH_ha_naval_t2a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_towed_sonar
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_naval_root
@@ -255,7 +255,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t2b
 		name = EFH_ha_naval_t2b
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_carrier
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_naval_root
@@ -271,7 +271,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t3a
 		name = EFH_ha_naval_t3a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_convoy
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_naval_t2a
@@ -295,7 +295,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t3c
 		name = EFH_ha_naval_t3c
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_carrier_fuel_synthesis
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_naval_t2b
@@ -319,7 +319,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t4
 		name = EFH_ha_naval_t4
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_fleet
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_naval_t3a
@@ -346,7 +346,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t5a
 		name = EFH_ha_naval_t5a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_helo_dipping_sonar
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_naval_t4
@@ -362,7 +362,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t5b
 		name = EFH_ha_naval_t5b
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_sealed_crew_compartment
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_naval_t4
@@ -378,7 +378,7 @@ EFH_ha_naval_mio = {
 	trait = {
 		token = EFH_ha_naval_t6
 		name = EFH_ha_naval_t6
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_orders
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_naval_t5a
@@ -401,7 +401,7 @@ EFH_ha_naval_mio = {
 
 
 EFH_ha_aerospace_mio = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_EFH_ha_aerospace_mio
 
 	allowed = { original_tag = EFH }
 	equipment_type = { mio_cat_eq_all_small_plane mio_cat_eq_all_large_plane }
@@ -419,7 +419,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_root
 		name = EFH_ha_aero_root
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_lab
 
 		position = { x = 2 y = 0 }
 
@@ -438,7 +438,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t2a
 		name = EFH_ha_aero_t2a
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_w_canard
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_aero_root
@@ -457,7 +457,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t2b
 		name = EFH_ha_aero_t2b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_aesa_radar
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_aero_root
@@ -474,7 +474,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t3b
 		name = EFH_ha_aero_t3b
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_drop_tanks
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_aero_t2a
@@ -498,7 +498,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t3c
 		name = EFH_ha_aero_t3c
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_w_delta
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_aero_t2a
@@ -517,7 +517,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t3a
 		name = EFH_ha_aero_t3a
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_bomber
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_aero_t2b
@@ -541,7 +541,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t4
 		name = EFH_ha_aero_t4
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_wing
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_aero_t3b
@@ -566,7 +566,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t4b
 		name = EFH_ha_aero_t4b
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_company
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_aero_t4
@@ -593,7 +593,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t5a
 		name = EFH_ha_aero_t5a
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_srp_composite_armor
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_aero_t4b
@@ -609,7 +609,7 @@ EFH_ha_aerospace_mio = {
 	trait = {
 		token = EFH_ha_aero_t5b
 		name = EFH_ha_aero_t5b
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_srp_strategic_engine
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_aero_t4b
@@ -625,7 +625,7 @@ EFH_ha_aerospace_mio = {
 
 
 EFH_ha_ordnance_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_EFH_ha_ordnance_mio
 
 	allowed = { original_tag = EFH }
 	equipment_type = {
@@ -647,7 +647,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_root
 		name = EFH_ha_ord_root
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_gears
 
 		position = { x = 2 y = 0 }
 
@@ -667,7 +667,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t2a
 		name = EFH_ha_ord_t2a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_howitzer
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_ord_root
@@ -684,7 +684,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t2b
 		name = EFH_ha_ord_t2b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_round
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_ord_root
@@ -700,7 +700,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t3a
 		name = EFH_ha_ord_t3a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_naval_sam_lr
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_ord_t2a
@@ -724,7 +724,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t3b
 		name = EFH_ha_ord_t3b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_120mm_smoothbore
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_ord_t2b
@@ -748,7 +748,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t4
 		name = EFH_ha_ord_t4
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_guns
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_ord_t3a
@@ -776,7 +776,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t5_nuclear
 		name = EFH_ha_ord_t5_nuclear
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_nuclear_naval_battery
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_ord_t4
@@ -803,7 +803,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t5a
 		name = EFH_ha_ord_t5a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_flame_projector
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_ord_t5_nuclear
@@ -819,7 +819,7 @@ EFH_ha_ordnance_mio = {
 	trait = {
 		token = EFH_ha_ord_t5b
 		name = EFH_ha_ord_t5b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_servers
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_ord_t5_nuclear
@@ -835,7 +835,7 @@ EFH_ha_ordnance_mio = {
 
 
 EFH_ha_logistics_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_EFH_ha_logistics_mio
 
 	allowed = { original_tag = EFH }
 	equipment_type = {
@@ -856,7 +856,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_root
 		name = EFH_ha_log_root
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_growth
 
 		position = { x = 2 y = 0 }
 
@@ -876,7 +876,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t2a
 		name = EFH_ha_log_t2a
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_airlift
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_log_root
@@ -892,7 +892,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t2b
 		name = EFH_ha_log_t2b
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_test
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_log_root
@@ -908,7 +908,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t3a
 		name = EFH_ha_log_t3a
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_road
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_log_t2a
@@ -932,7 +932,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t3b
 		name = EFH_ha_log_t3b
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_srp_diesel
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_log_t2b
@@ -956,7 +956,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t4
 		name = EFH_ha_log_t4
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_reach
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_log_t3a
@@ -983,7 +983,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t5a
 		name = EFH_ha_log_t5a
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_road
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_log_t4
@@ -999,7 +999,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t5b
 		name = EFH_ha_log_t5b
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_crate
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_log_t4
@@ -1015,7 +1015,7 @@ EFH_ha_logistics_mio = {
 	trait = {
 		token = EFH_ha_log_t6
 		name = EFH_ha_log_t6
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_ready
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_log_t5a
@@ -1037,7 +1037,7 @@ EFH_ha_logistics_mio = {
 
 
 EFH_ha_hyperbiology_mio = {
-	icon = GFX_idea_generic_electronics_concern_2
+	icon = GFX_idea_srp_logo_EFH_ha_hyperbiology_mio
 
 	allowed = { original_tag = EFH }
 	available = {
@@ -1059,7 +1059,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_phase1_root
 		name = EFH_ha_hyper_phase1_root
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_radar
 
 		position = { x = 2 y = 0 }
 
@@ -1073,7 +1073,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_beckon_survey
 		name = EFH_ha_hyper_beckon_survey
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_ew_suite
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_hyper_phase1_root
@@ -1093,7 +1093,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_root
 		name = EFH_ha_hyper_root
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_research
 
 		position = { x = 2 y = 2 }
 		all_parents = { EFH_ha_hyper_beckon_survey }
@@ -1114,7 +1114,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_t2a
 		name = EFH_ha_hyper_t2a
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_cordon
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_hyper_root
@@ -1130,7 +1130,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_t2b
 		name = EFH_ha_hyper_t2b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_round
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_hyper_root
@@ -1146,7 +1146,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_t3a
 		name = EFH_ha_hyper_t3a
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_clinic
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_hyper_t2a
@@ -1170,7 +1170,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_t3b
 		name = EFH_ha_hyper_t3b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_parasite_interface_turret
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_hyper_t2b
@@ -1194,7 +1194,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_t4
 		name = EFH_ha_hyper_t4
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_accord
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_hyper_t3a
@@ -1228,7 +1228,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_t5a
 		name = EFH_ha_hyper_t5a
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_anomaly
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_hyper_t4
@@ -1244,7 +1244,7 @@ EFH_ha_hyperbiology_mio = {
 	trait = {
 		token = EFH_ha_hyper_t5b
 		name = EFH_ha_hyper_t5b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_thermal
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_hyper_t4
@@ -1259,7 +1259,7 @@ EFH_ha_hyperbiology_mio = {
 }
 
 EFH_ha_thermonuclear_mio = {
-	icon = GFX_idea_generic_electronics_concern_2
+	icon = GFX_idea_srp_logo_EFH_ha_thermonuclear_mio
 
 	allowed = { original_tag = EFH }
 	equipment_type = { mio_cat_eq_srp_nuclear mio_cat_eq_srp_rtg }
@@ -1279,7 +1279,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_root
 		name = EFH_ha_thermo_root
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_lab
 
 		position = { x = 2 y = 0 }
 
@@ -1295,7 +1295,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t2a
 		name = EFH_ha_thermo_t2a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_armsworks
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_thermo_root
@@ -1311,7 +1311,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t2b
 		name = EFH_ha_thermo_t2b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_round
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_thermo_root
@@ -1329,7 +1329,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t3a
 		name = EFH_ha_thermo_t3a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_fissile
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_thermo_t2a
@@ -1358,7 +1358,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t3b
 		name = EFH_ha_thermo_t3b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_130mm_hv_cannon
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_ha_thermo_t2b
@@ -1387,7 +1387,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t4
 		name = EFH_ha_thermo_t4
-		icon = GFX_generic_mio_department_icon_support_equipment
+		icon = GFX_srp_trait_missiles
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_thermo_t3a
@@ -1413,7 +1413,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t5a
 		name = EFH_ha_thermo_t5a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_silo
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_ha_thermo_t4
@@ -1429,7 +1429,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t5b
 		name = EFH_ha_thermo_t5b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_fusion_microcore
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_thermo_t4
@@ -1445,7 +1445,7 @@ EFH_ha_thermonuclear_mio = {
 	trait = {
 		token = EFH_ha_thermo_t6
 		name = EFH_ha_thermo_t6
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_deterrent
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_ha_thermo_t5a

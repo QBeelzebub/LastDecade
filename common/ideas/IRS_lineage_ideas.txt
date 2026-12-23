@@ -1,0 +1,80 @@
+ideas = {
+	country = {
+		IRS_vitreous_root_lattice_deep = {
+			picture = srp_h_lattice
+			allowed = { tag = IRS }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				production_speed_beckon_cluster_factor = 0.20
+				military_industrial_organization_funds_gain = 8
+			}
+		}
+
+		IRS_vitreous_subterranean_web_deep = {
+			picture = srp_h_roots
+			allowed = { tag = IRS }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.10
+				attrition = -0.12
+				out_of_supply_factor = -0.10
+				production_speed_beckon_cluster_factor = 0.12
+			}
+		}
+
+		IRS_vitreous_the_emergence_deep = {
+			picture = srp_h_emerge
+			allowed = { tag = IRS }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.10
+				max_dig_in_factor = 0.15
+				planning_speed = 0.05
+				military_industrial_organization_research_bonus = 1
+			}
+		}
+
+		IRS_tromos_hollow_networks_deep = {
+			picture = srp_h_lattice
+			allowed = { tag = IRS }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.09
+				army_speed_factor = 0.08
+				military_industrial_organization_funds_gain = 8
+			}
+		}
+
+		IRS_tromos_structural_memory_deep = {
+			picture = srp_h_stage
+			allowed = { tag = IRS }
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.12
+				army_attack_factor = 0.07
+			}
+		}
+
+		IRS_tromos_the_template_deep = {
+			picture = srp_h_refined
+			allowed = { tag = IRS }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				army_morale_factor = 0.06
+				military_industrial_organization_research_bonus = 1
+			}
+		}
+
+		IRS_tromos_open_ground = {
+			picture = srp_h_drive
+			allowed = { tag = IRS }
+			removal_cost = -1
+			modifier = {
+				breakthrough_factor = 0.08
+				army_speed_factor = 0.05
+			}
+		}
+	}
+}

@@ -1,0 +1,636 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "LD_yearbook_window"
+		position = { x = 0 y = 0 }
+		size = { width = 860 height = 540 }
+		Orientation = center
+		Origo = center
+		moveable = yes
+		click_to_front = yes
+		fade_time = 150
+		fade_type = linear
+		show_sound = menu_open_window
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_ldy_bg"
+		}
+
+		instantTextBoxType = {
+			name = "ldy_title"
+			position = { x = 26 y = 14 }
+			font = "hoi_30header"
+			text = "LDY_TITLE"
+			maxWidth = 500
+			maxHeight = 34
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "ldy_line"
+			position = { x = 28 y = 48 }
+			font = "hoi_16mbs"
+			text = "[ROOT.GetLDYLine]"
+			maxWidth = 760
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_accent_rule"
+			position = { x = 16 y = 74 }
+			quadTextureSprite = "GFX_srp_briefing_accent_strip"
+			scale = 1.9
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "ldy_close_x"
+			position = { x = 816 y = 14 }
+			quadTextureSprite = "GFX_closebutton"
+			shortcut = "ESCAPE"
+			clicksound = click_close
+			pdx_tooltip = "CLOSE"
+		}
+
+		instantTextBoxType = {
+			name = "ldy_chart_hdr"
+			position = { x = 36 y = 98 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDYChartHeader]"
+			maxWidth = 390
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_0"
+			position = { x = 40 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_0"
+			position = { x = 36 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v0|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_0"
+			position = { x = 36 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y0|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_1"
+			position = { x = 89 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_1"
+			position = { x = 85 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v1|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_1"
+			position = { x = 85 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y1|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_2"
+			position = { x = 138 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_2"
+			position = { x = 134 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v2|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_2"
+			position = { x = 134 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y2|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_3"
+			position = { x = 187 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_3"
+			position = { x = 183 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v3|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_3"
+			position = { x = 183 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y3|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_4"
+			position = { x = 236 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_4"
+			position = { x = 232 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v4|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_4"
+			position = { x = 232 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y4|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_5"
+			position = { x = 285 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_5"
+			position = { x = 281 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v5|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_5"
+			position = { x = 281 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y5|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_6"
+			position = { x = 334 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_6"
+			position = { x = 330 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v6|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_6"
+			position = { x = 330 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y6|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "ldy_bar_7"
+			position = { x = 383 y = 140 }
+			spriteType = "GFX_ldy_bar"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_val_7"
+			position = { x = 379 y = 388 }
+			font = "hoi_18mbs"
+			text = "[?LDY_v7|0]"
+			maxWidth = 48
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_yr_7"
+			position = { x = 379 y = 410 }
+			font = "hoi_16mbs"
+			text = "[?LDY_y7|0]"
+			maxWidth = 48
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "ldy_own_hdr"
+			position = { x = 470 y = 98 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetNameDefCap]"
+			maxWidth = 356
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_st_l"
+			position = { x = 470 y = 132 }
+			font = "hoi_16mbs"
+			text = "LDY_ST"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_st_v"
+			position = { x = 660 y = 132 }
+			font = "hoi_16mbs"
+			text = "[?LDY_st|0]"
+			maxWidth = 80
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_st_d"
+			position = { x = 746 y = 132 }
+			font = "hoi_16mbs"
+			text = "[?LDY_st_d|+=0]"
+			maxWidth = 80
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_div_l"
+			position = { x = 470 y = 156 }
+			font = "hoi_16mbs"
+			text = "LDY_DIV"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_div_v"
+			position = { x = 660 y = 156 }
+			font = "hoi_16mbs"
+			text = "[?LDY_div|0]"
+			maxWidth = 80
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_div_d"
+			position = { x = 746 y = 156 }
+			font = "hoi_16mbs"
+			text = "[?LDY_div_d|+=0]"
+			maxWidth = 80
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_ind_l"
+			position = { x = 470 y = 180 }
+			font = "hoi_16mbs"
+			text = "LDY_IND"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_ind_v"
+			position = { x = 660 y = 180 }
+			font = "hoi_16mbs"
+			text = "[?LDY_ind|0]"
+			maxWidth = 80
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_ind_d"
+			position = { x = 746 y = 180 }
+			font = "hoi_16mbs"
+			text = "[?LDY_ind_d|+=0]"
+			maxWidth = 80
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_cas_l"
+			position = { x = 470 y = 204 }
+			font = "hoi_16mbs"
+			text = "LDY_CAS"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_cas_v"
+			position = { x = 660 y = 204 }
+			font = "hoi_16mbs"
+			text = "LDY_CAS_V"
+			maxWidth = 166
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_dead_l"
+			position = { x = 470 y = 228 }
+			font = "hoi_16mbs"
+			text = "LDY_DEAD"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_dead_v"
+			position = { x = 660 y = 228 }
+			font = "hoi_16mbs"
+			text = "LDY_DEAD_V"
+			maxWidth = 166
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "ldy_fell_hdr"
+			position = { x = 470 y = 274 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDYFellHeader]"
+			maxWidth = 150
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_fell_none"
+			position = { x = 470 y = 306 }
+			font = "hoi_16mbs"
+			text = "LDY_NONE"
+			maxWidth = 150
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_fell_0"
+			position = { x = 470 y = 306 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_fell^0.GetNameDefCap]"
+			maxWidth = 150
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_fell_1"
+			position = { x = 470 y = 326 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_fell^1.GetNameDefCap]"
+			maxWidth = 150
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_fell_2"
+			position = { x = 470 y = 346 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_fell^2.GetNameDefCap]"
+			maxWidth = 150
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_fell_3"
+			position = { x = 470 y = 366 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_fell^3.GetNameDefCap]"
+			maxWidth = 150
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_hdr"
+			position = { x = 630 y = 274 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDYLostHeader]"
+			maxWidth = 196
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_none"
+			position = { x = 630 y = 306 }
+			font = "hoi_16mbs"
+			text = "LDY_NONE"
+			maxWidth = 196
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_0"
+			position = { x = 630 y = 306 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_lost^0.GetName]"
+			maxWidth = 196
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_1"
+			position = { x = 630 y = 326 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_lost^1.GetName]"
+			maxWidth = 196
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_2"
+			position = { x = 630 y = 346 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_lost^2.GetName]"
+			maxWidth = 196
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_3"
+			position = { x = 630 y = 366 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_lost^3.GetName]"
+			maxWidth = 196
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_4"
+			position = { x = 630 y = 386 }
+			font = "hoi_16mbs"
+			text = "[?global.LDY_lost^4.GetName]"
+			maxWidth = 196
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ldy_lost_more"
+			position = { x = 630 y = 406 }
+			font = "hoi_16mbs"
+			text = "LDY_MORE"
+			maxWidth = 196
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "ldy_quiet_btn"
+			position = { x = 22 y = 486 }
+			quadTextureSprite = "GFX_ldy_btn"
+			buttonText = "[ROOT.GetLDYQuiet]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "LDY_QUIET_TT"
+		}
+
+		buttonType = {
+			name = "ldy_close_btn"
+			position = { x = 598 y = 486 }
+			quadTextureSprite = "GFX_ldy_btn"
+			buttonText = "CLOSE"
+			buttonFont = "hoi_18mbs"
+			clicksound = click_close
+			oversound = ui_menu_over
+		}
+	}
+}

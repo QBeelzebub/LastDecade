@@ -1,0 +1,127 @@
+
+LDJ_japan_tick = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_1_fired }
+			date > 2021.8.31
+			date < 2022.12.1
+			647 = { is_controlled_by = ROOT }
+		}
+		set_country_flag = LDJ_1_fired
+		log = "LDASIA|ldjap.1|[This.GetTag]|[GetDateText]"
+		set_country_flag = { flag = LDJ_half_a_year_wait days = 200 value = 1 }
+		country_event = { id = ldjap.1 days = 6 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_2_fired }
+			date > 2022.3.31
+			has_country_flag = LDJ_same_report
+			NOT = { has_country_flag = LDJ_half_a_year_wait }
+		}
+		set_country_flag = LDJ_2_fired
+		log = "LDASIA|ldjap.2|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldjap.2 days = 9 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_3_fired }
+			date > 2021.6.1
+			date < 2024.1.1
+			335 = { controller = { is_full_parasite = yes } }
+			526 = { is_controlled_by = ROOT }
+		}
+		set_country_flag = LDJ_3_fired
+		log = "LDASIA|ldjap.3|[This.GetTag]|[GetDateText]"
+		set_country_flag = { flag = LDJ_a_year_wait days = 330 value = 1 }
+		country_event = { id = ldjap.3 days = 14 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_4_fired }
+			date < 2024.6.1
+			has_country_flag = LDJ_3_fired
+			NOT = { has_country_flag = LDJ_a_year_wait }
+			526 = { is_controlled_by = ROOT }
+		}
+		set_country_flag = LDJ_4_fired
+		log = "LDASIA|ldjap.4|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldjap.4 days = 5 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_5_fired }
+			date > 2022.8.31
+			date < 2022.12.1
+			EFH = {
+				exists = yes
+				NOT = { has_war_with = USA }
+			}
+			USA = { exists = yes }
+			NOT = {
+				has_war_with = EFH
+				has_war_with = USA
+			}
+		}
+		set_country_flag = LDJ_5_fired
+		log = "LDASIA|ldjap.5|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldjap.5 days = 12 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_6_fired }
+			date > 2022.8.31
+			date < 2024.1.1
+			CHN = { exists = yes }
+			NOT = { has_war_with = CHN }
+			OR = {
+				has_war_with = IRS
+				has_war_with = TET
+			}
+			CHN = {
+				OR = {
+					has_war_with = IRS
+					has_war_with = TET
+				}
+			}
+			528 = { is_controlled_by = ROOT }
+		}
+		set_country_flag = LDJ_6_fired
+		log = "LDASIA|ldjap.6|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldjap.6 days = 8 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_7_fired }
+			date > 2022.5.31
+			date < 2024.1.1
+			CHN = { has_country_flag = LDA_7_fired }
+			NOT = { has_war_with = CHN }
+			1030 = { is_controlled_by = ROOT }
+		}
+		set_country_flag = LDJ_7_fired
+		log = "LDASIA|ldjap.7|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldjap.7 days = 17 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDJ_8_fired }
+			date > 2023.11.30
+			date < 2023.12.31
+		}
+		set_country_flag = LDJ_8_fired
+		log = "LDASIA|ldjap.8|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldjap.8 days = 31 }
+	}
+}
+
+LDJ_test_all = {
+	country_event = { id = ldjap.1 }
+	country_event = { id = ldjap.2 }
+	country_event = { id = ldjap.3 }
+	country_event = { id = ldjap.5 }
+	country_event = { id = ldjap.6 }
+	country_event = { id = ldjap.7 }
+	country_event = { id = ldjap.8 }
+	country_event = { id = ldjap.4 days = 3 }
+}

@@ -2,10 +2,9 @@
 SRP_situation = {
 
 	EFH_standing_threat_estimate = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_intel
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_parasite_threat_assessed
@@ -38,10 +37,9 @@ SRP_situation = {
 	}
 
 	EFH_joint_command_exercises = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_ready
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_completed_focus = EFH_joint_anti_parasite_command
@@ -74,10 +72,9 @@ SRP_situation = {
 	}
 
 	EFH_sac_industrial_dividend = {
-		icon = generic_industry
+		icon = GFX_decision_srp_funds
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_SAC_infrastructure_built
@@ -117,10 +114,9 @@ SRP_situation = {
 	}
 
 	EFH_run_containment_exercise = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_doctrine
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_containment_exercise_authorized
@@ -152,16 +148,15 @@ SRP_situation = {
 			base = 2
 			modifier = {
 				add = 3
-				check_variable = { public_panic > 300 }
+				check_variable = { public_panic > 400 }
 			}
 		}
 	}
 
 	EFH_accelerated_specimen_studies = {
-		icon = generic_research
+		icon = GFX_decision_srp_anomaly
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			has_global_flag = parasites_emerged
 			original_tag = EFH
 			has_country_flag = EFH_harvesting_groundwork
@@ -201,7 +196,7 @@ SRP_situation = {
 			base = 3
 			modifier = {
 				factor = 0
-				check_variable = { public_panic > 500 }
+				check_variable = { public_panic > 600 }
 			}
 		}
 	}

@@ -3,7 +3,7 @@ ideas = {
 		EFH_northern_establishment = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_infantry_bonus
+			picture = srp_ready
 			modifier = {
 				acclimatization_cold_climate_gain_factor = 2.0
 				winter_attrition_factor = -0.50
@@ -13,7 +13,7 @@ ideas = {
 
 		EFH_RTG_ideas_ns = {
 			name = EFH_RTG_ideas
-			picture = GER_attack_usa
+			picture = srp_round
 			allowed = {
 				always = no
 			}
@@ -26,7 +26,7 @@ ideas = {
 		}
 		EFH_TAD_idea_ns = {
 			name = EFH_TAD_idea
-			picture = GER_attack_usa
+			picture = srp_deterrent
 			allowed = {
 				always = no
 			}
@@ -40,7 +40,7 @@ ideas = {
 
 
 		EFH_mishandled_contamination = {
-			picture = GER_attack_usa
+			picture = srp_scandal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -51,7 +51,7 @@ ideas = {
 
 
 		EFH_joint_research_accord = {
-			picture = GER_attack_usa
+			picture = srp_research
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -61,7 +61,7 @@ ideas = {
 		}
 
 		EFH_usa_market_exclusion = {
-			picture = GER_attack_usa
+			picture = srp_severed
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -72,7 +72,7 @@ ideas = {
 		}
 
 		EFH_kaltkrieg_posture = {
-			picture = GER_attack_usa
+			picture = srp_standoff
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -85,7 +85,7 @@ ideas = {
 		}
 
 		EFH_kaltkrieg_posture_subdued = {
-			picture = GER_attack_usa
+			picture = srp_summit
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -98,7 +98,7 @@ ideas = {
 		}
 
 		EFH_boston_air_doctrine_review = {
-			picture = GER_attack_usa
+			picture = srp_wing
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -107,7 +107,7 @@ ideas = {
 		}
 
 		EFH_krakow_commitment = {
-			picture = GER_attack_usa
+			picture = srp_volunteer
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -116,7 +116,7 @@ ideas = {
 		}
 
 		EFH_kaltkrieg_concluded = {
-			picture = GER_attack_usa
+			picture = srp_treaty
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -126,7 +126,7 @@ ideas = {
 		}
 
 		EFH_kaltkrieg_legacy = {
-			picture = GER_attack_usa
+			picture = srp_standoff
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -136,7 +136,7 @@ ideas = {
 		}
 
 		EFH_panama_access = {
-			picture = GER_attack_usa
+			picture = srp_canal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -145,7 +145,7 @@ ideas = {
 		}
 
 		EFH_canada_reclamation = {
-			picture = GER_attack_usa
+			picture = srp_cordon
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -156,7 +156,7 @@ ideas = {
 
 
 		EFH_spaceplane_feasibility_study = {
-			picture = GER_attack_usa
+			picture = srp_spaceplane
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -165,7 +165,7 @@ ideas = {
 		}
 
 		EFH_laytheo_in_development = {
-			picture = GER_attack_usa
+			picture = srp_spaceplane
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -175,7 +175,7 @@ ideas = {
 
 
 		EFH_haa_aerospace_contract = {
-			picture = GER_attack_usa
+			picture = srp_contract
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -184,7 +184,7 @@ ideas = {
 		}
 
 		EFH_haa_timeline_compression = {
-			picture = GER_attack_usa
+			picture = srp_surge
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -193,7 +193,7 @@ ideas = {
 		}
 
 		EFH_airbus_contract = {
-			picture = GER_attack_usa
+			picture = srp_contract
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -202,7 +202,7 @@ ideas = {
 		}
 
 		EFH_esa_contract = {
-			picture = GER_attack_usa
+			picture = srp_orbit
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -213,7 +213,7 @@ ideas = {
 
 
 		EFH_nuclear_war_rally = {
-			picture = GER_attack_usa
+			picture = srp_mandate
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -226,7 +226,7 @@ ideas = {
 		}
 
 		EFH_nuclear_war_blowback = {
-			picture = GER_attack_usa
+			picture = srp_outcry
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -236,7 +236,7 @@ ideas = {
 		}
 
 		EFH_esa_timeline_penalty = {
-			picture = GER_attack_usa
+			picture = srp_orbit
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -246,7 +246,7 @@ ideas = {
 
 
 		EFH_party_astra_mandate = {
-			picture = GER_attack_usa
+			picture = srp_mandate
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -257,7 +257,7 @@ ideas = {
 		}
 
 		EFH_party_volt_mandate = {
-			picture = GER_attack_usa
+			picture = srp_mandate
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -269,7 +269,7 @@ ideas = {
 		}
 
 		EFH_party_ave_mandate = {
-			picture = GER_attack_usa
+			picture = srp_mandate
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -282,7 +282,7 @@ ideas = {
 		}
 
 		EFH_party_continuity_mandate = {
-			picture = GER_attack_usa
+			picture = srp_mandate
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -293,7 +293,7 @@ ideas = {
 		}
 
 		EFH_party_social_green_mandate = {
-			picture = GER_attack_usa
+			picture = srp_mandate
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -305,7 +305,7 @@ ideas = {
 		}
 
 		EFH_party_sovereigntist_mandate = {
-			picture = GER_attack_usa
+			picture = srp_mandate
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -316,7 +316,7 @@ ideas = {
 		}
 
 		EFH_separatist_unrest = {
-			picture = GER_attack_usa
+			picture = srp_unrest
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -326,7 +326,7 @@ ideas = {
 		}
 
 		EFH_restoration_referendum_crisis = {
-			picture = GER_attack_usa
+			picture = srp_crisis
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -338,7 +338,7 @@ ideas = {
 
 
 		EFH_bop_ef_low_idea = {
-			picture = GER_attack_usa
+			picture = srp_stable
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -347,7 +347,7 @@ ideas = {
 		}
 
 		EFH_bop_ef_medium_idea = {
-			picture = GER_attack_usa
+			picture = srp_stable
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -357,7 +357,7 @@ ideas = {
 		}
 
 		EFH_bop_ef_total_idea = {
-			picture = GER_attack_usa
+			picture = srp_stable
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -369,7 +369,7 @@ ideas = {
 
 
 		EFH_bop_ha_low_idea = {
-			picture = GER_attack_usa
+			picture = srp_company
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -379,7 +379,7 @@ ideas = {
 		}
 
 		EFH_bop_ha_medium_idea = {
-			picture = GER_attack_usa
+			picture = srp_company
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -395,7 +395,7 @@ ideas = {
 		}
 
 		EFH_bop_ha_total_idea = {
-			picture = GER_attack_usa
+			picture = srp_company
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -412,7 +412,7 @@ ideas = {
 		}
 
 		EFH_first_vagrant_info = {
-			picture = GFX_focus_SRPLogo
+			picture = srp_anomaly
 			removal_cost = -1
 			modifier = {
 				research_speed_factor = 0.05
@@ -436,7 +436,7 @@ ideas = {
 
 
 		EFH_armageddon_state = {
-			picture = GER_attack_usa
+			picture = srp_decree
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -451,7 +451,7 @@ ideas = {
 
 
 		EFH_joint_parasite_command_standing = {
-			picture = generic_political_support
+			picture = srp_doctrine
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -469,7 +469,7 @@ ideas = {
 		}
 
 		EFH_threat_briefing_data = {
-			picture = generic_intelligence_exchange
+			picture = srp_intel
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -479,7 +479,7 @@ ideas = {
 		}
 
 		EFH_joint_command_ready = {
-			picture = generic_army_problems
+			picture = srp_warplan
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -501,7 +501,7 @@ ideas = {
 
 
 		EFH_industrial_core_surge = {
-			picture = generic_production_bonus
+			picture = srp_surge
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -512,7 +512,7 @@ ideas = {
 
 
 		EFH_sino_efh_partnership = {
-			picture = GFX_focus_generic_diplomatic_treaty
+			picture = srp_treaty
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -527,7 +527,7 @@ ideas = {
 		}
 
 		EFH_sino_research_exchange_active = {
-			picture = generic_research_bonus
+			picture = srp_research
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -537,7 +537,7 @@ ideas = {
 
 
 		EFH_threat_estimate_current = {
-			picture = generic_intelligence_exchange
+			picture = srp_intel
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -546,7 +546,7 @@ ideas = {
 		}
 
 		EFH_joint_exercise_readiness = {
-			picture = generic_army_problems
+			picture = srp_ready
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -557,7 +557,7 @@ ideas = {
 
 
 		EFH_canadian_listening_posts_idea = {
-			picture = GER_attack_usa
+			picture = srp_geophone
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -567,7 +567,7 @@ ideas = {
 		}
 
 		EFH_continental_war_plan_spirit = {
-			picture = GER_attack_usa
+			picture = srp_warplan
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {

@@ -1,0 +1,14 @@
+objectTypes = {
+	pdxmesh = {
+		name = "srp_freighter_mesh"
+		file = "gfx/models/srp/freighter.mesh"
+		animation = { id = "idle"	type = "generic_freighter_idle_animation" }
+		animation = { id = "death"	type = "generic_freighter_death_animation" }
+	}
+	pdxmesh = {
+		name = "srp_support_ship_mesh"
+		file = "gfx/models/srp/srp_supplier.mesh"
+		animation = { id = "idle"	type = "generic_freighter_idle_animation" }
+		animation = { id = "death"	type = "generic_freighter_death_animation" }
+	}
+}

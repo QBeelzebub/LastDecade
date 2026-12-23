@@ -1,0 +1,68 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "srp_pol_party_hive"
+		position = { x = 336 y = 299 }
+		size = { width = 206 height = 86 }
+		clipping = no
+		iconType = {
+			name = "patch"
+			spriteType = "GFX_srp_pol_party_patch_hive"
+			position = { x = 0 y = 0 }
+		}
+		instantTextboxType = {
+			name = "party"
+			position = { x = 24 y = 5 }
+			font = "hoi_16mbs"
+			text = "SRP_HIVE_PARTY_LINE"
+			fixedsize = yes
+			maxWidth = 175
+			maxHeight = 18
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_party_knox"
+		position = { x = 336 y = 299 }
+		size = { width = 206 height = 86 }
+		clipping = no
+		iconType = {
+			name = "patch"
+			spriteType = "GFX_srp_pol_party_patch_knox"
+			position = { x = 0 y = 0 }
+		}
+		instantTextboxType = {
+			name = "party"
+			position = { x = 24 y = 5 }
+			font = "hoi_16mbs"
+			text = "SRP_HIVE_PARTY_LINE"
+			fixedsize = yes
+			maxWidth = 175
+			maxHeight = 18
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_pol_party_steel"
+		position = { x = 336 y = 299 }
+		size = { width = 206 height = 86 }
+		clipping = no
+		iconType = {
+			name = "patch"
+			spriteType = "GFX_srp_pol_party_patch_steel"
+			position = { x = 0 y = 0 }
+		}
+		instantTextboxType = {
+			name = "party"
+			position = { x = 24 y = 5 }
+			font = "hoi_16mbs"
+			text = "SRP_HIVE_PARTY_LINE"
+			fixedsize = yes
+			maxWidth = 175
+			maxHeight = 18
+			alwaystransparent = yes
+		}
+	}
+}

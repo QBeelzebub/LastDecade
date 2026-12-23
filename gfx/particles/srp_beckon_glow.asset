@@ -1,0 +1,46 @@
+particle={
+	name="srp_beckon_glow_file"
+	subsystem={
+		name="halo"
+		max_amount=2
+		slave_particles=0
+		emitter_type="point"
+		invert=no
+		trail=no
+		local_space=yes
+		billboard=yes
+		texture={
+			file="gfx/particles/glow.dds"
+			x=1
+			y=1
+			shader="ParticleAdditive"
+		}
+		color={
+			x=70.000
+			y=235.000
+			z=40.000
+			alpha=150.000,fade_alpha
+		}
+		position={
+			y=0.0
+		}
+		duration=-1.000
+		life={ 5.000 1.000 }
+		emission=0.400
+		size=7
+		rotation_speed={ 0.000 0.000 }
+	}
+	animation={
+		name="fade_alpha"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000 0.350 1.000 0.650 1.000 1.000 0.000 
+		}
+		op="MUL"
+		time="life"
+	}
+}

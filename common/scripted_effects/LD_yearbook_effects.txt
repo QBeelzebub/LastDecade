@@ -1,0 +1,244 @@
+
+LDY_setup = {
+	if = {
+		limit = { NOT = { has_global_flag = LDY_on } }
+		set_global_flag = LDY_on
+		set_variable = { global.LDY_year = global.year }
+		set_temp_variable = { ldy_t = 2018 }
+		while_loop_effect = {
+			limit = { check_variable = { ldy_t < global.LDY_year } }
+			add_to_array = { array = global.LDY_hive value = 0 }
+			add_to_temp_variable = { ldy_t = 1 }
+		}
+		every_country = { LDY_snapshot = yes }
+	}
+}
+
+LDY_snapshot = {
+	set_variable = { LDY_st_d = num_controlled_states }
+	subtract_from_variable = { LDY_st_d = LDY_st }
+	set_variable = { LDY_st = num_controlled_states }
+	set_variable = { LDY_div_d = num_divisions }
+	subtract_from_variable = { LDY_div_d = LDY_div }
+	set_variable = { LDY_div = num_divisions }
+	set_variable = { LDY_ind_d = num_of_factories }
+	subtract_from_variable = { LDY_ind_d = LDY_ind }
+	set_variable = { LDY_ind = num_of_factories }
+	set_variable = { LDY_cas = casualties_k }
+	subtract_from_variable = { LDY_cas = LDY_cas_last }
+	set_variable = { LDY_cas_last = casualties_k }
+}
+
+LDY_close_year = {
+	set_variable = { global.LDY_shown = global.LDY_year }
+	set_variable = { global.LDY_year = global.year }
+
+	set_temp_variable = { ldy_h = 0 }
+	set_temp_variable = { ldy_dead = global.LDY_run_dead }
+	every_country = {
+		LDY_snapshot = yes
+		if = {
+			limit = { is_full_parasite = yes }
+			add_to_temp_variable = { ldy_h = num_controlled_states }
+			if = {
+				limit = { controls_state = 703 }
+				subtract_from_temp_variable = { ldy_h = 1 }
+			}
+		}
+		else = {
+			add_to_temp_variable = { ldy_dead = LDY_cas }
+		}
+	}
+	set_variable = { global.LDY_grown = ldy_h }
+	if = {
+		limit = { check_variable = { global.LDY_hive^num > 0 } }
+		set_temp_variable = { ldy_i = global.LDY_hive^num }
+		subtract_from_temp_variable = { ldy_i = 1 }
+		subtract_from_variable = { global.LDY_grown = global.LDY_hive^ldy_i }
+	}
+	add_to_array = { array = global.LDY_hive value = ldy_h }
+	set_variable = { global.LDY_held = ldy_h }
+	set_variable = { global.LDY_dead = ldy_dead }
+	set_variable = { global.LDY_run_dead = 0 }
+
+	clear_array = global.LDY_lost
+	set_variable = { global.LDY_back = 0 }
+	for_each_scope_loop = {
+		array = global.LDY_run_lost
+		if = {
+			limit = { controller = { is_full_parasite = yes } }
+			add_to_array = { array = global.LDY_lost value = THIS }
+		}
+		else = {
+			add_to_variable = { global.LDY_back = 1 }
+		}
+	}
+	clear_array = global.LDY_run_lost
+	clear_array = global.LDY_fell
+	for_each_scope_loop = {
+		array = global.LDY_run_fell
+		add_to_array = { array = global.LDY_fell value = THIS }
+	}
+	clear_array = global.LDY_run_fell
+	set_variable = { global.LDY_more = global.LDY_lost^num }
+	subtract_from_variable = { global.LDY_more = 5 }
+
+	every_country = {
+		limit = { is_ai = no }
+		LDY_refresh = yes
+		if = {
+			limit = {
+				check_variable = { global.LDY_held > 0 }
+				NOT = { has_country_flag = LDY_quiet }
+			}
+			set_country_flag = LDY_open
+		}
+	}
+	log = "LDLOG|[GetDate]|WLD|yearbook|year=[?global.LDY_shown|0] held=[?global.LDY_held|0] grown=[?global.LDY_grown|0] dead_k=[?global.LDY_dead|0] cities=[?global.LDY_lost^num|0] fell=[?global.LDY_fell^num|0]"
+}
+
+LDY_refresh = {
+	LD_briefing_refresh_frames = yes
+	set_temp_variable = { ldy_n = global.LDY_hive^num }
+	set_temp_variable = { ldy_first = ldy_n }
+	subtract_from_temp_variable = { ldy_first = 8 }
+	clamp_temp_variable = { var = ldy_first min = 0 max = 1000 }
+	set_temp_variable = { ldy_top = 60 }
+	for_each_loop = {
+		array = global.LDY_hive
+		value = ldy_v
+		if = {
+			limit = { check_variable = { ldy_v > ldy_top } }
+			set_temp_variable = { ldy_top = ldy_v }
+		}
+	}
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 0 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v0 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y0 = ldy_i }
+		add_to_variable = { LDY_y0 = 2018 }
+		set_variable = { LDY_f0 = LDY_v0 }
+		multiply_variable = { LDY_f0 = 40 }
+		divide_variable = { LDY_f0 = ldy_top }
+		add_to_variable = { LDY_f0 = 1 }
+		round_variable = LDY_f0
+	}
+	else = { set_variable = { LDY_f0 = 0 } }
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 1 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v1 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y1 = ldy_i }
+		add_to_variable = { LDY_y1 = 2018 }
+		set_variable = { LDY_f1 = LDY_v1 }
+		multiply_variable = { LDY_f1 = 40 }
+		divide_variable = { LDY_f1 = ldy_top }
+		add_to_variable = { LDY_f1 = 1 }
+		round_variable = LDY_f1
+	}
+	else = { set_variable = { LDY_f1 = 0 } }
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 2 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v2 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y2 = ldy_i }
+		add_to_variable = { LDY_y2 = 2018 }
+		set_variable = { LDY_f2 = LDY_v2 }
+		multiply_variable = { LDY_f2 = 40 }
+		divide_variable = { LDY_f2 = ldy_top }
+		add_to_variable = { LDY_f2 = 1 }
+		round_variable = LDY_f2
+	}
+	else = { set_variable = { LDY_f2 = 0 } }
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 3 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v3 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y3 = ldy_i }
+		add_to_variable = { LDY_y3 = 2018 }
+		set_variable = { LDY_f3 = LDY_v3 }
+		multiply_variable = { LDY_f3 = 40 }
+		divide_variable = { LDY_f3 = ldy_top }
+		add_to_variable = { LDY_f3 = 1 }
+		round_variable = LDY_f3
+	}
+	else = { set_variable = { LDY_f3 = 0 } }
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 4 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v4 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y4 = ldy_i }
+		add_to_variable = { LDY_y4 = 2018 }
+		set_variable = { LDY_f4 = LDY_v4 }
+		multiply_variable = { LDY_f4 = 40 }
+		divide_variable = { LDY_f4 = ldy_top }
+		add_to_variable = { LDY_f4 = 1 }
+		round_variable = LDY_f4
+	}
+	else = { set_variable = { LDY_f4 = 0 } }
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 5 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v5 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y5 = ldy_i }
+		add_to_variable = { LDY_y5 = 2018 }
+		set_variable = { LDY_f5 = LDY_v5 }
+		multiply_variable = { LDY_f5 = 40 }
+		divide_variable = { LDY_f5 = ldy_top }
+		add_to_variable = { LDY_f5 = 1 }
+		round_variable = LDY_f5
+	}
+	else = { set_variable = { LDY_f5 = 0 } }
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 6 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v6 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y6 = ldy_i }
+		add_to_variable = { LDY_y6 = 2018 }
+		set_variable = { LDY_f6 = LDY_v6 }
+		multiply_variable = { LDY_f6 = 40 }
+		divide_variable = { LDY_f6 = ldy_top }
+		add_to_variable = { LDY_f6 = 1 }
+		round_variable = LDY_f6
+	}
+	else = { set_variable = { LDY_f6 = 0 } }
+	set_temp_variable = { ldy_i = ldy_first }
+	add_to_temp_variable = { ldy_i = 7 }
+	if = {
+		limit = { check_variable = { ldy_i < ldy_n } }
+		set_variable = { LDY_v7 = global.LDY_hive^ldy_i }
+		set_variable = { LDY_y7 = ldy_i }
+		add_to_variable = { LDY_y7 = 2018 }
+		set_variable = { LDY_f7 = LDY_v7 }
+		multiply_variable = { LDY_f7 = 40 }
+		divide_variable = { LDY_f7 = ldy_top }
+		add_to_variable = { LDY_f7 = 1 }
+		round_variable = LDY_f7
+	}
+	else = { set_variable = { LDY_f7 = 0 } }
+}
+
+LDY_test = {
+	LDY_setup = yes
+	clear_array = global.LDY_hive
+	add_to_array = { array = global.LDY_hive value = 0 }
+	add_to_array = { array = global.LDY_hive value = 0 }
+	add_to_array = { array = global.LDY_hive value = 9 }
+	add_to_array = { array = global.LDY_hive value = 111 }
+	add_to_array = { array = global.LDY_hive value = 146 }
+	add_to_array = { array = global.LDY_hive value = 196 }
+	LDY_close_year = yes
+	907 = { add_to_array = { array = global.LDY_lost value = THIS } }
+	291 = { add_to_array = { array = global.LDY_lost value = THIS } }
+	AFR = { add_to_array = { array = global.LDY_fell value = THIS } }
+	LDY_refresh = yes
+	set_country_flag = LDY_open
+}

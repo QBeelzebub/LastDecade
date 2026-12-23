@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = { name = "GFX_ldy_bg" texturefile = "gfx/interface/ld_yearbook/ldy_bg.dds" }
+	spriteType = { name = "GFX_ldy_bar" texturefile = "gfx/interface/ld_yearbook/ldy_bar.dds" noOfFrames = 41 }
+	spriteType = {
+		name = "GFX_ldy_btn"
+		texturefile = "gfx/interface/ld_yearbook/ldy_btn.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+}

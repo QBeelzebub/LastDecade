@@ -1059,14 +1059,15 @@ guiTypes = {
 
 			iconType = {
 				name = "oil_icon"
-				position = { x=0 y=2 }
+				position = { x = 0 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 1
 			}
 
 			buttonType = {
 				name = "oil_checkbox"
-				position = { x = 22 y = 1 }
+				position = { x = 21 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1074,14 +1075,15 @@ guiTypes = {
 
 			iconType = {
 				name = "rubber_icon"
-				position = { x=58 y=2 }
+				position = { x = 48 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 3
 			}
 
 			buttonType = {
 				name = "rubber_checkbox"
-				position = { x = 80 y = 1 }
+				position = { x = 69 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1089,14 +1091,15 @@ guiTypes = {
 
 			iconType = {
 				name = "steel_icon"
-				position = { x=113 y=2 }
+				position = { x = 96 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 5
 			}
 
 			buttonType = {
 				name = "steel_checkbox"
-				position = { x = 138 y = 1 }
+				position = { x = 117 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1104,14 +1107,15 @@ guiTypes = {
 
 			iconType = {
 				name = "aluminium_icon"
-				position = { x=173 y=1 }
+				position = { x = 144 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 2
 			}
 
 			buttonType = {
 				name = "aluminium_checkbox"
-				position = { x = 195 y = 1 }
+				position = { x = 165 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1119,14 +1123,15 @@ guiTypes = {
 
 			iconType = {
 				name = "tungsten_icon"
-				position = { x=229 y=2 }
+				position = { x = 192 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 4
 			}
 
 			buttonType = {
 				name = "tungsten_checkbox"
-				position = { x = 253 y = 1 }
+				position = { x = 213 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1134,70 +1139,75 @@ guiTypes = {
 
 			iconType = {
 				name = "chromium_icon"
-				position = { x=287 y=2 }
+				position = { x = 240 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 6
 			}
 
 			buttonType = {
 				name = "chromium_checkbox"
-				position = { x = 311 y = 1 }
+				position = { x = 261 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 			iconType = {
 				name = "coal_icon"
-				position = { x=346 y=2 }
+				position = { x = 288 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 7
 			}
 
 			buttonType = {
 				name = "coal_checkbox"
-				position = { x = 369 y = 1 }
+				position = { x = 309 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 			iconType = {
 				name = "fissile_material_icon"
-				position = { x=346 y=2 }
+				position = { x = 336 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 8
 			}
 
 			buttonType = {
 				name = "fissile_material_checkbox"
-				position = { x = 405 y = 1 }
+				position = { x = 357 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 			iconType = {
 				name = "parasite_biomass_icon"
-				position = { x=382 y=2 }
+				position = { x = 384 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 9
 			}
 
 			buttonType = {
 				name = "parasite_biomass_checkbox"
-				position = { x = 428 y = 1 }
+				position = { x = 405 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 			iconType = {
 				name = "nexus_biomass_icon"
-				position = { x=441 y=2 }
+				position = { x = 432 y = 4 }
 				spriteType = "GFX_resources_strip"
+				scale = 0.8
 				frame = 10
 			}
 
 			buttonType = {
 				name = "nexus_biomass_checkbox"
-				position = { x = 487 y = 1 }
+				position = { x = 453 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1688,10 +1698,8 @@ guiTypes = {
 		buttonType = {
 			name = "expand"
 			position = { x=13 y=8 }
-			quadTextureSprite = "GFX_division_list_column_button"
-			frame = 8
+			quadTextureSprite = "GFX_srp_fold_open"
 			clicksound = click_default
-			scale = 1.4
 		}
 
 		iconType = {
@@ -1970,10 +1978,8 @@ guiTypes = {
 		buttonType = {
 			name = "expand"
 			position = { x=13 y=8 }
-			quadTextureSprite = "GFX_division_list_column_button"
-			frame = 2
+			quadTextureSprite = "GFX_srp_fold_closed"
 			clicksound = click_default
-			scale = 1.4
 		}
 		iconType = {
 			name = "factories_used"
@@ -2597,10 +2603,8 @@ guiTypes = {
 		buttonType = {
 			name = "expand"
 			position = { x=13 y=8 }
-			quadTextureSprite = "GFX_division_list_column_button"
-			frame = 8
+			quadTextureSprite = "GFX_srp_fold_open"
 			clicksound = click_default
-			scale = 1.4
 		}
 
 		buttonType = {
@@ -2836,10 +2840,8 @@ guiTypes = {
 		buttonType = {
 			name = "expand"
 			position = { x=13 y=8 }
-			quadTextureSprite = "GFX_division_list_column_button"
-			frame = 2
+			quadTextureSprite = "GFX_srp_fold_closed"
 			clicksound = click_default
-			scale = 1.4
 		}
 		iconType = {
 			name = "factories_used"
@@ -3177,10 +3179,8 @@ guiTypes = {
 		buttonType = {
 			name = "expand"
 			position = { x=13 y=8 }
-			quadTextureSprite = "GFX_division_list_column_button"
-			frame = 8
+			quadTextureSprite = "GFX_srp_fold_open"
 			clicksound = click_default
-			scale = 1.4
 		}
 
 		instantTextboxType = {
@@ -3477,10 +3477,8 @@ guiTypes = {
 		buttonType = {
 			name = "expand"
 			position = { x=13 y=8 }
-			quadTextureSprite = "GFX_division_list_column_button"
-			frame = 8
+			quadTextureSprite = "GFX_srp_fold_open"
 			clicksound = click_default
-			scale = 1.4
 		}
 
 		buttonType = {
@@ -3896,10 +3894,8 @@ guiTypes = {
 		buttonType = {
 			name = "expand"
 			position = { x=13 y=8 }
-			quadTextureSprite = "GFX_division_list_column_button"
-			frame = 2
+			quadTextureSprite = "GFX_srp_fold_closed"
 			clicksound = click_default
-			scale = 1.4
 		}
 		iconType = {
 			name = "factories_used"

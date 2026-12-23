@@ -77,6 +77,31 @@ EFH_usa_watch = {
 	ai_strategy = { type = theatre_distribution_demand_increase id = 465 value = 4 }
 }
 
+EFH_canada_garrison = {
+	allowed = { original_tag = EFH }
+	enable = {
+		country_exists = USA
+		has_war_with = IRS
+		NOT = { is_in_faction_with = USA }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		NOT = { has_global_flag = LD_second_atlantic_war_open }
+		OR = {
+			has_war_with = USA
+			check_variable = { EFH_USA_escalation > 49 }
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = put_unit_buffers
+		ratio = 0.12
+		order_id = 1
+		states = { 276 862 468 466 465 464 }
+		area = northern_theater
+		subtract_fronts_from_need = yes
+	}
+}
+
 EFH_usa_watch_after_truce = {
 	allowed = { original_tag = EFH }
 	enable = {

@@ -1,0 +1,345 @@
+add_namespace = afr
+
+
+country_event = {
+	id = afr.1
+	title = afr.1.t
+	desc = afr.1.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = afr.1.a
+		add_political_power = -100
+		add_stability = -0.05
+		custom_effect_tooltip = afr.1.a_tt
+	}
+}
+
+country_event = {
+	id = afr.2
+	title = afr.2.t
+	desc = afr.2.d
+	picture = GFX_report_event_ow_reactor
+	is_triggered_only = yes
+
+	option = {
+		name = afr.2.a
+		ai_chance = { base = 50 }
+		set_country_flag = AFR_sold_to_washington
+		add_ideas = AFR_open_market
+		add_political_power = 75
+		if = {
+			limit = { country_exists = USA }
+			add_equipment_to_stockpile = { type = infantry_equipment0 amount = 2500 producer = USA }
+		}
+		if = {
+			limit = { country_exists = EFH }
+			EFH = { add_opinion_modifier = { target = ROOT modifier = AFR_EFH_outbid } }
+		}
+	}
+
+	option = {
+		name = afr.2.b
+		ai_chance = { base = 50 }
+		add_ideas = AFR_open_market
+		add_political_power = 125
+		if = {
+			limit = { country_exists = EFH }
+			add_equipment_to_stockpile = { type = infantry_equipment0 amount = 750 producer = EFH }
+		}
+	}
+}
+
+country_event = {
+	id = afr.3
+	title = afr.3.t
+	desc = afr.3.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = afr.3.a
+		ai_chance = { base = 60 }
+		set_country_flag = AFR_roads_open
+		add_manpower = 20000
+		add_stability = -0.05
+		custom_effect_tooltip = afr.3.a_tt
+	}
+
+	option = {
+		name = afr.3.b
+		ai_chance = { base = 40 }
+		add_stability = 0.03
+		add_political_power = 50
+		army_experience = 10
+	}
+}
+
+country_event = {
+	id = afr.4
+	title = afr.4.t
+	desc = afr.4.d
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = afr.4.a
+		custom_effect_tooltip = afr.4.a_tt
+		hidden_effect = { AFR_open_register = yes }
+	}
+}
+
+country_event = {
+	id = afr.5
+	title = afr.5.t
+	desc = afr.5.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = afr.5.a
+		set_country_flag = AFR_bread_counting
+		custom_effect_tooltip = afr.5.a_tt
+	}
+}
+
+country_event = {
+	id = afr.6
+	title = afr.6.t
+	desc = afr.6.d
+	picture = GFX_report_event_ow_famine
+	is_triggered_only = yes
+
+	option = {
+		name = afr.6.a
+		ai_chance = { base = 60 }
+		add_political_power = -50
+		add_ideas = AFR_famine
+		custom_effect_tooltip = afr.6.a_tt
+		hidden_effect = { AFR_start_famine = yes }
+	}
+
+	option = {
+		name = afr.6.b
+		ai_chance = { base = 40 }
+		add_ideas = AFR_famine
+		add_war_support = -0.05
+		add_equipment_to_stockpile = { type = infantry_equipment0 amount = -1000 }
+		add_manpower = 15000
+		custom_effect_tooltip = afr.6.a_tt
+		hidden_effect = { AFR_start_famine = yes }
+	}
+}
+
+country_event = {
+	id = afr.7
+	title = afr.7.t
+	desc = afr.7.d
+	picture = GFX_report_event_ow_quarantine
+	is_triggered_only = yes
+
+	option = {
+		name = afr.7.a
+		ai_chance = { base = 60 }
+		add_stability = -0.03
+		add_tech_bonus = {
+			name = AFR_ward_records
+			bonus = 0.25
+			uses = 1
+			category = srp_parasite_tech
+		}
+	}
+
+	option = {
+		name = afr.7.b
+		ai_chance = { base = 40 }
+		add_stability = 0.03
+		random_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				any_neighbor_state = { is_controlled_by = IRS }
+			}
+			add_to_variable = { var = iris_infestation_level value = 15 }
+			clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+			SRP_refresh_infestation_state = yes
+		}
+		custom_effect_tooltip = afr.7.b_tt
+	}
+}
+
+country_event = {
+	id = afr.8
+	title = afr.8.t
+	desc = afr.8.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = afr.8.a
+		ai_chance = { base = 60 }
+		add_to_variable = { AFR_register = 40 }
+		add_opinion_modifier = { target = EFH modifier = AFR_EFH_berths }
+		EFH = { add_opinion_modifier = { target = ROOT modifier = AFR_EFH_berths } }
+		add_political_power = -25
+		custom_effect_tooltip = afr.8.a_tt
+	}
+
+	option = {
+		name = afr.8.b
+		ai_chance = { base = 40 }
+		add_political_power = 75
+		add_equipment_to_stockpile = { type = infantry_equipment0 amount = 1000 producer = EFH }
+	}
+}
+
+country_event = {
+	id = afr.9
+	title = afr.9.t
+	desc = afr.9.d
+	picture = GFX_report_event_ow_hive_spread
+	is_triggered_only = yes
+
+	option = {
+		name = afr.9.a
+		ai_chance = { base = 50 }
+		army_experience = 15
+		add_equipment_to_stockpile = { type = infantry_equipment0 amount = -500 }
+	}
+
+	option = {
+		name = afr.9.b
+		ai_chance = { base = 50 }
+		random_controlled_state = {
+			limit = {
+				OR = {
+					state = 546
+					state = 547
+					state = 771
+					state = 542
+				}
+			}
+			add_to_variable = { var = iris_infestation_level value = 20 }
+			clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+			SRP_refresh_infestation_state = yes
+		}
+		add_political_power = 25
+		custom_effect_tooltip = afr.9.b_tt
+	}
+}
+
+news_event = {
+	id = afr.10
+	title = afr.10.t
+	desc = afr.10.d
+	picture = GFX_news_event_ow_hive_spread
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = afr.10.a
+		trigger = { tag = AFR }
+		add_war_support = 0.03
+	}
+
+	option = {
+		name = afr.10.b
+		trigger = { NOT = { tag = AFR } NOT = { is_full_parasite = yes } }
+	}
+
+	option = {
+		name = afr.10.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+country_event = {
+	id = afr.11
+	title = afr.11.t
+	desc = afr.11.d
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = afr.11.a
+		add_ideas = AFR_no_line_idea
+		custom_effect_tooltip = afr.11.a_tt
+	}
+}
+
+country_event = {
+	id = afr.12
+	title = afr.12.t
+	desc = {
+		trigger = { check_variable = { AFR_register > 7999 } }
+		text = afr.12.d_many
+	}
+	desc = {
+		trigger = { check_variable = { AFR_register < 8000 } check_variable = { AFR_register > 2999 } }
+		text = afr.12.d_some
+	}
+	desc = {
+		trigger = { check_variable = { AFR_register < 3000 } }
+		text = afr.12.d_few
+	}
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = afr.12.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = afr.12.a_tt
+		hidden_effect = {
+			LDA_send_the_register = yes
+			set_temp_variable = { afr_to_europe = AFR_register }
+			multiply_temp_variable = { afr_to_europe = 5 }
+			if = {
+				limit = { has_country_flag = AFR_register_copied }
+				multiply_temp_variable = { afr_to_europe = 2 }
+			}
+			round_temp_variable = afr_to_europe
+			if = {
+				limit = {
+					country_exists = EFH
+					NOT = { has_war_with = EFH }
+				}
+				EFH = { add_manpower = afr_to_europe }
+			}
+			set_variable = { global.AFR_final_register = AFR_register_m }
+			news_event = { id = afr.13 days = 3 }
+		}
+	}
+
+	option = {
+		name = afr.12.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = afr.12.b_tt
+		hidden_effect = {
+			set_temp_variable = { afr_last_levy = AFR_mouths }
+			multiply_temp_variable = { afr_last_levy = 20 }
+			round_temp_variable = afr_last_levy
+			add_manpower = afr_last_levy
+			set_variable = { global.AFR_final_register = AFR_register_m }
+			news_event = { id = afr.13 days = 3 }
+		}
+	}
+}
+
+news_event = {
+	id = afr.13
+	title = afr.13.t
+	desc = afr.13.d
+	picture = GFX_news_event_ow_evacuation
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = afr.13.a
+		trigger = { NOT = { is_full_parasite = yes } }
+	}
+
+	option = {
+		name = afr.13.b
+		trigger = { is_full_parasite = yes }
+	}
+}

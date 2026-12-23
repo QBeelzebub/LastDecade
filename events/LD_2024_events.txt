@@ -1,0 +1,724 @@
+
+add_namespace = ld24
+
+country_event = {
+	id = ld24.1
+	title = ld24.1.t
+	desc = {
+		trigger = {
+			SAC = { has_war_with = IRS }
+		}
+		text = ld24.1.d_war
+	}
+	desc = {
+		trigger = {
+			NOT = { SAC = { has_war_with = IRS } }
+		}
+		text = ld24.1.d
+	}
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.1.a
+		ai_chance = { base = 75 }
+		add_political_power = 50
+		add_stability = -0.04
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		set_country_flag = EFH_descent_frozen
+		EFH_bop_low_ef_effect = yes
+		SAC = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LD24_descent_frozen
+			}
+		}
+	}
+
+	option = {
+		name = ld24.1.b
+		ai_chance = { base = 10 }
+		add_ideas = LD24_descent_ships
+		set_country_flag = EFH_descent_carried
+		EFH_bop_low_ha_effect = yes
+		custom_effect_tooltip = LD24_last_sailing_tt
+	}
+
+	option = {
+		name = ld24.1.c
+		ai_chance = { base = 15 }
+		add_political_power = -75
+		add_manpower = 20000
+		set_country_flag = EFH_descent_capped
+		SAC = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LD24_descent_capped
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ld24.2
+	title = ld24.2.t
+	desc = ld24.2.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.2.a
+		add_stability = -0.05
+		remove_ideas = LD24_descent_ships
+		custom_effect_tooltip = LD24_panic_up_30_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 30 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		SAC = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LD24_descent_frozen
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ld24.3
+	title = ld24.3.t
+	desc = ld24.3.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.3.a
+		add_stability = 0.04
+		add_manpower = 40000
+		remove_ideas = LD24_descent_ships
+	}
+}
+
+country_event = {
+	id = ld24.4
+	title = ld24.4.t
+	desc = ld24.4.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.4.a
+		ai_chance = { base = 60 }
+		add_political_power = -40
+		add_stability = 0.02
+		EFH_bop_very_low_ef_effect = yes
+	}
+
+	option = {
+		name = ld24.4.b
+		ai_chance = { base = 40 }
+		add_manpower = 8000
+		add_stability = -0.02
+	}
+}
+
+country_event = {
+	id = ld24.5
+	title = ld24.5.t
+	desc = ld24.5.d
+	picture = GFX_report_event_ow_famine
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.5.a
+		ai_chance = { base = 40 }
+		add_political_power = -25
+		add_stability = -0.02
+		add_timed_idea = {
+			idea = LD24_ration_audit
+			days = 180
+		}
+	}
+
+	option = {
+		name = ld24.5.b
+		ai_chance = { base = 30 }
+		add_political_power = 30
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ld24.5.c
+		ai_chance = { base = 30 }
+		add_stability = 0.02
+		custom_effect_tooltip = LD_life_panic_down_10_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -10 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		add_timed_idea = {
+			idea = LD24_ration_slack
+			days = 180
+		}
+	}
+}
+
+country_event = {
+	id = ld24.6
+	title = ld24.6.t
+	desc = {
+		trigger = {
+			KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh }
+		}
+		text = ld24.6.d_channel
+	}
+	desc = {
+		trigger = {
+			NOT = { KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh } }
+		}
+		text = ld24.6.d
+	}
+	picture = GFX_report_event_ow_spy
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.6.a
+		trigger = {
+			KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh }
+		}
+		ai_chance = { base = 35 }
+		add_political_power = -50
+		KNX = {
+			add_timed_idea = {
+				idea = LD24_flight_schedules
+				days = 300
+			}
+		}
+		SRP_escalate_medium_effect = yes
+	}
+
+	option = {
+		name = ld24.6.b
+		ai_chance = { base = 15 }
+		USA = { USA_trust_low_loss_effect = yes }
+		SRP_escalate_low_effect = yes
+	}
+
+	option = {
+		name = ld24.6.c
+		ai_chance = { base = 0 }
+		USA = {
+			add_timed_idea = {
+				idea = LD24_ring_survey
+				days = 300
+			}
+		}
+		KNX = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LD24_told_washington
+			}
+		}
+		SRP_deescalate_medium_effect = yes
+	}
+
+	option = {
+		name = ld24.6.e
+		ai_chance = { base = 50 }
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = ld24.7
+	title = ld24.7.t
+	desc = ld24.7.d
+	picture = GFX_report_event_ow_knox
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.7.a
+		ai_chance = { base = 60 }
+		add_timed_idea = {
+			idea = KNX_deep_roots
+			days = 180
+		}
+	}
+
+	option = {
+		name = ld24.7.b
+		ai_chance = { base = 40 }
+		add_political_power = 50
+		add_intel = {
+			target = USA
+			army_intel = 15
+		}
+	}
+}
+
+country_event = {
+	id = ld24.8
+	title = ld24.8.t
+	desc = ld24.8.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.8.a
+		ai_chance = { base = 60 }
+		add_ideas = LD24_federal_conscription
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		EFH_bop_low_ef_effect = yes
+	}
+
+	option = {
+		name = ld24.8.b
+		ai_chance = { base = 15 }
+		add_political_power = 50
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ld24.8.c
+		ai_chance = { base = 25 }
+		add_ideas = LD24_contract_garrisons
+		EFH_bop_low_ha_effect = yes
+	}
+}
+
+country_event = {
+	id = ld24.9
+	title = ld24.9.t
+	desc = ld24.9.d
+	picture = GFX_report_event_ow_america
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.9.a
+		ai_chance = { base = 60 }
+		add_political_power = -25
+		USA_trust_low_gain_effect = yes
+	}
+
+	option = {
+		name = ld24.9.b
+		ai_chance = { base = 40 }
+		add_political_power = 50
+		USA_trust_very_low_loss_effect = yes
+	}
+}
+
+country_event = {
+	id = ld24.10
+	title = {
+		trigger = { OR = { original_tag = SAC original_tag = OCE } }
+		text = ld24.10.t_south
+	}
+	title = {
+		trigger = { NOT = { OR = { original_tag = SAC original_tag = OCE } } }
+		text = ld24.10.t
+	}
+	desc = {
+		trigger = {
+			OR = {
+				original_tag = SAC
+				original_tag = OCE
+			}
+		}
+		text = ld24.10.d_south
+	}
+	desc = {
+		trigger = {
+			NOT = {
+				OR = {
+					original_tag = SAC
+					original_tag = OCE
+				}
+			}
+		}
+		text = ld24.10.d
+	}
+	picture = GFX_report_event_ow_tractor
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.10.a
+		ai_chance = { base = 40 }
+		add_stability = 0.03
+		add_timed_idea = {
+			idea = LD24_farm_leave
+			days = 90
+		}
+	}
+
+	option = {
+		name = ld24.10.b
+		ai_chance = { base = 40 }
+		add_stability = -0.03
+		add_timed_idea = {
+			idea = LD24_no_farm_leave
+			days = 90
+		}
+	}
+
+	option = {
+		name = ld24.10.c
+		ai_chance = { base = 20 }
+		add_war_support = 0.02
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}
+
+country_event = {
+	id = ld24.11
+	title = ld24.11.t
+	desc = ld24.11.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.11.a
+		ai_chance = { base = 20 }
+		add_political_power = -50
+		set_country_flag = LD24_funds_capped
+		custom_effect_tooltip = LD24_price_later_tt
+	}
+
+	option = {
+		name = ld24.11.b
+		ai_chance = { base = 55 }
+		add_stability = 0.03
+		set_country_flag = LD24_funds_in
+		custom_effect_tooltip = LD24_price_later_tt
+	}
+
+	option = {
+		name = ld24.11.c
+		ai_chance = { base = 25 }
+		add_political_power = 75
+		add_timed_idea = {
+			idea = LD24_windfall_levy
+			days = 180
+		}
+		EFH_bop_low_ef_effect = yes
+	}
+}
+
+news_event = {
+	id = ld24.12
+	title = ld24.12.t
+	desc = ld24.12.d
+	picture = GFX_news_event_ow_company
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.12.a
+		trigger = {
+			tag = EFH
+		}
+	}
+
+	option = {
+		name = ld24.12.b
+		trigger = {
+			NOT = { tag = EFH }
+			NOT = { is_full_parasite = yes }
+		}
+	}
+
+	option = {
+		name = ld24.12.c
+		trigger = {
+			is_full_parasite = yes
+		}
+	}
+}
+
+country_event = {
+	id = ld24.13
+	title = ld24.13.t
+	desc = {
+		trigger = {
+			has_country_flag = LD24_funds_in
+		}
+		text = ld24.13.d_in
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LD24_funds_capped
+		}
+		text = ld24.13.d_capped
+	}
+	desc = {
+		trigger = {
+			NOT = { has_country_flag = LD24_funds_in }
+			NOT = { has_country_flag = LD24_funds_capped }
+		}
+		text = ld24.13.d
+	}
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.13.a
+		ai_chance = { base = 40 }
+		LD24_pension_bill = yes
+		add_timed_idea = {
+			idea = LD24_board_fight
+			days = 365
+		}
+		EFH_bop_medium_ef_effect = yes
+	}
+
+	option = {
+		name = ld24.13.b
+		ai_chance = { base = 60 }
+		LD24_pension_bill = yes
+		add_stability = -0.02
+		add_timed_idea = {
+			idea = LD24_directorate_terms
+			days = 365
+		}
+		EFH_bop_medium_ha_effect = yes
+	}
+}
+
+country_event = {
+	id = ld24.14
+	title = ld24.14.t
+	desc = ld24.14.d
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.14.a
+		ai_chance = { base = 40 }
+		add_timed_idea = {
+			idea = LD24_summer_attack
+			days = 90
+		}
+	}
+
+	option = {
+		name = ld24.14.b
+		ai_chance = { base = 50 }
+		add_timed_idea = {
+			idea = LD24_summer_hold
+			days = 90
+		}
+	}
+
+	option = {
+		name = ld24.14.c
+		ai_chance = { base = 10 }
+		add_political_power = -40
+		custom_effect_tooltip = LD24_summer_burn_tt
+		hidden_effect = { LD24_summer_burn = yes }
+	}
+}
+
+country_event = {
+	id = ld24.15
+	title = ld24.15.t
+	desc = ld24.15.d
+	picture = GFX_report_event_ow_hive
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.15.a
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = LD24_long_light_roots_tt
+		hidden_effect = { LD24_long_light_roots = yes }
+	}
+
+	option = {
+		name = ld24.15.b
+		ai_chance = { base = 50 }
+		add_timed_idea = {
+			idea = LD24_long_light_broods
+			days = 90
+		}
+	}
+
+	option = {
+		name = ld24.15.c
+		ai_chance = { base = 20 }
+		add_timed_idea = {
+			idea = LD24_long_light_coast
+			days = 90
+		}
+	}
+}
+
+country_event = {
+	id = ld24.16
+	title = ld24.16.t
+	desc = {
+		trigger = {
+			check_variable = { LD24_summer_delta < 1 }
+		}
+		text = ld24.16.d_held
+	}
+	desc = {
+		trigger = {
+			check_variable = { LD24_summer_delta > 0 }
+			check_variable = { LD24_summer_delta < 15 }
+		}
+		text = ld24.16.d_some
+	}
+	desc = {
+		trigger = {
+			check_variable = { LD24_summer_delta > 14 }
+		}
+		text = ld24.16.d_lost
+	}
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.16.a
+		trigger = {
+			check_variable = { LD24_summer_delta < 1 }
+		}
+		add_political_power = 50
+		add_war_support = 0.03
+	}
+
+	option = {
+		name = ld24.16.b
+		trigger = {
+			check_variable = { LD24_summer_delta > 0 }
+			check_variable = { LD24_summer_delta < 15 }
+		}
+		add_political_power = 25
+	}
+
+	option = {
+		name = ld24.16.c
+		trigger = {
+			check_variable = { LD24_summer_delta > 14 }
+		}
+		add_war_support = -0.03
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}
+
+country_event = {
+	id = ld24.17
+	title = ld24.17.t
+	desc = {
+		trigger = {
+			country_exists = KNX
+			KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh }
+		}
+		text = ld24.17.d_channel
+	}
+	desc = {
+		trigger = {
+			country_exists = KNX
+			NOT = { KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh } }
+		}
+		text = ld24.17.d
+	}
+	desc = {
+		trigger = {
+			NOT = { country_exists = KNX }
+		}
+		text = ld24.17.d_gone
+	}
+	picture = GFX_report_event_ow_knox
+	is_triggered_only = yes
+
+	option = {
+		name = ld24.17.a
+		trigger = {
+			country_exists = KNX
+			KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh }
+		}
+		ai_chance = { base = 60 }
+		add_tech_bonus = {
+			name = LD24_second_interview
+			bonus = 0.25
+			uses = 1
+			category = srp_parasite_tech
+		}
+		EFH_bop_very_low_ha_effect = yes
+	}
+
+	option = {
+		name = ld24.17.b
+		trigger = {
+			country_exists = KNX
+			KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh }
+		}
+		ai_chance = { base = 40 }
+		add_political_power = 40
+	}
+
+	option = {
+		name = ld24.17.c
+		trigger = {
+			country_exists = KNX
+			NOT = { KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh } }
+		}
+		ai_chance = { base = 50 }
+		add_political_power = -25
+		add_intel = {
+			target = KNX
+			army_intel = 10
+			civilian_intel = 10
+		}
+		KNX = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LD24_toronto_staffed
+			}
+		}
+	}
+
+	option = {
+		name = ld24.17.e
+		trigger = {
+			country_exists = KNX
+			NOT = { KNX = { has_country_flag = KNX_vagrant_contact_accepted_by_efh } }
+		}
+		ai_chance = { base = 50 }
+		add_political_power = 25
+	}
+
+	option = {
+		name = ld24.17.f
+		trigger = {
+			NOT = { country_exists = KNX }
+		}
+		add_political_power = 25
+	}
+}

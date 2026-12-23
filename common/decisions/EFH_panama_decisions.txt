@@ -2,12 +2,11 @@
 SRP_situation = {
 
 	EFH_bolster_panama_resistance = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_council
 
 		allowed = { original_tag = EFH }
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_standoff }
 			has_country_flag = EFH_panama_resistance_active
 			685 = { is_owned_by = USA }
 		}
@@ -43,12 +42,11 @@ SRP_situation = {
 	}
 
 	USA_suppress_panama_resistance = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_grip
 
 		allowed = { original_tag = USA }
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_standoff }
 			685 = { is_owned_by = USA }
 			EFH = { has_country_flag = EFH_panama_resistance_active }
 		}

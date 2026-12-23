@@ -163,6 +163,16 @@ parasite_ranger_production = {
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = build_army id = rangers_role value = 800 }
+}
+
+parasite_mangler_production = {
+	allowed = { is_full_parasite = yes }
+	enable = {
+		has_tech = assimilated_predators
+		NOT = { has_equipment = { mangler_equipment > 1999 } }
+	}
+	abort_when_not_enabled = yes
+
 	ai_strategy = { type = equipment_production_min_factories_archetype id = mangler_equipment value = 2 }
 }
 

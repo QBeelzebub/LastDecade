@@ -6,9 +6,12 @@ ideas = {
 			allowed = { always = no }
 			removal_cost = -1
 
-			picture = generic_morale_bonus
+			picture = srp_h_emerge
 
 			modifier = {
+				air_ace_generation_chance_factor = -1
+				air_attack_factor = 0.02
+				air_agility_factor = 0.02
 				army_attack_factor = 0.10
 				army_org_factor = 0.05
 				army_morale_factor = 0.10
@@ -40,7 +43,7 @@ ideas = {
 		IRS_archetype_iris_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_production_bonus
+			picture = srp_h_lineage
 			modifier = {
 				army_org_factor = 0.25
 				army_defence_factor = 0.25
@@ -67,7 +70,7 @@ ideas = {
 		IRS_archetype_vitreous_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = limited_conscription
+			picture = srp_h_lineage
 			modifier = {
 				army_defence_factor = 0.35
 				army_org_factor = 0.20
@@ -90,7 +93,7 @@ ideas = {
 		IRS_archetype_tromos_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_morale_bonus
+			picture = srp_h_lineage
 			modifier = {
 				army_attack_factor = 0.35
 				army_morale_factor = 0.25
@@ -114,7 +117,7 @@ ideas = {
 		IRS_archetype_adaptive_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = volunteer_only
+			picture = srp_h_lineage
 			modifier = {
 				army_speed_factor = 0.20
 				army_attack_factor = 0.20
@@ -137,7 +140,7 @@ ideas = {
 		IRS_archetype_unchecked_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = free_trade
+			picture = srp_h_lineage
 			modifier = {
 				army_attack_factor = 0.40
 				army_defence_factor = 0.40
@@ -164,7 +167,7 @@ ideas = {
 		IRS_archetype_telotic_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_production_bonus
+			picture = srp_h_lineage
 			modifier = {
 				army_attack_factor = 1.50
 				army_defence_factor = 1.50
@@ -207,7 +210,7 @@ ideas = {
 		IRS_vector_north_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_recon_bonus
+			picture = srp_h_drive
 			modifier = {
 				attrition = -0.10
 				army_speed_factor = 0.05
@@ -217,7 +220,7 @@ ideas = {
 		IRS_vector_continental_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_production_bonus
+			picture = srp_h_land
 			modifier = {
 				production_speed_beckon_cluster_factor = 0.08
 				army_org_factor = 0.04
@@ -227,7 +230,7 @@ ideas = {
 		IRS_vector_atlantic_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_navy_bonus
+			picture = srp_h_sea
 			modifier = {
 				army_org_factor = 0.05
 				supply_consumption_factor = -0.05
@@ -238,7 +241,7 @@ ideas = {
 		IRS_lineage_iris_refined_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_production_bonus
+			picture = srp_h_refined
 			modifier = {
 				army_attack_factor = 0.04
 				army_defence_factor = 0.04
@@ -248,7 +251,7 @@ ideas = {
 		IRS_lineage_vitreous_refined_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = limited_conscription
+			picture = srp_h_refined
 			modifier = {
 				army_defence_factor = 0.06
 				production_speed_beckon_cluster_factor = 0.05
@@ -258,7 +261,7 @@ ideas = {
 		IRS_lineage_tromos_refined_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_morale_bonus
+			picture = srp_h_refined
 			modifier = {
 				army_attack_factor = 0.06
 				army_morale_factor = 0.04
@@ -268,7 +271,7 @@ ideas = {
 		IRS_lineage_adaptive_refined_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = volunteer_only
+			picture = srp_h_refined
 			modifier = {
 				army_speed_factor = 0.05
 				army_org_factor = 0.03
@@ -278,7 +281,7 @@ ideas = {
 		IRS_lineage_unchecked_refined_spirit = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = free_trade
+			picture = srp_h_refined
 			modifier = {
 				army_attack_factor = 0.05
 				army_defence_factor = 0.05

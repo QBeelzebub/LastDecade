@@ -5,9 +5,15 @@ ld_hostile_flight_suppression = {
 	icon = GFX_air_defence_medium
 	xp_cost = 100
 	xp_type = air
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	air_interception_detect_factor = 0.10
 	air_superiority_detect_factor = 0.10
 	rewards = {
@@ -63,9 +69,15 @@ ld_rtg_air_ordnance = {
 	icon = GFX_cas_ace_initiative_medium
 	xp_cost = 100
 	xp_type = air
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	air_nav_efficiency = 0.05
 	rewards = {
 		ld_penetrator_drop_profiles = { category_cas = { air_ground_attack = 0.05 } }
@@ -82,15 +94,21 @@ ld_dispatcher_triangulation = {
 	icon = GFX_pathfinder_groups_medium
 	xp_cost = 100
 	xp_type = air
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	air_superiority_detect_factor = 0.10
 	rewards = {
 		ld_signal_shadowing = { air_interception_detect_factor = 0.10 }
 		ld_recon_packet_discipline = { air_mission_xp_gain_factor = 0.05 }
-		ld_theater_plotting = { category_tac_bomber = { air_bombing = 0.05 } }
-		ld_compromised_band_evasion = { category_heavy_fighter = { air_agility = 0.05 } }
+		ld_theater_plotting = { category_strat_bomber = { air_bombing = 0.05 } }
+		ld_compromised_band_evasion = { category_fighter = { air_agility = 0.05 } }
 	}
 }
 
@@ -120,9 +138,15 @@ ld_strategic_burn_corridors = {
 	icon = GFX_day_bombing_medium
 	xp_cost = 100
 	xp_type = air
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	air_strategic_bomber_bombing_factor = 0.10
 	rewards = {
 		ld_firestorm_scheduling = { air_strategic_bomber_bombing_factor = 0.10 }
@@ -139,9 +163,15 @@ ld_proto_supreme_delivery_planning = {
 	icon = GFX_massed_bomber_formations_medium
 	xp_cost = 100
 	xp_type = air
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	air_escort_efficiency = 0.10
 	rewards = {
 		ld_strike_window_calculation = { air_strategic_bomber_defence_factor = 0.10 }
@@ -263,7 +293,7 @@ ld_electronic_attack = {
 	visible = { NOT = { is_full_parasite = yes } }
 	ai_will_do = { base = 1 }
 	air_untrained_pilots_penalty_factor = -0.10
-	category_heavy_fighter = { air_agility = 0.05 }
+	category_fighter = { air_agility = 0.05 }
 	rewards = {
 		ld_jamming_pod_employment = { strategic_bomb_visibility = -0.10 }
 		ld_stand_in_jamming = { air_superiority_efficiency = 0.05 }
@@ -314,10 +344,10 @@ ld_maritime_strike_doctrine = {
 
 
 ld_parasite_yelloweye_swarm = {
-	track = fighter_aircraft
+	track = parasite_flight
 	name = LD_SUBDOCTRINE_PARASITE_YELLOWEYE_SWARM
 	description = LD_SUBDOCTRINE_PARASITE_YELLOWEYE_SWARM_DESC
-	icon = GFX_air_superiority_medium
+	icon = GFX_ld_parasite_yelloweye_swarm_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -327,17 +357,17 @@ ld_parasite_yelloweye_swarm = {
 	air_superiority_detect_factor = 0.05
 	rewards = {
 		ld_parasite_swarm_intercept = { air_intercept_efficiency = 0.10 }
-		ld_parasite_venom_agility = { category_fighter = { air_agility = 0.05 } }
+		ld_parasite_venom_agility = { category_cas = { air_agility = 0.05 } }
 		ld_parasite_pack_pursuit = { air_superiority_efficiency = 0.05 }
 		ld_parasite_yelloweye_ace_web = { air_ace_generation_chance_factor = 0.08 }
 	}
 }
 
 ld_parasite_venom_harassment = {
-	track = fighter_aircraft
+	track = parasite_flight
 	name = LD_SUBDOCTRINE_PARASITE_VENOM_HARASSMENT
 	description = LD_SUBDOCTRINE_PARASITE_VENOM_HARASSMENT_DESC
-	icon = GFX_battlefield_support_medium
+	icon = GFX_ld_parasite_venom_harassment_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -347,7 +377,7 @@ ld_parasite_venom_harassment = {
 	air_home_defence_factor = 0.08
 	rewards = {
 		ld_parasite_contact_cycling = { air_cas_present_factor = 0.05 }
-		ld_parasite_harassment_agility = { category_fighter = { air_agility = 0.05 } }
+		ld_parasite_harassment_agility = { category_cas = { air_agility = 0.05 } }
 		ld_parasite_acid_approach = { air_interception_detect_factor = 0.08 }
 		ld_parasite_sustained_venom_runs = { air_mission_xp_gain_factor = 0.05 }
 	}
@@ -357,7 +387,7 @@ ld_parasite_acid_strike = {
 	track = strike_aircraft
 	name = LD_SUBDOCTRINE_PARASITE_ACID_STRIKE
 	description = LD_SUBDOCTRINE_PARASITE_ACID_STRIKE_DESC
-	icon = GFX_battlefield_destruction_medium
+	icon = GFX_ld_parasite_acid_strike_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -376,7 +406,7 @@ ld_parasite_swoop_contact = {
 	track = strike_aircraft
 	name = LD_SUBDOCTRINE_PARASITE_SWOOP_CONTACT
 	description = LD_SUBDOCTRINE_PARASITE_SWOOP_CONTACT_DESC
-	icon = GFX_air_defence_medium
+	icon = GFX_ld_parasite_swoop_contact_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -395,7 +425,7 @@ ld_parasite_carrier_ops = {
 	track = medium_aircraft
 	name = LD_SUBDOCTRINE_PARASITE_CARRIER_OPS
 	description = LD_SUBDOCTRINE_PARASITE_CARRIER_OPS_DESC
-	icon = GFX_bomber_veteran_initiative_medium
+	icon = GFX_ld_parasite_carrier_ops_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -415,7 +445,7 @@ ld_parasite_spore_scouting = {
 	track = medium_aircraft
 	name = LD_SUBDOCTRINE_PARASITE_SPORE_SCOUTING
 	description = LD_SUBDOCTRINE_PARASITE_SPORE_SCOUTING_DESC
-	icon = GFX_air_superiority_medium
+	icon = GFX_ld_parasite_spore_scouting_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -435,7 +465,7 @@ ld_parasite_heavy_carrier_doctrine = {
 	track = heavy_aircraft
 	name = LD_SUBDOCTRINE_PARASITE_HEAVY_CARRIER_DOCTRINE
 	description = LD_SUBDOCTRINE_PARASITE_HEAVY_CARRIER_DOCTRINE_DESC
-	icon = GFX_day_bombing_medium
+	icon = GFX_ld_parasite_heavy_carrier_doctrine_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -455,7 +485,7 @@ ld_parasite_deep_deployment_ops = {
 	track = heavy_aircraft
 	name = LD_SUBDOCTRINE_PARASITE_DEEP_DEPLOYMENT_OPS
 	description = LD_SUBDOCTRINE_PARASITE_DEEP_DEPLOYMENT_OPS_DESC
-	icon = GFX_massed_bomber_formations_medium
+	icon = GFX_ld_parasite_deep_deployment_ops_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -472,10 +502,10 @@ ld_parasite_deep_deployment_ops = {
 }
 
 ld_parasite_shroud_ambush = {
-	track = fighter_aircraft
+	track = parasite_flight
 	name = LD_SUBDOCTRINE_PARASITE_SHROUD_AMBUSH
 	description = LD_SUBDOCTRINE_PARASITE_SHROUD_AMBUSH_DESC
-	icon = GFX_air_superiority_medium
+	icon = GFX_ld_parasite_shroud_ambush_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }
@@ -494,7 +524,7 @@ ld_parasite_brood_seeding = {
 	track = heavy_aircraft
 	name = LD_SUBDOCTRINE_PARASITE_BROOD_SEEDING
 	description = LD_SUBDOCTRINE_PARASITE_BROOD_SEEDING_DESC
-	icon = GFX_day_bombing_medium
+	icon = GFX_ld_parasite_brood_seeding_medium
 	xp_cost = 100
 	xp_type = air
 	available = { is_parasite_nation = yes }

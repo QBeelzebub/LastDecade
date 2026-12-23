@@ -6,7 +6,7 @@ country_event = {
 	id = ldwar.1
 	title = ldwar.1.t
 	desc = ldwar.1.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_economy
 	is_triggered_only = yes
 	trigger = {
 		tag = EFH
@@ -48,7 +48,7 @@ country_event = {
 	id = ldwar.2
 	title = ldwar.2.t
 	desc = ldwar.2.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_economy
 	is_triggered_only = yes
 	trigger = {
 		tag = USA
@@ -94,7 +94,7 @@ country_event = {
 	id = ldwar.10
 	title = ldwar.10.t
 	desc = ldwar.10.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_army
 	is_triggered_only = yes
 
 	option = {
@@ -126,7 +126,7 @@ country_event = {
 	id = ldwar.11
 	title = ldwar.11.t
 	desc = ldwar.11.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_war
 	is_triggered_only = yes
 
 	option = {
@@ -141,7 +141,7 @@ country_event = {
 	id = ldwar.20
 	title = ldwar.20.t
 	desc = ldwar.20.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_hive_spread
 	is_triggered_only = yes
 
 	option = {
@@ -171,7 +171,7 @@ country_event = {
 	id = ldwar.21
 	title = ldwar.21.t
 	desc = ldwar.21.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_europe
 	is_triggered_only = yes
 
 	option = {
@@ -218,7 +218,7 @@ news_event = {
 	id = ldwar.22
 	title = ldwar.22.t
 	desc = ldwar.22.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_generic_usa_treaty
 	is_triggered_only = yes
 	major = yes
 
@@ -231,7 +231,7 @@ country_event = {
 	id = ldwar.23
 	title = ldwar.23.t
 	desc = ldwar.23.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_america
 	is_triggered_only = yes
 
 	option = {
@@ -245,7 +245,7 @@ country_event = {
 	id = ldwar.30
 	title = ldwar.30.t
 	desc = ldwar.30.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -279,7 +279,6 @@ country_event = {
 			}
 		}
 		USA = { country_event = { id = ldwar.33 days = 1 } }
-		news_event = { id = ldwar.34 days = 1 }
 	}
 
 	option = {
@@ -296,7 +295,7 @@ country_event = {
 	id = ldwar.31
 	title = ldwar.31.t
 	desc = ldwar.31.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -316,7 +315,6 @@ country_event = {
 		set_global_flag = LD_second_atlantic_war_open
 		set_country_flag = LD_knox_intervened
 		USA = { country_event = { id = ldwar.33 days = 1 } }
-		news_event = { id = ldwar.34 days = 1 }
 	}
 
 	option = {
@@ -330,7 +328,7 @@ country_event = {
 	id = ldwar.32
 	title = ldwar.32.t
 	desc = ldwar.32.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -350,13 +348,12 @@ country_event = {
 
 country_event = {
 	id = ldwar.33
-	title = ldwar.33.t
-	desc = ldwar.33.d
-	picture = GFX_report_event_generic_read_write
+	hidden = yes
 	is_triggered_only = yes
 
-	option = {
-		name = ldwar.33.a
+	immediate = {
+		set_temp_variable = { srp_super_id = 4 }
+		SRP_super_event = yes
 		add_war_support = 0.08
 		add_ideas = LD_second_war_mobilisation
 		hidden_effect = {
@@ -371,27 +368,12 @@ country_event = {
 	}
 }
 
-news_event = {
-	id = ldwar.34
-	title = ldwar.34.t
-	desc = ldwar.34.d
-	picture = GFX_news_event_generic_read_write
-	is_triggered_only = yes
-	major = yes
-
-	immediate = { hidden_effect = { play_song = "ow_knox_county" } }
-
-	option = {
-		name = ldwar.34.a
-	}
-}
-
 
 country_event = {
 	id = ldwar.40
 	title = ldwar.40.t
 	desc = ldwar.40.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_naval_treaty
 	is_triggered_only = yes
 	trigger = {
 		tag = EFH
@@ -466,7 +448,7 @@ country_event = {
 	id = ldwar.41
 	title = ldwar.41.t
 	desc = ldwar.41.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_naval_treaty
 	is_triggered_only = yes
 	trigger = {
 		tag = USA
@@ -506,15 +488,3 @@ country_event = {
 	}
 }
 
-news_event = {
-	id = ldwar.42
-	title = ldwar.42.t
-	desc = ldwar.42.d
-	picture = GFX_news_event_generic_read_write
-	is_triggered_only = yes
-	major = yes
-
-	option = {
-		name = ldwar.42.a
-	}
-}

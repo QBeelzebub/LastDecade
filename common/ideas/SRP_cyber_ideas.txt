@@ -1,0 +1,25 @@
+ideas = {
+	country = {
+		srp_grid_blackout = {
+			picture = srp_outcry
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.10
+				industrial_capacity_dockyard = -0.10
+				production_speed_buildings_factor = -0.10
+			}
+		}
+		srp_networks_blind = {
+			picture = srp_orbit
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_superiority_detect_factor = -0.25
+				air_interception_detect_factor = -0.25
+				coordination_bonus = -0.10
+				planning_speed = -0.20
+			}
+		}
+	}
+}

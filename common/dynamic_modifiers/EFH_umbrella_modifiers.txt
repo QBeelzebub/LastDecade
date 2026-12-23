@@ -1,6 +1,6 @@
 
 EFH_military_focus = {
-	icon = "GFX_idea_generic_army_war_college"
+	icon = "GFX_idea_srp_ready"
 
 	army_org_factor = EFH_mil_org
 	army_morale_factor = EFH_mil_morale
@@ -19,7 +19,7 @@ EFH_military_focus = {
 }
 
 EFH_industrial_base = {
-	icon = "GFX_idea_generic_improved_industries"
+	icon = "GFX_idea_srp_surge"
 	consumer_goods_factor = EFH_ind_consumer_goods_factor
 	political_power_gain = EFH_ind_political_power_gain
 	production_factory_efficiency_gain_factor = EFH_ind_production_factory_efficiency_gain_factor
@@ -32,7 +32,7 @@ EFH_industrial_base = {
 }
 
 EFH_federal_authority = {
-	icon = "GFX_idea_generic_political_support"
+	icon = "GFX_idea_srp_stable"
 	army_org_factor = EFH_gov_army_org_factor
 	consumer_goods_factor = EFH_gov_consumer_goods_factor
 	generate_wargoal_tension = EFH_gov_generate_wargoal_tension
@@ -45,7 +45,7 @@ EFH_federal_authority = {
 }
 
 EFH_nuclear_program = {
-	icon = "GFX_idea_GER_attack_usa"
+	icon = "GFX_idea_srp_fissile"
 	nuclear_production_factor = EFH_nuc_nuclear_production_factor
 	production_speed_srp_fissile_extractor_factor = EFH_nuc_production_speed_srp_fissile_extractor_factor
 	research_speed_factor = EFH_nuc_research_speed_factor
@@ -54,7 +54,7 @@ EFH_nuclear_program = {
 }
 
 EFH_air_command = {
-	icon = "GFX_idea_generic_air_bonus"
+	icon = "GFX_idea_srp_wing"
 	air_cas_efficiency = EFH_air_air_cas_efficiency
 	air_close_air_support_org_damage_factor = EFH_air_air_close_air_support_org_damage_factor
 	air_doctrine_cost_factor = EFH_air_air_doctrine_cost_factor
@@ -65,7 +65,7 @@ EFH_air_command = {
 }
 
 EFH_naval_command = {
-	icon = "GFX_idea_generic_navy_bonus"
+	icon = "GFX_idea_srp_fleet"
 	army_org_factor = EFH_nav_army_org_factor
 	experience_gain_navy_unit_factor = EFH_nav_experience_gain_navy_unit_factor
 	intel_network_gain_factor = EFH_nav_intel_network_gain_factor
@@ -77,14 +77,14 @@ EFH_naval_command = {
 }
 
 EFH_laytheo_program = {
-	icon = "GFX_idea_generic_intel_bonus"
+	icon = "GFX_idea_srp_spaceplane"
 	intel_network_gain_factor = EFH_lay_intel_network_gain_factor
 	navy_submarine_detection_factor = EFH_lay_navy_submarine_detection_factor
 	research_speed_factor = EFH_lay_research_speed_factor
 }
 
 EFH_research_directorate = {
-	icon = "GFX_idea_generic_research_bonus"
+	icon = "GFX_idea_srp_research"
 	army_intel_factor = EFH_res_army_intel_factor
 	intel_network_gain_factor = EFH_res_intel_network_gain_factor
 	research_speed_factor = EFH_res_research_speed_factor

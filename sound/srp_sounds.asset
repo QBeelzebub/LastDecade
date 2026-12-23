@@ -1,0 +1,32 @@
+
+sound = {
+	name = "srp_far_beckon_bell"
+	file = "srp/far_beckon_bell.wav"
+	always_load = no
+}
+
+sound = {
+	name = "srp_state_failing_01"
+	file = "srp/state_failing.wav"
+	always_load = no
+}
+
+soundeffect = {
+	name = srp_state_failing
+	sounds = {
+		sound = srp_state_failing_01
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.7
+}
+
+soundeffect = {
+	name = srp_far_beckon
+	sounds = {
+		sound = srp_far_beckon_bell
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.7
+}

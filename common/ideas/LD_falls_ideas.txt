@@ -1,0 +1,33 @@
+ideas = {
+	country = {
+		LDF_open_road = {
+			picture = srp_freight
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.03
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		LDF_high_passes = {
+			picture = srp_freight
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.03
+				attrition = 0.03
+			}
+		}
+
+		LDF_made_here = {
+			picture = srp_freight
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				consumer_goods_factor = 0.02
+			}
+		}
+	}
+}

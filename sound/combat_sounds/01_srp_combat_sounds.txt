@@ -1,0 +1,93 @@
+
+srp_hive_small = {
+	sound_effect = "srp_hive_swarm_layers"
+	units = {
+		rupter_pack
+		mangler_pack
+		vigilante_battery
+		host_parasite
+		herd_parasite
+		carrier_brood
+	}
+	divisions_range = { 3 -1 }
+}
+srp_hive_primitive = {
+	sound_effect = "srp_hive_primitive_layers"
+	units = {
+		primitive_longarms
+		primitive_reeker
+		primitive_summoner
+		primitive_manducater
+		primitive_tozoon
+		monarch_hunter
+		adapted_summoner
+		adapted_burrower
+		adapted_bolster
+		adapted_warden
+		srp_marauder
+		hollower
+		scourer
+		arbiter
+		dyadic_striker
+		paragon
+		culler
+		magistrate
+		overseer_caller
+	}
+	divisions_range = { 2 -1 }
+}
+srp_hive_giant = {
+	sound_effect = "srp_hive_giant_layers"
+	units = {
+		haunter_titan
+		colony_carrier
+		dreadnaut
+		overlord
+		ancient_overlord
+		hibernal
+		cordon
+	}
+	divisions_range = { 1 -1 }
+}
+srp_infantry_sound = {
+	sound_effect = "infantry_rifle_layers"
+	units = {
+		srp_marine
+		srp_rtg_infantry
+	}
+	divisions_range = { 5 -1 }
+}
+srp_anti_tank_sound = {
+	sound_effect = "anti_tank_layers"
+	units = {
+		srp_atgm_brigade
+		srp_spg_brigade
+	}
+	divisions_range = { 2 -1 }
+}
+srp_artillery_sound = {
+	sound_effect = "artillery_layers"
+	units = {
+		srp_nuclear_artillery_brigade
+		mot_artillery_brigade
+		light_sp_artillery_brigade
+		medium_sp_artillery_brigade
+		heavy_sp_artillery_brigade
+		modern_sp_artillery_brigade
+	}
+	divisions_range = { 2 -1 }
+}
+srp_rocket_artillery_sound = {
+	sound_effect = "rocket_artillery_layers"
+	units = {
+		mot_rocket_artillery_brigade
+	}
+	divisions_range = { 2 -1 }
+}
+srp_tank_sound = {
+	sound_effect = "tank_layers"
+	units = {
+		modern_armor
+	}
+	divisions_range = { 3 -1 }
+}

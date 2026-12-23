@@ -13,7 +13,7 @@ focus_tree = {
 
 	focus = {
 		id = TET_root_brood
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_genome
 		x = 4
 		y = 0
 		cost = 5
@@ -28,7 +28,7 @@ focus_tree = {
 
 	focus = {
 		id = TET_genome_study
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_genome
 		relative_position_id = TET_root_brood
 		x = -2
 		y = 1
@@ -42,7 +42,7 @@ focus_tree = {
 
 	focus = {
 		id = TET_deep_adaptation
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_h_sea
 		relative_position_id = TET_genome_study
 		x = 0
 		y = 1
@@ -59,7 +59,7 @@ focus_tree = {
 
 	focus = {
 		id = TET_abyssal_proving
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_h_water
 		relative_position_id = TET_deep_adaptation
 		x = 0
 		y = 1
@@ -76,7 +76,7 @@ focus_tree = {
 
 	focus = {
 		id = TET_coastal_colonies
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_h_sea
 		relative_position_id = TET_root_brood
 		x = 2
 		y = 1
@@ -92,7 +92,7 @@ focus_tree = {
 
 	focus = {
 		id = TET_brood_expansion
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_h_biomass
 		relative_position_id = TET_coastal_colonies
 		x = 0
 		y = 1
@@ -110,7 +110,7 @@ focus_tree = {
 
 	focus = {
 		id = TET_resonance
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_h_signal
 		relative_position_id = TET_abyssal_proving
 		x = 2
 		y = 1

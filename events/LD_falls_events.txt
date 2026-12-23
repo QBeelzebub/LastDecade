@@ -1,0 +1,580 @@
+
+add_namespace = ldfall
+
+news_event = {
+	id = ldfall.1
+	title = ldfall.1.t
+	desc = ldfall.1.d
+	picture = GFX_news_event_ow_hive
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.1.a
+		trigger = {
+			tag = EFH
+		}
+	}
+	option = {
+		name = ldfall.1.b
+		trigger = {
+			NOT = {
+				tag = EFH
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.1.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.2
+	title = ldfall.2.t
+	desc = ldfall.2.d
+	picture = GFX_news_event_ow_hive_spread
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.2.a
+		trigger = {
+			tag = ARU
+		}
+	}
+	option = {
+		name = ldfall.2.b
+		trigger = {
+			NOT = {
+				tag = ARU
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.2.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.3
+	title = ldfall.3.t
+	desc = ldfall.3.d
+	picture = GFX_news_event_ow_india
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.3.a
+		trigger = {
+			tag = IND
+		}
+	}
+	option = {
+		name = ldfall.3.b
+		trigger = {
+			NOT = {
+				tag = IND
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.3.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.4
+	title = ldfall.4.t
+	desc = ldfall.4.d
+	picture = GFX_news_event_ow_hive_sea
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.4.a
+		trigger = {
+			OR = {
+				tag = EFH
+				tag = CHN
+			}
+		}
+	}
+	option = {
+		name = ldfall.4.b
+		trigger = {
+			NOT = {
+				OR = {
+					tag = EFH
+					tag = CHN
+				}
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.4.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.5
+	title = ldfall.5.t
+	desc = ldfall.5.d
+	picture = GFX_news_event_ow_hive_sea
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.5.a
+		trigger = {
+			tag = CHN
+		}
+	}
+	option = {
+		name = ldfall.5.b
+		trigger = {
+			NOT = {
+				tag = CHN
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.5.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.6
+	title = ldfall.6.t
+	desc = ldfall.6.d
+	picture = GFX_news_event_ow_hive_sea
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.6.a
+		trigger = {
+			tag = CHN
+		}
+	}
+	option = {
+		name = ldfall.6.b
+		trigger = {
+			NOT = {
+				tag = CHN
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.6.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.7
+	title = ldfall.7.t
+	desc = ldfall.7.d
+	picture = GFX_news_event_ow_evacuation
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.7.a
+		trigger = {
+			tag = EFH
+		}
+	}
+	option = {
+		name = ldfall.7.b
+		trigger = {
+			NOT = {
+				tag = EFH
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.7.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.11
+	title = ldfall.11.t
+	desc = ldfall.11.d
+	picture = GFX_news_event_ow_dark_arabia
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.11.a
+		trigger = {
+			original_tag = ARU
+		}
+	}
+	option = {
+		name = ldfall.11.b
+		trigger = {
+			NOT = {
+				original_tag = ARU
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.11.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.12
+	title = ldfall.12.t
+	desc = ldfall.12.d
+	picture = GFX_news_event_ow_dark_india
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.12.a
+		trigger = {
+			original_tag = IND
+		}
+	}
+	option = {
+		name = ldfall.12.b
+		trigger = {
+			NOT = {
+				original_tag = IND
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.12.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.13
+	title = ldfall.13.t
+	desc = ldfall.13.d
+	picture = GFX_news_event_ow_dark_china
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.13.a
+		trigger = {
+			original_tag = CHN
+		}
+	}
+	option = {
+		name = ldfall.13.b
+		trigger = {
+			NOT = {
+				original_tag = CHN
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.13.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.14
+	title = ldfall.14.t
+	desc = ldfall.14.d
+	picture = GFX_news_event_ow_hive_sea
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.14.a
+		trigger = {
+			original_tag = JAP
+		}
+	}
+	option = {
+		name = ldfall.14.b
+		trigger = {
+			NOT = {
+				original_tag = JAP
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.14.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.15
+	title = ldfall.15.t
+	desc = ldfall.15.d
+	picture = GFX_news_event_ow_dark_oceania
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.15.a
+		trigger = {
+			original_tag = OCE
+		}
+	}
+	option = {
+		name = ldfall.15.b
+		trigger = {
+			NOT = {
+				original_tag = OCE
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.15.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.16
+	title = ldfall.16.t
+	desc = ldfall.16.d
+	picture = GFX_news_event_ow_dark_america
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.16.a
+		trigger = {
+			original_tag = USA
+		}
+	}
+	option = {
+		name = ldfall.16.b
+		trigger = {
+			NOT = {
+				original_tag = USA
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.16.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldfall.17
+	title = ldfall.17.t
+	desc = ldfall.17.d
+	picture = GFX_news_event_ow_dark_europe
+	major = yes
+	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+
+	option = {
+		name = ldfall.17.a
+		trigger = {
+			original_tag = EFH
+		}
+	}
+	option = {
+		name = ldfall.17.b
+		trigger = {
+			NOT = {
+				original_tag = EFH
+			}
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldfall.17.c
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+country_event = {
+	id = ldfall.21
+	title = ldfall.21.t
+	desc = ldfall.21.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldfall.21.a
+		ai_chance = { base = 35 }
+		add_political_power = -100
+		add_manpower = 40000
+		add_stability = -0.03
+		add_timed_idea = { idea = LDF_open_road days = 270 }
+	}
+
+	option = {
+		name = ldfall.21.b
+		ai_chance = { base = 40 }
+		add_political_power = -50
+		add_manpower = 15000
+		add_stability = 0.01
+	}
+
+	option = {
+		name = ldfall.21.c
+		ai_chance = { base = 25 }
+		add_political_power = 50
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = ldfall.22
+	title = ldfall.22.t
+	desc = ldfall.22.d
+	picture = GFX_report_event_ow_india
+	is_triggered_only = yes
+
+	option = {
+		name = ldfall.22.a
+		ai_chance = { base = 45 }
+		add_political_power = -60
+		add_manpower = 25000
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ldfall.22.b
+		ai_chance = { base = 35 }
+		add_timed_idea = { idea = LDF_high_passes days = 365 }
+		add_stability = -0.01
+	}
+
+	option = {
+		name = ldfall.22.c
+		ai_chance = { base = 20 }
+		add_political_power = 25
+		army_experience = 10
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}
+
+country_event = {
+	id = ldfall.23
+	title = ldfall.23.t
+	desc = ldfall.23.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = ldfall.23.a
+		ai_chance = { base = 50 }
+		add_political_power = -75
+		add_manpower = 30000
+		add_stability = -0.02
+	}
+
+	option = {
+		name = ldfall.23.b
+		ai_chance = { base = 30 }
+		navy_experience = 20
+		add_political_power = -25
+	}
+
+	option = {
+		name = ldfall.23.c
+		ai_chance = { base = 20 }
+		add_political_power = 25
+		add_war_support = 0.03
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}
+
+country_event = {
+	id = ldfall.24
+	title = ldfall.24.t
+	desc = ldfall.24.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ldfall.24.a
+		ai_chance = { base = 45 }
+		add_timed_idea = { idea = LDF_made_here days = 365 }
+	}
+
+	option = {
+		name = ldfall.24.b
+		ai_chance = { base = 35 }
+		add_political_power = -50
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ldfall.24.c
+		ai_chance = { base = 20 }
+		add_political_power = 50
+		add_stability = -0.02
+	}
+}

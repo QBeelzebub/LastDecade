@@ -1,0 +1,240 @@
+
+LD_panic_check_band = {
+	set_temp_variable = { panic_band = 0 }
+	if = { limit = { check_variable = { public_panic > 199.99 } } set_temp_variable = { panic_band = 1 } }
+	if = { limit = { check_variable = { public_panic > 399.99 } } set_temp_variable = { panic_band = 2 } }
+	if = { limit = { check_variable = { public_panic > 599.99 } } set_temp_variable = { panic_band = 3 } }
+	if = { limit = { check_variable = { public_panic > 799.99 } } set_temp_variable = { panic_band = 4 } }
+
+	if = { limit = { check_variable = { LD_panic_band_fired > 3 } check_variable = { public_panic < 750 } } set_variable = { LD_panic_band_fired = 3 } clr_country_flag = srp_panic_hold_order }
+	if = { limit = { check_variable = { LD_panic_band_fired > 2 } check_variable = { public_panic < 550 } } set_variable = { LD_panic_band_fired = 2 } }
+	if = { limit = { check_variable = { LD_panic_band_fired > 1 } check_variable = { public_panic < 350 } } set_variable = { LD_panic_band_fired = 1 } }
+	if = { limit = { check_variable = { LD_panic_band_fired > 0 } check_variable = { public_panic < 150 } } set_variable = { LD_panic_band_fired = 0 } }
+
+	if = {
+		limit = { check_variable = { panic_band > LD_panic_band_fired } }
+		set_variable = { LD_panic_band_fired = panic_band }
+		set_variable = { LD_panic_window_band = panic_band }
+		if = {
+			limit = { is_ai = yes }
+			LD_panic_ai_choose = yes
+		}
+		else = {
+			set_country_flag = LD_panic_open
+		}
+	}
+	if = {
+		limit = { has_country_flag = LD_panic_open }
+		LD_panic_window_numbers = yes
+	}
+}
+
+LD_panic_window_numbers = {
+	set_variable = { var = LD_panic_now_x value = public_panic }
+	multiply_variable = { var = LD_panic_now_x value = 0.81 }
+	add_to_variable = { var = LD_panic_now_x value = 3 }
+	set_variable = { var = LD_panic_cover_x value = LD_panic_now_x }
+	add_to_variable = { var = LD_panic_now_x value = 25 }
+	set_variable = { var = LD_panic_floor_x value = public_panic_floor }
+	multiply_variable = { var = LD_panic_floor_x value = 0.81 }
+	add_to_variable = { var = LD_panic_floor_x value = 34 }
+	set_variable = { LD_panic_needle_y = 289 }
+	set_variable = { LD_panic_land_y = 509 }
+	set_variable = { LD_panic_zero = 0 }
+
+	set_variable = { var = LD_panic_icon_1 value = LD_panic_window_band }
+	multiply_variable = { var = LD_panic_icon_1 value = 3 }
+	add_to_variable = { var = LD_panic_icon_1 value = -2 }
+	set_variable = { var = LD_panic_icon_2 value = LD_panic_icon_1 }
+	add_to_variable = { var = LD_panic_icon_2 value = 1 }
+	set_variable = { var = LD_panic_icon_3 value = LD_panic_icon_1 }
+	add_to_variable = { var = LD_panic_icon_3 value = 2 }
+	if = {
+		limit = { tag = CHN check_variable = { LD_panic_window_band = 4 } }
+		set_variable = { LD_panic_icon_1 = 13 }
+	}
+
+	set_temp_variable = { panic_land_min = 0 }
+	if = { limit = { has_country_flag = EFH_armageddon_declared } set_temp_variable = { panic_land_min = public_panic_floor } }
+
+	set_temp_variable = { panic_drop = 0 }
+	if = { limit = { check_variable = { LD_panic_window_band = 1 } } set_temp_variable = { panic_drop = 80 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 2 } } set_temp_variable = { panic_drop = 150 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 3 } } set_temp_variable = { panic_drop = 200 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 4 } NOT = { OR = { tag = CHN } } } set_temp_variable = { panic_drop = 0 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 4 } tag = CHN } set_temp_variable = { panic_drop = -200 } }
+	set_variable = { var = LD_panic_land_1 value = public_panic }
+	subtract_from_variable = { var = LD_panic_land_1 value = panic_drop }
+	clamp_variable = { var = LD_panic_land_1 min = panic_land_min max = 1000 }
+	set_variable = { var = LD_panic_land_1_x value = LD_panic_land_1 }
+	multiply_variable = { var = LD_panic_land_1_x value = 0.247 }
+	set_variable = { var = LD_panic_land_1_c value = LD_panic_land_1_x }
+	add_to_variable = { var = LD_panic_land_1_x value = 26 }
+
+	set_temp_variable = { panic_drop = 0 }
+	if = { limit = { check_variable = { LD_panic_window_band = 1 } } set_temp_variable = { panic_drop = 60 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 2 } } set_temp_variable = { panic_drop = 100 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 3 } } set_temp_variable = { panic_drop = 60 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 4 } } set_temp_variable = { panic_drop = 0 } }
+	set_variable = { var = LD_panic_land_2 value = public_panic }
+	subtract_from_variable = { var = LD_panic_land_2 value = panic_drop }
+	clamp_variable = { var = LD_panic_land_2 min = panic_land_min max = 1000 }
+	set_variable = { var = LD_panic_land_2_x value = LD_panic_land_2 }
+	multiply_variable = { var = LD_panic_land_2_x value = 0.247 }
+	set_variable = { var = LD_panic_land_2_c value = LD_panic_land_2_x }
+	add_to_variable = { var = LD_panic_land_2_x value = 311 }
+
+	set_temp_variable = { panic_drop = 0 }
+	if = { limit = { check_variable = { LD_panic_window_band = 1 } } set_temp_variable = { panic_drop = 0 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 2 } } set_temp_variable = { panic_drop = 120 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 3 } NOT = { OR = { tag = EFH tag = USA tag = CHN } } } set_temp_variable = { panic_drop = 150 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 3 } tag = EFH } set_temp_variable = { panic_drop = 250 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 3 } tag = USA } set_temp_variable = { panic_drop = 150 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 3 } tag = CHN } set_temp_variable = { panic_drop = 200 } }
+	if = { limit = { check_variable = { LD_panic_window_band = 4 } } set_temp_variable = { panic_drop = 150 } }
+	set_variable = { var = LD_panic_land_3 value = public_panic }
+	subtract_from_variable = { var = LD_panic_land_3 value = panic_drop }
+	clamp_variable = { var = LD_panic_land_3 min = panic_land_min max = 1000 }
+	set_variable = { var = LD_panic_land_3_x value = LD_panic_land_3 }
+	multiply_variable = { var = LD_panic_land_3_x value = 0.247 }
+	set_variable = { var = LD_panic_land_3_c value = LD_panic_land_3_x }
+	add_to_variable = { var = LD_panic_land_3_x value = 597 }
+}
+
+LD_panic_floor_gives = {
+	if = {
+		limit = {
+			is_ai = no
+			NOT = { has_country_flag = EFH_armageddon_declared }
+			check_variable = { public_panic < public_panic_floor }
+		}
+		set_temp_variable = { panic_gap = public_panic_floor }
+		subtract_from_temp_variable = { panic_gap = public_panic }
+		add_to_variable = { var = LD_panic_relief value = panic_gap }
+		subtract_from_variable = { var = public_panic_floor value = panic_gap }
+	}
+}
+
+LD_panic_choose_1 = {
+	clr_country_flag = LD_panic_open
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 1 } }
+		add_political_power = -50
+		add_to_variable = { var = public_panic value = -80 }
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 2 } }
+		add_political_power = -100
+		add_to_variable = { var = public_panic value = -150 }
+		add_timed_idea = { idea = srp_civil_defense_bonus days = 90 }
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 3 } }
+		add_to_variable = { var = public_panic value = -200 }
+		add_stability = -0.03
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 4 } }
+		if = {
+			limit = { tag = CHN }
+			add_political_power = -50
+			add_to_variable = { var = public_panic value = 200 }
+			add_timed_idea = { idea = CHN_peoples_war_spirit days = 120 }
+		}
+		else = { add_timed_idea = { idea = srp_panic_total_mobilisation days = 180 } }
+	}
+	LD_panic_floor_gives = yes
+	clamp_variable = { var = public_panic min = public_panic_floor max = 1000 }
+	country_event = { id = ldpanic.1 }
+}
+
+LD_panic_choose_2 = {
+	clr_country_flag = LD_panic_open
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 1 } }
+		add_political_power = -25
+		add_to_variable = { var = public_panic value = -60 }
+		add_war_support = 0.02
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 2 } }
+		add_to_variable = { var = public_panic value = -100 }
+		add_timed_idea = { idea = srp_panic_ration_cards days = 180 }
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 3 } }
+		add_to_variable = { var = public_panic value = -60 }
+		add_war_support = 0.05
+		add_stability = 0.02
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 4 } }
+		add_political_power = -50
+		set_country_flag = srp_panic_hold_order
+	}
+	LD_panic_floor_gives = yes
+	clamp_variable = { var = public_panic min = public_panic_floor max = 1000 }
+	country_event = { id = ldpanic.1 }
+}
+
+LD_panic_choose_3 = {
+	clr_country_flag = LD_panic_open
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 1 } }
+		set_country_flag = { flag = srp_panic_left_to_press value = 1 days = 90 }
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 2 } }
+		add_political_power = -75
+		add_to_variable = { var = public_panic value = -120 }
+		set_country_flag = { flag = srp_panic_resilience value = 1 days = 180 }
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 3 } }
+		if = {
+			limit = { tag = EFH }
+			add_to_variable = { var = public_panic value = -250 }
+			add_timed_idea = { idea = EFH_emergency_powers_active days = 90 }
+			EFH_bop_low_ef_effect = yes
+		}
+		else_if = { limit = { tag = USA } add_to_variable = { var = public_panic value = -150 } }
+		else_if = { limit = { tag = CHN } add_to_variable = { var = public_panic value = -200 } add_stability = -0.04 }
+		else = {
+			add_political_power = -75
+			add_to_variable = { var = public_panic value = -150 }
+			add_timed_idea = { idea = srp_panic_state_of_emergency days = 90 }
+		}
+	}
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 4 } }
+		add_to_variable = { var = public_panic value = -150 }
+		add_timed_idea = { idea = srp_panic_shutdown days = 60 }
+	}
+	LD_panic_floor_gives = yes
+	clamp_variable = { var = public_panic min = public_panic_floor max = 1000 }
+	country_event = { id = ldpanic.1 }
+}
+
+LD_panic_ai_choose = {
+	if = {
+		limit = { check_variable = { LD_panic_window_band = 1 } }
+		if = { limit = { has_political_power > 99 } LD_panic_choose_1 = yes }
+		else_if = { limit = { LD_panic_can_2 = yes } LD_panic_choose_2 = yes }
+		else = { LD_panic_choose_3 = yes }
+	}
+	else_if = {
+		limit = { check_variable = { LD_panic_window_band = 2 } }
+		if = { limit = { has_political_power > 149 LD_panic_can_1 = yes } LD_panic_choose_1 = yes }
+		else = { LD_panic_choose_2 = yes }
+	}
+	else_if = {
+		limit = { check_variable = { LD_panic_window_band = 3 } }
+		if = { limit = { LD_panic_can_3 = yes } LD_panic_choose_3 = yes }
+		else = { LD_panic_choose_2 = yes }
+	}
+	else = {
+		if = { limit = { any_enemy_country = { is_full_parasite = yes } LD_panic_can_1 = yes } LD_panic_choose_1 = yes }
+		else_if = { limit = { LD_panic_can_2 = yes } LD_panic_choose_2 = yes }
+		else = { LD_panic_choose_3 = yes }
+	}
+}

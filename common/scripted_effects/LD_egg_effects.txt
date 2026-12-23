@@ -1,0 +1,147 @@
+
+LDE_tick = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_1_fired }
+			original_tag = IRS
+			date > 2021.1.1
+		}
+		random = {
+			chance = 5
+			set_country_flag = LDE_1_fired
+			country_event = { id = ldegg.1 days = 3 }
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_2_fired }
+			is_full_parasite = no
+			date > 2021.6.1
+			date < 2024.1.1
+		}
+		random = {
+			chance = 3
+			set_country_flag = LDE_2_fired
+			country_event = { id = ldegg.2 days = 3 }
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_3_fired }
+			original_tag = USA
+			date > 2019.8.31
+			date < 2019.9.2
+		}
+		set_country_flag = LDE_3_fired
+		country_event = { id = ldegg.3 days = 19 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_4_fired }
+			original_tag = OCE
+			date > 2018.2.1
+			date < 2023.1.1
+		}
+		random = {
+			chance = 4
+			set_country_flag = LDE_4_fired
+			country_event = { id = ldegg.4 days = 3 }
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_5_fired }
+			original_tag = USA
+			has_global_flag = parasites_emerged
+			date < 2021.6.1
+		}
+		random = {
+			chance = 12
+			set_country_flag = LDE_5_fired
+			country_event = { id = ldegg.5 days = 3 }
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_6_fired }
+			original_tag = USA
+			date > 2021.6.1
+			date < 2023.6.1
+		}
+		random = {
+			chance = 10
+			set_country_flag = LDE_6_fired
+			country_event = { id = ldegg.6 days = 3 }
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_11_fired }
+			is_full_parasite = no
+			date > 2019.3.31
+			date < 2019.4.2
+		}
+		set_country_flag = LDE_11_fired
+		country_event = { id = ldegg.11 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_12_fired }
+			is_full_parasite = no
+			date > 2020.3.31
+			date < 2020.4.2
+		}
+		set_country_flag = LDE_12_fired
+		country_event = { id = ldegg.12 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_13_fired }
+			is_full_parasite = no
+			date > 2021.3.31
+			date < 2021.4.2
+		}
+		set_country_flag = LDE_13_fired
+		country_event = { id = ldegg.13 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_14_fired }
+			is_full_parasite = no
+			date > 2022.3.31
+			date < 2022.4.2
+		}
+		set_country_flag = LDE_14_fired
+		country_event = { id = ldegg.14 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDE_15_fired }
+			is_full_parasite = no
+			date > 2023.3.31
+			date < 2023.4.2
+		}
+		set_country_flag = LDE_15_fired
+		country_event = { id = ldegg.15 }
+	}
+}
+
+LDE_poke_the_globe = {
+	add_to_variable = { LDE_pokes = 1 }
+	if = {
+		limit = {
+			check_variable = { LDE_pokes = 7 }
+			NOT = { has_country_flag = LDE_21_fired }
+		}
+		set_country_flag = LDE_21_fired
+		country_event = { id = ldegg.21 }
+	}
+	if = {
+		limit = {
+			check_variable = { LDE_pokes = 30 }
+			NOT = { has_country_flag = LDE_22_fired }
+		}
+		set_country_flag = LDE_22_fired
+		country_event = { id = ldegg.22 }
+	}
+}

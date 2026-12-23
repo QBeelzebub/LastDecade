@@ -1,0 +1,141 @@
+objectTypes = {
+	pdxmesh = {
+		name = "srp_beckon_adapted_mesh"
+		file = "gfx/models/srp/beckon_adapted.mesh"
+		scale = 0.35
+	}
+
+	pdxmesh = {
+		name = "srp_dispatcher_mesh"
+		file = "gfx/models/srp/dispatcher.mesh"
+		scale = 0.65
+	}
+
+	pdxmesh = {
+		name = "srp_marauder_mesh"
+		file = "gfx/models/srp/marauder.mesh"
+		animation = { id = "idle"	type = "srp_marauder_idle_animation" }
+		animation = { id = "move"	type = "srp_marauder_move_animation" }
+		animation = { id = "attack"	type = "srp_marauder_attack_animation" }
+		animation = { id = "death"	type = "srp_marauder_death_animation" }
+		scale = 2.6
+	}
+
+	pdxmesh = {
+		name = "srp_overseer_mesh"
+		file = "gfx/models/srp/overseer.mesh"
+		animation = { id = "idle"	type = "srp_overseer_idle_animation" }
+		animation = { id = "move"	type = "srp_overseer_move_animation" }
+		animation = { id = "attack"	type = "srp_overseer_attack_animation" }
+		animation = { id = "death"	type = "srp_overseer_death_animation" }
+		scale = 1.5
+	}
+
+	pdxparticle = {
+		name = "srp_beckon_glow_particle"
+		type = "srp_beckon_glow_file"
+		scale = 1
+	}
+
+	pdxmesh = {
+		name = "srp_rupter_mesh"
+		file = "gfx/models/srp/rupter.mesh"
+		animation = { id = "idle"	type = "srp_rupter_idle_animation" }
+		animation = { id = "move"	type = "srp_rupter_move_animation" }
+		animation = { id = "attack"	type = "srp_rupter_attack_animation" }
+		animation = { id = "death"	type = "srp_rupter_death_animation" }
+		scale = 5.5
+	}
+
+	pdxmesh = {
+		name = "srp_carrier_heavy_mesh"
+		file = "gfx/models/srp/carrier_heavy.mesh"
+		animation = { id = "idle"	type = "srp_carrier_heavy_idle_animation" }
+		animation = { id = "move"	type = "srp_carrier_heavy_move_animation" }
+		animation = { id = "attack"	type = "srp_carrier_heavy_attack_animation" }
+		animation = { id = "death"	type = "srp_carrier_heavy_death_animation" }
+		scale = 2.2
+	}
+
+	pdxmesh = {
+		name = "srp_mangler_mesh"
+		file = "gfx/models/srp/mangler.mesh"
+		animation = { id = "idle"	type = "srp_mangler_idle_animation" }
+		animation = { id = "move"	type = "srp_mangler_move_animation" }
+		animation = { id = "attack"	type = "srp_mangler_attack_animation" }
+		animation = { id = "death"	type = "srp_mangler_death_animation" }
+		scale = 1.9
+	}
+
+	pdxmesh = {
+		name = "srp_colossant_mesh"
+		file = "gfx/models/srp/colossant.mesh"
+		animation = { id = "idle"	type = "srp_colossant_idle_animation" }
+		animation = { id = "move"	type = "srp_colossant_move_animation" }
+		animation = { id = "attack"	type = "srp_colossant_attack_animation" }
+		animation = { id = "defend"	type = "srp_colossant_attack_animation" }
+		animation = { id = "damaged_attack"	type = "srp_colossant_attack_animation" }
+		animation = { id = "damaged_defend"	type = "srp_colossant_attack_animation" }
+		animation = { id = "death"	type = "srp_colossant_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_devourer_mesh"
+		file = "gfx/models/srp/devourer.mesh"
+		animation = { id = "idle"	type = "srp_devourer_idle_animation" }
+		animation = { id = "move"	type = "srp_devourer_move_animation" }
+		animation = { id = "attack"	type = "srp_devourer_attack_animation" }
+		animation = { id = "defend"	type = "srp_devourer_attack_animation" }
+		animation = { id = "damaged_attack"	type = "srp_devourer_attack_animation" }
+		animation = { id = "damaged_defend"	type = "srp_devourer_attack_animation" }
+		animation = { id = "death"	type = "srp_devourer_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_abyssant_mesh"
+		file = "gfx/models/srp/abyssant.mesh"
+		animation = { id = "idle"	type = "srp_abyssant_idle_animation" }
+		animation = { id = "move"	type = "srp_abyssant_move_animation" }
+		animation = { id = "attack"	type = "srp_abyssant_attack_animation" }
+		animation = { id = "defend"	type = "srp_abyssant_attack_animation" }
+		animation = { id = "damaged_attack"	type = "srp_abyssant_attack_animation" }
+		animation = { id = "damaged_defend"	type = "srp_abyssant_attack_animation" }
+		animation = { id = "death"	type = "srp_abyssant_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_yelloweye_mesh"
+		file = "gfx/models/srp/yelloweye.mesh"
+		animation = { id = "idle"	type = "srp_yelloweye_idle_animation" }
+		animation = { id = "move"	type = "srp_yelloweye_move_animation" }
+		animation = { id = "attack"	type = "srp_yelloweye_attack_animation" }
+		animation = { id = "death"	type = "srp_yelloweye_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_bomber_light_mesh"
+		file = "gfx/models/srp/bomber_light.mesh"
+		animation = { id = "idle"	type = "srp_bomber_light_idle_animation" }
+		animation = { id = "move"	type = "srp_bomber_light_move_animation" }
+		animation = { id = "attack"	type = "srp_bomber_light_attack_animation" }
+		animation = { id = "death"	type = "srp_bomber_light_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_bomber_heavy_mesh"
+		file = "gfx/models/srp/bomber_heavy.mesh"
+		animation = { id = "idle"	type = "srp_bomber_heavy_idle_animation" }
+		animation = { id = "move"	type = "srp_bomber_heavy_move_animation" }
+		animation = { id = "attack"	type = "srp_bomber_heavy_attack_animation" }
+		animation = { id = "death"	type = "srp_bomber_heavy_death_animation" }
+	}
+
+	pdxmesh = {
+		name = "srp_draconite_mesh"
+		file = "gfx/models/srp/draconite.mesh"
+		animation = { id = "idle"	type = "srp_draconite_idle_animation" }
+		animation = { id = "move"	type = "srp_draconite_move_animation" }
+		animation = { id = "attack"	type = "srp_draconite_attack_animation" }
+		animation = { id = "death"	type = "srp_draconite_death_animation" }
+	}
+}

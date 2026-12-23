@@ -1,18 +1,21 @@
 SRP_situation = {
 
     CHN_state_media_reassurance = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_horn
 
         allowed = { tag = CHN }
 
         visible = {
             check_variable = { public_panic > 99 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = CHN
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = CHN_media_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
@@ -36,25 +39,29 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = CHN_media_cd days = 30 }
+            set_country_flag = { flag = CHN_media_cd value = 1 days = 30 }
             add_to_variable = { var = public_panic value = -100 }
+            custom_effect_tooltip = srp_panic_floor_note_tt
             hidden_effect = { SRP_recalculate_public_panic_effect = yes }
         }
     }
 
     CHN_social_stability_enforcement = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_siren
 
         allowed = { tag = CHN }
 
         visible = {
             check_variable = { public_panic > 99 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = CHN
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = CHN_enforcement_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_100
@@ -78,49 +85,19 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = CHN_enforcement_cd days = 60 }
+            set_country_flag = { flag = CHN_enforcement_cd value = 1 days = 60 }
             add_to_variable = { var = public_panic value = -200 }
+            custom_effect_tooltip = srp_panic_floor_note_tt
             hidden_effect = { SRP_recalculate_public_panic_effect = yes }
             add_stability = -0.04
         }
     }
 
-    CHN_peoples_war_mobilization = {
-        icon = generic_army_support
-
-        allowed = { tag = CHN }
-
-        visible = {
-            NOT = { has_country_flag = SRP_ui_hide_home }
-            tag = CHN
-            NOT = { is_full_parasite = yes }
-        }
-
-        available = {
-            NOT = { has_country_flag = CHN_peoples_war_cd }
-            custom_trigger_tooltip = {
-                tooltip = srp_panic_tt_below_900
-                check_variable = { public_panic < 900 }
-            }
-        }
-
-        cost = 50
-        fire_only_once = no
-
-        ai_will_do = { factor = 0 }
-
-        complete_effect = {
-            set_country_flag = { flag = CHN_peoples_war_cd days = 180 }
-            add_to_variable = { var = public_panic value = 200 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
-            add_timed_idea = { idea = CHN_peoples_war_spirit days = 120 }
-        }
-    }
 }
 
 CHN_development = {
 	CHN_retry_efh_partnership = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_summit
 		allowed = { tag = CHN }
 		visible = {
 			has_completed_focus = CHN_align_EFH
@@ -146,12 +123,12 @@ CHN_development = {
 		ai_will_do = { base = 1 }
 		complete_effect = {
 			CHN_request_efh_partnership_effect = yes
-			set_country_flag = { flag = CHN_efh_retry_cd days = 180 }
+			set_country_flag = { flag = CHN_efh_retry_cd value = 1 days = 180 }
 		}
 	}
 
 	CHN_retry_usa_partnership = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_summit
 		allowed = { tag = CHN }
 		visible = {
 			has_completed_focus = CHN_align_USA
@@ -180,12 +157,12 @@ CHN_development = {
 		}
 		complete_effect = {
 			CHN_request_usa_partnership_effect = yes
-			set_country_flag = { flag = CHN_usa_retry_cd days = 180 }
+			set_country_flag = { flag = CHN_usa_retry_cd value = 1 days = 180 }
 		}
 	}
 
 	CHN_retry_efh_trade = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_freight
 		allowed = { tag = CHN }
 		visible = {
 			has_completed_focus = CHN_efh_trade
@@ -210,7 +187,7 @@ CHN_development = {
 	}
 
 	CHN_retry_fusion_licence = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_fusion
 		allowed = { tag = CHN }
 		visible = {
 			has_completed_focus = CHN_fusion_licence
@@ -238,12 +215,12 @@ CHN_development = {
 		ai_will_do = { base = 1 }
 		complete_effect = {
 			CHN_request_fusion_licence_effect = yes
-			set_country_flag = { flag = CHN_fusion_retry_cd days = 180 }
+			set_country_flag = { flag = CHN_fusion_retry_cd value = 1 days = 180 }
 		}
 	}
 
 	CHN_export_compute_efh = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_wafer
 		allowed = { tag = CHN }
 		visible = {
 			has_completed_focus = CHN_chip_dominance
@@ -271,14 +248,14 @@ CHN_development = {
 		fire_only_once = no
 		ai_will_do = { base = 1 }
 		complete_effect = {
-			set_country_flag = { flag = CHN_compute_export_cd days = 210 }
+			set_country_flag = { flag = CHN_compute_export_cd value = 1 days = 210 }
 			add_timed_idea = { idea = CHN_compute_export_capacity days = 180 }
 			EFH = { add_timed_idea = { idea = CHN_compute_export_customer days = 180 } }
 		}
 	}
 
 	CHN_export_compute_usa = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_wafer
 		allowed = { tag = CHN }
 		visible = {
 			has_completed_focus = CHN_chip_dominance
@@ -306,7 +283,7 @@ CHN_development = {
 		fire_only_once = no
 		ai_will_do = { base = 1 }
 		complete_effect = {
-			set_country_flag = { flag = CHN_compute_export_cd days = 210 }
+			set_country_flag = { flag = CHN_compute_export_cd value = 1 days = 210 }
 			add_timed_idea = { idea = CHN_compute_export_capacity days = 180 }
 			USA = { add_timed_idea = { idea = CHN_compute_export_customer days = 180 } }
 		}

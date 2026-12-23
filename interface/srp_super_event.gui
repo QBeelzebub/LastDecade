@@ -1,0 +1,73 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "srp_super_event_window"
+		position = { x = -470 y = -350 }
+		size = { width = 940 height = 700 }
+		Orientation = center
+		moveable = yes
+		click_to_front = yes
+		fade_time = 300
+		fade_type = linear
+
+		background = {
+			name = "Background"
+			spriteType = "GFX_srp_super_frame"
+		}
+
+		iconType = {
+			name = "super_picture"
+			position = { x = 20 y = 68 }
+			spriteType = "GFX_srp_super_arrival"
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "super_title"
+			position = { x = 0 y = 15 }
+			font = "hoi_30header"
+			text = "[ROOT.GetSrpSuperTitle]"
+			maxWidth = 940
+			maxHeight = 38
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "super_date"
+			position = { x = 0 y = 542 }
+			font = "hoi_18mbs"
+			text = "[GetDateText]"
+			maxWidth = 940
+			maxHeight = 24
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "super_text"
+			position = { x = 80 y = 578 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetSrpSuperQuote]"
+			maxWidth = 780
+			maxHeight = 62
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "super_close"
+			position = { x = 340 y = 646 }
+			quadTextureSprite = "GFX_srp_super_button"
+			buttonText = "[ROOT.GetSrpSuperButton]"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "SRP_SUPER_TT"
+			shortcut = "ESCAPE"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+	}
+}

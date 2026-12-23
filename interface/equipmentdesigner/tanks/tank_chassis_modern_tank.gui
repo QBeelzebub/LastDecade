@@ -6,7 +6,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_heavy_tank_chassis"
+			spriteType = "GFX_srp_plan_mbt"
 			position = { x=0 y=0 }
 		}
 
@@ -33,8 +33,8 @@ guiTypes = {
 
 					iconType = {
 						name = "blueprint"
-						spriteType = "GFX_TM_heavy_tank_chassis_main_armament_slot"
-						position = { x=0 y=0 }
+						spriteType = "GFX_srp_plan_mark"
+						position = { x=359 y=75 }
 					}
 				}
 
@@ -58,8 +58,8 @@ guiTypes = {
 
 					iconType = {
 						name = "blueprint"
-						spriteType = "GFX_TM_heavy_tank_chassis_turret_type_slot"
-						position = { x=0 y=0 }
+						spriteType = "GFX_srp_plan_mark"
+						position = { x=138 y=75 }
 					}
 				}
 
@@ -108,8 +108,8 @@ guiTypes = {
 
 					iconType = {
 						name = "blueprint"
-						spriteType = "GFX_TM_heavy_tank_chassis_suspension_type_slot"
-						position = { x=0 y=0 }
+						spriteType = "GFX_srp_plan_mark"
+						position = { x=160 y=142 }
 					}
 				}
 
@@ -132,15 +132,9 @@ guiTypes = {
 					size = { width=100% height=100% }
 
 					iconType = {
-						name = "blueprint_generic"
-						spriteType = "GFX_TM_tank_armor"
-						position = { x=0 y=0 }
-					}
-
-					iconType = {
 						name = "blueprint"
-						spriteType = "GFX_TM_heavy_tank_chassis_armor_type_slot"
-						position = { x=0 y=0 }
+						spriteType = "GFX_srp_plan_mark"
+						position = { x=286 y=111 }
 					}
 				}
 
@@ -163,15 +157,9 @@ guiTypes = {
 					size = { width=100% height=100% }
 
 					iconType = {
-						name = "blueprint_generic"
-						spriteType = "GFX_TM_tank_engine"
-						position = { x=0 y=0 }
-					}
-
-					iconType = {
 						name = "blueprint"
-						spriteType = "GFX_TM_heavy_tank_chassis_engine_type_slot"
-						position = { x=0 y=0 }
+						spriteType = "GFX_srp_plan_mark"
+						position = { x=31 y=111 }
 					}
 				}
 

@@ -1,0 +1,108 @@
+
+LDA_arrivals_efh_tick = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = LDA_register_sent }
+			AFR = { check_variable = { AFR_crossed > 999 } }
+		}
+		set_global_flag = LDA_register_sent
+		set_variable = { global.LDA_arrivals_m = AFR.AFR_crossed }
+		divide_variable = { global.LDA_arrivals_m = 1000 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_arr_1_fired }
+			date < 2024.6.1
+			has_global_flag = LDA_register_sent
+			check_variable = { global.LDA_arrivals_m > 0.4 }
+		}
+		set_country_flag = LDA_arr_1_fired
+		log = "LDASIA|ldarr.1|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldarr.1 days = 4 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_arr_5_fired }
+			date < 2024.6.1
+			country_exists = CHN
+			CHN = { has_country_flag = LDA_java_ferries }
+			NOT = { has_war_with = CHN }
+			has_country_flag = LDA_arr_11_fired
+			CHN = { has_country_flag = LDA_9_fired }
+		}
+		set_country_flag = LDA_arr_5_fired
+		log = "LDASIA|ldarr.5|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldarr.5 days = 9 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_arr_11_fired }
+			date > 2021.6.1
+			date < 2023.1.1
+			335 = { controller = { is_full_parasite = yes } }
+			country_exists = CHN
+			NOT = { has_war_with = CHN }
+		}
+		set_country_flag = LDA_arr_11_fired
+		log = "LDASIA|ldarr.11|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldarr.11 days = 6 }
+	}
+}
+
+LDA_arrivals_usa_tick = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_arr_21_fired }
+			date > 2021.6.1
+			date < 2023.1.1
+			335 = { controller = { is_full_parasite = yes } }
+			country_exists = CHN
+			NOT = { has_war_with = CHN }
+		}
+		set_country_flag = LDA_arr_21_fired
+		log = "LDASIA|ldarr.21|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldarr.21 days = 8 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_arr_22_fired }
+			date < 2024.6.1
+			has_global_flag = LDA_register_sent
+			country_exists = EFH
+		}
+		set_country_flag = LDA_arr_22_fired
+		log = "LDASIA|ldarr.22|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldarr.22 days = 20 }
+	}
+}
+
+LDA_send_the_register = {
+	if = {
+		limit = {
+			country_exists = EFH
+			NOT = { has_war_with = EFH }
+		}
+		set_variable = { global.LDA_arrivals_m = AFR_register_m }
+		set_global_flag = LDA_register_sent
+	}
+}
+
+LDA_test_arrivals = {
+	if = {
+		limit = { NOT = { has_global_flag = LDA_register_sent } }
+		set_global_flag = LDA_register_sent
+		set_variable = { global.LDA_arrivals_m = 5.9 }
+		set_variable = { global.AFR_final_register = 5.9 }
+	}
+	if = {
+		limit = { original_tag = EFH }
+		country_event = { id = ldarr.1 }
+		country_event = { id = ldarr.5 }
+		country_event = { id = ldarr.11 }
+	}
+	else_if = {
+		limit = { original_tag = USA }
+		country_event = { id = ldarr.21 }
+		country_event = { id = ldarr.22 }
+	}
+}

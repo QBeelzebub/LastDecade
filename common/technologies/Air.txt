@@ -21,7 +21,6 @@ technologies = {
 			srp_wing_conventional
 			srp_wing_canard_delta
 			srp_wing_delta
-			srp_wing_tandem
 			air_air_radar_1
 			air_air_radar_2
 			srp_prop_engine
@@ -93,6 +92,8 @@ technologies = {
 			name = bba_air_techs_folder
 			position = { x = 0 y = 4 }
 		}
+		enable_equipment_modules = { srp_wing_tandem }
+
 		categories = { srp_air_tech srp_fighter_tech }
 
 		air_agility_factor = 0.10

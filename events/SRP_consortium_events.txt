@@ -9,6 +9,59 @@ news_event = {
 
 	option = {
 		name = srp_consortium.1.a
+		trigger = {
+			NOT = { has_country_flag = SRP_consortium_member }
+			NOT = { has_country_flag = SRP_consortium_barred }
+			NOT = { SRP_consortium_blocked = yes }
+			SRP_consortium_frontline = yes
+		}
+		ai_chance = { base = 90 }
+		custom_effect_tooltip = SRP_consortium_join_tt
+		hidden_effect = { SRP_consortium_join_effect = yes }
+	}
+
+	option = {
+		name = srp_consortium.1.b
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = SRP_consortium_decision_open_tt
+	}
+}
+
+country_event = {
+	id = srp_consortium.2
+	title = srp_consortium.2.t
+	desc = srp_consortium.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_flag = SRP_consortium_member }
+	}
+
+	immediate = {
+		if = {
+			limit = { is_debug = yes }
+			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|invited"
+		}
+	}
+
+	option = {
+		name = srp_consortium.2.a
+		trigger = {
+			NOT = { has_country_flag = SRP_consortium_member }
+			NOT = { has_country_flag = SRP_consortium_barred }
+			NOT = { SRP_consortium_blocked = yes }
+			any_country = { has_country_flag = SRP_consortium_member }
+		}
+		ai_chance = { base = 90 }
+		custom_effect_tooltip = SRP_consortium_join_tt
+		hidden_effect = { SRP_consortium_join_effect = yes }
+	}
+
+	option = {
+		name = srp_consortium.2.b
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = SRP_consortium_decision_open_tt
 	}
 }
 
@@ -16,20 +69,106 @@ country_event = {
 	id = srp_consortium.3
 	title = srp_consortium.3.t
 	desc = srp_consortium.3.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_parliament
 	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { is_debug = yes }
+			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|expelled"
+		}
+	}
 
 	option = {
 		name = srp_consortium.3.a
 	}
 }
 
+country_event = {
+	id = srp_consortium.4
+	title = srp_consortium.4.t
+	desc = srp_consortium.4.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { is_debug = yes }
+			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|knox_seat_lost"
+		}
+	}
+
+	option = {
+		name = srp_consortium.4.a
+	}
+}
+
+country_event = {
+	id = srp_consortium.20
+	title = srp_consortium.20.t
+	desc = srp_consortium.20.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { is_debug = yes }
+			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|bulletin no=[?global.SRP_consortium_bulletins|0]"
+		}
+	}
+
+	option = {
+		name = srp_consortium.20.a
+		ai_chance = { base = 40 }
+		add_tech_bonus = {
+			name = srp_consortium_bulletin_parasite
+			bonus = 0.35
+			uses = 1
+			category = srp_parasite_tech
+		}
+	}
+
+	option = {
+		name = srp_consortium.20.b
+		ai_chance = { base = 25 }
+		add_tech_bonus = {
+			name = srp_consortium_bulletin_land
+			bonus = 0.25
+			uses = 1
+			category = srp_land_tech
+		}
+	}
+
+	option = {
+		name = srp_consortium.20.c
+		ai_chance = { base = 20 }
+		add_tech_bonus = {
+			name = srp_consortium_bulletin_armor
+			bonus = 0.25
+			uses = 1
+			category = srp_armor_tech
+		}
+	}
+
+	option = {
+		name = srp_consortium.20.e
+		ai_chance = { base = 15 }
+		add_tech_bonus = {
+			name = srp_consortium_bulletin_air
+			bonus = 0.25
+			uses = 1
+			category = srp_air_tech
+		}
+	}
+}
+
+
 
 country_event = {
 	id = srp_consortium.16
 	title = srp_consortium.16.t
 	desc = srp_consortium.16.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_nuclear
 	is_triggered_only = yes
 
 	option = {
@@ -47,7 +186,7 @@ country_event = {
 	id = srp_consortium.15
 	title = srp_consortium.15.t
 	desc = srp_consortium.15.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_reactor
 	is_triggered_only = yes
 
 	option = {
@@ -65,7 +204,7 @@ country_event = {
 	id = srp_consortium.14
 	title = srp_consortium.14.t
 	desc = srp_consortium.14.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_research_lab
 	is_triggered_only = yes
 
 	option = {
@@ -74,11 +213,11 @@ country_event = {
 			name = srp_consortium_weakpoint_bonus_armor
 			bonus = 0.5
 			uses = 1
-			category = armor
+			category = srp_armor_tech
 		}
-		add_tech_bonus = {
+		add_doctrine_cost_reduction = {
 			name = srp_consortium_weakpoint_bonus_doctrine
-			bonus = 0.5
+			cost_reduction = 0.5
 			uses = 1
 			category = land_doctrine
 		}
@@ -89,7 +228,7 @@ country_event = {
 	id = srp_consortium.13
 	title = srp_consortium.13.t
 	desc = srp_consortium.13.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_engine
 	is_triggered_only = yes
 
 	option = {
@@ -98,7 +237,7 @@ country_event = {
 			name = srp_consortium_sf6_bonus
 			bonus = 0.5
 			uses = 1
-			category = air_equipment
+			category = srp_air_tech
 		}
 	}
 }
@@ -107,7 +246,7 @@ country_event = {
 	id = srp_consortium.12
 	title = srp_consortium.12.t
 	desc = srp_consortium.12.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_reactor
 	is_triggered_only = yes
 
 	option = {
@@ -125,7 +264,7 @@ country_event = {
 	id = srp_consortium.11
 	title = srp_consortium.11.t
 	desc = srp_consortium.11.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_usa_destroyers
 	is_triggered_only = yes
 
 	option = {
@@ -143,7 +282,7 @@ country_event = {
 	id = srp_consortium.10
 	title = srp_consortium.10.t
 	desc = srp_consortium.10.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_army
 	is_triggered_only = yes
 
 	option = {
@@ -152,11 +291,11 @@ country_event = {
 			name = srp_consortium_stbn_tank_bonus_armor
 			bonus = 0.5
 			uses = 1
-			category = armor
+			category = srp_armor_tech
 		}
-		add_tech_bonus = {
+		add_doctrine_cost_reduction = {
 			name = srp_consortium_stbn_tank_bonus_doctrine
-			bonus = 0.5
+			cost_reduction = 0.5
 			uses = 1
 			category = land_doctrine
 		}

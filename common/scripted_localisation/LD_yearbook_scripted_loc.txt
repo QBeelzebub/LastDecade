@@ -1,0 +1,72 @@
+
+defined_text = {
+	name = GetLDYLine
+	text = {
+		trigger = {
+			is_full_parasite = yes
+			check_variable = { global.LDY_grown > 0 }
+		}
+		localization_key = LDY_LINE_HIVE_MORE
+	}
+	text = {
+		trigger = { is_full_parasite = yes }
+		localization_key = LDY_LINE_HIVE_LESS
+	}
+	text = {
+		trigger = { check_variable = { global.LDY_held < 1 } }
+		localization_key = LDY_LINE_QUIET
+	}
+	text = {
+		trigger = { check_variable = { global.LDY_held = global.LDY_grown } }
+		localization_key = LDY_LINE_FIRST
+	}
+	text = {
+		trigger = { check_variable = { global.LDY_grown > 99 } }
+		localization_key = LDY_LINE_TALL
+	}
+	text = {
+		trigger = { check_variable = { global.LDY_grown > 0 } }
+		localization_key = LDY_LINE_MORE
+	}
+	text = {
+		trigger = { check_variable = { global.LDY_grown = 0 } }
+		localization_key = LDY_LINE_SAME
+	}
+	text = { localization_key = LDY_LINE_LESS }
+}
+
+defined_text = {
+	name = GetLDYChartHeader
+	text = {
+		trigger = { is_full_parasite = yes }
+		localization_key = LDY_CHART_HIVE
+	}
+	text = { localization_key = LDY_CHART }
+}
+
+defined_text = {
+	name = GetLDYFellHeader
+	text = {
+		trigger = { is_full_parasite = yes }
+		localization_key = LDY_FELL_HIVE
+	}
+	text = { localization_key = LDY_FELL }
+}
+
+defined_text = {
+	name = GetLDYLostHeader
+	text = {
+		trigger = { is_full_parasite = yes }
+		localization_key = LDY_LOST_HIVE
+	}
+	text = { localization_key = LDY_LOST }
+}
+
+defined_text = {
+	name = GetLDYQuiet
+	text = {
+		trigger = { has_country_flag = LDY_quiet }
+		localization_key = LDY_QUIET_ON
+	}
+	text = { localization_key = LDY_QUIET_OFF }
+}

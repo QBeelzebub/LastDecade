@@ -52,6 +52,133 @@ LD_world_news_tick_effect = {
 
 	if = {
 		limit = {
+			date > 2018.5.11
+			date < 2018.6.15
+			NOT = { has_global_flag = ldnews_eurovision_2018 }
+			112 = { is_controlled_by = EFH }
+		}
+		set_global_flag = ldnews_eurovision_2018
+		log = "LDNEWS ldnews.10 fired from [This.GetTag], [GetDateText]"
+		news_event = { id = ldnews.10 hours = 6 }
+	}
+
+	if = {
+		limit = {
+			date > 2019.5.17
+			date < 2019.6.15
+			NOT = { has_global_flag = ldnews_eurovision_2019 }
+			9 = { is_controlled_by = EFH }
+		}
+		set_global_flag = ldnews_eurovision_2019
+		log = "LDNEWS ldnews.11 fired from [This.GetTag], [GetDateText]"
+		news_event = { id = ldnews.11 hours = 6 }
+	}
+
+	if = {
+		limit = {
+			date > 2020.5.15
+			date < 2020.6.15
+			NOT = { has_global_flag = ldnews_eurovision_2020 }
+			7 = {
+				is_controlled_by = EFH
+				check_variable = { iris_infestation_level < 50 }
+			}
+		}
+		set_global_flag = ldnews_eurovision_2020
+		if = {
+			limit = { has_global_flag = parasites_emerged }
+			log = "LDNEWS ldnews.13 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.13 hours = 6 }
+		}
+		else = {
+			log = "LDNEWS ldnews.12 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.12 hours = 6 }
+		}
+	}
+
+	if = {
+		limit = {
+			date > 2021.5.21
+			date < 2021.6.20
+			NOT = { has_global_flag = ldnews_eurovision_2021 }
+		}
+		set_global_flag = ldnews_eurovision_2021
+		if = {
+			limit = {
+				4 = {
+					is_controlled_by = EFH
+					check_variable = { iris_infestation_level < 25 }
+				}
+				EFH = { NOT = { has_war_with = USA } }
+			}
+			log = "LDNEWS ldnews.14 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.14 hours = 6 }
+		}
+		else = {
+			log = "LDNEWS ldnews.15 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.15 hours = 6 }
+		}
+	}
+
+	if = {
+		limit = {
+			date > 2022.5.13
+			date < 2022.6.15
+			NOT = { has_global_flag = ldnews_eurovision_2022 }
+		}
+		set_global_flag = ldnews_eurovision_2022
+		if = {
+			limit = {
+				158 = {
+					is_controlled_by = EFH
+					check_variable = { iris_infestation_level < 35 }
+				}
+				EFH = { has_war_with = USA }
+			}
+			log = "LDNEWS ldnews.16 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.16 hours = 6 }
+		}
+		else_if = {
+			limit = {
+				158 = {
+					is_controlled_by = EFH
+					check_variable = { iris_infestation_level < 35 }
+				}
+			}
+			log = "LDNEWS ldnews.17 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.17 hours = 6 }
+		}
+		else = {
+			log = "LDNEWS ldnews.18 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.18 hours = 6 }
+		}
+	}
+
+	if = {
+		limit = {
+			date > 2023.5.12
+			date < 2023.6.15
+			NOT = { has_global_flag = ldnews_eurovision_2023 }
+		}
+		set_global_flag = ldnews_eurovision_2023
+		if = {
+			limit = {
+				132 = {
+					is_controlled_by = EFH
+					check_variable = { iris_infestation_level < 35 }
+				}
+			}
+			log = "LDNEWS ldnews.19 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.19 hours = 6 }
+		}
+		else = {
+			log = "LDNEWS ldnews.20 fired from [This.GetTag], [GetDateText]"
+			news_event = { id = ldnews.20 hours = 6 }
+		}
+	}
+
+	if = {
+		limit = {
 			date > 2024.5.11
 			date < 2024.6.15
 			NOT = { has_global_flag = ldnews_europapa }

@@ -6,7 +6,7 @@ ideas = {
 		LD_dispatcher_sigint_1 = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_intel_bonus
+			picture = srp_h_signal
 			modifier = {
 				decryption_factor = 0.10
 				intel_network_gain_factor = 0.10
@@ -16,7 +16,7 @@ ideas = {
 		LD_dispatcher_sigint_2 = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_intel_bonus
+			picture = srp_h_signal
 			modifier = {
 				decryption_factor = 0.20
 				intel_network_gain_factor = 0.20
@@ -26,7 +26,7 @@ ideas = {
 		LD_dispatcher_sigint_3 = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_intel_bonus
+			picture = srp_h_signal
 			modifier = {
 				decryption_factor = 0.35
 				intel_network_gain_factor = 0.35
@@ -36,7 +36,7 @@ ideas = {
 		LD_field_foresight = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_intel_bonus
+			picture = srp_intel
 			targeted_modifier = {
 				tag = IRS
 				attack_bonus_against = 0.10
@@ -52,7 +52,7 @@ ideas = {
 		LD_counterintel_sweep = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_intel_bonus
+			picture = srp_intel
 			modifier = {
 				enemy_operative_detection_chance_factor = 0.20
 				enemy_operative_capture_chance_factor = 0.25

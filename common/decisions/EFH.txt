@@ -1,6 +1,6 @@
 SRP_space = {
 	EFH_laytheo_contractor_selection = {
-		icon = generic_research
+		icon = GFX_decision_srp_launch
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_orbit }
@@ -29,10 +29,9 @@ SRP_space = {
 
 SRP_situation = {
 	EFH_summit_convene = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_summit
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_standoff }
 			original_tag = EFH
 			has_completed_focus = EFH_summit_position
 			NOT = { has_country_flag = EFH_summit_collapsed }
@@ -59,10 +58,9 @@ SRP_situation = {
 	}
 
 	EFH_propose_research_accord = {
-		icon = generic_research
+		icon = GFX_decision_srp_research
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_standoff }
 			original_tag = EFH
 			has_country_flag = USA_summit_cooperative_posture
 			NOT = { has_war_with = USA }
@@ -99,7 +97,7 @@ SRP_situation = {
 EFH_balance_of_power_category = {
 
 	EFH_long_peace_public_works = {
-		icon = generic_construction
+		icon = GFX_decision_srp_build
 
 		allowed = { original_tag = EFH }
 
@@ -133,7 +131,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_reservist_readiness_drill = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_ready
 
 		allowed = { original_tag = EFH }
 
@@ -160,7 +158,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_put_boomers_into_fissile_plants = {
-		icon = generic_industry
+		icon = GFX_decision_srp_tractor
 
 		allowed = {
 			always = yes
@@ -223,7 +221,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_congo_fissile_concessions = {
-		icon = generic_industry
+		icon = GFX_decision_srp_fissile
 
 		visible = {
 			has_country_flag = EFH_africa_resource_competition_active
@@ -258,18 +256,21 @@ EFH_balance_of_power_category = {
 SRP_situation = {
 
     EFH_federal_solidarity_protocol = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_stable
 
         allowed = { tag = EFH }
 
         visible = {
             check_variable = { public_panic > 99 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = EFH
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = EFH_solidarity_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
@@ -293,25 +294,31 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = EFH_solidarity_cd days = 60 }
-            add_to_variable = { var = public_panic value = -180 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
+            set_country_flag = { flag = EFH_solidarity_cd value = 1 days = 60 }
+            custom_effect_tooltip = EFH_panic_declaration_tt
+            hidden_effect = {
+                add_to_variable = { var = public_panic value = -180 }
+                SRP_recalculate_public_panic_effect = yes
+            }
         }
     }
 
     EFH_emergency_authority_decree = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_decree
 
         allowed = { tag = EFH }
 
         visible = {
             check_variable = { public_panic > 199 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = EFH
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = EFH_emergency_decree_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_200
@@ -335,22 +342,31 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = EFH_emergency_decree_cd days = 120 }
-            add_to_variable = { var = public_panic value = -250 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
+            set_country_flag = { flag = EFH_emergency_decree_cd value = 1 days = 120 }
+            custom_effect_tooltip = EFH_panic_decree_tt
+            hidden_effect = {
+                add_to_variable = { var = public_panic value = -250 }
+                SRP_recalculate_public_panic_effect = yes
+            }
             add_timed_idea = { idea = EFH_emergency_powers_active days = 90 }
+            EFH_bop_low_ef_effect = yes
         }
     }
 
     EFH_declare_armageddon = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_deterrent
+        priority = 65
 
         allowed = { tag = EFH }
 
         visible = {
-            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = EFH
             NOT = { has_country_flag = EFH_armageddon_declared }
+            has_global_flag = parasites_emerged
+            OR = {
+                has_war_with = IRS
+                check_variable = { public_panic > 499 }
+            }
         }
 
         available = {
@@ -368,7 +384,7 @@ SRP_situation = {
         }
 
         fire_only_once = yes
-        cost = 0
+        cost = 300
 
         ai_will_do = { factor = 0 }
 
@@ -395,19 +411,19 @@ SRP_situation = {
                 add_to_variable = { var = public_panic value = 75 }
                 hidden_effect = { SRP_recalculate_public_panic_effect = yes }
             }
-            news_event = { id = srp_armageddon.1 days = 1 }
+            set_temp_variable = { srp_super_id = 6 }
+            SRP_super_event = yes
             IRS = { country_event = { id = srp_armageddon.2 days = 2 } }
         }
     }
 
 
     EFH_continental_threat_briefing = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_intel
 
         allowed = { tag = EFH }
 
         visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = EFH
             NOT = { is_full_parasite = yes }
             has_country_flag = EFH_parasite_threat_assessed
@@ -423,62 +439,18 @@ SRP_situation = {
         ai_will_do = { base = 3 }
 
         complete_effect = {
-            set_country_flag = { flag = EFH_threat_briefing_cd days = 90 }
+            set_country_flag = { flag = EFH_threat_briefing_cd value = 1 days = 90 }
             add_political_power = 20
             add_timed_idea = { idea = EFH_threat_briefing_data days = 120 }
         }
     }
 
-    EFH_parasite_containment_sweep = {
-        icon = generic_political_actions
-
-        allowed = { tag = EFH }
-
-        visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
-            tag = EFH
-            NOT = { is_full_parasite = yes }
-            has_completed_focus = EFH_federal_emergency_protocols
-        }
-
-        available = {
-            NOT = { has_country_flag = EFH_containment_sweep_cd }
-            custom_trigger_tooltip = {
-                tooltip = srp_panic_tt_any
-                check_variable = { public_panic > 0 }
-            }
-        }
-
-        cost = 50
-        fire_only_once = no
-
-        ai_will_do = {
-            base = 0
-            modifier = {
-                add = 15
-                check_variable = { public_panic > 149 }
-            }
-            modifier = {
-                add = 15
-                check_variable = { public_panic > 349 }
-            }
-        }
-
-        complete_effect = {
-            set_country_flag = { flag = EFH_containment_sweep_cd days = 60 }
-            add_to_variable = { var = public_panic value = -160 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
-            add_stability = 0.01
-        }
-    }
-
     EFH_joint_command_readiness_exercise = {
-        icon = generic_army_support
+        icon = GFX_decision_srp_ready
 
         allowed = { tag = EFH }
 
         visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = EFH
             NOT = { is_full_parasite = yes }
             has_completed_focus = EFH_joint_anti_parasite_command
@@ -494,19 +466,18 @@ SRP_situation = {
         ai_will_do = { base = 3 }
 
         complete_effect = {
-            set_country_flag = { flag = EFH_joint_readiness_cd days = 90 }
+            set_country_flag = { flag = EFH_joint_readiness_cd value = 1 days = 90 }
             army_experience = 15
             add_timed_idea = { idea = EFH_joint_command_ready days = 120 }
         }
     }
 
     EFH_federalize_parasite_response = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_doctrine
 
         allowed = { tag = EFH }
 
         visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = EFH
             NOT = { is_full_parasite = yes }
             has_completed_focus = EFH_joint_anti_parasite_command

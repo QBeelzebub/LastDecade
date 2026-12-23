@@ -1,0 +1,159 @@
+
+ideas = {
+	country = {
+
+
+		LD_fissile_alloc_rounds = {
+			picture = srp_round
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				supply_consumption_factor = -0.05
+			}
+			targeted_modifier = {
+				tag = IRS
+				attack_bonus_against = 0.10
+			}
+			targeted_modifier = {
+				tag = KNX
+				attack_bonus_against = 0.10
+			}
+		}
+
+		LD_fissile_alloc_reserve = {
+			picture = srp_deterrent
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				nuclear_production_factor = 0.15
+				thermonuclear_production_factor = 0.10
+				war_support_factor = 0.03
+			}
+		}
+
+		LD_fissile_alloc_industry = {
+			picture = srp_fissile
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				production_speed_buildings_factor = 0.08
+				consumer_goods_factor = -0.03
+			}
+		}
+
+		LD_fissile_alloc_rounds_tight = {
+			picture = srp_round
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.03
+			}
+			targeted_modifier = {
+				tag = IRS
+				attack_bonus_against = 0.06
+			}
+			targeted_modifier = {
+				tag = KNX
+				attack_bonus_against = 0.06
+			}
+		}
+
+		LD_fissile_alloc_reserve_tight = {
+			picture = srp_deterrent
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				nuclear_production_factor = 0.08
+				thermonuclear_production_factor = 0.05
+			}
+		}
+
+		LD_fissile_alloc_depleted = {
+			picture = srp_slump
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.05
+				nuclear_production_factor = -0.10
+				supply_consumption_factor = 0.05
+			}
+		}
+
+
+		LD_life_clinic_stock = {
+			picture = srp_clinic
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.01
+				stability_factor = 0.02
+			}
+		}
+
+		LD_life_coth_advisory = {
+			picture = srp_clinic
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.03
+				consumer_goods_factor = 0.01
+				stability_factor = 0.01
+			}
+		}
+
+		LD_life_state_underwriting = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.03
+				convoy_escort_efficiency = 0.10
+				stability_factor = 0.02
+			}
+		}
+
+		LD_life_private_convoys = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				trade_opinion_factor = -0.05
+				stability_factor = -0.02
+			}
+		}
+
+		LD_life_market_telemetry = {
+			picture = srp_intel
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.05
+				research_speed_factor = 0.02
+			}
+		}
+
+		LD_life_grafter_fund = {
+			picture = srp_growth
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.03
+				production_speed_buildings_factor = 0.05
+				stability_factor = 0.03
+			}
+		}
+
+		LD_life_protected_routes = {
+			picture = srp_cordon
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+				stability_factor = 0.04
+			}
+		}
+	}
+}

@@ -2,7 +2,7 @@
 LD_operation_laytheo = {
 
 	LD_laytheo_status = {
-		icon = generic_research
+		icon = GFX_decision_srp_spaceplane
 		priority = 100
 
 		allowed = { original_tag = EFH }
@@ -15,7 +15,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_authorization_window = {
-		icon = generic_prepare_civil_war
+		icon = GFX_decision_srp_clock
 		priority = 99
 
 		allowed = { original_tag = EFH }
@@ -44,7 +44,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_authorize = {
-		icon = generic_research
+		icon = GFX_decision_srp_orders
 		priority = 98
 
 		allowed = { original_tag = EFH }
@@ -80,7 +80,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_assemble_airframe = {
-		icon = generic_construction
+		icon = GFX_decision_srp_spaceplane
 		priority = 90
 
 		allowed = { original_tag = EFH }
@@ -107,7 +107,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_assemble_propellant = {
-		icon = generic_industry
+		icon = GFX_decision_srp_cryo
 		priority = 90
 
 		allowed = { original_tag = EFH }
@@ -131,7 +131,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_assemble_element = {
-		icon = generic_operation
+		icon = GFX_decision_srp_volunteer
 		priority = 90
 
 		allowed = { original_tag = EFH }
@@ -156,7 +156,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_launch_window = {
-		icon = generic_air
+		icon = GFX_decision_srp_clock
 
 		allowed = { original_tag = EFH }
 
@@ -184,7 +184,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_launch = {
-		icon = generic_air
+		icon = GFX_decision_srp_launch
 		priority = 95
 
 		allowed = { original_tag = EFH }
@@ -211,7 +211,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_climb_window = {
-		icon = generic_operation
+		icon = GFX_decision_srp_spaceplane
 
 		allowed = { original_tag = EFH }
 
@@ -238,7 +238,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_climb_advance = {
-		icon = generic_operation
+		icon = GFX_decision_srp_spaceplane
 		priority = 95
 
 		allowed = { original_tag = EFH }
@@ -266,7 +266,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_strike_the_bulb = {
-		icon = generic_nuclear
+		icon = GFX_decision_srp_strike
 		priority = 100
 
 		allowed = { original_tag = EFH }
@@ -291,7 +291,7 @@ LD_operation_laytheo = {
 	}
 
 	LD_laytheo_debug_open = {
-		icon = generic_research
+		icon = GFX_decision_srp_test
 		priority = 1
 
 		allowed = { original_tag = EFH }

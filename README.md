@@ -18,7 +18,7 @@ This is not the development repo, this only serves to publicize versions. The ac
 
 ## Current Scope
 
-The repository currently targets **Hearts of Iron IV 1.19.\*** and contains the foundations of a full conversion, including:
+The repository currently targets **Hearts of Iron IV 1.20.\*** and contains the foundations of a full conversion, including:
 
 - A custom 2018/2020 bookmark (2020 may be retired and is currently not really implemented due to pacing) for the Last Decade scenario.
 - Reworked country setup, tags, histories, and state files.

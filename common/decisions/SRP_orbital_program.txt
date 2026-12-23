@@ -1,7 +1,7 @@
 SRP_space = {
 
 	SRP_launch_surveillance_satellite = {
-		icon = generic_research
+		icon = GFX_decision_srp_orbit
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_orbit }
@@ -45,7 +45,7 @@ SRP_space = {
 	}
 
 	SRP_launch_military_satellite = {
-		icon = GFX_decision_generic_air
+		icon = GFX_decision_srp_orbit
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_orbit }
@@ -89,7 +89,7 @@ SRP_space = {
 	}
 
 	SRP_arm_orbital_nuclear_warhead = {
-		icon = generic_research
+		icon = GFX_decision_srp_warhead
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_orbit }
@@ -133,7 +133,7 @@ SRP_space = {
 	}
 
 	SRP_arm_orbital_thermonuclear_warhead = {
-		icon = generic_research
+		icon = GFX_decision_srp_warhead
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_orbit }
@@ -177,7 +177,7 @@ SRP_space = {
 	}
 
 	SRP_orbital_nuclear_strike_decision = {
-		icon = GFX_decision_generic_air
+		icon = GFX_decision_srp_strike
 		state_target = yes
 		on_map_mode = map_only
 
@@ -253,7 +253,7 @@ SRP_space = {
 	}
 
 	SRP_orbital_thermonuclear_strike_decision = {
-		icon = GFX_decision_generic_air
+		icon = GFX_decision_srp_strike
 		state_target = yes
 		on_map_mode = map_only
 
@@ -336,7 +336,7 @@ SRP_space = {
 	}
 
 	SRP_conduct_asat_intercept = {
-		icon = GFX_decision_generic_air
+		icon = GFX_decision_srp_asat
 
 		allowed = {
 			OR = {

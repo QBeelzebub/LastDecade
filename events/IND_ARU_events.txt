@@ -13,7 +13,7 @@ country_event = {
 		text = aru.1.d_east
 		trigger = { has_global_flag = IRS_aru_war_from_china }
 	}
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_war
 	is_triggered_only = yes
 	trigger = { tag = ARU }
 
@@ -40,14 +40,13 @@ country_event = {
 	id = aru.2
 	title = aru.2.t
 	desc = aru.2.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_lend_lease
 	is_triggered_only = yes
 	trigger = { tag = CHN }
 
 	option = {
 		name = aru.2.a
 		ai_chance = { base = 100 }
-		set_country_flag = CHN_hive_in_arabia
 		if = {
 			limit = { country_exists = ARU }
 			send_equipment = { equipment = infantry_equipment amount = 2000 target = ARU }
@@ -58,7 +57,77 @@ country_event = {
 	option = {
 		name = aru.2.b
 		ai_chance = { base = 0 }
-		set_country_flag = CHN_hive_in_arabia
+	}
+}
+
+country_event = {
+	id = aru.6
+	title = aru.6.t
+	desc = aru.6.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+	trigger = { tag = ARU }
+
+	option = {
+		name = aru.6.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = ARU_by_sea_tt
+	}
+}
+
+country_event = {
+	id = aru.5
+	title = aru.5.t
+	desc = aru.5.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+	trigger = { tag = ARU }
+
+	option = {
+		name = aru.5.a
+		ai_chance = { base = 100 }
+		if = {
+			limit = {
+				country_exists = EFH
+				413 = { is_owned_by = ROOT }
+			}
+			give_resource_rights = { receiver = EFH state = 413 resources = { oil } }
+		}
+		if = {
+			limit = { country_exists = EFH }
+			EFH = { give_military_access = ROOT }
+		}
+	}
+	option = {
+		name = aru.5.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = ARU_by_sea_tt
+	}
+}
+
+country_event = {
+	id = aru.4
+	title = aru.4.t
+	desc = aru.4.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+	trigger = { tag = EFH }
+
+	option = {
+		name = aru.4.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = ARU_transit_offer_tt
+		hidden_effect = {
+			ARU = { country_event = { id = aru.5 days = 2 } }
+		}
+	}
+	option = {
+		name = aru.4.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = ARU_transit_refused_tt
+		hidden_effect = {
+			ARU = { country_event = { id = aru.6 days = 2 } }
+		}
 	}
 }
 
@@ -83,8 +152,23 @@ country_event = {
 country_event = {
 	id = ind.1
 	title = ind.1.t
-	desc = ind.1.d
-	picture = GFX_report_event_generic_read_write
+	desc = {
+		text = ind.1.d
+		trigger = {
+			NOT = { has_global_flag = IRS_aru_war_from_china }
+			NOT = { has_global_flag = ARU_on_the_nile }
+		}
+	}
+	desc = {
+		text = ind.1.d_east
+		trigger = {
+			OR = {
+				has_global_flag = IRS_aru_war_from_china
+				has_global_flag = ARU_on_the_nile
+			}
+		}
+	}
+	picture = GFX_report_event_ow_india
 	is_triggered_only = yes
 	trigger = { tag = IND }
 

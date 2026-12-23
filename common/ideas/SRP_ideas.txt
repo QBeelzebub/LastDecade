@@ -1,7 +1,7 @@
 ideas = {
     country = {
         EFH_fusion_economy = {
-            picture = generic_economic_increase
+            picture = srp_fusion
             modifier = {
                 industrial_capacity_factory = 0.10
                 production_speed_buildings_factor = 0.05
@@ -9,7 +9,7 @@ ideas = {
             removal_cost = -1
         }
         TET_tidal_rooting = {
-            picture = generic_production_bonus
+            picture = srp_h_sea
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -19,7 +19,7 @@ ideas = {
             }
         }
         SRP_lunar_race_pressure = {
-            picture = generic_economic_increase
+            picture = srp_moon
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -28,7 +28,7 @@ ideas = {
             }
         }
         SRP_moon_base_active_base = {
-            picture = generic_economic_increase
+            picture = srp_moon
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -37,7 +37,7 @@ ideas = {
             }
         }
         SRP_moon_base_he3_partial = {
-            picture = generic_economic_increase
+            picture = srp_moon
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -45,7 +45,7 @@ ideas = {
             }
         }
         SRP_moon_base_he3_full = {
-            picture = generic_economic_increase
+            picture = srp_moon
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -54,7 +54,7 @@ ideas = {
             }
         }
         SRP_moon_base_research = {
-            picture = generic_economic_increase
+            picture = srp_moon
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -62,7 +62,7 @@ ideas = {
             }
         }
         SRP_moon_base_complete = {
-            picture = generic_economic_increase
+            picture = srp_moon
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -72,7 +72,7 @@ ideas = {
             }
         }
         SRP_moon_base_procurement_scandal = {
-            picture = generic_economic_increase
+            picture = srp_scandal
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -81,7 +81,7 @@ ideas = {
             }
         }
         SRP_lunar_anomaly_insight = {
-            picture = generic_research_bonus
+            picture = srp_anomaly
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -89,7 +89,7 @@ ideas = {
             }
         }
         srp_weakpoint_targeting_idea = {
-            picture = generic_research_bonus
+            picture = srp_weakpoint
             allowed = { always = no }
             removal_cost = -1
             targeted_modifier = {
@@ -105,7 +105,7 @@ ideas = {
         }
 
         srp_rtg_doctrine_idea = {
-            picture = generic_research_bonus
+            picture = srp_round
             allowed = { always = no }
             removal_cost = -1
             targeted_modifier = {
@@ -119,7 +119,7 @@ ideas = {
         }
 
         SRP_volunteers_to_africa_idea = {
-            picture = generic_manpower_bonus
+            picture = srp_volunteer
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -130,7 +130,7 @@ ideas = {
 
 
         srp_civil_defense_bonus = {
-            picture = generic_industry
+            picture = srp_siren
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -138,8 +138,47 @@ ideas = {
             }
         }
 
+        srp_panic_ration_cards = {
+            picture = srp_ration
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                consumer_goods_factor = 0.05
+            }
+        }
+
+        srp_panic_state_of_emergency = {
+            picture = srp_decree
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                stability_factor = -0.05
+                political_power_factor = -0.05
+            }
+        }
+
+        srp_panic_total_mobilisation = {
+            picture = srp_warplan
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                weekly_manpower = 500
+                mobilization_speed = 0.25
+                stability_factor = -0.05
+            }
+        }
+
+        srp_panic_shutdown = {
+            picture = srp_cordon
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_factory = -0.10
+            }
+        }
+
         CHN_peoples_war_spirit = {
-            picture = generic_manpower_bonus
+            picture = srp_council
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -149,7 +188,7 @@ ideas = {
         }
 
         EFH_emergency_powers_active = {
-            picture = generic_political_actions
+            picture = srp_decree
             allowed = { always = no }
             removal_cost = -1
             modifier = {
@@ -159,7 +198,7 @@ ideas = {
         }
 
         srp_critical_nuclear_reserve = {
-            picture = generic_industry
+            picture = srp_fissile
             allowed = { always = no }
             removal_cost = -1
             modifier = {

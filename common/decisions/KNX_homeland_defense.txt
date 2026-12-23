@@ -2,7 +2,7 @@
 KNX_county = {
 
 	KNX_fortify_root_stronghold = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_k_guard
 
 		state_target = yes
 		on_map_mode = map_and_decisions_view
@@ -65,7 +65,7 @@ KNX_county = {
 	}
 
 	KNX_root_deeper = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_k_roots
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_ground }
@@ -93,7 +93,7 @@ KNX_county = {
 	}
 
 	KNX_release_the_cullers = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_k_brood
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_ground }

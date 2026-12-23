@@ -1,0 +1,60 @@
+
+on_actions = {
+
+	on_startup = {
+		effect = {
+			random_country = { LDY_setup = yes }
+		}
+	}
+
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = LDY_on } }
+				LDY_setup = yes
+			}
+			if = {
+				limit = { check_variable = { global.year > global.LDY_year } }
+				LDY_close_year = yes
+			}
+		}
+	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					is_full_parasite = yes
+					FROM = { NOT = { is_full_parasite = yes } }
+					FROM.FROM = {
+						OR = {
+							has_state_category = large_city
+							has_state_category = metropolis
+							has_state_category = megalopolis
+							has_state_category = srp_megaregion
+						}
+						NOT = { is_in_array = { array = global.LDY_run_lost value = THIS } }
+					}
+				}
+				FROM.FROM = { add_to_array = { array = global.LDY_run_lost value = THIS } }
+			}
+		}
+	}
+
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { is_full_parasite = yes }
+					FROM = { is_full_parasite = yes }
+					NOT = { is_in_array = { array = global.LDY_run_fell value = THIS } }
+				}
+				add_to_array = { array = global.LDY_run_fell value = THIS }
+				set_temp_variable = { ldy_c = casualties_k }
+				subtract_from_temp_variable = { ldy_c = LDY_cas_last }
+				add_to_variable = { global.LDY_run_dead = ldy_c }
+				set_variable = { LDY_cas_last = casualties_k }
+			}
+		}
+	}
+}

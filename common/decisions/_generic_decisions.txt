@@ -1,9 +1,9 @@
-economy_decisions = {
+SRP_situation = {
 	restructure_supply_system = {
+		priority = 5
+		icon = GFX_decision_srp_road
 
-		icon = GFX_decision_generic_construction
-
-		visible = { 
+		visible = {
 			OR = {
 				is_major = no
 				AND = {
@@ -41,13 +41,10 @@ economy_decisions = {
 			add_stability = -0.05
 		}
 	}
-}
 
-
-propaganda_efforts = {
-	war_propaganda = { 
-
-		icon = generic_prepare_civil_war
+	war_propaganda = {
+		priority = 5
+		icon = GFX_decision_srp_horn
 
 		available = {
 			NOT = { has_country_flag = war_propaganda_campaign_running }
@@ -103,9 +100,9 @@ propaganda_efforts = {
 		}
 	}
 	
-	war_propaganda_casualties = { 
-
-		icon = generic_prepare_civil_war
+	war_propaganda_casualties = {
+		priority = 5
+		icon = GFX_decision_srp_horn
 
 		available = {
 			has_casualties_war_support < 0
@@ -128,7 +125,6 @@ propaganda_efforts = {
 		modifier = {
 			weekly_casualties_war_support = 0.006
 		}
-
 
 		ai_will_do = {
 			base = 0
@@ -168,9 +164,9 @@ propaganda_efforts = {
 		}
 	}
 	
-	war_propaganda_convoys = { 
-
-		icon = GFX_decision_generic_naval
+	war_propaganda_convoys = {
+		priority = 5
+		icon = GFX_decision_srp_convoy
 
 		available = {
 			has_convoys_war_support < 0
@@ -194,7 +190,6 @@ propaganda_efforts = {
 			weekly_convoys_war_support = 0.006
 		}
 
-
 		ai_will_do = {
 			base = 0
 			modifier = {
@@ -214,9 +209,9 @@ propaganda_efforts = {
 		}
 	}
 	
-	war_propaganda_bombing = { 
-
-		icon = GFX_decision_generic_air
+	war_propaganda_bombing = {
+		priority = 5
+		icon = GFX_decision_srp_wing
 
 		available = {
 			has_bombing_war_support < 0
@@ -239,7 +234,6 @@ propaganda_efforts = {
 		modifier = {
 			weekly_bombing_war_support = 0.006
 		}
-
 
 		ai_will_do = {
 			base = 0
@@ -273,23 +267,11 @@ propaganda_efforts = {
 				}
 			}
 		}
-
-		complete_effect = {
-			add_war_support = 0.05
-		}
-
-		ai_will_do = {
-			base = 0
-			modifier = {
-				add = 201
-				has_war_support < 0.6
-			}
-		}
 	}
 	
-	war_propaganda_film_industry = { 
-
-		icon = generic_prepare_civil_war
+	war_propaganda_film_industry = {
+		priority = 5
+		icon = GFX_decision_srp_film
 
 		available = { 
 			has_war_with_non_exiled_country = yes
@@ -311,6 +293,7 @@ propaganda_efforts = {
 		}
 
 		visible = {
+			has_war_with_non_exiled_country = yes
 			if = {
 				limit = {
 					original_tag = SPR
@@ -342,13 +325,10 @@ propaganda_efforts = {
 			}
 		}
 	}
-	
-}
 
-operations = {
 	blow_suez_canal = {
-
-		icon = GFX_decision_generic_ignite_civil_war
+		priority = 5
+		icon = GFX_decision_srp_boom
 		allowed = {
 			has_dlc = "Waking the Tiger"
 		}
@@ -480,8 +460,8 @@ operations = {
 	}
 
 	blow_panama_canal = {
-
-		icon = GFX_decision_generic_ignite_civil_war
+		priority = 5
+		icon = GFX_decision_srp_boom
 		allowed = {
 			has_dlc = "Waking the Tiger"
 			
@@ -578,13 +558,10 @@ operations = {
 			}
 		}
 	}
-}
-
-special_projects = {
 
 	rebuild_suez_canal = {
-
-		icon = GFX_decision_generic_special_project
+		priority = 5
+		icon = GFX_decision_srp_canal
 
 		available = {
 			has_full_control_of_state = 446
@@ -654,8 +631,8 @@ special_projects = {
 	}
 
 	rebuild_panama_canal = {
-
-		icon = GFX_decision_generic_special_project
+		priority = 5
+		icon = GFX_decision_srp_canal
 
 		available = {
 			has_full_control_of_state = 685
@@ -720,19 +697,18 @@ special_projects = {
 			}
 		}
 	}
-}
 
-war_measures = {
-	
 	emergency_factory_conversion_defensive = {
-
-		icon = generic_industry
+		priority = 5
+		icon = GFX_decision_srp_command
 
 		available = {
 			num_of_civilian_factories > 5
 		}
 
 		visible = {
+			has_war = yes
+			has_war_with_non_exiled_country = yes
 			has_defensive_war = yes
 			has_offensive_war = no
 			num_of_controlled_states > 0			
@@ -754,14 +730,16 @@ war_measures = {
 	}
 
 	emergency_factory_conversion_offensive = {
-
-		icon = generic_industry
+		priority = 5
+		icon = GFX_decision_srp_armour
 
 		available = {
 			num_of_civilian_factories > 5
 		}
 
 		visible = {
+			has_war = yes
+			has_war_with_non_exiled_country = yes
 			has_offensive_war = yes
 		}
 
@@ -782,14 +760,16 @@ war_measures = {
 	}
 
 	desperate_defense = {
-
-		icon = generic_prepare_civil_war
+		priority = 5
+		icon = GFX_decision_srp_redoubt
 
 		available = {
 			surrender_progress > 0.5
 		}
 
 		visible = {
+			has_war = yes
+			has_war_with_non_exiled_country = yes
 			surrender_progress > 0
 		}
 
@@ -820,12 +800,9 @@ war_measures = {
 
 		}
 	}
-	
-}
 
-foreign_politics = {
 	object_to_attaches = {
-
+		priority = 5
 		allowed = {
             has_dlc = "Waking the Tiger"
         }
@@ -873,13 +850,10 @@ foreign_politics = {
 			factor = 1
 		}
 	}
-}
-
-economy_decisions = {
 
 	infrastructure_building_slot = {
-
-		icon = generic_construction
+		priority = 5
+		icon = GFX_decision_srp_bridge
 
         allowed = {
             always = yes
@@ -941,8 +915,8 @@ economy_decisions = {
     }
 
     war_building_slot = {
-
-    	icon = generic_construction
+		priority = 5
+    	icon = GFX_decision_srp_build
 
         allowed = {
             always = yes
@@ -1062,3 +1036,4 @@ economy_decisions = {
 		}
     }
 }
+

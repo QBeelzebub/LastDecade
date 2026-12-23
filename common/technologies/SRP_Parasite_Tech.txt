@@ -242,10 +242,9 @@ technologies = {
 
 		categories = { srp_iris_tech }
 
-		enable_building = {
-			building = dispatcher
-			level = 3
-		}
+		production_speed_dispatcher_factor = 0.50
+		coordination_bonus = 0.05
+		land_reinforce_rate = 0.02
 
 		ai_will_do = { base = 2 }
 	}
@@ -293,7 +292,7 @@ technologies = {
 
 		enable_building = {
 			building = biomass_pool
-			level = 10
+			level = 4
 		}
 
 		categories = {
@@ -1308,6 +1307,13 @@ technologies = {
 		ai_will_do = {
 			base = 4
 			modifier = { factor = 2 has_war = yes }
+			modifier = {
+				factor = 10
+				OR = {
+					has_tech = advanced_preeminent_parasites
+					has_tech = late_preeminent_parasites
+				}
+			}
 		}
 	}
 
@@ -1339,6 +1345,10 @@ technologies = {
 		ai_will_do = {
 			base = 3
 			modifier = { factor = 2 has_war = yes }
+			modifier = {
+				factor = 10
+				has_tech = late_preeminent_parasites
+			}
 		}
 	}
 

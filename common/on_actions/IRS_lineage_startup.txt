@@ -22,6 +22,10 @@ on_actions = {
 					}
 					IRS_stamp_lineage_by_difficulty = yes
 				}
+				if = {
+					limit = { has_country_flag = IRS_emerged }
+					SRP_hive_starting_doctrine = yes
+				}
 			}
 		}
 	}

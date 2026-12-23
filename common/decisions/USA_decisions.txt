@@ -1,18 +1,21 @@
 SRP_situation = {
 
     USA_congressional_emergency_resolution = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_hall
 
         allowed = { tag = USA }
 
         visible = {
             check_variable = { public_panic > 99 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = USA
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = USA_congress_panic_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
@@ -40,25 +43,29 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = USA_congress_panic_cd days = 45 }
+            set_country_flag = { flag = USA_congress_panic_cd value = 1 days = 45 }
             add_to_variable = { var = public_panic value = -150 }
+            custom_effect_tooltip = srp_panic_floor_note_tt
             hidden_effect = { SRP_recalculate_public_panic_effect = yes }
         }
     }
 
     USA_presidential_address = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_podium
 
         allowed = { tag = USA }
 
         visible = {
             check_variable = { public_panic > 99 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
             tag = USA
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = USA_president_address_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
@@ -86,8 +93,9 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = USA_president_address_cd days = 90 }
+            set_country_flag = { flag = USA_president_address_cd value = 1 days = 90 }
             add_to_variable = { var = public_panic value = -220 }
+            custom_effect_tooltip = srp_panic_floor_note_tt
             hidden_effect = { SRP_recalculate_public_panic_effect = yes }
             USA_trust_low_loss_effect = yes
         }
@@ -95,12 +103,11 @@ SRP_situation = {
 
 
     USA_stand_up_containment_command = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_warplan
 
         allowed = { tag = USA }
 
         visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = USA
             NOT = { is_full_parasite = yes }
             has_country_flag = USA_joint_containment_boards_active
@@ -120,56 +127,12 @@ SRP_situation = {
         }
     }
 
-    USA_continental_containment_sweep = {
-        icon = generic_political_actions
-
-        allowed = { tag = USA }
-
-        visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
-            tag = USA
-            NOT = { is_full_parasite = yes }
-            has_idea = USA_continental_containment_command
-        }
-
-        available = {
-            NOT = { has_country_flag = USA_containment_sweep_cd }
-            custom_trigger_tooltip = {
-                tooltip = srp_panic_tt_any
-                check_variable = { public_panic > 0 }
-            }
-        }
-
-        cost = 40
-        fire_only_once = no
-
-        ai_will_do = {
-            base = 0
-            modifier = {
-                add = 20
-                check_variable = { public_panic > 149 }
-            }
-            modifier = {
-                add = 20
-                check_variable = { public_panic > 349 }
-            }
-        }
-
-        complete_effect = {
-            set_country_flag = { flag = USA_containment_sweep_cd days = 60 }
-            add_to_variable = { var = public_panic value = -140 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
-            add_stability = 0.01
-        }
-    }
-
     USA_northern_perimeter_rotation = {
-        icon = generic_army_support
+        icon = GFX_decision_srp_ready
 
         allowed = { tag = USA }
 
         visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = USA
             NOT = { is_full_parasite = yes }
             has_country_flag = USA_northern_logistics_command_active
@@ -185,19 +148,18 @@ SRP_situation = {
         ai_will_do = { base = 3 }
 
         complete_effect = {
-            set_country_flag = { flag = USA_northern_rotation_cd days = 90 }
+            set_country_flag = { flag = USA_northern_rotation_cd value = 1 days = 90 }
             army_experience = 15
             add_timed_idea = { idea = USA_northern_perimeter_ready days = 120 }
         }
     }
 
     USA_expand_incident_network = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_siren
 
         allowed = { tag = USA }
 
         visible = {
-            NOT = { has_country_flag = SRP_ui_hide_containment }
             tag = USA
             NOT = { is_full_parasite = yes }
             has_country_flag = USA_anomalous_infestation_reporting
@@ -213,7 +175,7 @@ SRP_situation = {
         ai_will_do = { base = 3 }
 
         complete_effect = {
-            set_country_flag = { flag = USA_incident_network_cd days = 100 }
+            set_country_flag = { flag = USA_incident_network_cd value = 1 days = 100 }
             add_political_power = 20
             add_timed_idea = { idea = USA_field_reporting_data days = 120 }
         }

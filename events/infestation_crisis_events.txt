@@ -4,9 +4,16 @@ country_event = {
 	id = infestation_crisis.1
 	title = infestation_crisis.1.t
 	desc = infestation_crisis.1.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_hive_spread
 
 	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { is_ai = no }
+			sound_effect = srp_state_failing
+		}
+	}
 
 	option = {
 		name = infestation_crisis.1.a
@@ -23,7 +30,7 @@ country_event = {
 	id = infestation_crisis.2
 	title = infestation_crisis.2.t
 	desc = infestation_crisis.2.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_hive_spread
 
 	is_triggered_only = yes
 
@@ -38,7 +45,7 @@ country_event = {
 	id = infestation_crisis.3
 	title = infestation_crisis.3.t
 	desc = infestation_crisis.3.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_ruins
 
 	is_triggered_only = yes
 

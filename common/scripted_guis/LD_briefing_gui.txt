@@ -1,0 +1,93 @@
+scripted_gui = {
+
+	LD_briefing_topbar = {
+		context_type = player_context
+		parent_window_token = top_bar
+		window_name = "LD_briefing_topbar_window"
+		ai_enabled = { always = no }
+
+		visible = { always = yes }
+
+		effects = {
+			brief_topbar_btn_click = {
+				if = {
+					limit = { has_country_flag = LD_briefing_open }
+					clr_country_flag = LD_briefing_open
+				}
+				else = {
+					set_country_flag = LD_briefing_open
+					LD_briefing_refresh_frames = yes
+				}
+			}
+		}
+	}
+
+	LD_briefing_panel = {
+		context_type = player_context
+		window_name = "LD_briefing_window"
+		ai_enabled = { always = no }
+
+		visible = { has_country_flag = LD_briefing_open }
+
+		effects = {
+			brief_close_x_click = {
+				clr_country_flag = LD_briefing_open
+			}
+			brief_close_btn_click = {
+				clr_country_flag = LD_briefing_open
+			}
+			brief_year_btn_click = {
+				clr_country_flag = LD_briefing_open
+				LDY_refresh = yes
+				set_country_flag = LDY_open
+			}
+			brief_tab_1_click = {
+				set_variable = { LD_briefing_tab = 1 }
+				set_variable = { LD_briefing_entry = 1 }
+				LD_briefing_refresh_frames = yes
+			}
+			brief_tab_2_click = {
+				set_variable = { LD_briefing_tab = 2 }
+				set_variable = { LD_briefing_entry = 1 }
+				LD_briefing_refresh_frames = yes
+			}
+			brief_tab_3_click = {
+				set_variable = { LD_briefing_tab = 3 }
+				set_variable = { LD_briefing_entry = 1 }
+				LD_briefing_refresh_frames = yes
+			}
+			brief_entry_1_click = {
+				set_variable = { LD_briefing_entry = 1 }
+				LD_briefing_refresh_frames = yes
+			}
+			brief_entry_2_click = {
+				set_variable = { LD_briefing_entry = 2 }
+				LD_briefing_refresh_frames = yes
+			}
+			brief_entry_3_click = {
+				set_variable = { LD_briefing_entry = 3 }
+				LD_briefing_refresh_frames = yes
+			}
+			brief_entry_4_click = {
+				set_variable = { LD_briefing_entry = 4 }
+				LD_briefing_refresh_frames = yes
+			}
+		}
+
+		triggers = {
+			brief_year_btn_visible = { check_variable = { global.LDY_shown > 0 } }
+		}
+
+		properties = {
+			brief_flag = { image = "[ROOT.GetFlag]" }
+			brief_accent_rule = { frame = LD_briefing_accent_frame }
+			brief_tab_1 = { frame = LD_briefing_tab1_frame }
+			brief_tab_2 = { frame = LD_briefing_tab2_frame }
+			brief_tab_3 = { frame = LD_briefing_tab3_frame }
+			brief_entry_1 = { frame = LD_briefing_e1_frame }
+			brief_entry_2 = { frame = LD_briefing_e2_frame }
+			brief_entry_3 = { frame = LD_briefing_e3_frame }
+			brief_entry_4 = { frame = LD_briefing_e4_frame }
+		}
+	}
+}

@@ -2,7 +2,7 @@
 IND_affairs = {
 
 	IND_renew_the_tariff_schedule = {
-		icon = generic_construction
+		icon = GFX_decision_srp_freight
 		allowed = { original_tag = IND }
 		visible = { has_country_flag = IND_china_trade_open }
 		available = {
@@ -20,7 +20,7 @@ IND_affairs = {
 	}
 
 	IND_reinforce_the_passes = {
-		icon = generic_fortification
+		icon = GFX_decision_srp_redoubt
 		allowed = { original_tag = IND }
 		visible = { has_completed_focus = IND_mountain_divisions }
 		cost = 75
@@ -41,7 +41,7 @@ IND_affairs = {
 ARU_affairs = {
 
 	ARU_review_the_contract = {
-		icon = generic_construction
+		icon = GFX_decision_srp_fuel
 		allowed = { original_tag = ARU }
 		visible = { has_idea = ARU_oil_for_wheat }
 		available = {
@@ -58,7 +58,7 @@ ARU_affairs = {
 	}
 
 	ARU_call_the_nine_seats = {
-		icon = generic_political_discourse
+		icon = GFX_decision_srp_seats
 		allowed = { original_tag = ARU }
 		available = { has_stability < 0.80 }
 		cost = 25

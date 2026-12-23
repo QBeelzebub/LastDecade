@@ -2,7 +2,7 @@
 
 
 IRS_iris_beckon_mio = {
-	icon = GFX_idea_generic_electronics_concern_2
+	icon = GFX_idea_srp_logo_IRS_iris_beckon_mio
 
 	allowed = { original_tag = IRS }
 
@@ -38,7 +38,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_genome_core
 		name = IRS_iris_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 3 y = 0 }
 
@@ -58,7 +58,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_biomass_synthesis
 		name = IRS_iris_biomass_synthesis
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_biomass
 
 		position = { x = -2 y = 1 }
 		relative_position_id = IRS_iris_genome_core
@@ -74,7 +74,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_combat_strain
 		name = IRS_iris_combat_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_drive
 
 		position = { x = 2 y = 1 }
 		relative_position_id = IRS_iris_genome_core
@@ -91,7 +91,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_nexus_refinement
 		name = IRS_iris_nexus_refinement
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lattice
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_iris_biomass_synthesis
@@ -112,7 +112,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_dense_brood
 		name = IRS_iris_dense_brood
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_brood_bomb_sacs
 
 		position = { x = 2 y = 1 }
 		relative_position_id = IRS_iris_biomass_synthesis
@@ -131,7 +131,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_apex_strain
 		name = IRS_iris_apex_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_refined
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_iris_combat_strain
@@ -151,7 +151,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_sovereign_genome
 		name = IRS_iris_sovereign_genome
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_genome
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_iris_dense_brood
@@ -175,7 +175,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_apex_coordination
 		name = IRS_iris_apex_coordination
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_overlord_command_node_1
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_iris_sovereign_genome
@@ -198,7 +198,7 @@ IRS_iris_beckon_mio = {
 	trait = {
 		token = IRS_iris_brood_thrift
 		name = IRS_iris_brood_thrift
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_feed
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_iris_sovereign_genome
@@ -217,7 +217,7 @@ IRS_iris_beckon_mio = {
 
 
 IRS_vitreous_beckon_mio = {
-	icon = GFX_idea_generic_electronics_concern_2
+	icon = GFX_idea_srp_logo_IRS_vitreous_beckon_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -239,7 +239,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_genome_core
 		name = IRS_vitreous_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 
@@ -259,7 +259,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_root_network
 		name = IRS_vitreous_root_network
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_roots
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_vitreous_genome_core
@@ -275,7 +275,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_subsurface_strain
 		name = IRS_vitreous_subsurface_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_night
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_vitreous_genome_core
@@ -292,7 +292,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_beckon_growth
 		name = IRS_vitreous_beckon_growth
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_emerge
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_vitreous_root_network
@@ -311,7 +311,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_acid_genome
 		name = IRS_vitreous_acid_genome
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_yelloweye_acid_glands
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_vitreous_subsurface_strain
@@ -335,7 +335,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_deep_emergence
 		name = IRS_vitreous_deep_emergence
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_emerge
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_vitreous_beckon_growth
@@ -362,7 +362,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_deep_membrane
 		name = IRS_vitreous_deep_membrane
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_carapace_plating_1
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_vitreous_deep_emergence
@@ -385,7 +385,7 @@ IRS_vitreous_beckon_mio = {
 	trait = {
 		token = IRS_vitreous_root_economy
 		name = IRS_vitreous_root_economy
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_roots
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_vitreous_deep_emergence
@@ -404,7 +404,7 @@ IRS_vitreous_beckon_mio = {
 
 
 IRS_tromos_beckon_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_IRS_tromos_beckon_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -427,7 +427,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_genome_core
 		name = IRS_tromos_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 
@@ -447,7 +447,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_siege_adaptation
 		name = IRS_tromos_siege_adaptation
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_warden_siege_maw
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_tromos_genome_core
@@ -463,7 +463,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_assault_strain
 		name = IRS_tromos_assault_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_drive
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_tromos_genome_core
@@ -479,7 +479,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_fortification_breach
 		name = IRS_tromos_fortification_breach
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_broken
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_tromos_siege_adaptation
@@ -503,7 +503,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_rapid_clearance
 		name = IRS_tromos_rapid_clearance
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_dreadnaut_rending_talons
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_tromos_assault_strain
@@ -523,7 +523,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_civilization_strain
 		name = IRS_tromos_civilization_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_stage
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_tromos_fortification_breach
@@ -551,7 +551,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_siege_ram
 		name = IRS_tromos_siege_ram
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_bolster_resonant_maul
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_tromos_civilization_strain
@@ -574,7 +574,7 @@ IRS_tromos_beckon_mio = {
 	trait = {
 		token = IRS_tromos_clearance_logistics
 		name = IRS_tromos_clearance_logistics
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_adapted_limb_cluster_1
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_tromos_civilization_strain
@@ -590,7 +590,7 @@ IRS_tromos_beckon_mio = {
 
 
 IRS_boreic_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_IRS_boreic_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -613,7 +613,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_genome_core
 		name = IRS_boreic_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 
@@ -633,7 +633,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_cold_adaptation
 		name = IRS_boreic_cold_adaptation
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_frost
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_boreic_genome_core
@@ -649,7 +649,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_predator_instinct
 		name = IRS_boreic_predator_instinct
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_night
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_boreic_genome_core
@@ -665,7 +665,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_endurance_strain
 		name = IRS_boreic_endurance_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_yelloweye_propulsion_1
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_boreic_cold_adaptation
@@ -685,7 +685,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_apex_predator
 		name = IRS_boreic_apex_predator
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_dreadnaut_predator_instinct
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_boreic_predator_instinct
@@ -705,7 +705,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_glacier_genome
 		name = IRS_boreic_glacier_genome
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_frost
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_boreic_endurance_strain
@@ -732,7 +732,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_glacier_wall
 		name = IRS_boreic_glacier_wall
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_carapace_plating_1
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_boreic_glacier_genome
@@ -755,7 +755,7 @@ IRS_boreic_mio = {
 	trait = {
 		token = IRS_boreic_slow_growth
 		name = IRS_boreic_slow_growth
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_stage
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_boreic_glacier_genome
@@ -771,7 +771,7 @@ IRS_boreic_mio = {
 
 
 IRS_alclidic_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_IRS_alclidic_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -794,7 +794,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_genome_core
 		name = IRS_alclidic_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 
@@ -814,7 +814,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_aggression
 		name = IRS_alclidic_aggression
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_sun
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_alclidic_genome_core
@@ -830,7 +830,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_resilience
 		name = IRS_alclidic_resilience
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_exo
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_alclidic_genome_core
@@ -847,7 +847,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_voracious_strain
 		name = IRS_alclidic_voracious_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_feed
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_alclidic_aggression
@@ -867,7 +867,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_durability_strain
 		name = IRS_alclidic_durability_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_yelloweye_regrowth_tissue
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_alclidic_resilience
@@ -887,7 +887,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_furnace_genome
 		name = IRS_alclidic_furnace_genome
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_warden_siege_glands
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_alclidic_voracious_strain
@@ -915,7 +915,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_furnace_surge
 		name = IRS_alclidic_furnace_surge
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_drive
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_alclidic_furnace_genome
@@ -938,7 +938,7 @@ IRS_alclidic_mio = {
 	trait = {
 		token = IRS_alclidic_fast_growth
 		name = IRS_alclidic_fast_growth
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_colony_spawner_node_1
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_alclidic_furnace_genome
@@ -957,7 +957,7 @@ IRS_alclidic_mio = {
 
 
 IRS_sinic_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_IRS_sinic_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -980,7 +980,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_genome_core
 		name = IRS_sinic_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 
@@ -1000,7 +1000,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_coordinator_strain
 		name = IRS_sinic_coordinator_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_overlord_command_node_1
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_sinic_genome_core
@@ -1017,7 +1017,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_siege_adaptation
 		name = IRS_sinic_siege_adaptation
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_warden_siege_maw
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_sinic_genome_core
@@ -1034,7 +1034,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_swarm_coordination
 		name = IRS_sinic_swarm_coordination
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_lattice
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_sinic_coordinator_strain
@@ -1053,7 +1053,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_vigilance_strain
 		name = IRS_sinic_vigilance_strain
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_yelloweye_eye_cluster
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_sinic_siege_adaptation
@@ -1073,7 +1073,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_city_genome
 		name = IRS_sinic_city_genome
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_land
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_sinic_swarm_coordination
@@ -1101,7 +1101,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_relay_discipline
 		name = IRS_sinic_relay_discipline
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_signal
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_sinic_city_genome
@@ -1125,7 +1125,7 @@ IRS_sinic_mio = {
 	trait = {
 		token = IRS_sinic_hive_budget
 		name = IRS_sinic_hive_budget
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_srp_succor_brood_pouch
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_sinic_city_genome
@@ -1145,7 +1145,7 @@ IRS_sinic_mio = {
 
 
 IRS_ferritic_mio = {
-	icon = GFX_idea_generic_tank_manufacturer_2
+	icon = GFX_idea_srp_logo_IRS_ferritic_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -1168,7 +1168,7 @@ IRS_ferritic_mio = {
 	trait = {
 		token = IRS_ferritic_genome_core
 		name = IRS_ferritic_genome_core
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 
@@ -1188,7 +1188,7 @@ IRS_ferritic_mio = {
 	trait = {
 		token = IRS_ferritic_membrane_hardening
 		name = IRS_ferritic_membrane_hardening
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_exo
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_ferritic_genome_core
@@ -1204,7 +1204,7 @@ IRS_ferritic_mio = {
 	trait = {
 		token = IRS_ferritic_crushing_musculature
 		name = IRS_ferritic_crushing_musculature
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_bolster_crushing_limbs
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_ferritic_genome_core
@@ -1221,7 +1221,7 @@ IRS_ferritic_mio = {
 	trait = {
 		token = IRS_ferritic_bastion_genome
 		name = IRS_ferritic_bastion_genome
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_carapace_plating_1
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_ferritic_membrane_hardening
@@ -1241,7 +1241,7 @@ IRS_ferritic_mio = {
 	trait = {
 		token = IRS_ferritic_siege_genome
 		name = IRS_ferritic_siege_genome
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_warden_siege_maw
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_ferritic_crushing_musculature
@@ -1261,7 +1261,7 @@ IRS_ferritic_mio = {
 	trait = {
 		token = IRS_ferritic_apex_plating
 		name = IRS_ferritic_apex_plating
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_skymaw_dense_carapace
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_ferritic_bastion_genome
@@ -1284,7 +1284,7 @@ IRS_ferritic_mio = {
 	trait = {
 		token = IRS_ferritic_genesis_line
 		name = IRS_ferritic_genesis_line
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_h_emerge
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_ferritic_apex_plating
@@ -1306,7 +1306,7 @@ IRS_ferritic_mio = {
 }
 
 IRS_tethysic_mio = {
-	icon = GFX_idea_generic_naval_manufacturer_2
+	icon = GFX_idea_srp_logo_IRS_tethysic_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -1331,7 +1331,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_genome_core
 		name = IRS_tethysic_genome_core
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 		organization_modifier = {
@@ -1350,7 +1350,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_feeding_frenzy
 		name = IRS_tethysic_feeding_frenzy
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_shredder
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_tethysic_genome_core
@@ -1366,7 +1366,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_deep_adaptation
 		name = IRS_tethysic_deep_adaptation
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_depth
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_tethysic_genome_core
@@ -1383,7 +1383,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_swarm_hunger
 		name = IRS_tethysic_swarm_hunger
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_h_feed
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_tethysic_feeding_frenzy
@@ -1409,7 +1409,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_ocean_mastery
 		name = IRS_tethysic_ocean_mastery
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_h_sea
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_tethysic_deep_adaptation
@@ -1428,7 +1428,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_tidal_beckons
 		name = IRS_tethysic_tidal_beckons
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_h_roots
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_tethysic_ocean_mastery
@@ -1454,7 +1454,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_abyssant_genesis
 		name = IRS_tethysic_abyssant_genesis
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_burst
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_tethysic_swarm_hunger
@@ -1488,7 +1488,7 @@ IRS_tethysic_mio = {
 	trait = {
 		token = IRS_tethysic_shipping_lanes
 		name = IRS_tethysic_shipping_lanes
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_school
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_tethysic_abyssant_genesis
@@ -1505,7 +1505,7 @@ IRS_tethysic_mio = {
 
 
 srp_yelloweye_mio = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_srp_yelloweye_mio
 
 	allowed = { is_parasite_nation = yes }
 	available = { always = yes }
@@ -1527,7 +1527,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_genome_core
 		name = srp_yelloweye_genome_core
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 		organization_modifier = {
@@ -1546,7 +1546,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_swarm_instinct
 		name = srp_yelloweye_swarm_instinct
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_signal
 
 		position = { x = -1 y = 1 }
 		relative_position_id = srp_yelloweye_genome_core
@@ -1562,7 +1562,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_high_altitude
 		name = srp_yelloweye_high_altitude
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_yelloweye_wing_membrane_1
 
 		position = { x = 1 y = 1 }
 		relative_position_id = srp_yelloweye_genome_core
@@ -1579,7 +1579,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_apex_swarm
 		name = srp_yelloweye_apex_swarm
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_refined
 
 		position = { x = 0 y = 1 }
 		relative_position_id = srp_yelloweye_swarm_instinct
@@ -1600,7 +1600,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_storm_mastery
 		name = srp_yelloweye_storm_mastery
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_skymaw_storm_wings
 
 		position = { x = 0 y = 1 }
 		relative_position_id = srp_yelloweye_high_altitude
@@ -1619,7 +1619,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_apex_genesis
 		name = srp_yelloweye_apex_genesis
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_emerge
 
 		position = { x = 1 y = 1 }
 		relative_position_id = srp_yelloweye_apex_swarm
@@ -1648,7 +1648,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_t5a
 		name = srp_yelloweye_t5a
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_drive
 
 		position = { x = -1 y = 1 }
 		relative_position_id = srp_yelloweye_apex_genesis
@@ -1664,7 +1664,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_t5b
 		name = srp_yelloweye_t5b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_mawc
 
 		position = { x = 1 y = 1 }
 		relative_position_id = srp_yelloweye_apex_genesis
@@ -1680,7 +1680,7 @@ srp_yelloweye_mio = {
 	trait = {
 		token = srp_yelloweye_t6
 		name = srp_yelloweye_t6
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_colony_spawner_node_1
 
 		position = { x = 1 y = 1 }
 		relative_position_id = srp_yelloweye_t5a
@@ -1702,7 +1702,7 @@ srp_yelloweye_mio = {
 
 
 IRS_plutonic_mio = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_IRS_plutonic_mio
 
 	allowed = { original_tag = IRS }
 	available = {
@@ -1725,7 +1725,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_genome_core
 		name = IRS_plutonic_genome_core
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_lineage
 
 		position = { x = 2 y = 0 }
 		organization_modifier = {
@@ -1744,7 +1744,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_vent_adaptation
 		name = IRS_plutonic_vent_adaptation
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_depth
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_plutonic_genome_core
@@ -1760,7 +1760,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_sky_terror
 		name = IRS_plutonic_sky_terror
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_skymaw_great_maw
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_plutonic_genome_core
@@ -1776,7 +1776,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_deep_furnace
 		name = IRS_plutonic_deep_furnace
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_warden_siege_glands
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_plutonic_vent_adaptation
@@ -1798,7 +1798,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_saliva_calibration
 		name = IRS_plutonic_saliva_calibration
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_draconite_saliva_jet
 
 		position = { x = 0 y = 1 }
 		relative_position_id = IRS_plutonic_sky_terror
@@ -1818,7 +1818,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_draconite_genesis
 		name = IRS_plutonic_draconite_genesis
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_emerge
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_plutonic_deep_furnace
@@ -1844,7 +1844,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_t5a
 		name = IRS_plutonic_t5a
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_h_signal
 
 		position = { x = -1 y = 1 }
 		relative_position_id = IRS_plutonic_draconite_genesis
@@ -1860,7 +1860,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_t5b
 		name = IRS_plutonic_t5b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_burrower_venom_spike
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_plutonic_draconite_genesis
@@ -1876,7 +1876,7 @@ IRS_plutonic_mio = {
 	trait = {
 		token = IRS_plutonic_t6
 		name = IRS_plutonic_t6
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_broodling_payload
 
 		position = { x = 1 y = 1 }
 		relative_position_id = IRS_plutonic_t5a

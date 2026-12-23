@@ -1,6 +1,6 @@
 IRS_hive = {
 	IRS_phase0_infestation_surge = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_h_drive
 
 		state_target = yes
 		on_map_mode = map_and_decisions_view
@@ -74,7 +74,7 @@ IRS_hive = {
 	}
 
 	IRS_phase0_emergence_drive = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_h_emerge
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_spread }

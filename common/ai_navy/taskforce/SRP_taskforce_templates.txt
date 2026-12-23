@@ -219,11 +219,10 @@ IRS_colossant_patrol = {
 
 	mission = { naval_patrol }
 	min_composition = {
-		colossant_capital = { amount = 1 }
+		colossant_capital = { amount = 2 }
 	}
 	optimal_composition = {
 		colossant_capital = { amount = 6 }
-		devourer_submarine = { amount = 6 }
 	}
 }
 
@@ -243,8 +242,7 @@ IRS_colossant_strike = {
 		colossant_capital = { amount = 1 }
 	}
 	optimal_composition = {
-		colossant_capital = { amount = 4 }
-		devourer_submarine = { amount = 8 }
+		colossant_capital = { amount = 6 }
 	}
 }
 
@@ -264,8 +262,7 @@ IRS_devourer_strike_pack = {
 		devourer_submarine = { amount = 4 }
 	}
 	optimal_composition = {
-		devourer_submarine = { amount = 12 }
-		abyssant_submarine = { amount = 4 }
+		devourer_submarine = { amount = 8 }
 	}
 }
 
@@ -286,7 +283,6 @@ IRS_colossant_raiders = {
 	}
 	optimal_composition = {
 		colossant_capital = { amount = 2 }
-		devourer_submarine = { amount = 8 }
 	}
 }
 
@@ -303,11 +299,10 @@ IRS_convoy_escort_pack = {
 
 	mission = { convoy_escort }
 	min_composition = {
-		devourer_submarine = { amount = 2 }
+		devourer_submarine = { amount = 1 }
 	}
 	optimal_composition = {
-		devourer_submarine = { amount = 6 }
-		colossant_capital = { amount = 1 }
+		devourer_submarine = { amount = 4 }
 	}
 }
 
@@ -327,8 +322,7 @@ IRS_colossant_line = {
 		colossant_capital = { amount = 1 }
 	}
 	optimal_composition = {
-		colossant_capital = { amount = 2 }
-		devourer_submarine = { amount = 6 }
+		colossant_capital = { amount = 4 }
 	}
 }
 
@@ -348,7 +342,6 @@ IRS_devourer_invasion_escort = {
 		devourer_submarine = { amount = 2 }
 	}
 	optimal_composition = {
-		devourer_submarine = { amount = 8 }
-		abyssant_submarine = { amount = 4 }
+		devourer_submarine = { amount = 6 }
 	}
 }

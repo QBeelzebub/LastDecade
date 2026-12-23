@@ -1,0 +1,30 @@
+on_actions = {
+	on_daily_IRS = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = IRS_emerged
+					capital_scope = { impassable = yes }
+					any_controlled_state = {
+						is_owned_by = IRS
+						impassable = no
+					}
+				}
+				random_controlled_state = {
+					limit = {
+						is_owned_by = IRS
+						impassable = no
+					}
+					prioritize = { 274 902 558 776 }
+					ROOT = {
+						set_capital = {
+							state = PREV
+							remember_old_capital = no
+						}
+					}
+				}
+				if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|IRS|capital_moved|[Root.Capital.GetName]" }
+			}
+		}
+	}
+}

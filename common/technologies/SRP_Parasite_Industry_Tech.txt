@@ -32,6 +32,19 @@ technologies = {
 			srp_parasite_industry
 		}
 
+		on_research_complete = {
+			custom_effect_tooltip = parasite_industry_basics_tt
+			hidden_effect = {
+				random_controlled_state = {
+					limit = {
+						is_owned_by = ROOT
+						free_building_slots = { building = beckon_cluster size > 0 }
+					}
+					add_building_construction = { type = beckon_cluster level = 1 instant_build = yes }
+				}
+			}
+		}
+
 		ai_will_do = {
 			base = 5
 		}
@@ -63,6 +76,8 @@ technologies = {
 			srp_parasite_industry
 		}
 
+		on_research_complete = { custom_effect_tooltip = biological_construction_methods_tt }
+
 		ai_will_do = {
 			base = 3
 		}
@@ -87,6 +102,8 @@ technologies = {
 		categories = {
 			srp_parasite_industry
 		}
+
+		on_research_complete = { custom_effect_tooltip = advanced_biological_construction_tt }
 
 		ai_will_do = {
 			base = 3
@@ -119,6 +136,8 @@ technologies = {
 			srp_parasite_industry
 		}
 
+		on_research_complete = { custom_effect_tooltip = biomass_processing_tt }
+
 		ai_will_do = {
 			base = 3
 		}
@@ -149,6 +168,8 @@ technologies = {
 			srp_parasite_industry
 		}
 
+		on_research_complete = { custom_effect_tooltip = advanced_biomass_synthesis_tt }
+
 		ai_will_do = {
 			base = 3
 		}
@@ -163,6 +184,10 @@ technologies = {
 		start_year = 2025
 		force_use_small_tech_layout = yes
 
+		enable_building = {
+			building = biomass_pool
+			level = 6
+		}
 		production_speed_biomass_pool_factor = 0.15
 		local_resources_factor = 0.10
 
@@ -206,6 +231,8 @@ technologies = {
 			srp_parasite_industry
 		}
 
+		on_research_complete = { custom_effect_tooltip = parasite_production_efficiency_tt }
+
 		ai_will_do = {
 			base = 3
 		}
@@ -236,6 +263,8 @@ technologies = {
 		categories = {
 			srp_parasite_industry
 		}
+
+		on_research_complete = { custom_effect_tooltip = nexus_industrial_coordination_tt }
 
 		ai_will_do = {
 			base = 3

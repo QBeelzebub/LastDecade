@@ -8,7 +8,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_yelloweye_airframe
 		is_buildable = no
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -16,7 +16,7 @@ equipments = {
 			cas
 		}
 		group_by = archetype
-		sprite = light_plane
+		sprite = srp_yelloweye_flier
 		air_map_icon_frame = 6
 		interface_category = interface_category_air
 
@@ -75,7 +75,7 @@ equipments = {
 		abbreviation = "ylw1"
 		derived_variant_name = yelloweye_equipment_1
 		year = 2021
-		sprite = light_plane
+		sprite = srp_yelloweye_flier
 		archetype = srp_yelloweye_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -128,7 +128,7 @@ equipments = {
 		abbreviation = "ylw2"
 		derived_variant_name = yelloweye_equipment_1
 		year = 2024
-		sprite = light_plane
+		sprite = srp_yelloweye_flier
 		archetype = srp_yelloweye_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -188,7 +188,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_skymaw_airframe
 		is_buildable = no
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -196,7 +196,7 @@ equipments = {
 			cas
 		}
 		group_by = archetype
-		sprite = light_plane
+		sprite = srp_skymaw_flier
 		air_map_icon_frame = 6
 		interface_category = interface_category_air
 
@@ -263,7 +263,7 @@ equipments = {
 		abbreviation = "skm1"
 		derived_variant_name = skymaw_equipment_1
 		year = 2025
-		sprite = light_plane
+		sprite = srp_skymaw_flier
 		archetype = srp_skymaw_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -327,7 +327,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_light_bomber_airframe
 		is_buildable = no
 		type = tactical_bomber
 		type_override = fixed_main_weapon_slot
@@ -335,7 +335,7 @@ equipments = {
 			tactical_bomber
 		}
 		group_by = archetype
-		sprite = medium_plane
+		sprite = srp_light_bomber_flier
 		air_map_icon_frame = 12
 		interface_category = interface_category_air
 
@@ -394,7 +394,7 @@ equipments = {
 		abbreviation = "plb1"
 		derived_variant_name = light_bomber_equipment_1
 		year = 2023
-		sprite = medium_plane
+		sprite = srp_light_bomber_flier
 		archetype = srp_light_bomber_airframe
 		type = tactical_bomber
 		type_override = fixed_main_weapon_slot
@@ -448,7 +448,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_bogle_airframe
 		is_buildable = no
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -456,7 +456,7 @@ equipments = {
 			cas
 		}
 		group_by = archetype
-		sprite = light_plane
+		sprite = srp_bogle_flier
 		air_map_icon_frame = 6
 		interface_category = interface_category_air
 
@@ -516,7 +516,7 @@ equipments = {
 		abbreviation = "pbg1"
 		derived_variant_name = bogle_equipment_1
 		year = 2024
-		sprite = light_plane
+		sprite = srp_bogle_flier
 		archetype = srp_bogle_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -571,7 +571,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_wraith_airframe
 		is_buildable = no
 		type = fighter
 		type_override = fixed_main_weapon_slot
@@ -579,7 +579,7 @@ equipments = {
 			fighter
 		}
 		group_by = archetype
-		sprite = light_plane
+		sprite = srp_wraith_flier
 		air_map_icon_frame = 1
 		interface_category = interface_category_air
 
@@ -646,7 +646,7 @@ equipments = {
 		abbreviation = "pwr1"
 		derived_variant_name = wraith_equipment_1
 		year = 2024
-		sprite = light_plane
+		sprite = srp_wraith_flier
 		archetype = srp_wraith_airframe
 		type = fighter
 		type_override = fixed_main_weapon_slot
@@ -707,7 +707,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_heavy_bomber_airframe
 		is_buildable = no
 		type = strategic_bomber
 		type_override = fixed_main_weapon_slot
@@ -715,7 +715,7 @@ equipments = {
 			strategic_bomber
 		}
 		group_by = archetype
-		sprite = heavy_plane
+		sprite = srp_heavy_bomber_flier
 		air_map_icon_frame = 3
 		interface_category = interface_category_air
 
@@ -782,7 +782,7 @@ equipments = {
 		abbreviation = "phb1"
 		derived_variant_name = heavy_bomber_equipment_1
 		year = 2025
-		sprite = heavy_plane
+		sprite = srp_heavy_bomber_flier
 		archetype = srp_heavy_bomber_airframe
 		type = strategic_bomber
 		type_override = fixed_main_weapon_slot
@@ -843,7 +843,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_draconite_airframe
 		is_buildable = no
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -851,7 +851,7 @@ equipments = {
 			cas
 		}
 		group_by = archetype
-		sprite = light_plane
+		sprite = srp_draconite_flier
 		air_map_icon_frame = 6
 		interface_category = interface_category_air
 
@@ -918,7 +918,7 @@ equipments = {
 		abbreviation = "pdr1"
 		derived_variant_name = draconite_equipment_1
 		year = 2026
-		sprite = light_plane
+		sprite = srp_draconite_flier
 		archetype = srp_draconite_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot

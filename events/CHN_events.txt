@@ -4,7 +4,7 @@ country_event = {
 	id = chn_diplomacy.1
 	title = chn_diplomacy.1.t
 	desc = chn_diplomacy.1.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_europe
 	is_triggered_only = yes
 	immediate = {
 		log = "CHNDIPL chn_diplomacy.1 FIRED on [This.GetTag]"
@@ -44,7 +44,7 @@ country_event = {
 	id = chn_diplomacy.2
 	title = chn_diplomacy.2.t
 	desc = chn_diplomacy.2.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_america
 	is_triggered_only = yes
 	trigger = { tag = USA country_exists = CHN }
 	option = {
@@ -106,7 +106,7 @@ country_event = {
 	id = chn_diplomacy.3
 	title = chn_diplomacy.3.t
 	desc = chn_diplomacy.3.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_reactor
 	is_triggered_only = yes
 	trigger = { tag = EFH country_exists = CHN }
 	option = {
@@ -165,7 +165,7 @@ country_event = {
 	id = chn_diplomacy.4
 	title = chn_diplomacy.4.t
 	desc = chn_diplomacy.4.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_economy
 	is_triggered_only = yes
 	trigger = { tag = EFH country_exists = CHN }
 	immediate = {
@@ -209,7 +209,7 @@ country_event = {
 		}
 		text = chn_diplomacy.5.no
 	}
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_generic_sign_treaty1
 	is_triggered_only = yes
 	trigger = { tag = CHN }
 	option = { name = chn_diplomacy.5.a }
@@ -226,7 +226,7 @@ country_event = {
 		trigger = { NOT = { has_country_flag = CHN_fusion_licensed } }
 		text = chn_diplomacy.6.no
 	}
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_reactor
 	is_triggered_only = yes
 	trigger = { tag = CHN }
 	option = { name = chn_diplomacy.6.a }
@@ -236,7 +236,7 @@ country_event = {
 	id = chn_diplomacy.7
 	title = chn_diplomacy.7.t
 	desc = chn_diplomacy.7.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_europe
 	is_triggered_only = yes
 	trigger = { tag = CHN has_country_flag = CHN_efh_offer_pending }
 	option = {
@@ -276,7 +276,7 @@ country_event = {
 	id = chn_diplomacy.8
 	title = chn_diplomacy.8.t
 	desc = chn_diplomacy.8.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_war
 	is_triggered_only = yes
 	trigger = { tag = CHN }
 	option = {

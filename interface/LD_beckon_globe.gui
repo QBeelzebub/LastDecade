@@ -6,11 +6,12 @@ guiTypes = {
 		size = { width = 49 height = 49 }
 		Orientation = UPPER_RIGHT
 
-		iconType = {
+		buttonType = {
 			name = "LD_beckon_globe_icon"
 			spriteType = "GFX_LD_beckon_globe_strip"
 			position = { x = 0 y = 0 }
 			pdx_tooltip = "LD_BECKON_GLOBE_TT"
+			clicksound = click_default
 		}
 	}
 }

@@ -1,0 +1,102 @@
+
+ideas = {
+	country = {
+
+		LDA_state_cover = {
+			picture = srp_uninsured
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				consumer_goods_factor = 0.03
+			}
+		}
+
+		LDA_western_freight = {
+			picture = srp_freight
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.03
+				supply_consumption_factor = -0.03
+			}
+		}
+
+		LDA_quiet_yards = {
+			picture = srp_fleet
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+
+		LDA_army_trains = {
+			picture = srp_freight
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.05
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		LDA_freight_first = {
+			picture = srp_freight
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.04
+			}
+		}
+
+		LDA_sumatra_line = {
+			picture = srp_redoubt
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.1
+				industrial_capacity_factory = -0.02
+			}
+		}
+
+		LDA_rifles_first = {
+			picture = srp_guns
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				consumer_goods_factor = 0.03
+			}
+		}
+
+		LDA_labour_corps = {
+			picture = srp_tractor
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				conscription_factor = -0.05
+			}
+		}
+
+		LDA_thin_harvest = {
+			picture = srp_harvest
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.04
+			}
+		}
+
+		LDA_plant_orders = {
+			picture = srp_contract
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				consumer_goods_factor = 0.01
+			}
+		}
+	}
+}

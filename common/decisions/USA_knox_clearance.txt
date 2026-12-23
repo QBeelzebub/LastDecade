@@ -2,7 +2,7 @@
 SRP_situation = {
 
 	USA_knox_containment_strike = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_strike
 
 		state_target = yes
 		on_map_mode = map_and_decisions_view
@@ -27,7 +27,6 @@ SRP_situation = {
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			original_tag = USA
 			has_country_flag = USA_knox_campaign_active
 		}
@@ -66,7 +65,7 @@ SRP_situation = {
 	}
 
 	USA_knox_incendiary_raid = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_fire
 
 		state_target = yes
 		on_map_mode = map_and_decisions_view
@@ -91,7 +90,6 @@ SRP_situation = {
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			original_tag = USA
 			has_country_flag = USA_knox_cordon_active
 		}

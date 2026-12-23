@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		USA_fire_protocol_confidence = {
-			picture = idea_nuclear_development
+			picture = srp_fire
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -12,7 +12,7 @@ ideas = {
 
 		USA_TAD_EFH_idea_ns = {
 			name = EFH_TAD_idea
-			picture = GER_attack_usa
+			picture = srp_deterrent
 			allowed = {
 				always = no
 			}
@@ -23,7 +23,7 @@ ideas = {
 		}
 
 		USA_nuclear_war_shock = {
-			picture = GER_attack_usa
+			picture = srp_deterrent
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -37,7 +37,7 @@ ideas = {
 
 
 		USA_trust_strain_idea = {
-			picture = idea_government_in_exile
+			picture = srp_unrest
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -47,7 +47,7 @@ ideas = {
 		}
 
 		USA_trust_crisis_idea = {
-			picture = idea_government_in_exile
+			picture = srp_crisis
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -59,7 +59,7 @@ ideas = {
 		}
 
 		USA_trust_collapse_idea = {
-			picture = idea_government_in_exile
+			picture = srp_crisis
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -71,7 +71,7 @@ ideas = {
 		}
 
 		USA_trust_stable_idea = {
-			picture = idea_democratic_opposition
+			picture = srp_stable
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -81,7 +81,7 @@ ideas = {
 		}
 
 		USA_trust_confident_idea = {
-			picture = idea_democratic_opposition
+			picture = srp_stable
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -92,7 +92,7 @@ ideas = {
 		}
 
 		USA_trust_national_unity_idea = {
-			picture = idea_democratic_opposition
+			picture = srp_stable
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -106,7 +106,7 @@ ideas = {
 
 
 		USA_manufacturing_surge = {
-			picture = generic_production_bonus
+			picture = srp_surge
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -117,7 +117,7 @@ ideas = {
 
 
 		USA_joint_research_accord = {
-			picture = GER_attack_usa
+			picture = srp_research
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -127,7 +127,7 @@ ideas = {
 		}
 
 		USA_efh_market_exclusion = {
-			picture = GER_attack_usa
+			picture = srp_severed
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -138,7 +138,7 @@ ideas = {
 
 
 		USA_war_plan_north_spirit = {
-			picture = GER_attack_usa
+			picture = srp_warplan
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -152,7 +152,7 @@ ideas = {
 		}
 
 		USA_continental_containment_command = {
-			picture = GER_attack_usa
+			picture = srp_cordon
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -163,7 +163,7 @@ ideas = {
 		}
 
 		USA_northern_perimeter_ready = {
-			picture = GER_attack_usa
+			picture = srp_ready
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -173,7 +173,7 @@ ideas = {
 		}
 
 		USA_field_reporting_data = {
-			picture = idea_nuclear_development
+			picture = srp_intel
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {

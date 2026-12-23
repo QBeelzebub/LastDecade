@@ -80,7 +80,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_fighter_gen4"
 			position = { x=0 y=0 }
 		}
 	}
@@ -91,7 +91,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_fighter_gen45"
 			position = { x=0 y=0 }
 		}
 	}
@@ -102,7 +102,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_strategic_bomber_1"
 			position = { x=0 y=0 }
 		}
 	}
@@ -113,7 +113,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_fighter_gen5"
 			position = { x=0 y=0 }
 		}
 	}
@@ -124,7 +124,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_helicopter_legacy"
 			position = { x=0 y=0 }
 		}
 	}
@@ -135,7 +135,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_helicopter_modern"
 			position = { x=0 y=0 }
 		}
 	}
@@ -146,7 +146,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_helicopter_tiltrotor"
 			position = { x=0 y=0 }
 		}
 	}
@@ -157,7 +157,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_yelloweye_1"
 			position = { x=0 y=0 }
 		}
 	}
@@ -168,7 +168,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_yelloweye_2"
 			position = { x=0 y=0 }
 		}
 	}
@@ -179,7 +179,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_skymaw"
 			position = { x=0 y=0 }
 		}
 	}
@@ -190,7 +190,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_medium_plane_airframe_4"
+			spriteType = "GFX_srp_bp_light_bomber"
 			position = { x=0 y=0 }
 		}
 	}
@@ -201,7 +201,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_bogle"
 			position = { x=0 y=0 }
 		}
 	}
@@ -212,7 +212,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_wraith"
 			position = { x=0 y=0 }
 		}
 	}
@@ -223,7 +223,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_large_plane_airframe_5"
+			spriteType = "GFX_srp_bp_heavy_bomber"
 			position = { x=0 y=0 }
 		}
 	}
@@ -234,7 +234,7 @@ guiTypes = {
 
 		iconType = {
 			name = "equipment_image_overlay"
-			spriteType = "GFX_TC_small_plane_airframe_5"
+			spriteType = "GFX_srp_bp_draconite"
 			position = { x=0 y=0 }
 		}
 	}
@@ -943,6 +943,30 @@ guiTypes = {
 		iconType = {
 			name = "equipment_image_overlay"
 			spriteType = "GFX_TC_small_plane_airframe_5"
+			position = { x=0 y=0 }
+		}
+	}
+
+	containerWindowType = {
+		name = "equipment_designer_srp_fighter_gen6_airframe"
+		position = { x=0 y=0 }
+		size = { width=508 height=248 }
+
+		iconType = {
+			name = "equipment_image_overlay"
+			spriteType = "GFX_srp_bp_fighter_gen6"
+			position = { x=0 y=0 }
+		}
+	}
+
+	containerWindowType = {
+		name = "equipment_designer_srp_strategic_bomber_2_airframe"
+		position = { x=0 y=0 }
+		size = { width=508 height=248 }
+
+		iconType = {
+			name = "equipment_image_overlay"
+			spriteType = "GFX_srp_bp_strategic_bomber_2"
 			position = { x=0 y=0 }
 		}
 	}

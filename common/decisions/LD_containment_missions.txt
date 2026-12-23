@@ -2,7 +2,7 @@
 SRP_situation = {
 
 	LD_containment_failure = {
-		icon = generic_crisis
+		icon = GFX_decision_srp_cordon
 
 		allowed = { always = yes }
 
@@ -28,6 +28,11 @@ SRP_situation = {
 			LD_lower_containment_strain_effect = yes
 			add_political_power = 25
 			add_stability = 0.02
+			custom_effect_tooltip = srp_panic_containment_tt
+			hidden_effect = {
+				add_to_variable = { var = public_panic value = -50 }
+				SRP_recalculate_public_panic_effect = yes
+			}
 		}
 
 		timeout_effect = {

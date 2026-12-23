@@ -209,4 +209,64 @@ equipment_modules = {
 		}
 		xp_cost = 2
 	}
+
+	srp_hypersonic_cells = {
+		abbreviation = "hyp"
+		category = ship_torpedo
+		sfx = sfx_ui_sd_module_turret
+		parent = srp_surface_missile_launcher
+		add_stats = {
+			torpedo_attack = 38
+			hg_attack = 9
+			hg_armor_piercing = 20
+			build_cost_ic = 420
+		}
+		xp_cost = 4
+		critical_parts = { damaged_torpedoes jammed_torpedo }
+	}
+
+	srp_jammer_mast = {
+		abbreviation = "jam"
+		category = ship_radar
+		sfx = sfx_ui_sd_module_sonar
+		multiply_stats = {
+			surface_visibility = -0.25
+			anti_air_attack = 0.15
+		}
+		add_stats = {
+			surface_detection = 8
+			sub_detection = 4
+			build_cost_ic = 260
+		}
+		xp_cost = 3
+	}
+
+	srp_smart_mine_rails = {
+		abbreviation = "smr"
+		category = ship_mine_layer
+		gui_category = ship_mine_warfare
+		sfx = sfx_ui_sd_module_turret
+		parent = ship_mine_layer_1
+		add_stats = {
+			mines_planting = 2
+			build_cost_ic = 140
+		}
+		multiply_stats = {
+			naval_speed = -0.02
+		}
+		xp_cost = 2
+	}
+
+	srp_minehunter_drones = {
+		abbreviation = "mhd"
+		category = ship_mine_warfare
+		sfx = sfx_ui_sd_module_sonar
+		parent = ship_mine_sweeper_1
+		add_stats = {
+			mines_sweeping = 2.5
+			sub_detection = 2
+			build_cost_ic = 90
+		}
+		xp_cost = 2
+	}
 }

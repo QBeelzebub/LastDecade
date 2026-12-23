@@ -357,9 +357,23 @@ scripted_gui = {
 					set_variable = { srp_law_open = 50 }
 					add_to_variable = { srp_law_dirty = 1 }
 					clear_array = srp_law_pick
-					add_to_array = { srp_law_pick = 5001 }
-					add_to_array = { srp_law_pick = 5002 }
-					add_to_array = { srp_law_pick = 5003 }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_ashley_woods_hab = yes srp_cab_is_seated_EFH_ashley_woods_hab = yes } } add_to_array = { srp_law_pick = 5001 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_pieter_vandenbroucke_hab = yes srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = yes } } add_to_array = { srp_law_pick = 5002 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_theo_bremner_hab = yes srp_cab_is_seated_EFH_theo_bremner_hab = yes } } add_to_array = { srp_law_pick = 5003 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_henrik_berg_hab = yes srp_cab_is_seated_EFH_henrik_berg_hab = yes } } add_to_array = { srp_law_pick = 5004 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_felix_brandt_hab = yes srp_cab_is_seated_EFH_felix_brandt_hab = yes } } add_to_array = { srp_law_pick = 5005 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_jana_hofmeister_hab = yes srp_cab_is_seated_EFH_jana_hofmeister_hab = yes } } add_to_array = { srp_law_pick = 5006 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_tobias_ernst_hab = yes srp_cab_is_seated_EFH_tobias_ernst_hab = yes } } add_to_array = { srp_law_pick = 5007 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_claudia_wendt_hab = yes srp_cab_is_seated_EFH_claudia_wendt_hab = yes } } add_to_array = { srp_law_pick = 5008 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_nilay_ozturk_hab = yes srp_cab_is_seated_EFH_nilay_ozturk_hab = yes } } add_to_array = { srp_law_pick = 5009 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_marta_kowalczyk_hab = yes srp_cab_is_seated_EFH_marta_kowalczyk_hab = yes } } add_to_array = { srp_law_pick = 5010 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_lena_bruckner_hab = yes srp_cab_is_seated_EFH_lena_bruckner_hab = yes } } add_to_array = { srp_law_pick = 5011 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_sebastian_haas_hab = yes srp_cab_is_seated_EFH_sebastian_haas_hab = yes } } add_to_array = { srp_law_pick = 5012 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_monika_weber_hab = yes srp_cab_is_seated_EFH_monika_weber_hab = yes } } add_to_array = { srp_law_pick = 5013 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_lukas_brandt_hab = yes srp_cab_is_seated_EFH_lukas_brandt_hab = yes } } add_to_array = { srp_law_pick = 5014 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_agnieszka_zielinska_hab = yes srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes } } add_to_array = { srp_law_pick = 5015 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_petra_lindner_hab = yes srp_cab_is_seated_EFH_petra_lindner_hab = yes } } add_to_array = { srp_law_pick = 5016 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_matthias_kroger_hab = yes srp_cab_is_seated_EFH_matthias_kroger_hab = yes } } add_to_array = { srp_law_pick = 5017 } }
 				}
 			}
 			srp_law_cat_political_head_click = {
@@ -1146,31 +1160,137 @@ scripted_gui = {
 				add_to_variable = { srp_law_dirty = 1 }
 			}
 			srp_law_opt_5001_enact_click = {
-				add_political_power = -100
-				activate_advisor = EFH_reinhard_voss_hab
-				srp_cab_seated_EFH_reinhard_voss_hab = yes
+				srp_cab_hire_EFH_ashley_woods_hab = yes
 			}
 			srp_law_opt_5001_dismiss_click = {
-				deactivate_advisor = EFH_reinhard_voss_hab
-				srp_cab_unseated_EFH_reinhard_voss_hab = yes
-				add_to_variable = { srp_law_dirty = 1 }
-			}
-			srp_law_opt_5002_enact_click = {
-				add_political_power = -100
-				activate_advisor = EFH_ashley_woods_hab
-				srp_cab_seated_EFH_ashley_woods_hab = yes
-			}
-			srp_law_opt_5002_dismiss_click = {
 				deactivate_advisor = EFH_ashley_woods_hab
 				srp_cab_unseated_EFH_ashley_woods_hab = yes
 				add_to_variable = { srp_law_dirty = 1 }
 			}
+			srp_law_opt_5002_enact_click = {
+				srp_cab_hire_EFH_pieter_vandenbroucke_hab = yes
+			}
+			srp_law_opt_5002_dismiss_click = {
+				deactivate_advisor = EFH_pieter_vandenbroucke_hab
+				srp_cab_unseated_EFH_pieter_vandenbroucke_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
 			srp_law_opt_5003_enact_click = {
-				add_political_power = -100
-				activate_advisor = EFH_matthias_kroger_hab
-				srp_cab_seated_EFH_matthias_kroger_hab = yes
+				srp_cab_hire_EFH_theo_bremner_hab = yes
 			}
 			srp_law_opt_5003_dismiss_click = {
+				deactivate_advisor = EFH_theo_bremner_hab
+				srp_cab_unseated_EFH_theo_bremner_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5004_enact_click = {
+				srp_cab_hire_EFH_henrik_berg_hab = yes
+			}
+			srp_law_opt_5004_dismiss_click = {
+				deactivate_advisor = EFH_henrik_berg_hab
+				srp_cab_unseated_EFH_henrik_berg_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5005_enact_click = {
+				srp_cab_hire_EFH_felix_brandt_hab = yes
+			}
+			srp_law_opt_5005_dismiss_click = {
+				deactivate_advisor = EFH_felix_brandt_hab
+				srp_cab_unseated_EFH_felix_brandt_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5006_enact_click = {
+				srp_cab_hire_EFH_jana_hofmeister_hab = yes
+			}
+			srp_law_opt_5006_dismiss_click = {
+				deactivate_advisor = EFH_jana_hofmeister_hab
+				srp_cab_unseated_EFH_jana_hofmeister_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5007_enact_click = {
+				srp_cab_hire_EFH_tobias_ernst_hab = yes
+			}
+			srp_law_opt_5007_dismiss_click = {
+				deactivate_advisor = EFH_tobias_ernst_hab
+				srp_cab_unseated_EFH_tobias_ernst_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5008_enact_click = {
+				srp_cab_hire_EFH_claudia_wendt_hab = yes
+			}
+			srp_law_opt_5008_dismiss_click = {
+				deactivate_advisor = EFH_claudia_wendt_hab
+				srp_cab_unseated_EFH_claudia_wendt_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5009_enact_click = {
+				srp_cab_hire_EFH_nilay_ozturk_hab = yes
+			}
+			srp_law_opt_5009_dismiss_click = {
+				deactivate_advisor = EFH_nilay_ozturk_hab
+				srp_cab_unseated_EFH_nilay_ozturk_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5010_enact_click = {
+				srp_cab_hire_EFH_marta_kowalczyk_hab = yes
+			}
+			srp_law_opt_5010_dismiss_click = {
+				deactivate_advisor = EFH_marta_kowalczyk_hab
+				srp_cab_unseated_EFH_marta_kowalczyk_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5011_enact_click = {
+				srp_cab_hire_EFH_lena_bruckner_hab = yes
+			}
+			srp_law_opt_5011_dismiss_click = {
+				deactivate_advisor = EFH_lena_bruckner_hab
+				srp_cab_unseated_EFH_lena_bruckner_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5012_enact_click = {
+				srp_cab_hire_EFH_sebastian_haas_hab = yes
+			}
+			srp_law_opt_5012_dismiss_click = {
+				deactivate_advisor = EFH_sebastian_haas_hab
+				srp_cab_unseated_EFH_sebastian_haas_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5013_enact_click = {
+				srp_cab_hire_EFH_monika_weber_hab = yes
+			}
+			srp_law_opt_5013_dismiss_click = {
+				deactivate_advisor = EFH_monika_weber_hab
+				srp_cab_unseated_EFH_monika_weber_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5014_enact_click = {
+				srp_cab_hire_EFH_lukas_brandt_hab = yes
+			}
+			srp_law_opt_5014_dismiss_click = {
+				deactivate_advisor = EFH_lukas_brandt_hab
+				srp_cab_unseated_EFH_lukas_brandt_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5015_enact_click = {
+				srp_cab_hire_EFH_agnieszka_zielinska_hab = yes
+			}
+			srp_law_opt_5015_dismiss_click = {
+				deactivate_advisor = EFH_agnieszka_zielinska_hab
+				srp_cab_unseated_EFH_agnieszka_zielinska_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5016_enact_click = {
+				srp_cab_hire_EFH_petra_lindner_hab = yes
+			}
+			srp_law_opt_5016_dismiss_click = {
+				deactivate_advisor = EFH_petra_lindner_hab
+				srp_cab_unseated_EFH_petra_lindner_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5017_enact_click = {
+				srp_cab_hire_EFH_matthias_kroger_hab = yes
+			}
+			srp_law_opt_5017_dismiss_click = {
 				deactivate_advisor = EFH_matthias_kroger_hab
 				srp_cab_unseated_EFH_matthias_kroger_hab = yes
 				add_to_variable = { srp_law_dirty = 1 }
@@ -2089,38 +2209,175 @@ scripted_gui = {
 			}
 			srp_law_opt_2304_current_visible = { has_idea = srp_lineage_tromos }
 			srp_law_opt_5001_enact_click_enabled = {
-				NOT = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
-				srp_cab_hab_open = yes
-				srp_cab_hab_can_hire = yes
+				NOT = { srp_cab_is_seated_EFH_ashley_woods_hab = yes }
+				srp_cab_avail_EFH_ashley_woods_hab = yes
 				srp_cab_hab_director_free = yes
 				has_political_power > 99
 			}
-			srp_law_opt_5001_enact_visible = { NOT = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes } }
-			srp_law_opt_5001_dismiss_visible = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
-			srp_law_opt_5001_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_reinhard_voss_hab_locked } }
-			srp_law_opt_5001_current_visible = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
+			srp_law_opt_5001_enact_visible = { NOT = { srp_cab_is_seated_EFH_ashley_woods_hab = yes } }
+			srp_law_opt_5001_dismiss_visible = { srp_cab_is_seated_EFH_ashley_woods_hab = yes }
+			srp_law_opt_5001_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_ashley_woods_hab_locked } }
+			srp_law_opt_5001_current_visible = { srp_cab_is_seated_EFH_ashley_woods_hab = yes }
 			srp_law_opt_5002_enact_click_enabled = {
-				NOT = { srp_cab_is_seated_EFH_ashley_woods_hab = yes }
-				srp_cab_hab_open = yes
-				srp_cab_hab_can_hire = yes
+				NOT = { srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = yes }
+				srp_cab_avail_EFH_pieter_vandenbroucke_hab = yes
 				srp_cab_hab_staff_free = yes
 				has_political_power > 99
 			}
-			srp_law_opt_5002_enact_visible = { NOT = { srp_cab_is_seated_EFH_ashley_woods_hab = yes } }
-			srp_law_opt_5002_dismiss_visible = { srp_cab_is_seated_EFH_ashley_woods_hab = yes }
-			srp_law_opt_5002_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_ashley_woods_hab_locked } }
-			srp_law_opt_5002_current_visible = { srp_cab_is_seated_EFH_ashley_woods_hab = yes }
+			srp_law_opt_5002_enact_visible = { NOT = { srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = yes } }
+			srp_law_opt_5002_dismiss_visible = { srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = yes }
+			srp_law_opt_5002_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_pieter_vandenbroucke_hab_locked } }
+			srp_law_opt_5002_current_visible = { srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = yes }
 			srp_law_opt_5003_enact_click_enabled = {
-				NOT = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
-				srp_cab_hab_open = yes
-				srp_cab_hab_can_hire = yes
+				NOT = { srp_cab_is_seated_EFH_theo_bremner_hab = yes }
+				srp_cab_avail_EFH_theo_bremner_hab = yes
 				srp_cab_hab_staff_free = yes
 				has_political_power > 99
 			}
-			srp_law_opt_5003_enact_visible = { NOT = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes } }
-			srp_law_opt_5003_dismiss_visible = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
-			srp_law_opt_5003_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_matthias_kroger_hab_locked } }
-			srp_law_opt_5003_current_visible = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
+			srp_law_opt_5003_enact_visible = { NOT = { srp_cab_is_seated_EFH_theo_bremner_hab = yes } }
+			srp_law_opt_5003_dismiss_visible = { srp_cab_is_seated_EFH_theo_bremner_hab = yes }
+			srp_law_opt_5003_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_theo_bremner_hab_locked } }
+			srp_law_opt_5003_current_visible = { srp_cab_is_seated_EFH_theo_bremner_hab = yes }
+			srp_law_opt_5004_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_henrik_berg_hab = yes }
+				srp_cab_avail_EFH_henrik_berg_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5004_enact_visible = { NOT = { srp_cab_is_seated_EFH_henrik_berg_hab = yes } }
+			srp_law_opt_5004_dismiss_visible = { srp_cab_is_seated_EFH_henrik_berg_hab = yes }
+			srp_law_opt_5004_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_henrik_berg_hab_locked } }
+			srp_law_opt_5004_current_visible = { srp_cab_is_seated_EFH_henrik_berg_hab = yes }
+			srp_law_opt_5005_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_felix_brandt_hab = yes }
+				srp_cab_avail_EFH_felix_brandt_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5005_enact_visible = { NOT = { srp_cab_is_seated_EFH_felix_brandt_hab = yes } }
+			srp_law_opt_5005_dismiss_visible = { srp_cab_is_seated_EFH_felix_brandt_hab = yes }
+			srp_law_opt_5005_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_felix_brandt_hab_locked } }
+			srp_law_opt_5005_current_visible = { srp_cab_is_seated_EFH_felix_brandt_hab = yes }
+			srp_law_opt_5006_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_jana_hofmeister_hab = yes }
+				srp_cab_avail_EFH_jana_hofmeister_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5006_enact_visible = { NOT = { srp_cab_is_seated_EFH_jana_hofmeister_hab = yes } }
+			srp_law_opt_5006_dismiss_visible = { srp_cab_is_seated_EFH_jana_hofmeister_hab = yes }
+			srp_law_opt_5006_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_jana_hofmeister_hab_locked } }
+			srp_law_opt_5006_current_visible = { srp_cab_is_seated_EFH_jana_hofmeister_hab = yes }
+			srp_law_opt_5007_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_tobias_ernst_hab = yes }
+				srp_cab_avail_EFH_tobias_ernst_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5007_enact_visible = { NOT = { srp_cab_is_seated_EFH_tobias_ernst_hab = yes } }
+			srp_law_opt_5007_dismiss_visible = { srp_cab_is_seated_EFH_tobias_ernst_hab = yes }
+			srp_law_opt_5007_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_tobias_ernst_hab_locked } }
+			srp_law_opt_5007_current_visible = { srp_cab_is_seated_EFH_tobias_ernst_hab = yes }
+			srp_law_opt_5008_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_claudia_wendt_hab = yes }
+				srp_cab_avail_EFH_claudia_wendt_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5008_enact_visible = { NOT = { srp_cab_is_seated_EFH_claudia_wendt_hab = yes } }
+			srp_law_opt_5008_dismiss_visible = { srp_cab_is_seated_EFH_claudia_wendt_hab = yes }
+			srp_law_opt_5008_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_claudia_wendt_hab_locked } }
+			srp_law_opt_5008_current_visible = { srp_cab_is_seated_EFH_claudia_wendt_hab = yes }
+			srp_law_opt_5009_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_nilay_ozturk_hab = yes }
+				srp_cab_avail_EFH_nilay_ozturk_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5009_enact_visible = { NOT = { srp_cab_is_seated_EFH_nilay_ozturk_hab = yes } }
+			srp_law_opt_5009_dismiss_visible = { srp_cab_is_seated_EFH_nilay_ozturk_hab = yes }
+			srp_law_opt_5009_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_nilay_ozturk_hab_locked } }
+			srp_law_opt_5009_current_visible = { srp_cab_is_seated_EFH_nilay_ozturk_hab = yes }
+			srp_law_opt_5010_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_marta_kowalczyk_hab = yes }
+				srp_cab_avail_EFH_marta_kowalczyk_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5010_enact_visible = { NOT = { srp_cab_is_seated_EFH_marta_kowalczyk_hab = yes } }
+			srp_law_opt_5010_dismiss_visible = { srp_cab_is_seated_EFH_marta_kowalczyk_hab = yes }
+			srp_law_opt_5010_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_marta_kowalczyk_hab_locked } }
+			srp_law_opt_5010_current_visible = { srp_cab_is_seated_EFH_marta_kowalczyk_hab = yes }
+			srp_law_opt_5011_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_lena_bruckner_hab = yes }
+				srp_cab_avail_EFH_lena_bruckner_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5011_enact_visible = { NOT = { srp_cab_is_seated_EFH_lena_bruckner_hab = yes } }
+			srp_law_opt_5011_dismiss_visible = { srp_cab_is_seated_EFH_lena_bruckner_hab = yes }
+			srp_law_opt_5011_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_lena_bruckner_hab_locked } }
+			srp_law_opt_5011_current_visible = { srp_cab_is_seated_EFH_lena_bruckner_hab = yes }
+			srp_law_opt_5012_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_sebastian_haas_hab = yes }
+				srp_cab_avail_EFH_sebastian_haas_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5012_enact_visible = { NOT = { srp_cab_is_seated_EFH_sebastian_haas_hab = yes } }
+			srp_law_opt_5012_dismiss_visible = { srp_cab_is_seated_EFH_sebastian_haas_hab = yes }
+			srp_law_opt_5012_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_sebastian_haas_hab_locked } }
+			srp_law_opt_5012_current_visible = { srp_cab_is_seated_EFH_sebastian_haas_hab = yes }
+			srp_law_opt_5013_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_monika_weber_hab = yes }
+				srp_cab_avail_EFH_monika_weber_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5013_enact_visible = { NOT = { srp_cab_is_seated_EFH_monika_weber_hab = yes } }
+			srp_law_opt_5013_dismiss_visible = { srp_cab_is_seated_EFH_monika_weber_hab = yes }
+			srp_law_opt_5013_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_monika_weber_hab_locked } }
+			srp_law_opt_5013_current_visible = { srp_cab_is_seated_EFH_monika_weber_hab = yes }
+			srp_law_opt_5014_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_lukas_brandt_hab = yes }
+				srp_cab_avail_EFH_lukas_brandt_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5014_enact_visible = { NOT = { srp_cab_is_seated_EFH_lukas_brandt_hab = yes } }
+			srp_law_opt_5014_dismiss_visible = { srp_cab_is_seated_EFH_lukas_brandt_hab = yes }
+			srp_law_opt_5014_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_lukas_brandt_hab_locked } }
+			srp_law_opt_5014_current_visible = { srp_cab_is_seated_EFH_lukas_brandt_hab = yes }
+			srp_law_opt_5015_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes }
+				srp_cab_avail_EFH_agnieszka_zielinska_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5015_enact_visible = { NOT = { srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes } }
+			srp_law_opt_5015_dismiss_visible = { srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes }
+			srp_law_opt_5015_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_agnieszka_zielinska_hab_locked } }
+			srp_law_opt_5015_current_visible = { srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes }
+			srp_law_opt_5016_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_petra_lindner_hab = yes }
+				srp_cab_avail_EFH_petra_lindner_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5016_enact_visible = { NOT = { srp_cab_is_seated_EFH_petra_lindner_hab = yes } }
+			srp_law_opt_5016_dismiss_visible = { srp_cab_is_seated_EFH_petra_lindner_hab = yes }
+			srp_law_opt_5016_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_petra_lindner_hab_locked } }
+			srp_law_opt_5016_current_visible = { srp_cab_is_seated_EFH_petra_lindner_hab = yes }
+			srp_law_opt_5017_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
+				srp_cab_avail_EFH_matthias_kroger_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5017_enact_visible = { NOT = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes } }
+			srp_law_opt_5017_dismiss_visible = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
+			srp_law_opt_5017_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_matthias_kroger_hab_locked } }
+			srp_law_opt_5017_current_visible = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
 		}
 
 	}

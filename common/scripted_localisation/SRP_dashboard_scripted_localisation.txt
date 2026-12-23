@@ -32,25 +32,25 @@ defined_text = {
 	name = SRP_GetPanicBand
 	text = {
 		trigger = {
-			check_variable = { public_panic > 299 }
+			check_variable = { public_panic > 799 }
 		}
 		localization_key = SRP_panic_band_5
 	}
 	text = {
 		trigger = {
-			check_variable = { public_panic > 199 }
+			check_variable = { public_panic > 599 }
 		}
 		localization_key = SRP_panic_band_4
 	}
 	text = {
 		trigger = {
-			check_variable = { public_panic > 149 }
+			check_variable = { public_panic > 399 }
 		}
 		localization_key = SRP_panic_band_3
 	}
 	text = {
 		trigger = {
-			check_variable = { public_panic > 99 }
+			check_variable = { public_panic > 199 }
 		}
 		localization_key = SRP_panic_band_2
 	}

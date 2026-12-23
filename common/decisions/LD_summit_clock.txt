@@ -2,7 +2,7 @@
 SRP_situation = {
 
 	LD_second_summit_clock = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_clock
 		priority = 70
 
 		allowed = { OR = { original_tag = EFH original_tag = USA } }
@@ -52,7 +52,7 @@ SRP_situation = {
 	}
 
 	LD_third_summit_clock = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_clock
 		priority = 70
 
 		allowed = { OR = { original_tag = EFH original_tag = USA } }
@@ -101,7 +101,7 @@ SRP_situation = {
 
 	
 	LD_fourth_summit_clock = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_clock
 		priority = 70
 
 		allowed = { OR = { original_tag = EFH original_tag = USA } }
@@ -149,7 +149,7 @@ SRP_situation = {
 	}
 
 	LD_fifth_summit_clock = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_clock
 		priority = 70
 
 		allowed = { OR = { original_tag = EFH original_tag = USA } }
@@ -197,7 +197,7 @@ SRP_situation = {
 	}
 
 	LD_summit_prep_maritimes = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_warplan
 		priority = 69
 
 		allowed = { original_tag = EFH }
@@ -224,7 +224,7 @@ SRP_situation = {
 	}
 
 	LD_summit_prep_evacuation = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_evacuate
 		priority = 69
 
 		allowed = { original_tag = EFH }
@@ -253,7 +253,7 @@ SRP_situation = {
 
 	
 	LD_summit_prep_canadian_line = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_redoubt
 		priority = 69
 
 		allowed = { original_tag = USA }
@@ -280,7 +280,7 @@ SRP_situation = {
 	}
 
 	LD_summit_prep_concede = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_summit
 		priority = 69
 
 		allowed = { OR = { original_tag = EFH original_tag = USA } }

@@ -16,7 +16,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = civilian_economy
+			picture = srp_law_srp_civil_society_intact
 			modifier = {
 				political_power_gain = 0.075
 				stability_factor = 0.025
@@ -50,7 +50,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = low_economic_mobilisation
+			picture = srp_law_srp_emergency_legislation
 			modifier = {
 				production_speed_buildings_factor = 0.025
 				political_power_gain = 0.025
@@ -91,7 +91,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = limited_conscription
+			picture = srp_law_srp_security_state
 			modifier = {
 				stability_factor = -0.03
 				war_support_factor = 0.04
@@ -135,7 +135,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = service_by_requirement
+			picture = srp_law_srp_martial_law
 			modifier = {
 				consumer_goods_expected_value = -0.025
 				war_support_factor = 0.06
@@ -181,7 +181,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = tot_economic_mobilisation
+			picture = srp_law_srp_total_emergency_regime
 			modifier = {
 				consumer_goods_expected_value = -0.05
 				industrial_capacity_factory = 0.05
@@ -223,7 +223,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_economic_increase
+			picture = srp_law_srp_suppression_none
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_suppression_none"
@@ -245,7 +245,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_economic_increase
+			picture = srp_law_controlled_burns_doctrine
 			modifier = {
 				production_factory_efficiency_gain_factor = -0.05
 			}
@@ -267,12 +267,12 @@ ideas = {
 				srp_law_srp_suppression_unlocked = yes
 
 				has_tech = srp_chemical_suppression
-				check_variable = { public_panic > 149 }
+				check_variable = { public_panic > 199 }
 			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_economic_increase
+			picture = srp_law_chemical_suppression_doctrine
 			modifier = {
 				weekly_manpower = -2000
 				stability_factor = -0.05
@@ -295,12 +295,12 @@ ideas = {
 				srp_law_srp_suppression_unlocked = yes
 
 				has_tech = srp_rtg_program
-				check_variable = { public_panic > 299 }
+				check_variable = { public_panic > 399 }
 			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_economic_increase
+			picture = srp_law_dirty_bomb_doctrine
 			modifier = {
 				stability_factor = -0.15
 				war_support_factor = -0.05
@@ -336,7 +336,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = free_trade
+			picture = srp_law_srp_laissez_faire
 			modifier = {
 				political_power_gain = 0.05
 				consumer_goods_expected_value = 0.03
@@ -364,7 +364,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = export_focus
+			picture = srp_law_srp_keynesian_intervention
 			modifier = {
 				production_speed_buildings_factor = 0.025
 				stability_factor = 0.015
@@ -392,7 +392,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = limited_exports
+			picture = srp_law_srp_social_democracy
 			modifier = {
 				research_speed_factor = 0.01
 				stability_factor = 0.025
@@ -420,7 +420,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = war_economy
+			picture = srp_law_srp_austerity_measures
 			modifier = {
 				industrial_capacity_factory = 0.025
 				consumer_goods_expected_value = -0.025
@@ -455,7 +455,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = isolation
+			picture = srp_law_srp_war_socialism
 			modifier = {
 				research_speed_factor = 0.025
 				industrial_capacity_factory = 0.05
@@ -488,7 +488,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_mi_prohibited
 			modifier = {
 				research_speed_factor = -0.05
 				stability_factor = 0.02
@@ -514,7 +514,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_mi_restricted
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_mi_restricted"
@@ -537,7 +537,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_mi_licensed
 			modifier = {
 				research_speed_factor = 0.02
 				stability_factor = -0.02
@@ -563,7 +563,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_mi_integrated
 			modifier = {
 				research_speed_factor = 0.04
 				production_factory_efficiency_gain_factor = 0.02
@@ -591,7 +591,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_mi_unrestricted
 			modifier = {
 				research_speed_factor = 0.07
 				production_factory_max_efficiency_factor = 0.02
@@ -626,7 +626,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_constitutional_guarantees
+			picture = srp_law_srp_press_free
 			modifier = {
 				research_speed_factor = 0.01
 				stability_factor = 0.01
@@ -662,7 +662,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_intel_bonus
+			picture = srp_law_srp_press_emergency_broadcast
 			modifier = {
 				research_speed_factor = -0.01
 			}
@@ -701,7 +701,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_spy_political
+			picture = srp_law_srp_press_censorship
 			modifier = {
 				research_speed_factor = -0.02
 				war_support_factor = 0.02
@@ -742,7 +742,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_secret_police
+			picture = srp_law_srp_press_state_media
 			modifier = {
 				research_speed_factor = -0.04
 				stability_factor = -0.03
@@ -782,7 +782,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_local_self_management
+			picture = srp_law_srp_move_free
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_move_free"
@@ -808,7 +808,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_spy_intel
+			picture = srp_law_srp_move_registration
 			modifier = {
 				enemy_operative_detection_chance_factor = 0.05
 				required_garrison_factor = -0.05
@@ -847,7 +847,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_oppression
+			picture = srp_law_srp_move_curfews
 			modifier = {
 				enemy_operative_detection_chance_factor = 0.1
 				required_garrison_factor = -0.05
@@ -894,7 +894,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_secret_police
+			picture = srp_law_srp_move_internal_passports
 			modifier = {
 				enemy_operative_detection_chance_factor = 0.15
 				required_garrison_factor = -0.1
@@ -942,7 +942,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_manpower_bonus
+			picture = srp_law_srp_exempt_none
 			modifier = {
 				conscription = 0.01
 				research_speed_factor = -0.03
@@ -976,7 +976,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_production_bonus
+			picture = srp_law_srp_exempt_reserved
 			modifier = {
 				conscription = 0.005
 				research_speed_factor = -0.01
@@ -1002,7 +1002,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_reserve_divisions
+			picture = srp_law_srp_exempt_standard
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_exempt_standard"
@@ -1024,7 +1024,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_exempt_scientific
 			modifier = {
 				research_speed_factor = 0.01
 				conscription = -0.0025
@@ -1049,7 +1049,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_goods_red_bonus
+			picture = srp_law_srp_exempt_generous
 			modifier = {
 				stability_factor = 0.02
 				industrial_capacity_factory = 0.01
@@ -1082,7 +1082,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_army_war_college
+			picture = srp_law_srp_train_extended
 			modifier = {
 				training_time_army_factor = 0.15
 				army_org_factor = 0.03
@@ -1109,7 +1109,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_infantry_bonus
+			picture = srp_law_srp_train_standard
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_train_standard"
@@ -1132,7 +1132,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_war_preparation
+			picture = srp_law_srp_train_shortened
 			modifier = {
 				training_time_army_factor = -0.1
 				army_org_factor = -0.03
@@ -1160,7 +1160,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_manpower_bonus
+			picture = srp_law_srp_train_basic_only
 			modifier = {
 				training_time_army_factor = -0.2
 				army_org_factor = -0.08
@@ -1192,7 +1192,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_constitutional_guarantees
+			picture = srp_law_srp_roe_restrictive
 			modifier = {
 				stability_factor = 0.02
 				army_attack_factor = -0.03
@@ -1218,7 +1218,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_morale_bonus
+			picture = srp_law_srp_roe_standard
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_roe_standard"
@@ -1241,7 +1241,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_armor
+			picture = srp_law_srp_roe_permissive
 			modifier = {
 				army_attack_factor = 0.02
 				stability_factor = -0.02
@@ -1267,7 +1267,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_deal_with_the_devil
+			picture = srp_law_srp_roe_free_fire
 			modifier = {
 				army_attack_factor = 0.04
 				breakthrough_factor = 0.03
@@ -1306,7 +1306,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = free_trade
+			picture = srp_law_srp_ration_none
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_ration_none"
@@ -1334,7 +1334,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_exploit_mines
+			picture = srp_law_srp_ration_fuel
 			modifier = {
 				fuel_gain_factor = 0.05
 				stability_factor = -0.01
@@ -1366,7 +1366,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = can_wartime_prices_and_trade_board
+			picture = srp_law_srp_ration_points
 			modifier = {
 				consumer_goods_expected_value = -0.01
 				fuel_gain_factor = 0.05
@@ -1401,7 +1401,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = raj_risk_of_famine
+			picture = srp_law_srp_ration_total
 			modifier = {
 				consumer_goods_expected_value = -0.03
 				fuel_gain_factor = 0.1
@@ -1440,7 +1440,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_local_self_management
+			picture = srp_law_srp_labour_free
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_labour_free"
@@ -1462,7 +1462,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_production_bonus
+			picture = srp_law_srp_labour_extended_hours
 			modifier = {
 				industrial_capacity_factory = 0.02
 				stability_factor = -0.03
@@ -1494,7 +1494,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_central_management
+			picture = srp_law_srp_labour_essential_work
 			modifier = {
 				industrial_capacity_factory = 0.03
 				production_speed_buildings_factor = 0.03
@@ -1531,7 +1531,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_oppression
+			picture = srp_law_srp_labour_conscription
 			modifier = {
 				industrial_capacity_factory = 0.06
 				production_speed_buildings_factor = 0.08
@@ -1572,7 +1572,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_goods_red_bonus
+			picture = srp_law_srp_med_civilian_first
 			modifier = {
 				stability_factor = 0.02
 				monthly_population = 0.1
@@ -1598,7 +1598,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_pp_unity_bonus
+			picture = srp_law_srp_med_shared
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_med_shared"
@@ -1621,7 +1621,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_morale_bonus
+			picture = srp_law_srp_med_military_first
 			modifier = {
 				army_org_regain = 0.03
 				experience_loss_factor = -0.05
@@ -1651,7 +1651,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_manpower_bonus
+			picture = srp_law_srp_med_triage
 			modifier = {
 				army_org_regain = 0.06
 				experience_loss_factor = -0.1
@@ -1684,7 +1684,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_pp_unity_bonus
+			picture = srp_law_srp_dp_open
 			modifier = {
 				conscription = 0.005
 				monthly_population = 0.1
@@ -1712,7 +1712,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = ast_classify_aliens
+			picture = srp_law_srp_dp_vetted
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_dp_vetted"
@@ -1741,7 +1741,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_wall_line
+			picture = srp_law_srp_dp_camps
 			modifier = {
 				conscription = 0.0025
 				industrial_capacity_factory = 0.01
@@ -1768,7 +1768,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_fortify_the_borders
+			picture = srp_law_srp_dp_closed
 			modifier = {
 				stability_factor = 0.01
 				war_support_factor = 0.01
@@ -1801,7 +1801,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_build_infrastructure
+			picture = srp_law_srp_cd_minimal
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_cd_minimal"
@@ -1823,7 +1823,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = ast_volunteer_defence_corps
+			picture = srp_law_srp_cd_wardens
 			modifier = {
 				static_anti_air_damage_factor = 0.05
 				consumer_goods_expected_value = 0.01
@@ -1855,7 +1855,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_war_preparation
+			picture = srp_law_srp_cd_drills
 			modifier = {
 				static_anti_air_damage_factor = 0.1
 				war_support_factor = 0.02
@@ -1889,7 +1889,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = stiff_upper_lip
+			picture = srp_law_srp_cd_total
 			modifier = {
 				static_anti_air_damage_factor = 0.15
 				war_support_factor = 0.03
@@ -1922,7 +1922,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_oppression
+			picture = srp_law_srp_lgbt_criminalised
 			modifier = {
 				political_power_gain = 0.05
 				research_speed_factor = -0.03
@@ -1953,7 +1953,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_disjointed_gov
+			picture = srp_law_srp_lgbt_unrecognised
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lgbt_unrecognised"
@@ -1978,7 +1978,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_pp_unity_bonus
+			picture = srp_law_srp_lgbt_civil_unions
 			modifier = {
 				stability_factor = -0.01
 			}
@@ -2006,7 +2006,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_constitutional_guarantees
+			picture = srp_law_srp_lgbt_equal_marriage
 			modifier = {
 				stability_factor = -0.03
 				research_speed_factor = 0.01
@@ -2039,7 +2039,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_democratic_drift_bonus
+			picture = srp_law_srp_lgbt_full_equality
 			modifier = {
 				stability_factor = -0.05
 				research_speed_factor = 0.01
@@ -2074,7 +2074,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_disjointed_gov
+			picture = srp_law_srp_women_excluded
 			modifier = {
 				conscription = -0.005
 				stability_factor = 0.01
@@ -2100,7 +2100,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_army_war_college
+			picture = srp_law_srp_women_support_roles
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_women_support_roles"
@@ -2125,7 +2125,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_infantry_bonus
+			picture = srp_law_srp_women_combat_roles
 			modifier = {
 				conscription = 0.0025
 			}
@@ -2158,7 +2158,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_manpower_bonus
+			picture = srp_law_srp_women_universal_service
 			modifier = {
 				conscription = 0.01
 				stability_factor = -0.03
@@ -2191,7 +2191,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_edu_public
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_edu_public"
@@ -2214,7 +2214,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_air_research
+			picture = srp_law_srp_edu_free_higher
 			modifier = {
 				research_speed_factor = 0.01
 				consumer_goods_expected_value = 0.01
@@ -2245,7 +2245,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_production_bonus
+			picture = srp_law_srp_edu_technical_priority
 			modifier = {
 				research_speed_factor = 0.02
 				production_factory_efficiency_gain_factor = 0.02
@@ -2280,7 +2280,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_manpower_bonus
+			picture = srp_law_srp_edu_schools_closed
 			modifier = {
 				conscription = 0.005
 				industrial_capacity_factory = 0.02
@@ -2314,7 +2314,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_constitutional_guarantees
+			picture = srp_law_srp_penal_rehabilitation
 			modifier = {
 				stability_factor = 0.01
 				consumer_goods_expected_value = 0.01
@@ -2340,7 +2340,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_secret_police
+			picture = srp_law_srp_penal_incarceration
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_penal_incarceration"
@@ -2368,7 +2368,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_exploit_mines
+			picture = srp_law_srp_penal_labour
 			modifier = {
 				industrial_capacity_factory = 0.01
 				stability_factor = -0.02
@@ -2400,7 +2400,7 @@ ideas = {
 			allowed = {
 				NOT = { is_full_parasite = yes }
 			}
-			picture = generic_reserve_divisions
+			picture = srp_law_srp_penal_battalions
 			modifier = {
 				conscription = 0.0025
 				army_org_factor = -0.02
@@ -2437,7 +2437,7 @@ ideas = {
 			allowed = {
 				is_full_parasite = yes
 			}
-			picture = generic_manpower_bonus
+			picture = srp_law_srp_relay_sparse
 			modifier = {
 				conscription = 0.01
 				army_org_factor = -0.05
@@ -2463,7 +2463,7 @@ ideas = {
 			allowed = {
 				is_full_parasite = yes
 			}
-			picture = generic_intel_bonus
+			picture = srp_law_srp_relay_even
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_relay_even"
@@ -2485,7 +2485,7 @@ ideas = {
 			allowed = {
 				is_full_parasite = yes
 			}
-			picture = generic_morale_bonus
+			picture = srp_law_srp_relay_dense
 			modifier = {
 				army_org_factor = 0.02
 				army_attack_factor = 0.01
@@ -2512,7 +2512,7 @@ ideas = {
 			allowed = {
 				is_full_parasite = yes
 			}
-			picture = generic_armor
+			picture = srp_law_srp_relay_saturated
 			modifier = {
 				army_org_factor = 0.04
 				army_attack_factor = 0.03
@@ -2547,7 +2547,7 @@ ideas = {
 			allowed = {
 				original_tag = IRS
 			}
-			picture = generic_research_bonus
+			picture = srp_law_srp_lineage_none
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_none"
@@ -2569,7 +2569,7 @@ ideas = {
 			allowed = {
 				original_tag = IRS
 			}
-			picture = generic_production_bonus
+			picture = srp_law_srp_lineage_iris
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_iris"
@@ -2592,7 +2592,7 @@ ideas = {
 			allowed = {
 				original_tag = IRS
 			}
-			picture = generic_exploit_mines
+			picture = srp_law_srp_lineage_vitreous
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_vitreous"
@@ -2615,7 +2615,7 @@ ideas = {
 			allowed = {
 				original_tag = IRS
 			}
-			picture = generic_fortify_the_borders
+			picture = srp_law_srp_lineage_tromos
 			modifier = { }
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|srp_lineage_tromos"

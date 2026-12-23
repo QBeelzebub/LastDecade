@@ -1,6 +1,6 @@
 
 EFH_dyadic_beckon_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_EFH_dyadic_beckon_mio
 
 	allowed = { original_tag = EFH }
 	available = {
@@ -21,7 +21,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_genome_core
 		name = EFH_dyadic_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_genome
 
 		position = { x = 2 y = 0 }
 
@@ -41,7 +41,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_coordinated_deployment
 		name = EFH_dyadic_coordinated_deployment
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_warplan
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_dyadic_genome_core
@@ -58,7 +58,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_shock_integration
 		name = EFH_dyadic_shock_integration
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_drive
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_dyadic_genome_core
@@ -75,7 +75,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_contained_cluster_seeding
 		name = EFH_dyadic_contained_cluster_seeding
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_biomass
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_dyadic_coordinated_deployment
@@ -101,7 +101,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_combat_strain_refinement
 		name = EFH_dyadic_combat_strain_refinement
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_h_refined
 
 		position = { x = 0 y = 1 }
 		relative_position_id = EFH_dyadic_shock_integration
@@ -128,7 +128,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_two_species_army
 		name = EFH_dyadic_two_species_army
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_accord
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_dyadic_contained_cluster_seeding
@@ -169,7 +169,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_t5a
 		name = EFH_dyadic_t5a
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_swap
 
 		position = { x = -1 y = 1 }
 		relative_position_id = EFH_dyadic_two_species_army
@@ -185,7 +185,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_t5b
 		name = EFH_dyadic_t5b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_cordon
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_dyadic_two_species_army
@@ -201,7 +201,7 @@ EFH_dyadic_beckon_mio = {
 	trait = {
 		token = EFH_dyadic_t6
 		name = EFH_dyadic_t6
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_doctrine
 
 		position = { x = 1 y = 1 }
 		relative_position_id = EFH_dyadic_t5a

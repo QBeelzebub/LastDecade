@@ -1,6 +1,6 @@
 on_actions = {
 
-	on_war = {
+	on_declare_war = {
 		effect = {
 			if = {
 				limit = {
@@ -9,10 +9,34 @@ on_actions = {
 				}
 				ROOT = {
 					SRP_consortium_eject_self_effect = yes
+					set_country_flag = { flag = SRP_consortium_barred value = 1 days = 365 }
 					country_event = { id = srp_consortium.3 }
 				}
 			}
 		}
 	}
 
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { has_country_flag = SRP_consortium_member }
+				if = {
+					limit = {
+						NOT = {
+							any_country = {
+								has_country_flag = SRP_consortium_member
+								has_country_flag = SRP_consortium_established
+							}
+						}
+					}
+					set_country_flag = SRP_consortium_established
+					set_variable = { global.SRP_consortium_chair = ROOT }
+				}
+				if = {
+					limit = { has_country_flag = SRP_consortium_established }
+					SRP_consortium_monthly_effect = yes
+				}
+			}
+		}
+	}
 }

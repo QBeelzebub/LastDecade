@@ -55,7 +55,6 @@ IRS_devourer_raiding_fleet = {
 	optional_taskforces = {
 		IRS_devourer_raiding_pack = 5
 		IRS_devourer_patrol_pack = 1
-		IRS_colossant_raiders = 1
 	}
 }
 
@@ -74,7 +73,7 @@ IRS_sea_control_fleet = {
 		IRS_colossant_patrol = 1
 	}
 	optional_taskforces = {
-		IRS_colossant_patrol = 3
+		IRS_colossant_patrol = 5
 		IRS_colossant_strike = 1
 	}
 }
@@ -82,12 +81,13 @@ IRS_sea_control_fleet = {
 IRS_battle_fleet = {
 	required_taskforces = {
 		IRS_colossant_strike = 1
-		IRS_devourer_patrol_pack = 1
+		IRS_colossant_patrol = 1
 	}
 	optional_taskforces = {
 		IRS_colossant_strike = 1
-		IRS_devourer_strike_pack = 2
-		IRS_devourer_patrol_pack = 3
+		IRS_colossant_patrol = 2
+		IRS_devourer_patrol_pack = 2
+		IRS_devourer_strike_pack = 1
 	}
 }
 
@@ -102,11 +102,12 @@ IRS_escort_fleet = {
 
 IRS_devourer_invasion_fleet = {
 	required_taskforces = {
-		IRS_devourer_invasion_escort = 1
+		IRS_colossant_line = 1
 	}
 	optional_taskforces = {
 		IRS_colossant_line = 1
+		IRS_colossant_patrol = 4
+		IRS_colossant_strike = 1
 		IRS_devourer_invasion_escort = 2
-		IRS_devourer_patrol_pack = 2
 	}
 }

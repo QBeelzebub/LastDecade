@@ -1,0 +1,28 @@
+on_actions = {
+
+	on_monthly_IRS = {
+		effect = { SRP_grow_living_walls = yes }
+	}
+
+	on_monthly_KNX = {
+		effect = { SRP_grow_living_walls = yes }
+	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { is_full_parasite = yes }
+					FROM.FROM = { has_state_flag = SRP_living_wall }
+				}
+				FROM.FROM = {
+					clr_state_flag = SRP_living_wall
+					if = {
+						limit = { bunker > 0 }
+						damage_building = { type = bunker damage = 10 }
+					}
+				}
+			}
+		}
+	}
+}

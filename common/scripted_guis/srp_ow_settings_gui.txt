@@ -1,0 +1,184 @@
+scripted_gui = {
+
+	srp_ow_settings_menu_btn = {
+		context_type = player_context
+		window_name = "srp_ow_settings_menu_btn_window"
+		parent_window_name = "ingamemenu"
+		ai_enabled = { always = no }
+
+		visible = { always = yes }
+
+		effects = {
+			ow_open_settings_btn_click = {
+				if = {
+					limit = { has_country_flag = srp_ow_settings_open }
+					clr_country_flag = srp_ow_settings_open
+				}
+				else = {
+					set_country_flag = srp_ow_settings_open
+				}
+			}
+		}
+	}
+
+	srp_ow_settings_panel = {
+		context_type = player_context
+		window_name = "srp_ow_settings_window"
+		ai_enabled = { always = no }
+
+		visible = { has_country_flag = srp_ow_settings_open }
+
+		effects = {
+			ow_btn_vignette_click = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = ow_set_vig_subtle }
+						NOT = { has_country_flag = ow_set_vig_off }
+					}
+					set_country_flag = ow_set_vig_subtle
+				}
+				else_if = {
+					limit = { has_country_flag = ow_set_vig_subtle }
+					clr_country_flag = ow_set_vig_subtle
+					set_country_flag = ow_set_vig_off
+				}
+				else = {
+					clr_country_flag = ow_set_vig_off
+				}
+			}
+
+			ow_btn_ost_click = {
+				if = {
+					limit = { has_country_flag = ow_set_ost_off }
+					clr_country_flag = ow_set_ost_off
+				}
+				else = {
+					set_country_flag = ow_set_ost_off
+				}
+			}
+
+			ow_btn_stingers_click = {
+				if = {
+					limit = { has_country_flag = ow_set_stingers_off }
+					clr_country_flag = ow_set_stingers_off
+				}
+				else = {
+					set_country_flag = ow_set_stingers_off
+				}
+			}
+
+			ow_btn_combat_reports_click = {
+				if = {
+					limit = { has_country_flag = ow_set_combat_reports_off }
+					clr_country_flag = ow_set_combat_reports_off
+				}
+				else = {
+					set_country_flag = ow_set_combat_reports_off
+				}
+			}
+
+			ow_btn_infest_warn_click = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = ow_set_infest_warn_crit }
+						NOT = { has_country_flag = ow_set_infest_warn_off }
+					}
+					set_country_flag = ow_set_infest_warn_crit
+				}
+				else_if = {
+					limit = { has_country_flag = ow_set_infest_warn_crit }
+					clr_country_flag = ow_set_infest_warn_crit
+					set_country_flag = ow_set_infest_warn_off
+				}
+				else = {
+					clr_country_flag = ow_set_infest_warn_off
+				}
+			}
+
+			ow_btn_law_remind_click = {
+				if = {
+					limit = { has_country_flag = ow_set_law_remind_off }
+					clr_country_flag = ow_set_law_remind_off
+				}
+				else = {
+					set_country_flag = ow_set_law_remind_off
+				}
+			}
+
+			ow_btn_ui_theme_click = {
+				if = {
+					limit = { has_country_flag = ow_set_ui_neutral }
+					clr_country_flag = ow_set_ui_neutral
+				}
+				else = {
+					set_country_flag = ow_set_ui_neutral
+				}
+			}
+
+			ow_btn_globe_click = {
+				if = {
+					limit = { has_country_flag = ow_set_globe_hidden }
+					clr_country_flag = ow_set_globe_hidden
+				}
+				else = {
+					set_country_flag = ow_set_globe_hidden
+				}
+			}
+
+			ow_btn_ring_click = {
+				if = {
+					limit = { has_country_flag = ow_set_ring_hidden }
+					clr_country_flag = ow_set_ring_hidden
+				}
+				else = {
+					set_country_flag = ow_set_ring_hidden
+				}
+			}
+
+			ow_btn_close_click = {
+				clr_country_flag = srp_ow_settings_open
+			}
+		}
+	}
+
+	srp_ow_dread_vignette_1 = {
+		context_type = player_context
+		window_name = "srp_dread_vignette_1_window"
+		ai_enabled = { always = no }
+
+		visible = {
+			NOT = { has_country_flag = ow_set_vig_off }
+			OR = {
+				has_country_flag = ow_set_vig_subtle
+				IRS = { NOT = { has_country_flag = IRS_phase_1_active } }
+			}
+		}
+	}
+
+	srp_ow_dread_vignette_2 = {
+		context_type = player_context
+		window_name = "srp_dread_vignette_2_window"
+		ai_enabled = { always = no }
+
+		visible = {
+			NOT = { has_country_flag = ow_set_vig_off }
+			NOT = { has_country_flag = ow_set_vig_subtle }
+			IRS = {
+				has_country_flag = IRS_phase_1_active
+				NOT = { has_country_flag = IRS_phase_3_active }
+			}
+		}
+	}
+
+	srp_ow_dread_vignette_3 = {
+		context_type = player_context
+		window_name = "srp_dread_vignette_3_window"
+		ai_enabled = { always = no }
+
+		visible = {
+			NOT = { has_country_flag = ow_set_vig_off }
+			NOT = { has_country_flag = ow_set_vig_subtle }
+			IRS = { has_country_flag = IRS_phase_3_active }
+		}
+	}
+}

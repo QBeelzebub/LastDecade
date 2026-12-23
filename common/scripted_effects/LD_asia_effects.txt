@@ -1,0 +1,200 @@
+
+LDA_china_tick = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_1_fired }
+			date > 2021.3.1
+			date < 2022.1.1
+		}
+		set_country_flag = LDA_1_fired
+		log = "LDASIA|ldasia.1|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.1 days = 5 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_2_fired }
+			date > 2022.3.1
+			has_country_flag = LDA_state_cover_flag
+		}
+		set_country_flag = LDA_2_fired
+		log = "LDASIA|ldasia.2|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.2 days = 9 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_3_fired }
+			date > 2022.3.1
+			has_country_flag = LDA_western_freight_flag
+		}
+		set_country_flag = LDA_3_fired
+		log = "LDASIA|ldasia.3|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.3 days = 12 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_4_fired }
+			date > 2022.3.1
+			has_country_flag = LDA_quiet_yards_flag
+		}
+		set_country_flag = LDA_4_fired
+		log = "LDASIA|ldasia.4|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.4 days = 7 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_5_fired }
+			date > 2021.6.1
+			date < 2024.1.1
+			335 = { controller = { is_full_parasite = yes } }
+			OR = {
+				has_war_with = IRS
+				has_war_with = TET
+			}
+		}
+		set_country_flag = LDA_5_fired
+		log = "LDASIA|ldasia.5|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.5 days = 4 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_7_fired }
+			date > 2022.1.31
+			date < 2024.1.1
+		}
+		set_country_flag = LDA_7_fired
+		log = "LDASIA|ldasia.7|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.7 days = 3 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_8_fired }
+			date > 2022.12.31
+			date < 2023.1.15
+			has_country_flag = LDA_7_fired
+		}
+		set_country_flag = LDA_8_fired
+		log = "LDASIA|ldasia.8|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.8 days = 11 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_9_fired }
+			date > 2022.5.31
+			date < 2024.1.1
+			OR = {
+				has_war_with = IRS
+				has_war_with = TET
+			}
+		}
+		set_country_flag = LDA_9_fired
+		log = "LDASIA|ldasia.9|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.9 days = 8 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_10_fired }
+			date > 2022.8.31
+			date < 2024.1.1
+			has_country_flag = LDA_9_fired
+			is_in_faction_with = EFH
+			has_war_with = IRS
+		}
+		set_country_flag = LDA_10_fired
+		log = "LDASIA|ldasia.10|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.10 days = 6 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_11_fired }
+			date > 2023.11.30
+			date < 2024.1.15
+		}
+		set_country_flag = LDA_11_fired
+		LDA_count_lost_ground = yes
+		log = "LDASIA|ldasia.11|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.11 days = 10 }
+	}
+}
+
+LDA_india_tick = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_21_fired }
+			date > 2021.3.31
+			date < 2022.3.1
+		}
+		set_country_flag = LDA_21_fired
+		log = "LDASIA|ldasia.21|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.21 days = 5 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_22_fired }
+			date < 2024.1.1
+			ARU = {
+				exists = yes
+				has_war_with = IRS
+				has_capitulated = no
+			}
+		}
+		set_country_flag = LDA_22_fired
+		log = "LDASIA|ldasia.22|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.22 days = 9 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_24_fired }
+			date > 2021.6.1
+			date < 2024.1.1
+			335 = { controller = { is_full_parasite = yes } }
+		}
+		set_country_flag = LDA_24_fired
+		log = "LDASIA|ldasia.24|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.24 days = 12 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = LDA_25_fired }
+			date > 2023.5.31
+			date < 2023.8.1
+		}
+		set_country_flag = LDA_25_fired
+		log = "LDASIA|ldasia.25|[This.GetTag]|[GetDateText]"
+		country_event = { id = ldasia.25 days = 7 }
+	}
+}
+
+LDA_count_lost_ground = {
+	set_variable = { LDA_lost_ground = 0 }
+	every_state = {
+		limit = {
+			is_core_of = CHN
+			controller = { is_full_parasite = yes }
+		}
+		CHN = { add_to_variable = { LDA_lost_ground = 1 } }
+	}
+}
+
+LDA_test_all = {
+	if = {
+		limit = { original_tag = CHN }
+		LDA_count_lost_ground = yes
+		country_event = { id = ldasia.1 }
+		country_event = { id = ldasia.2 }
+		country_event = { id = ldasia.3 }
+		country_event = { id = ldasia.4 }
+		country_event = { id = ldasia.5 }
+		country_event = { id = ldasia.7 }
+		country_event = { id = ldasia.8 }
+		country_event = { id = ldasia.9 }
+		country_event = { id = ldasia.10 }
+		country_event = { id = ldasia.11 }
+	}
+	else_if = {
+		limit = { original_tag = IND }
+		country_event = { id = ldasia.21 }
+		country_event = { id = ldasia.22 }
+		country_event = { id = ldasia.24 }
+		country_event = { id = ldasia.25 }
+	}
+}

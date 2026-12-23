@@ -75,7 +75,7 @@ technologies = {
 
 		enable_building = {
 			building = srp_fabrication_yard
-			level = 4
+			level = 3
 		}
 
 		path = {
@@ -99,6 +99,10 @@ technologies = {
 
 		categories = { srp_industry_tech srp_construction_tech }
 
+		enable_building = {
+			building = srp_fabrication_yard
+			level = 4
+		}
 		industrial_capacity_factory = 0.06
 		production_speed_buildings_factor = 0.08
 		global_building_slots = 1
@@ -125,6 +129,10 @@ technologies = {
 
 		categories = { srp_industry_tech srp_construction_tech }
 
+		enable_building = {
+			building = srp_underground_factory
+			level = 3
+		}
 		industrial_capacity_factory = 0.16
 		consumer_goods_factor = -0.03
 		production_speed_buildings_factor = 0.17
@@ -156,6 +164,19 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
+		on_research_complete = {
+			custom_effect_tooltip = srp_precision_mfg_tt
+			hidden_effect = {
+				random_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+						free_building_slots = { building = arms_factory size > 0 }
+					}
+					add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+				}
+			}
+		}
+
 		ai_will_do = {
 			base = 2
 		}
@@ -173,6 +194,10 @@ technologies = {
 
 		categories = { srp_industry_tech }
 
+		enable_building = {
+			building = srp_lights_out_factory
+			level = 1
+		}
 		industrial_capacity_factory = 0.10
 		consumer_goods_factor = -0.01
 
@@ -197,6 +222,10 @@ technologies = {
 
 		categories = { srp_industry_tech }
 
+		enable_building = {
+			building = srp_lights_out_factory
+			level = 2
+		}
 		industrial_capacity_factory = 0.22
 		consumer_goods_factor = -0.04
 		production_speed_buildings_factor = 0.05
@@ -257,7 +286,7 @@ technologies = {
 
 		enable_building = {
 			building = srp_distribution_hub
-			level = 4
+			level = 3
 		}
 
 		path = {
@@ -281,6 +310,10 @@ technologies = {
 
 		categories = { srp_industry_tech }
 
+		enable_building = {
+			building = srp_distribution_hub
+			level = 4
+		}
 		land_reinforce_rate = 0.09
 		supply_node_range = 0.16
 		out_of_supply_factor = -0.11
@@ -302,7 +335,7 @@ technologies = {
 			position = { x = 6 y = 8 }
 		}
 
-		categories = { srp_industry_tech }
+		categories = { srp_industry_tech nuclear }
 
 		enable_building = {
 			building = srp_fissile_extractor
@@ -350,7 +383,7 @@ technologies = {
 			position = { x = 6 y = 10 }
 		}
 
-		categories = { srp_industry_tech }
+		categories = { srp_industry_tech nuclear }
 
 		enable_building = {
 			building = srp_fissile_extractor
@@ -385,7 +418,7 @@ technologies = {
 			position = { x = 6 y = 18 }
 		}
 
-		categories = { srp_industry_tech }
+		categories = { srp_industry_tech nuclear }
 
 		enable_building = {
 			building = srp_fissile_extractor
@@ -409,18 +442,18 @@ technologies = {
 	srp_fusion_reactor_1 = {
 		allow = { NOT = { is_full_parasite = yes } }
 		research_cost = 2.0
-		start_year = 2022
+		start_year = 2023
 
 		folder = {
 			name = industry_folder
 			position = { x = 8 y = 10 }
 		}
 
-		categories = { srp_industry_tech }
+		categories = { srp_industry_tech nuclear }
 
 		enable_building = {
 			building = srp_fusion_reactor
-			level = 5
+			level = 3
 		}
 		production_speed_srp_fusion_reactor_factor = 0.10
 		industrial_capacity_factory = 0.02
@@ -437,7 +470,7 @@ technologies = {
 
 	srp_fusion_reactor_2 = {
 		allow = { NOT = { is_full_parasite = yes } }
-		research_cost = 2.5
+		research_cost = 3.0
 		start_year = 2023
 
 		folder = {
@@ -445,38 +478,20 @@ technologies = {
 			position = { x = 8 y = 12 }
 		}
 
-		categories = { srp_industry_tech }
+		categories = { srp_industry_tech nuclear }
 
-		production_speed_srp_fusion_reactor_factor = 0.15
-
-		path = {
-			leads_to_tech = srp_fusion_reactor_3
-			research_cost_coeff = 1
+		enable_building = {
+			building = srp_fusion_reactor
+			level = 5
 		}
-
-		ai_will_do = {
-			base = 2
-		}
-	}
-
-	srp_fusion_reactor_3 = {
-		allow = { NOT = { is_full_parasite = yes } }
-		research_cost = 3.0
-		start_year = 2023
-		folder = {
-			name = industry_folder
-			position = { x = 8 y = 14 }
-		}
-
-		categories = { srp_industry_tech }
-
-		production_speed_srp_fusion_reactor_factor = 0.20
+		production_speed_srp_fusion_reactor_factor = 0.35
 		industrial_capacity_factory = 0.04
 
 		ai_will_do = {
 			base = 2
 		}
 	}
+
 
 	srp_synthetic_fuel = {
 		allow = { NOT = { is_full_parasite = yes } }

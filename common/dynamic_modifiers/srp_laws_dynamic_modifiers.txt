@@ -165,3 +165,13 @@ srp_law_srp_relay_density_dm = {
 srp_law_srp_lineage_priority_dm = {
 	enable = { always = yes }
 }
+
+srp_crisis_strain_dm = {
+	enable = { always = yes }
+	stability_factor = srp_crisis_strain
+}
+
+srp_crisis_held_dm = {
+	enable = { always = yes }
+	stability_factor = srp_crisis_held
+}

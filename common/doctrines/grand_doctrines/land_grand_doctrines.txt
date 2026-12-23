@@ -3,11 +3,20 @@ ld_contact_warfare = {
 	name = LD_GRAND_DOCTRINE_CONTACT_WARFARE
 	description = LD_GRAND_DOCTRINE_CONTACT_WARFARE_DESC
 	icon = GFX_mobile_warfare_medium
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
 	xp_cost = 100
 	xp_type = army
-	ai_will_do = { base = 1 }
+	ai_will_do = {
+		base = 1
+		modifier = { add = 4 original_tag = CHN }
+	}
 	tracks = { infantry combat_support armor operations }
 	category_all_infantry = { soft_attack = 0.05 max_organisation = 3 }
 	planning_speed = 0.15
@@ -26,11 +35,22 @@ ld_containment_warfare = {
 	name = LD_GRAND_DOCTRINE_CONTAINMENT_WARFARE
 	description = LD_GRAND_DOCTRINE_CONTAINMENT_WARFARE_DESC
 	icon = GFX_prepared_defense_medium
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
 	xp_cost = 100
 	xp_type = army
-	ai_will_do = { base = 2 }
+	ai_will_do = {
+		base = 2
+		modifier = { add = 3 original_tag = IND }
+		modifier = { add = 3 original_tag = ARU }
+		modifier = { add = 3 original_tag = AFR }
+	}
 	tracks = { infantry combat_support armor operations }
 	category_all_infantry = { defense = 0.10 }
 	max_dig_in_factor = 0.10
@@ -50,7 +70,13 @@ ld_mobile_burn_doctrine = {
 	name = LD_GRAND_DOCTRINE_MOBILE_BURN_DOCTRINE
 	description = LD_GRAND_DOCTRINE_MOBILE_BURN_DOCTRINE_DESC
 	icon = GFX_mechanised_offensive_medium
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
 	xp_cost = 100
 	xp_type = army
@@ -77,7 +103,10 @@ ld_last_urban_network = {
 	visible = { NOT = { is_full_parasite = yes } }
 	xp_cost = 100
 	xp_type = army
-	ai_will_do = { base = 1 }
+	ai_will_do = {
+		base = 1
+		modifier = { add = 4 original_tag = JAP }
+	}
 	tracks = { infantry combat_support armor operations }
 	category_all_infantry = { defense = 0.05 max_organisation = 5 }
 	max_planning = 0.10
@@ -101,7 +130,13 @@ ld_combined_arms_maneuver = {
 	visible = { NOT = { is_full_parasite = yes } }
 	xp_cost = 100
 	xp_type = army
-	ai_will_do = { base = 1 }
+	ai_will_do = {
+		base = 1
+		modifier = { add = 4 original_tag = EFH }
+		modifier = { add = 2 original_tag = IND }
+		modifier = { add = 2 original_tag = ARU }
+		modifier = { add = 2 original_tag = AFR }
+	}
 	tracks = { infantry combat_support armor operations }
 	category_tanks = { breakthrough = 0.10 }
 	army_speed_factor = 0.08
@@ -125,11 +160,15 @@ ld_precision_strike_group = {
 	visible = { NOT = { is_full_parasite = yes } }
 	xp_cost = 100
 	xp_type = army
-	ai_will_do = { base = 1 }
+	ai_will_do = {
+		base = 1
+		modifier = { add = 4 original_tag = USA }
+		modifier = { add = 2 original_tag = CHN }
+	}
 	tracks = { infantry combat_support armor operations }
 	category_line_artillery = { soft_attack = 0.10 }
 	planning_speed = 0.10
-	max_planning = 5
+	max_planning = 0.05
 	enable_tactic = tactic_barrage
 	milestones = {
 		{ coordination_bonus = 0.05 enable_tactic = tactic_overwhelming_fire }
@@ -144,7 +183,7 @@ ld_parasite_tide = {
 	folder = land
 	name = LD_GRAND_DOCTRINE_PARASITE_TIDE
 	description = LD_GRAND_DOCTRINE_PARASITE_TIDE_DESC
-	icon = GFX_mobile_warfare_medium
+	icon = GFX_ld_parasite_tide_medium
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	xp_cost = 100
@@ -167,7 +206,7 @@ ld_parasite_few = {
 	folder = land
 	name = LD_GRAND_DOCTRINE_PARASITE_FEW
 	description = LD_GRAND_DOCTRINE_PARASITE_FEW_DESC
-	icon = GFX_prepared_defense_medium
+	icon = GFX_ld_parasite_few_medium
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	xp_cost = 100
@@ -189,7 +228,7 @@ ld_parasite_network = {
 	folder = land
 	name = LD_GRAND_DOCTRINE_PARASITE_NETWORK
 	description = LD_GRAND_DOCTRINE_PARASITE_NETWORK_DESC
-	icon = GFX_grand_battle_plan_medium
+	icon = GFX_ld_parasite_network_medium
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	xp_cost = 100

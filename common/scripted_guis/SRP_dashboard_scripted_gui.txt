@@ -8,28 +8,6 @@ scripted_gui = {
 			NOT = { is_full_parasite = yes }
 		}
 
-		triggers = {
-			SRP_fold_home_on_visible = { NOT = { has_country_flag = SRP_ui_hide_home } }
-			SRP_fold_home_off_visible = { has_country_flag = SRP_ui_hide_home }
-			SRP_fold_standoff_on_visible = { OR = { original_tag = EFH original_tag = USA } NOT = { has_country_flag = SRP_ui_hide_standoff } }
-			SRP_fold_standoff_off_visible = { OR = { original_tag = EFH original_tag = USA } has_country_flag = SRP_ui_hide_standoff }
-			SRP_fold_containment_on_visible = { NOT = { has_country_flag = SRP_ui_hide_containment } }
-			SRP_fold_containment_off_visible = { has_country_flag = SRP_ui_hide_containment }
-			SRP_fold_abroad_on_visible = { OR = { original_tag = EFH original_tag = USA } NOT = { has_country_flag = SRP_ui_hide_abroad } }
-			SRP_fold_abroad_off_visible = { OR = { original_tag = EFH original_tag = USA } has_country_flag = SRP_ui_hide_abroad }
-		}
-
-		effects = {
-			SRP_fold_home_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_home } }
-			SRP_fold_home_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_home } }
-			SRP_fold_standoff_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_standoff } }
-			SRP_fold_standoff_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_standoff } }
-			SRP_fold_containment_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_containment } }
-			SRP_fold_containment_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_containment } }
-			SRP_fold_abroad_on_click = { hidden_effect = { set_country_flag = SRP_ui_hide_abroad } }
-			SRP_fold_abroad_off_click = { hidden_effect = { clr_country_flag = SRP_ui_hide_abroad } }
-		}
-
 		ai_enabled = { always = no }
 	}
 

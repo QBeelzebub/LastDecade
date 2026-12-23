@@ -196,14 +196,14 @@ srp_law_shown_controlled_burns_doctrine = {
 }
 srp_law_req_chemical_suppression_doctrine = {
 	has_tech = srp_chemical_suppression
-	check_variable = { public_panic > 149 }
+	check_variable = { public_panic > 199 }
 }
 srp_law_shown_chemical_suppression_doctrine = {
 	NOT = { is_full_parasite = yes }
 }
 srp_law_req_dirty_bomb_doctrine = {
 	has_tech = srp_rtg_program
-	check_variable = { public_panic > 299 }
+	check_variable = { public_panic > 399 }
 }
 srp_law_shown_dirty_bomb_doctrine = {
 	NOT = { is_full_parasite = yes }
@@ -1215,12 +1215,190 @@ srp_cab_hab_director_free = {
 srp_cab_hab_staff_free = {
 	check_variable = { srp_cab_hab_staff_count < 4 }
 }
-srp_cab_is_seated_EFH_reinhard_voss_hab = {
-	has_country_flag = srp_cab_EFH_reinhard_voss_hab_seated
-}
 srp_cab_is_seated_EFH_ashley_woods_hab = {
 	has_country_flag = srp_cab_EFH_ashley_woods_hab_seated
 }
+srp_cab_cand_ok_EFH_ashley_woods_hab = {
+	always = yes
+}
+srp_cab_avail_EFH_ashley_woods_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_ashley_woods_hab = yes
+}
+srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = {
+	has_country_flag = srp_cab_EFH_pieter_vandenbroucke_hab_seated
+}
+srp_cab_cand_ok_EFH_pieter_vandenbroucke_hab = {
+	always = yes
+}
+srp_cab_avail_EFH_pieter_vandenbroucke_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_pieter_vandenbroucke_hab = yes
+}
+srp_cab_is_seated_EFH_theo_bremner_hab = {
+	has_country_flag = srp_cab_EFH_theo_bremner_hab_seated
+}
+srp_cab_cand_ok_EFH_theo_bremner_hab = {
+	always = no
+}
+srp_cab_avail_EFH_theo_bremner_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_theo_bremner_hab = yes
+}
+srp_cab_is_seated_EFH_henrik_berg_hab = {
+	has_country_flag = srp_cab_EFH_henrik_berg_hab_seated
+}
+srp_cab_cand_ok_EFH_henrik_berg_hab = {
+	always = no
+}
+srp_cab_avail_EFH_henrik_berg_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_henrik_berg_hab = yes
+}
+srp_cab_is_seated_EFH_felix_brandt_hab = {
+	has_country_flag = srp_cab_EFH_felix_brandt_hab_seated
+}
+srp_cab_cand_ok_EFH_felix_brandt_hab = {
+	always = no
+}
+srp_cab_avail_EFH_felix_brandt_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_felix_brandt_hab = yes
+}
+srp_cab_is_seated_EFH_jana_hofmeister_hab = {
+	has_country_flag = srp_cab_EFH_jana_hofmeister_hab_seated
+}
+srp_cab_cand_ok_EFH_jana_hofmeister_hab = {
+	always = no
+}
+srp_cab_avail_EFH_jana_hofmeister_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_jana_hofmeister_hab = yes
+}
+srp_cab_is_seated_EFH_tobias_ernst_hab = {
+	has_country_flag = srp_cab_EFH_tobias_ernst_hab_seated
+}
+srp_cab_cand_ok_EFH_tobias_ernst_hab = {
+	always = no
+}
+srp_cab_avail_EFH_tobias_ernst_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_tobias_ernst_hab = yes
+}
+srp_cab_is_seated_EFH_claudia_wendt_hab = {
+	has_country_flag = srp_cab_EFH_claudia_wendt_hab_seated
+}
+srp_cab_cand_ok_EFH_claudia_wendt_hab = {
+	always = no
+}
+srp_cab_avail_EFH_claudia_wendt_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_claudia_wendt_hab = yes
+}
+srp_cab_is_seated_EFH_nilay_ozturk_hab = {
+	has_country_flag = srp_cab_EFH_nilay_ozturk_hab_seated
+}
+srp_cab_cand_ok_EFH_nilay_ozturk_hab = {
+	always = no
+}
+srp_cab_avail_EFH_nilay_ozturk_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_nilay_ozturk_hab = yes
+}
+srp_cab_is_seated_EFH_marta_kowalczyk_hab = {
+	has_country_flag = srp_cab_EFH_marta_kowalczyk_hab_seated
+}
+srp_cab_cand_ok_EFH_marta_kowalczyk_hab = {
+	always = no
+}
+srp_cab_avail_EFH_marta_kowalczyk_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_marta_kowalczyk_hab = yes
+}
+srp_cab_is_seated_EFH_lena_bruckner_hab = {
+	has_country_flag = srp_cab_EFH_lena_bruckner_hab_seated
+}
+srp_cab_cand_ok_EFH_lena_bruckner_hab = {
+	always = no
+}
+srp_cab_avail_EFH_lena_bruckner_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_lena_bruckner_hab = yes
+}
+srp_cab_is_seated_EFH_sebastian_haas_hab = {
+	has_country_flag = srp_cab_EFH_sebastian_haas_hab_seated
+}
+srp_cab_cand_ok_EFH_sebastian_haas_hab = {
+	always = no
+}
+srp_cab_avail_EFH_sebastian_haas_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_sebastian_haas_hab = yes
+}
+srp_cab_is_seated_EFH_monika_weber_hab = {
+	has_country_flag = srp_cab_EFH_monika_weber_hab_seated
+}
+srp_cab_cand_ok_EFH_monika_weber_hab = {
+	always = no
+}
+srp_cab_avail_EFH_monika_weber_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_monika_weber_hab = yes
+}
+srp_cab_is_seated_EFH_lukas_brandt_hab = {
+	has_country_flag = srp_cab_EFH_lukas_brandt_hab_seated
+}
+srp_cab_cand_ok_EFH_lukas_brandt_hab = {
+	always = no
+}
+srp_cab_avail_EFH_lukas_brandt_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_lukas_brandt_hab = yes
+}
+srp_cab_is_seated_EFH_agnieszka_zielinska_hab = {
+	has_country_flag = srp_cab_EFH_agnieszka_zielinska_hab_seated
+}
+srp_cab_cand_ok_EFH_agnieszka_zielinska_hab = {
+	always = no
+}
+srp_cab_avail_EFH_agnieszka_zielinska_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_agnieszka_zielinska_hab = yes
+}
+srp_cab_is_seated_EFH_petra_lindner_hab = {
+	has_country_flag = srp_cab_EFH_petra_lindner_hab_seated
+}
+srp_cab_cand_ok_EFH_petra_lindner_hab = {
+	always = no
+}
+srp_cab_avail_EFH_petra_lindner_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_petra_lindner_hab = yes
+}
 srp_cab_is_seated_EFH_matthias_kroger_hab = {
 	has_country_flag = srp_cab_EFH_matthias_kroger_hab_seated
+}
+srp_cab_cand_ok_EFH_matthias_kroger_hab = {
+	always = yes
+}
+srp_cab_avail_EFH_matthias_kroger_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_matthias_kroger_hab = yes
 }

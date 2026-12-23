@@ -63,9 +63,15 @@ ld_devourer_hunting_groups = {
 	icon = GFX_integrated_convoy_defence_medium
 	xp_cost = 100
 	xp_type = navy
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	naval_detection = 0.10
 	rewards = {
 		ld_littoral_sonar_pickets = { convoy_escort_efficiency = 0.05 }
@@ -182,10 +188,10 @@ ld_submarine_strike_group = {
 	available = { NOT = { is_full_parasite = yes } }
 	visible = { NOT = { is_full_parasite = yes } }
 	ai_will_do = { base = 1 }
-	naval_strike_targetting_factor = 0.08
+	navy_submarine_attack_factor = 0.08
 	convoy_raiding_efficiency_factor = 0.08
 	rewards = {
-		ld_slcm_salvo_doctrine = { naval_strike_targetting_factor = 0.08 }
+		ld_slcm_salvo_doctrine = { navy_submarine_attack_factor = 0.08 }
 		ld_submarine_coordination_protocol = { submarine = { max_organisation = 5 } }
 		ld_littoral_strike_windows_naval = { naval_torpedo_reveal_chance_factor = -0.05 }
 		ld_launch_and_evade = { strike_force_movement_org_loss = -0.10 }
@@ -222,10 +228,10 @@ ld_anti_surface_interdiction = {
 	available = { NOT = { is_full_parasite = yes } }
 	visible = { NOT = { is_full_parasite = yes } }
 	ai_will_do = { base = 1 }
-	naval_strike_targetting_factor = 0.06
+	naval_torpedo_hit_chance_factor = 0.06
 	navy_screen_attack_factor = 0.05
 	rewards = {
-		ld_surface_torpedo_attack = { naval_strike_targetting_factor = 0.06 }
+		ld_surface_torpedo_attack = { naval_torpedo_hit_chance_factor = 0.06 }
 		ld_anti_ship_missile_screen = { navy_screen_attack_factor = 0.05 }
 		ld_frigate_intercept_doctrine = { strike_force_movement_org_loss = -0.08 }
 		ld_sea_skimmer_engagement = { navy_anti_air_attack_factor = 0.05 }
@@ -286,7 +292,7 @@ ld_surface_action_group = {
 	strike_force_movement_org_loss = -0.10
 	rewards = {
 		ld_surface_strike_concentration = { navy_capital_ship_attack_factor = 0.08 }
-		ld_capital_ship_torpedo_doctrine = { naval_strike_targetting_factor = 0.06 }
+		ld_capital_ship_torpedo_doctrine = { naval_torpedo_hit_chance_factor = 0.06 }
 		ld_fleet_crossing_the_t = { battleship = { max_organisation = 5 } }
 		ld_surface_command_doctrine = { max_command_power = 15 }
 	}
@@ -302,10 +308,10 @@ ld_ship_launched_strike = {
 	available = { NOT = { is_full_parasite = yes } }
 	visible = { NOT = { is_full_parasite = yes } }
 	ai_will_do = { base = 1 }
-	naval_strike_targetting_factor = 0.10
+	navy_capital_ship_attack_factor = 0.08
 	navy_capital_ship_defence_factor = 0.05
 	rewards = {
-		ld_cruise_missile_salvo_doctrine = { naval_strike_targetting_factor = 0.10 }
+		ld_cruise_missile_salvo_doctrine = { navy_capital_ship_attack_factor = 0.08 }
 		ld_layered_strike_planning = { navy_capital_ship_attack_factor = 0.05 }
 		ld_shipboard_targeting_integration = { sortie_efficiency = 0.05 }
 		ld_land_attack_cruise_doctrine = { strike_force_movement_org_loss = -0.10 }
@@ -317,7 +323,7 @@ ld_parasite_deep_hunt = {
 	track = submarines
 	name = LD_SUBDOCTRINE_PARASITE_DEEP_HUNT
 	description = LD_SUBDOCTRINE_PARASITE_DEEP_HUNT_DESC
-	icon = GFX_submarine_operations_bs_medium
+	icon = GFX_ld_parasite_deep_hunt_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
@@ -337,56 +343,57 @@ ld_parasite_abyssal_ambush_ops = {
 	track = submarines
 	name = LD_SUBDOCTRINE_PARASITE_ABYSSAL_AMBUSH_OPS
 	description = LD_SUBDOCTRINE_PARASITE_ABYSSAL_AMBUSH_OPS_DESC
-	icon = GFX_undersea_blockade_bs_medium
+	icon = GFX_ld_parasite_abyssal_ambush_ops_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	ai_will_do = { base = 1 }
 	convoy_raiding_efficiency_factor = 0.10
-	submarine = { surface_detection = 0.05 }
+	devourer_submarine = { surface_detection = 0.05 }
+	abyssant_submarine = { surface_detection = 0.05 }
 	rewards = {
 		ld_parasite_silent_approach = { naval_torpedo_reveal_chance_factor = -0.05 }
-		ld_parasite_deep_wait = { submarine = { max_organisation = 5 } }
+		ld_parasite_deep_wait = { devourer_submarine = { max_organisation = 5 } abyssant_submarine = { max_organisation = 5 } }
 		ld_parasite_ambush_timing = { naval_detection = 0.05 }
 		ld_parasite_convoy_targeting = { submarine_attack = 0.05 }
 	}
 }
 
 ld_parasite_river_screen = {
-	track = screens
+	track = parasite_shoals
 	name = LD_SUBDOCTRINE_PARASITE_RIVER_SCREEN
 	description = LD_SUBDOCTRINE_PARASITE_RIVER_SCREEN_DESC
-	icon = GFX_integrated_convoy_defence_medium
+	icon = GFX_ld_parasite_river_screen_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	ai_will_do = { base = 2 }
 	naval_detection = 0.05
-	sortie_efficiency = 0.08
+	naval_speed_factor = 0.08
 	rewards = {
-		ld_parasite_channel_advance = { naval_strike_targetting_factor = 0.05 }
-		ld_parasite_inland_push = { sortie_efficiency = 0.08 }
+		ld_parasite_channel_advance = { navy_submarine_attack_factor = 0.05 }
+		ld_parasite_inland_push = { naval_speed_factor = 0.08 }
 		ld_parasite_screen_contact = { naval_detection = 0.05 }
 		ld_parasite_river_picket = { navy_anti_air_attack_factor = 0.05 }
 	}
 }
 
 ld_parasite_coastal_swarm_ops = {
-	track = screens
+	track = parasite_shoals
 	name = LD_SUBDOCTRINE_PARASITE_COASTAL_SWARM_OPS
 	description = LD_SUBDOCTRINE_PARASITE_COASTAL_SWARM_OPS_DESC
-	icon = GFX_convoy_escorts_bs_medium
+	icon = GFX_ld_parasite_coastal_swarm_ops_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	ai_will_do = { base = 1 }
-	mines_planting_by_fleets_factor = 0.10
+	navy_submarine_defence_factor = 0.10
 	naval_detection = 0.05
 	rewards = {
-		ld_parasite_mine_dispersal = { mines_planting_by_fleets_factor = 0.10 }
+		ld_parasite_mine_dispersal = { navy_visibility = -0.05 }
 		ld_parasite_coastal_detection = { naval_detection = 0.05 }
 		ld_parasite_approach_denial = { naval_torpedo_reveal_chance_factor = -0.05 }
 		ld_parasite_swarm_screen = { navy_anti_air_attack_factor = 0.05 }
@@ -394,41 +401,41 @@ ld_parasite_coastal_swarm_ops = {
 }
 
 ld_parasite_flying_carrier_assault = {
-	track = carriers
+	track = parasite_landings
 	name = LD_SUBDOCTRINE_PARASITE_FLYING_CARRIER_ASSAULT
 	description = LD_SUBDOCTRINE_PARASITE_FLYING_CARRIER_ASSAULT_DESC
-	icon = GFX_floating_airfield_bs_medium
+	icon = GFX_ld_parasite_flying_carrier_assault_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	ai_will_do = { base = 2 }
-	sortie_efficiency = 0.15
-	carrier = { max_organisation = 10 }
+	naval_invasion_prep_speed = 0.15
+	amphibious_invasion = 0.10
 	rewards = {
-		ld_parasite_carrier_timing = { sortie_efficiency = 0.10 }
-		ld_parasite_payload_dispersal = { naval_strike_targetting_factor = 0.08 }
-		ld_parasite_carrier_agility = { navy_carrier_air_agility_factor = 0.05 }
+		ld_parasite_carrier_timing = { naval_invasion_prep_speed = 0.10 }
+		ld_parasite_payload_dispersal = { amphibious_invasion = 0.08 }
+		ld_parasite_carrier_agility = { naval_speed_factor = 0.05 }
 		ld_parasite_assault_wave_spacing = { strike_force_movement_org_loss = -0.10 }
 	}
 }
 
 ld_parasite_carrier_drop_doctrine = {
-	track = carriers
+	track = parasite_landings
 	name = LD_SUBDOCTRINE_PARASITE_CARRIER_DROP_DOCTRINE
 	description = LD_SUBDOCTRINE_PARASITE_CARRIER_DROP_DOCTRINE_DESC
-	icon = GFX_subsidiary_carrier_role_ti_medium
+	icon = GFX_ld_parasite_carrier_drop_doctrine_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	ai_will_do = { base = 1 }
-	navy_carrier_air_agility_factor = 0.05
-	naval_strike_targetting_factor = 0.05
+	naval_invasion_prep_speed = 0.05
+	amphibious_invasion = 0.05
 	rewards = {
-		ld_parasite_insertion_approach = { navy_carrier_air_agility_factor = 0.05 }
-		ld_parasite_drop_zone_selection = { sortie_efficiency = 0.08 }
-		ld_parasite_carrier_org_reserve = { carrier = { max_organisation = 8 } }
+		ld_parasite_insertion_approach = { naval_speed_factor = 0.05 }
+		ld_parasite_drop_zone_selection = { naval_invasion_prep_speed = 0.08 }
+		ld_parasite_carrier_org_reserve = { colossant_capital = { max_organisation = 8 } }
 		ld_parasite_rear_insertion_timing = { army_bonus_air_superiority_factor = 0.05 }
 	}
 }
@@ -437,17 +444,17 @@ ld_parasite_biomass_fleet = {
 	track = capital_ships
 	name = LD_SUBDOCTRINE_PARASITE_BIOMASS_FLEET
 	description = LD_SUBDOCTRINE_PARASITE_BIOMASS_FLEET_DESC
-	icon = GFX_battlefleet_concentration_ti_medium
+	icon = GFX_ld_parasite_biomass_fleet_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
 	visible = { is_parasite_nation = yes }
 	ai_will_do = { base = 2 }
 	navy_capital_ship_attack_factor = 0.05
-	naval_strike_targetting_factor = 0.05
+	colossant_capital = { max_organisation = 5 }
 	rewards = {
 		ld_parasite_fleet_concentration = { navy_capital_ship_attack_factor = 0.05 }
-		ld_parasite_strike_coordination = { naval_strike_targetting_factor = 0.08 }
+		ld_parasite_strike_coordination = { navy_submarine_attack_factor = 0.08 }
 		ld_parasite_capital_support = { navy_capital_ship_defence_factor = 0.05 }
 		ld_parasite_fleet_surge = { strike_force_movement_org_loss = -0.10 }
 	}
@@ -457,7 +464,7 @@ ld_parasite_reef_formation = {
 	track = capital_ships
 	name = LD_SUBDOCTRINE_PARASITE_REEF_FORMATION
 	description = LD_SUBDOCTRINE_PARASITE_REEF_FORMATION_DESC
-	icon = GFX_integrated_convoy_defence_medium
+	icon = GFX_ld_parasite_reef_formation_medium
 	xp_cost = 100
 	xp_type = navy
 	available = { is_parasite_nation = yes }
@@ -469,6 +476,6 @@ ld_parasite_reef_formation = {
 		ld_parasite_reef_anchor = { navy_capital_ship_defence_factor = 0.05 }
 		ld_parasite_layered_defense = { navy_anti_air_attack_factor = 0.08 }
 		ld_parasite_approach_interdiction = { naval_torpedo_reveal_chance_factor = -0.05 }
-		ld_parasite_formation_surge = { sortie_efficiency = 0.08 }
+		ld_parasite_formation_surge = { naval_speed_factor = 0.08 }
 	}
 }

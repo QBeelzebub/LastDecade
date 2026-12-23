@@ -1,0 +1,27 @@
+
+defined_text = {
+	name = SRP_GetConsortiumStatus
+	text = {
+		trigger = {
+			NOT = { any_country = { has_country_flag = SRP_consortium_member } }
+		}
+		localization_key = SRP_consortium_status_none
+	}
+	text = {
+		localization_key = SRP_consortium_status_active
+	}
+}
+
+defined_text = {
+	name = SRP_GetConsortiumBulletinOpen
+	text = {
+		trigger = {
+			has_country_flag = SRP_consortium_member
+			has_country_flag = SRP_consortium_established
+		}
+		localization_key = SRP_consortium_bulletin_open_us
+	}
+	text = {
+		localization_key = SRP_consortium_bulletin_open_other
+	}
+}

@@ -1,0 +1,33 @@
+LD_panic_can_1 = {
+	OR = {
+		AND = { check_variable = { LD_panic_window_band = 1 } has_political_power > 49 }
+		AND = { check_variable = { LD_panic_window_band = 2 } has_political_power > 99 has_stability > 0.4 }
+		AND = { check_variable = { LD_panic_window_band = 3 } NOT = { has_idea = srp_civil_society_intact } }
+		AND = { check_variable = { LD_panic_window_band = 4 } tag = CHN has_political_power > 49 }
+		AND = { check_variable = { LD_panic_window_band = 4 } NOT = { tag = CHN } }
+	}
+}
+LD_panic_can_2 = {
+	OR = {
+		AND = { check_variable = { LD_panic_window_band = 1 } has_political_power > 24 }
+		check_variable = { LD_panic_window_band = 2 }
+		check_variable = { LD_panic_window_band = 3 }
+		AND = { check_variable = { LD_panic_window_band = 4 } has_political_power > 49 }
+	}
+}
+LD_panic_can_3 = {
+	OR = {
+		check_variable = { LD_panic_window_band = 1 }
+		AND = { check_variable = { LD_panic_window_band = 2 } has_political_power > 74 }
+		AND = {
+			check_variable = { LD_panic_window_band = 3 }
+			OR = {
+				tag = EFH
+				tag = CHN
+				AND = { tag = USA power_balance_value = { id = USA_public_trust value > 0 } }
+				AND = { NOT = { OR = { tag = EFH tag = CHN tag = USA } } has_political_power > 74 }
+			}
+		}
+		check_variable = { LD_panic_window_band = 4 }
+	}
+}

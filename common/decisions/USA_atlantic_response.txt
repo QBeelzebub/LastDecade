@@ -3,14 +3,13 @@ SRP_situation = {
 
 	USA_establish_transatlantic_desk = {
 		priority = 56
-		icon = generic_political_actions
+		icon = GFX_decision_srp_intel
 
 		allowed = {
 			original_tag = USA
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			country_exists = EFH
 			OR = {
@@ -61,14 +60,13 @@ SRP_situation = {
 
 	USA_answer_the_hemispheric_claim = {
 		priority = 55
-		icon = generic_political_actions
+		icon = GFX_decision_srp_podium
 
 		allowed = {
 			original_tag = USA
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = EFH_hemispheric_claim_detected
 			country_exists = EFH
@@ -105,14 +103,13 @@ SRP_situation = {
 
 	USA_pacific_counterweight = {
 		priority = 54
-		icon = generic_political_actions
+		icon = GFX_decision_srp_fleet
 
 		allowed = {
 			original_tag = USA
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = EFH_japan_pact_detected
 			country_exists = EFH
@@ -153,14 +150,13 @@ SRP_situation = {
 
 	USA_eastern_corridor_tariffs = {
 		priority = 53
-		icon = generic_political_actions
+		icon = GFX_decision_srp_slump
 
 		allowed = {
 			original_tag = USA
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = EFH_china_trade_detected
 			country_exists = CHN
@@ -207,14 +203,13 @@ SRP_situation = {
 
 	USA_counterintelligence_sweep = {
 		priority = 52
-		icon = generic_political_actions
+		icon = GFX_decision_srp_intel
 
 		allowed = {
 			original_tag = USA
 		}
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = USA
 			has_country_flag = USA_transatlantic_desk_active
 			country_exists = EFH

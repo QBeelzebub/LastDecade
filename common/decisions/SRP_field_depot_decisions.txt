@@ -1,0 +1,65 @@
+war_measures = {
+
+	srp_field_depot = {
+		icon = GFX_decision_srp_crate
+
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+
+		state_target = yes
+		on_map_mode = map_only
+		target_array = controlled_states
+
+		target_root_trigger = {
+			has_tech = srp_logistics_transport_2
+			has_war = yes
+			NOT = { is_full_parasite = yes }
+		}
+
+		target_trigger = {
+			FROM = {
+				NOT = { has_dynamic_modifier = { modifier = srp_field_depot_modifier } }
+				any_neighbor_state = {
+					controller = { has_war_with = ROOT }
+				}
+			}
+		}
+
+		visible = { has_tech = srp_logistics_transport_2 }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = srp_field_depot_ready_tt
+				NOT = { has_country_flag = srp_field_depot_cd }
+			}
+			has_equipment = { srp_truck_equipment > 99 }
+			FROM = { is_controlled_by = ROOT }
+		}
+
+		cost = 25
+		fire_only_once = no
+
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|srp_field_depot" }
+			add_equipment_to_stockpile = {
+				type = srp_truck_equipment
+				amount = -100
+			}
+			set_country_flag = { flag = srp_field_depot_cd value = 1 days = 45 }
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = srp_field_depot_modifier
+					days = 180
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 10
+				has_equipment = { srp_truck_equipment > 400 }
+				has_political_power > 29
+			}
+		}
+	}
+}

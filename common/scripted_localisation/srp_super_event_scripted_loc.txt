@@ -1,0 +1,74 @@
+
+defined_text = {
+	name = GetSrpSuperPicture
+	text = { trigger = { check_variable = { srp_super_event = 1 } } localization_key = GFX_srp_super_arrival }
+	text = { trigger = { check_variable = { srp_super_event = 2 } } localization_key = GFX_srp_super_atlantic }
+	text = { trigger = { check_variable = { srp_super_event = 3 } } localization_key = GFX_srp_super_atlantic }
+	text = { trigger = { check_variable = { srp_super_event = 4 } } localization_key = GFX_srp_super_resumes }
+	text = { trigger = { check_variable = { srp_super_event = 5 } } localization_key = GFX_srp_super_knox }
+	text = { trigger = { check_variable = { srp_super_event = 7 } } localization_key = GFX_srp_super_atlantic }
+	text = { trigger = { check_variable = { srp_super_event = 8 } } localization_key = GFX_srp_super_civil_war }
+	text = { trigger = { check_variable = { srp_super_event = 9 } } localization_key = GFX_srp_super_dissolved }
+	text = { localization_key = GFX_srp_super_armageddon }
+}
+
+defined_text = {
+	name = GetSrpSuperTitle
+	text = { trigger = { check_variable = { srp_super_event = 1 } } localization_key = SRP_SUPER_1_T }
+	text = { trigger = { check_variable = { srp_super_event = 2 } } localization_key = SRP_SUPER_2_T }
+	text = { trigger = { check_variable = { srp_super_event = 3 } } localization_key = SRP_SUPER_2_T }
+	text = { trigger = { check_variable = { srp_super_event = 4 } } localization_key = SRP_SUPER_4_T }
+	text = { trigger = { check_variable = { srp_super_event = 5 } } localization_key = SRP_SUPER_5_T }
+	text = { trigger = { check_variable = { srp_super_event = 7 } } localization_key = SRP_SUPER_7_T }
+	text = { trigger = { check_variable = { srp_super_event = 8 } } localization_key = SRP_SUPER_8_T }
+	text = { trigger = { check_variable = { srp_super_event = 9 } } localization_key = SRP_SUPER_9_T }
+	text = { localization_key = SRP_SUPER_6_T }
+}
+
+defined_text = {
+	name = GetSrpSuperText
+	text = { trigger = { has_country_flag = is_parasite_nation check_variable = { srp_super_event = 1 } } localization_key = SRP_SUPER_1_D_IRS }
+	text = { trigger = { check_variable = { srp_super_event = 1 } } localization_key = SRP_SUPER_1_D }
+	text = { trigger = { check_variable = { srp_super_event = 2 } } localization_key = SRP_SUPER_2_D }
+	text = { trigger = { check_variable = { srp_super_event = 3 } } localization_key = SRP_SUPER_3_D }
+	text = { trigger = { tag = USA check_variable = { srp_super_event = 4 } } localization_key = SRP_SUPER_4_D_USA }
+	text = { trigger = { check_variable = { srp_super_event = 4 } } localization_key = SRP_SUPER_4_D }
+	text = { trigger = { tag = USA check_variable = { srp_super_event = 5 } } localization_key = SRP_SUPER_5_D_USA }
+	text = { trigger = { check_variable = { srp_super_event = 5 } } localization_key = SRP_SUPER_5_D }
+	text = { trigger = { check_variable = { srp_super_event = 7 } } localization_key = SRP_SUPER_7_D }
+	text = { trigger = { check_variable = { srp_super_event = 8 } } localization_key = SRP_SUPER_8_D }
+	text = { trigger = { check_variable = { srp_super_event = 9 } } localization_key = SRP_SUPER_9_D }
+	text = { trigger = { tag = IRS } localization_key = SRP_SUPER_6_D_IRS }
+	text = { localization_key = SRP_SUPER_6_D }
+}
+
+defined_text = {
+	name = GetSrpSuperButton
+	text = { trigger = { has_country_flag = is_parasite_nation check_variable = { srp_super_event = 1 } } localization_key = SRP_SUPER_1_A_IRS }
+	text = { trigger = { has_country_flag = is_parasite_nation check_variable = { srp_super_event = 6 } } localization_key = SRP_SUPER_6_A_IRS }
+	text = { trigger = { NOT = { tag = USA } check_variable = { srp_super_event = 5 } } localization_key = SRP_SUPER_5_A_OTHER }
+	text = { trigger = { check_variable = { srp_super_event = 1 } } localization_key = SRP_SUPER_1_A }
+	text = { trigger = { check_variable = { srp_super_event = 2 } } localization_key = SRP_SUPER_2_A }
+	text = { trigger = { check_variable = { srp_super_event = 3 } } localization_key = SRP_SUPER_3_A }
+	text = { trigger = { tag = USA check_variable = { srp_super_event = 4 } } localization_key = SRP_SUPER_4_A_USA }
+	text = { trigger = { check_variable = { srp_super_event = 4 } } localization_key = SRP_SUPER_4_A }
+	text = { trigger = { check_variable = { srp_super_event = 5 } } localization_key = SRP_SUPER_5_A }
+	text = { trigger = { check_variable = { srp_super_event = 7 } } localization_key = SRP_SUPER_3_A }
+	text = { trigger = { check_variable = { srp_super_event = 8 } } localization_key = SRP_SUPER_8_A }
+	text = { trigger = { check_variable = { srp_super_event = 9 } } localization_key = SRP_SUPER_9_A }
+	text = { localization_key = SRP_SUPER_6_A }
+}
+
+defined_text = {
+	name = GetSrpSuperQuote
+	text = { trigger = { has_country_flag = is_parasite_nation check_variable = { srp_super_event = 1 } } localization_key = SRP_SUPER_1_D_IRS }
+	text = { trigger = { check_variable = { srp_super_event = 1 } } localization_key = SRP_SUPER_1_Q }
+	text = { trigger = { check_variable = { srp_super_event = 2 } } localization_key = SRP_SUPER_2_Q }
+	text = { trigger = { check_variable = { srp_super_event = 3 } } localization_key = SRP_SUPER_3_Q }
+	text = { trigger = { check_variable = { srp_super_event = 4 } } localization_key = SRP_SUPER_4_Q }
+	text = { trigger = { check_variable = { srp_super_event = 5 } } localization_key = SRP_SUPER_5_Q }
+	text = { trigger = { check_variable = { srp_super_event = 7 } } localization_key = SRP_SUPER_7_Q }
+	text = { trigger = { check_variable = { srp_super_event = 8 } } localization_key = SRP_SUPER_8_Q }
+	text = { trigger = { check_variable = { srp_super_event = 9 } } localization_key = SRP_SUPER_9_Q }
+	text = { localization_key = SRP_SUPER_6_Q }
+}

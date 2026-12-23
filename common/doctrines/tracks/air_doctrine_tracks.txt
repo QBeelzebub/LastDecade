@@ -55,3 +55,18 @@ heavy_aircraft = {
 		}
 	}
 }
+
+
+parasite_flight = {
+	name = DOCTRINE_TRACK_PARASITE_FLIGHT
+	background = "GFX_doctrine_bg_parasite_flight"
+	icon = "GFX_doctrine_milestone_parasite_flight"
+	icon_frame = "GFX_doctrine_decor_air"
+	mastery = {
+		multiplier = 8.0
+		equipment = {
+			cas
+			fighter
+		}
+	}
+}

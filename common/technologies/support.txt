@@ -117,8 +117,10 @@ technologies = {
 			hospital_tech
 		}
 
-		land_reinforce_rate = 0.09
-		experience_loss_factor = -0.1
+		enable_subunits = { helicopter_field_hospital }
+
+		land_reinforce_rate = 0.07
+		experience_loss_factor = -0.08
 		army_org_factor = 0.02
 
 		ai_will_do = { base = 2 }
@@ -170,8 +172,10 @@ technologies = {
 			logistics_tech
 		}
 
-		supply_consumption_factor = -0.1
-		out_of_supply_factor = -0.11
+		enable_subunits = { srp_supply_drone_regimental }
+
+		supply_consumption_factor = -0.08
+		out_of_supply_factor = -0.10
 		army_org_factor = 0.02
 
 		ai_will_do = { base = 2 }

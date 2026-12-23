@@ -16,7 +16,7 @@ country_event = {
 		text = efh_directorate.2.d.entrenched
 		trigger = { check_variable = { EFH_directorate_posture = 3 } }
 	}
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_company
 	is_triggered_only = yes
 
 	trigger = {
@@ -40,7 +40,7 @@ country_event = {
 	id = efh_directorate.1
 	title = efh_directorate.1.t
 	desc = efh_directorate.1.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_company
 	is_triggered_only = yes
 
 	immediate = {

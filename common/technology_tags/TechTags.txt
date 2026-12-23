@@ -161,6 +161,18 @@ technology_categories = {
 }
 
 technology_folders = {
+	parasite_folder = {
+		ledger = army
+		available = {
+			is_parasite_nation = yes
+		}
+	}
+	parasite_industry_folder = {
+		ledger = army
+		available = {
+			is_parasite_nation = yes
+		}
+	}
 	infantry_folder = {
 		ledger = army
 		available = {
@@ -262,18 +274,6 @@ technology_folders = {
 		ledger = civilian
 		available = {
 			is_full_parasite = no
-		}
-	}
-	parasite_folder = {
-		ledger = army
-		available = {
-			is_parasite_nation = yes
-		}
-	}
-	parasite_industry_folder = {
-		ledger = army
-		available = {
-			is_parasite_nation = yes
 		}
 	}
 }

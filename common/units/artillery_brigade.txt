@@ -2,7 +2,7 @@ sub_units = {
 
 	artillery_brigade = {
 		abbreviation = "ART"
-		sprite = artillery
+		sprite = srp_howitzer
 		map_icon_category = infantry
 		priority = 1198
 		ai_priority = 100
@@ -76,7 +76,7 @@ sub_units = {
 
 	mot_artillery_brigade = {
 		abbreviation = "MRT"
-		sprite = artillery
+		sprite = srp_howitzer
 		map_icon_category = infantry
 		priority = 1198
 		ai_priority = 100
@@ -156,7 +156,7 @@ sub_units = {
 	
 	rocket_artillery_brigade = {
 		abbreviation = "RRT"
-		sprite = "artillery"
+		sprite = srp_mlrs
 		map_icon_category = infantry
 		priority = 1199
 		ai_priority = 100
@@ -231,7 +231,7 @@ sub_units = {
 
 	mot_rocket_artillery_brigade = {
 		abbreviation = "TRA"
-		sprite = "artillery"
+		sprite = srp_mlrs
 		map_icon_category = infantry
 		priority = 1199
 		ai_priority = 100
@@ -308,7 +308,7 @@ sub_units = {
 	
 	motorized_rocket_brigade = {
 		abbreviation = "MRA"
-		sprite = motorized
+		sprite = srp_mlrs
 		map_icon_category = infantry
 		priority = 1199
 		ai_priority = 100

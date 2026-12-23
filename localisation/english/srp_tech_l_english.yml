@@ -11,10 +11,6 @@
  support_equipment_desc: "Logistical and engineering equipment for support and motorised roles. Vehicles, tools, and communications hardware issued to non-combat support elements."
  support_equipment_1: "Support Equipment"
 
- srp_arty_1: "Modern Self-Propelled Artillery"
- srp_arty_1_desc: "PzH 2000 / Caesar class. Precision-guided munitions integration, automated fire control."
- srp_rocket_arty_1: "Multiple Launch Rocket Systems"
- srp_rocket_arty_1_desc: "MLRS / HIMARS tier. Extended range, precision guided munitions. Later adapted as Beckon Cluster delivery platform."
 
  srp_fighter_gen4: "4th-Generation Fighter"
  srp_fighter_gen4_desc: "Eurofighter Typhoon / Rafale class. AESA-equipped and BVR-capable. Standard 4th-generation fighter across major air forces entering 2020."
@@ -40,20 +36,20 @@
  srp_modular_industry: "Modular Industrial Systems"
  srp_modular_industry_desc: "Production lines built to switch between civilian and military output without a full retool."
  srp_precision_mfg: "Precision Manufacturing"
- srp_precision_mfg_desc: "CNC automation, additive manufacturing integration. Tolerance improvements across all equipment lines."
+ srp_precision_mfg_desc: "Computer-controlled machining and printed parts. The first plant built around them is an arms plant."
  srp_automated_mfg: "Automated Manufacturing"
- srp_automated_mfg_desc: "Robotic assembly, AI-driven quality control. Labour input minimised. Workforce size no longer limits output."
+ srp_automated_mfg_desc: "Robotic assembly and quality control. Unlocks the §Y$srp_lights_out_factory$§!, an arms plant nobody has to work in."
  srp_logistics_1: "Modern Logistics Systems"
  srp_logistics_1_desc: "Unlocks distribution hubs to level 2. Just-in-time supply management, predictive distribution, and consumption monitored in real time."
 
  srp_comms_1: "Integrated Communications"
- srp_comms_1_desc: "5G military mesh network with satellite communication redundancy. Unified command picture across all connected formations."
+ srp_comms_1_desc: "One network for the army, the police and every phone in the country, with satellites behind it in case the towers go."
  srp_radar_1: "Modern Radar Systems"
  srp_radar_1_desc: "Unlocks radar stations to level 2. AESA ground and airborne systems with space-based ISR integration, the baseline of modern air defence."
- srp_cyber_1: "Cyber Warfare Capabilities"
- srp_cyber_1_desc: "Offensive and defensive cyber operations at national scale. Infrastructure targeting, communications disruption, and network penetration capability."
- srp_cyber_2: "Advanced Cyber Operations"
- srp_cyber_2_desc: "Infrastructure disruption at scale, and the first signal analysis tools that can pick anomalous emissions out of background noise."
+ srp_cyber_1: "Cyber Warfare"
+ srp_cyber_1_desc: "Teams that can reach a foreign power station from an office. Most of their work is patience."
+ srp_cyber_2: "Integrated Cyber Command"
+ srp_cyber_2_desc: "The army, the police and the intelligence service had a cyber unit each. Now there is one, and it shares a canteen with the people who keep our own grid running."
  srp_compute_1: "High-Performance Computing"
  srp_compute_1_desc: "Consolidated server estates and GPU clusters. Unlocks the Data Centre building, accelerating national research and codebreaking."
  srp_compute_2: "Accelerated Computing"
@@ -61,9 +57,9 @@
  srp_compute_3: "Hyperscale Compute"
  srp_compute_3_desc: "Fusion-powered training campuses running large models around the clock. Unlocks the AI Training Cluster."
  srp_compute_4: "Frontier Model Infrastructure"
- srp_compute_4_desc: "Multi-campus training fabrics. Intercepted signals and biomass surveys are analysed automatically, as they arrive."
+ srp_compute_4_desc: "Unlocks the second level of the AI Training Cluster and the law §Y$srp_mi_unrestricted$§!. Several campuses train one model together, and intercepted signals are read as they arrive."
  srp_compute_5: "Strategic Compute Supremacy"
- srp_compute_5_desc: "Endgame model scale. Autonomous analysis across the full intelligence picture. Conventional encryption offers little resistance."
+ srp_compute_5_desc: "The models run their own line of research next to ours. Grants a research slot."
 
  srp_incendiary1: "Clearburn Mk.1"
  srp_incendiary1_desc: "First-generation incendiary compounds. Effective against surface-level Buglin and Rupter organisms. Penetration into root network structures limited."
@@ -168,7 +164,7 @@
  srp_nbc_sealing: "NBC Sealing Systems"
  srp_nbc_sealing_desc: "Sealed crew compartments, filtered air intakes, and biohazard-rated hull coatings developed in response to documented parasite infestation vectors. Significantly reduces crew exposure to spore dispersal."
  srp_mbt_chassis3: "Post-Doctrine MBT Chassis"
- srp_mbt_chassis3_desc: "The 2025 chassis designed with parasite-response doctrine from the start. Faster and better protected than the Mk.II."
+ srp_mbt_chassis3_desc: "The 2023 chassis designed with parasite-response doctrine from the start. Faster and better protected than the Mk.II."
  srp_mbt_chassis4: "Crisis-Era MBT Chassis"
  srp_mbt_chassis4_desc: "The 2028 chassis. Produced in small numbers under collapsing industrial conditions."
  srp_mbt_chassis5: "Late Crisis MBT Chassis"
@@ -285,7 +281,7 @@
  srp_destroyer_hull_tech_2: "Improved Destroyer Hull"
  srp_destroyer_hull_tech_2_desc: "Unlocks the 2023-generation destroyer with improved sensor and weapons bays."
  srp_destroyer_hull_tech_3: "Late-Generation Destroyer Hull"
- srp_destroyer_hull_tech_3_desc: "Unlocks the 2027 destroyer."
+ srp_destroyer_hull_tech_3_desc: "Unlocks the 2027 destroyer and its §Y$srp_hypersonic_cells$§!."
 
  srp_carrier_hull: "Carrier Hull"
  srp_carrier_hull_desc: "Nuclear-powered fleet carrier. Main instrument of long-range naval power projection."
@@ -323,19 +319,19 @@
  srp_asw_1_desc: "Towed sonar arrays, helicopter integration and maritime patrol coordination. Unlocks the towed sonar module. The baseline for finding a submarine before it fires, whatever kind it is."
 
  srp_naval_missiles_1: "Modern Anti-Ship Missiles"
- srp_naval_missiles_1_desc: "Baseline 2020 sea-skimming anti-ship missiles. Harpoon and Exocet successors with active radar homing, low-altitude flight profiles, and sufficient range to engage well outside gun range."
+ srp_naval_missiles_1_desc: "Sea-skimming missiles that outrange every gun afloat. Unlocks the §Y$srp_surface_missile_launcher$§!, which goes where the torpedoes were."
 
  srp_naval_ew_1: "Shipboard Electronic Warfare"
- srp_naval_ew_1_desc: "Radar spoofing, chaff and flare dispensers, towed decoys, and active jamming suites across the fleet. Missile guidance is degraded and targeting solutions are less reliable against EW-equipped hulls."
+ srp_naval_ew_1_desc: "Decoys, false echoes and noise. Unlocks the §Y$srp_jammer_mast$§! for ships that would rather not be found."
 
  srp_mine_warfare_1: "Smart Naval Mines"
- srp_mine_warfare_1_desc: "Influence mines with programmable pressure, acoustic, and magnetic signature triggers. Mines can be told what to wait for. Channels and approaches can be selectively denied based on hull type."
+ srp_mine_warfare_1_desc: "Mines that can be told what to wait for, and drones that go and find them. Unlocks §Y$srp_smart_mine_rails$§! and §Y$srp_minehunter_drones$§!."
 
  srp_battleship_hull: "Battleship Hull"
  srp_battleship_hull_desc: "Heavily armed and armoured surface capital ship. Primarily a shore bombardment platform, its naval guns can deliver sustained fire against coastal positions that no other asset can match. Less capable than carriers in fleet engagements."
  srp_battleship_hull_1: "Battleship Hull (2020)"
  srp_battleship_hull_1_desc: "2020-era heavy surface combatant. Conventional propulsion, triple-axis gun arrangement, thick belt armour. Slower than a destroyer by a wide margin, but it goes where it wants and does not ask permission."
- srp_battleship_hull_2: "Battleship Hull (2024)"
+ srp_battleship_hull_2: "Battleship Hull (2022)"
  srp_battleship_hull_2_desc: "Mid-decade upgrade hull. Improved fire control and thicker composite belt sections. Slightly faster drive system. Shore bombardment accuracy is substantially improved."
  srp_battleship_hull_3: "Battleship Hull (2028)"
  srp_battleship_hull_3_desc: "Late-decade heavy hull. Third centre slot added. The heaviest conventional surface combatant still being commissioned. Built for a world where coastal battles outnumber open-water engagements."
@@ -343,7 +339,7 @@
  srp_battleship_hull_tech_1: "Heavy Surface Combatant"
  srp_battleship_hull_tech_1_desc: "Unlocks the 2020-generation battleship hull. Heavy guns, thick armour, and significant shore bombardment capability."
  srp_battleship_hull_tech_2: "Improved Battleship Hull"
- srp_battleship_hull_tech_2_desc: "2024-generation heavy hull upgrades. Better fire control and drive system."
+ srp_battleship_hull_tech_2_desc: "2022-generation heavy hull upgrades. Better fire control and drive system."
  srp_battleship_hull_tech_3: "Advanced Battleship Hull"
  srp_battleship_hull_tech_3_desc: "2028-generation heavy hull. Three-slot centre configuration, peak conventional surface armament."
  srp_destroyer_hull_4: "Destroyer Hull (2032)"
@@ -390,10 +386,8 @@
  srp_containment_desc: "H&A Security and Containment field manual. Defensive perimeter construction, soil monitoring arrays, Beckon early-detection sensor deployment. Personnel decontamination procedures. Psychological preparation for first-contact scenarios."
 
  srp_bio_analysis: "Parasite Classification"
- srp_bio_analysis_desc: "Initial systematic classification of Beckon organisms. H&A Hyperbiology establishes the baseline species identification frameworks."
+ srp_bio_analysis_desc: "The first proper catalogue of what came out of the ground, species by species. Everything we research about parasites after this goes faster."
 
- srp_ap_suppression: "H&A Containment Teams"
- srp_ap_suppression_desc: "Dedicated suppression units drawn from H&A Security and Containment and integrated into standard military formations. Specialised equipment, pre-deployment conditioning, and clear rules of engagement for biological contact."
 
  tech_signal_company: "Tactical Communications Network"
  tech_signal_company_desc: "Dedicated signals companies maintain secure communications, coordinate indirect fire, and manage the digital command picture across a division. They become critical infrastructure as Dispatcher interference increases."
@@ -403,10 +397,8 @@
  tech_logistics_company_desc: "Dedicated logistics elements embedded at division level for supply throughput, ammunition management, and equipment maintenance. The baseline for keeping a modern formation operational."
 
 
- srp_drone_infantry: "Squad-Level UAS"
- srp_drone_infantry_desc: "Personal reconnaissance drones assigned at squad level. Ground units have persistent eyes over the next ridge, behind the next wall, ahead of any advance."
- srp_drone_infantry_1: "Armed Organic UAS"
- srp_drone_infantry_1_desc: "Switchblade-class loitering munitions become standard issue. Every squad carries a limited organic strike capability. Cheap enough to expend against a single truck."
+ srp_drone_infantry_1: "Squad Drones"
+ srp_drone_infantry_1_desc: "Every squad carries one drone that looks and a few that don't come back. Cheap enough to spend on a single truck."
 
 
 
@@ -500,7 +492,7 @@
  srp_logistics_transport_1: "Motorized Logistics Integration"
  srp_logistics_transport_1_desc: "Military-specification trucks replace civilian and commercial vehicles in divisional transport roles. Improved protected payload capacity and off-road mobility. Reduces consumption and improves operational endurance."
  srp_logistics_transport_2: "Advanced Transport Networks"
- srp_logistics_transport_2_desc: "Optimised convoy routing and predictive supply systems. Units in the field draw supplies with less delay and lower attrition."
+ srp_logistics_transport_2_desc: "Supply that doesn't need a road, a station or a working town. Depots go up where the front is and move when it does."
 
  srp_truck_equipment: "Logistics Truck"
  srp_truck_equipment_desc: "Motorised transport forming the backbone of divisional supply. Without trucks, armies cannot move."
@@ -518,11 +510,11 @@
  srp_rtg_program_desc: "Military application of radioisotope thermoelectric generator technology to infantry-scale weapons. Classified under Federation Joint Special Projects. Fissile material constraints limit availability."
 
  srp_dispersed_industry: "Dispersed Industrial Networks"
- srp_dispersed_industry_desc: "Production distributed across hardened smaller facilities as urban centres are abandoned or contested. Tolerates significant infrastructure degradation."
+ srp_dispersed_industry_desc: "Many small plants in place of a few big ones, so that losing one city doesn't stop everything. Unlocks the fourth level of the Modular Fabrication Yard."
  srp_underground_mfg: "Underground Manufacturing"
- srp_underground_mfg_desc: "Fully enclosed industrial complexes immune to Beckon surface saturation. Energy-intensive but secure against all known infestation vectors."
+ srp_underground_mfg_desc: "Whole factories below ground. Unlocks the §Y$srp_underground_factory$§!, which bombs barely reach."
  srp_full_automation: "Full Factory Automation"
- srp_full_automation_desc: "Human oversight reduced to near-zero. Fusion-powered lines running near-continuous output. Past this point only raw materials limit output."
+ srp_full_automation_desc: "The lines hardly stop any more. Unlocks a second §Y$srp_lights_out_factory$§! in every state."
  srp_logistics_2: "Crisis Logistics"
  srp_logistics_2_desc: "Resilient supply chains adapted for contested and degraded theatres. Units remain supplied in conditions that would have paralysed earlier doctrine."
  srp_logistics_3: "Decentralised Logistics"
@@ -534,23 +526,19 @@
  srp_fissile_extraction_3: "Maximum-Yield Extraction"
  srp_fissile_extraction_3_desc: "Near-complete ore utilisation. The theoretical ceiling of pre-fusion enrichment technology.\nRaises the §Y$srp_fissile_extractor$§! limit to §G5§! per state."
 
- srp_fusion_reactor_1: "Commercial Fusion Power"
- srp_fusion_reactor_1_desc: "The first grid-scale fusion reactors enter commercial service, offering a successor to fission-based power generation with no fuel scarcity concerns."
- srp_fusion_reactor_2: "Fusion Reactor Refinement"
- srp_fusion_reactor_2_desc: "Improved containment and energy extraction efficiency, drawing on lessons from the fissile extraction programmes to push fusion output further."
- srp_fusion_reactor_3: "High-Output Fusion Cycles"
- srp_fusion_reactor_3_desc: "Sustained high-output fusion cycles, maximising the energy and industrial yield of every reactor complex brought online."
+ srp_fusion_reactor_1: "Standard Fusion Plants"
+ srp_fusion_reactor_1_desc: "One approved reactor design, built the same way everywhere. Unlocks fusion reactors to level 3."
+ srp_fusion_reactor_2: "High-Output Fusion"
+ srp_fusion_reactor_2_desc: "Better containment, more power from the same hall. Unlocks fusion reactors to level 5."
 
  modifier_production_speed_srp_fusion_reactor_factor: "Fusion Reactor construction speed"
 
  srp_comms_3: "Crisis Communications"
- srp_comms_3_desc: "Hardened against Beckon electromagnetic interference. Mesh redundancy enables command coordination in heavily saturated operational zones."
+ srp_comms_3_desc: "Dispatchers drown out ordinary radio. This one was built next to them. Unlocks the §Y$srp_relay_station$§!."
  srp_radar_3: "Biomass Signature Detection"
  srp_radar_3_desc: "Unlocks radar stations to level 6. Arrays calibrated to Beckon electromagnetic and thermal signatures, so a spread shows up before the ground turns."
- srp_cyber_3: "Integrated Cyber Warfare"
- srp_cyber_3_desc: "The separate cyber commands are folded into one structure and hardened against signal interference from parasite organisms."
  srp_cyber_4: "Autonomous Cyber Operations"
- srp_cyber_4_desc: "Threat response handled by AI that rewires its own defences and probes adversary networks without pause."
+ srp_cyber_4_desc: "The software looks for the way in by itself, and changes its own locks while it does. People read the summary in the morning."
 
  tech_support_equipment_2: "Advanced Support Equipment"
  tech_support_equipment_2_desc: "Second-generation logistical and engineering hardware issued across every support role. Better reliability, less time in the workshop."
@@ -561,10 +549,10 @@
  tech_signal_company_2_desc: "Quantum key distribution and Dispatcher-hardened signal architecture. Coordination losses from jamming and interference are sharply reduced."
 
  tech_field_hospital_2: "Crisis Trauma Protocols"
- tech_field_hospital_2_desc: "Streamlined treatment doctrine prioritising rapid stabilisation and return-to-duty. Reinforce rates improve and experience loss from casualties is reduced."
+ tech_field_hospital_2_desc: "The first hour decides, so the ambulance flies. Unlocks §Y$helicopter_field_hospital$§! companies."
 
  tech_logistics_company_2: "Crisis Supply Doctrine"
- tech_logistics_company_2_desc: "Supply doctrine rebuilt around the assumption that the rear area is gone. Reduces consumption and limits the penalty of operating without full supply."
+ tech_logistics_company_2_desc: "Supply planned as if the rear area was already gone. Unlocks §Y$srp_supply_drone_regimental$§! for every regiment."
 
  tech_recon_company: "Reconnaissance Company"
  tech_recon_company_desc: "A dedicated scouting element attached at divisional level. Someone has to go and look, and the ones who do it professionally come back more often."
@@ -803,6 +791,7 @@
  srp_overlord_chassis: "Overlord"
  srp_overlord_chassis_1: "Overlord"
 
+ tank_designer_srp_mbt_chassis: "Main Battle Tank"
  tank_designer_srp_burrower_chassis: "Adapted Burrower"
  tank_designer_srp_bolster_chassis: "Adapted Bolster"
  tank_designer_srp_warden_chassis: "Adapted Warden"
@@ -957,28 +946,28 @@
  parasite_industry_folder_desc: "Technologies related to nexus parasites and production."
 
  parasite_industry_basics: "Biological Industrial Base"
- parasite_industry_basics_desc: "The swarm grows wherever it spreads, and mostly by instinct. A biological industrial base directs that growth: cultivation and production planned across infested territory instead of left to whichever cluster got there first."
+ parasite_industry_basics_desc: "The swarm grows wherever it spreads, and mostly by instinct. This is the first time anything decides where."
 
  biological_construction_methods: "Organic Construction Methods"
- biological_construction_methods_desc: "How fast the swarm expands depends on how fast it can raise structures. Refining construction organisms brings that build time down."
+ biological_construction_methods_desc: "Builders that are also the building. Left alone at the front, they go on growing."
 
  advanced_biological_construction: "Advanced Biological Construction"
- advanced_biological_construction_desc: "Further mastery of construction grows parasite clusters and pools in a fraction of the time they used to take. New territory turns productive before the fighting for it is finished."
+ advanced_biological_construction_desc: "Clusters and pools stand in a fraction of the time, and the walls are up before the shooting has moved on."
 
  biomass_processing: "Biomass Processing"
- biomass_processing_desc: "Raw biomass harvested from infested states contains far more usable material than current extraction recovers. Refining the extraction process increases the effective yield from every state the collective controls."
+ biomass_processing_desc: "A taken city has more in it than people. Concrete, copper, sewage, all of it goes in."
 
  advanced_biomass_synthesis: "Advanced Biomass Synthesis"
- advanced_biomass_synthesis_desc: "The biochemical pathways behind biomass production are mapped and exploited. Nearly nothing viable is left in infested ground after extraction."
+ advanced_biomass_synthesis_desc: "Nothing that goes into a pool comes out unused any more."
 
  biomass_pool_expansion: "Expanded Biomass Pools"
- biomass_pool_expansion_desc: "Refined cultivation of the existing biomass pools. A denser pool structure grows faster and draws greater quantities of parasite biomass from the same infested ground."
+ biomass_pool_expansion_desc: "Deeper pools, set closer together. A state can hold §Y6§! of them instead of 4."
 
  parasite_production_efficiency: "Parasite Production Efficiency"
- parasite_production_efficiency_desc: "Parasite production lines are biological, and they answer to coordination the way mechanical ones do. Tightening the signalling chains between production organisms cuts downtime and moves equipment to the front faster."
+ parasite_production_efficiency_desc: "The nests stop waiting for orders and simply keep hatching. Somebody has to open them now and then."
 
  nexus_industrial_coordination: "Nexus Industrial Coordination"
- nexus_industrial_coordination_desc: "The nexus hive network is tied directly into production planning. Every line runs close to peak at once, without the ramp-up delays that used to stall new work."
+ nexus_industrial_coordination_desc: "Every nest is tied into the same nerve. The lines run close to their peak all at once."
 
  devourer_submarine: "Devourer"
  devourer_submarine_desc: "A parasite naval organism adapted for submerged raiding."
@@ -1016,9 +1005,9 @@
  primitive_tozoon_equipment: "Tozoon"
  primitive_tozoon_equipment_1: "Tozoon"
  primitive_tozoon_equipment_desc: "Cultivated Tozoon organisms grown and deployed as a complete combat strain."
- dyadic_striker_equipment: "Dyadic Striker"
- dyadic_striker_equipment_1: "Dyadic Striker"
- dyadic_striker_equipment_desc: "Cultivated Dyadic Striker organisms grown and deployed as a complete combat strain."
+ dyadic_striker_equipment: "Striker"
+ dyadic_striker_equipment_1: "Striker"
+ dyadic_striker_equipment_desc: "Cultivated Striker organisms grown and deployed as a complete combat strain."
  paragon_equipment: "Paragon"
  paragon_equipment_1: "Paragon"
  paragon_equipment_desc: "Cultivated Paragon organisms grown and deployed as a complete combat strain."
@@ -1098,7 +1087,7 @@
  tech_support_equipment_3: "Hardened Support Equipment"
  tech_support_equipment_3_desc: "Third-generation support hardware, sealed against contamination and built to be repaired in the field. Unlocks the 2028 support equipment."
  support_equipment_3: "Hardened Support Equipment"
- support_equipment_3_desc: "Sealed, field-repairable support hardware. Breaks down less often than the 2024 kit."
+ support_equipment_3_desc: "Sealed, field-repairable support hardware. Breaks down less often than the 2022 kit."
  srp_radar_station_2: "Radar Station Network"
  srp_radar_station_2_desc: "Unlocks radar stations to level 4. Coverage overlaps for the first time, so a flight of something is seen by two operators instead of argued about by one."
  srp_synthetic_fuel: "Synthetic Fuel Plants"
@@ -1126,7 +1115,7 @@
  parasite_rail_swarm_2: "Rail Swarm Columns"
  parasite_rail_swarm_2_desc: "Unlocks the second Rail Swarm tier. Denser membrane and longer columns, and the lines they laid carry more of us than they ever carried of them."
  parasite_dispatcher_fields: "Dispatcher Fields"
- parasite_dispatcher_fields_desc: "Unlocks up to three Dispatchers per state. Three flowers listening instead of one, and the vibration map fills in along with the vocabulary."
+ parasite_dispatcher_fields_desc: "Dispatchers grow half again as fast, and the ones already rooted share more of what they hear. The vibration map fills in along with the vocabulary."
  srp_burn_company: "Burn Company"
  srp_burn_company_desc: "Flamethrower sappers attached at division level. Attack bonuses in forest, jungle, marsh, towns and fortifications, where the growth is thickest and the fuel goes furthest."
  srp_burn_regimental: "Regimental Burn Section"
@@ -1278,3 +1267,8 @@
  apex_membrane_densification_desc: "A third membrane layer for the designable organisms. More armour than any earlier layer, at a large cost in speed."
  srp_carapace_plating_3: "Membrane Layering III"
  srp_carapace_plating_3_desc: "A third layer grown over the second. The heaviest protection a designable organism can carry, and the slowest."
+ srp_cyber_1_tt: "Unlocks the operation §Y$SRP_cyber_blackout$§!."
+ srp_cyber_2_tt: "Unlocks the operation §Y$SRP_cyber_theft$§!.\nOperations against us last §Ghalf as long§!."
+ srp_cyber_4_tt: "Unlocks the operation §Y$SRP_cyber_blind$§!."
+ srp_rtg_program_tt: "Allows the suppression law §Y$dirty_bomb_doctrine$§! once public panic reaches 400."
+ srp_chemical_suppression_tt: "Allows the suppression law §Y$chemical_suppression_doctrine$§! once public panic reaches 200."

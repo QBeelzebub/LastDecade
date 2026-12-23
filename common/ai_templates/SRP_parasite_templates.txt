@@ -45,6 +45,8 @@ parasite_infantry = {
 
 		enable = {
 			has_tech = early_primitive_parasites
+			has_equipment = { primitive_longarms_equipment > 199 }
+			has_equipment = { primitive_reeker_equipment > 199 }
 		}
 
 		target_template = {
@@ -105,6 +107,33 @@ parasite_infantry = {
 				monarch_hunter = 4
 				vigilante_battery = 4
 				primitive_tozoon = 4
+			}
+		}
+	}
+
+	parasite_haunter_host = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 2
+
+			modifier = {
+				factor = 6
+				has_tech = advanced_preeminent_parasites
+			}
+		}
+
+		enable = {
+			has_tech = advanced_preeminent_parasites
+			has_tech = deterrent_parasites
+		}
+
+		target_template = {
+			regiments = {
+				haunter_titan = 2
+				monarch_hunter = 4
+				vigilante_battery = 2
+				primitive_tozoon = 2
 			}
 		}
 	}
@@ -258,40 +287,6 @@ parasite_armor = {
 		}
 	}
 
-	parasite_adapted_phalanx = {
-		reinforce_prio = 2
-
-		upgrade_prio = {
-			base = 6
-
-			modifier = {
-				factor = 0.5
-				has_tech = apex_preeminent_parasites
-			}
-		}
-
-		enable = {
-			has_tech = late_preeminent_parasites
-		}
-
-		target_template = {
-			regiments = {
-				adapted_warden = 2
-				adapted_bolster = 2
-				adapted_burrower = 3
-			}
-
-			support = {
-				adapted_summoner = 1
-			}
-
-			regimental_support = {
-				srp_bolster_regimental = 1
-				srp_summoner_regimental = 1
-			}
-		}
-	}
-
 	parasite_apex_host = {
 		reinforce_prio = 2
 
@@ -301,6 +296,7 @@ parasite_armor = {
 
 		enable = {
 			has_tech = apex_preeminent_parasites
+			has_tech = pure_overseer_parasites
 		}
 
 		target_template = {
@@ -351,6 +347,225 @@ parasite_armor = {
 				ancient_overlord = 2
 				monarch_hunter = 2
 				vigilante_battery = 2
+			}
+		}
+	}
+}
+
+parasite_heavy = {
+	available_for = {
+		IRS
+	}
+
+	role = heavy_armor
+
+	upgrade_prio = {
+		base = 7
+	}
+
+	parasite_heavy_seed = {
+		reinforce_prio = 1
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			regiments = {
+				rupter_pack = 10
+			}
+		}
+	}
+
+	parasite_adapted_phalanx = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 6
+		}
+
+		enable = {
+			has_tech = late_preeminent_parasites
+			has_tech = deterrent_parasites
+		}
+
+		target_template = {
+			regiments = {
+				adapted_warden = 2
+				adapted_bolster = 2
+				adapted_burrower = 3
+			}
+
+			support = {
+				adapted_summoner = 1
+			}
+
+			regimental_support = {
+				srp_bolster_regimental = 1
+				srp_summoner_regimental = 1
+			}
+		}
+	}
+
+	parasite_overseer_phalanx = {
+		reinforce_prio = 2
+
+		upgrade_prio = {
+			base = 8
+		}
+
+		enable = {
+			has_tech = late_preeminent_parasites
+			has_tech = deterrent_parasites
+			has_tech = pure_overseer_parasites
+		}
+
+		target_template = {
+			regiments = {
+				adapted_warden = 2
+				adapted_bolster = 2
+				overseer_caller = 2
+				adapted_burrower = 1
+			}
+
+			support = {
+				adapted_summoner = 1
+			}
+
+			regimental_support = {
+				srp_bolster_regimental = 1
+				srp_summoner_regimental = 1
+			}
+		}
+	}
+}
+
+parasite_brood = {
+	available_for = {
+		IRS
+	}
+
+	role = parasite_brood_role
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	parasite_brood_seed = {
+		reinforce_prio = 1
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			regiments = {
+				rupter_pack = 10
+			}
+		}
+	}
+
+	parasite_manducater_brood = {
+		reinforce_prio = 1
+
+		upgrade_prio = {
+			base = 6
+		}
+
+		enable = {
+			has_tech = late_primitive_parasites
+		}
+
+		target_template = {
+			regiments = {
+				primitive_longarms = 3
+				primitive_reeker = 3
+				primitive_manducater = 4
+				primitive_summoner = 2
+			}
+		}
+	}
+}
+
+parasite_lineage = {
+	available_for = {
+		IRS
+	}
+
+	role = parasite_lineage_role
+
+	upgrade_prio = {
+		base = 5
+	}
+
+	parasite_lineage_seed = {
+		reinforce_prio = 1
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			regiments = {
+				rupter_pack = 10
+			}
+		}
+	}
+
+	parasite_vitreous_host = {
+		reinforce_prio = 2
+		upgrade_prio = { base = 5 }
+		enable = { has_tech = IRS_vitreous_unlock_host }
+		target_template = {
+			regiments = {
+				host_parasite = 6
+				primitive_longarms = 3
+				primitive_reeker = 2
+			}
+		}
+	}
+
+	parasite_vitreous_herd = {
+		reinforce_prio = 2
+		upgrade_prio = { base = 7 }
+		enable = {
+			has_tech = IRS_vitreous_unlock_host
+			has_tech = IRS_vitreous_unlock_herd
+		}
+		target_template = {
+			regiments = {
+				herd_parasite = 4
+				host_parasite = 4
+				primitive_longarms = 3
+			}
+		}
+	}
+
+	parasite_tromos_hollowers = {
+		reinforce_prio = 2
+		upgrade_prio = { base = 5 }
+		enable = { has_tech = IRS_tromos_unlock_hollower }
+		target_template = {
+			regiments = {
+				hollower = 6
+				mangler_pack = 6
+				primitive_reeker = 2
+			}
+		}
+	}
+
+	parasite_tromos_scourers = {
+		reinforce_prio = 2
+		upgrade_prio = { base = 7 }
+		enable = {
+			has_tech = IRS_tromos_unlock_hollower
+			has_tech = IRS_tromos_unlock_scourer
+		}
+		target_template = {
+			regiments = {
+				scourer = 4
+				hollower = 4
+				mangler_pack = 6
 			}
 		}
 	}
@@ -477,6 +692,8 @@ parasite_landing_swarm = {
 
 		enable = {
 			has_tech = early_primitive_parasites
+			has_equipment = { primitive_longarms_equipment > 199 }
+			has_equipment = { primitive_reeker_equipment > 199 }
 		}
 
 		target_template = {

@@ -1,0 +1,48 @@
+guiTypes = {
+
+	containerWindowType = {
+		name ="frontendcreditsview"
+		position = { x=-251 y=-280 }
+		size = { width=500 height=560 }
+		Orientation = center
+		clipping = no
+
+		background = {
+			name ="credit_bg"
+			spriteType = "GFX_srp_credits_bg"
+			position = { x= -1029 y = -500 }
+		}
+
+		iconType = {
+			name = "credits_earth_still"
+			position = { x = -389 y = 424 }
+			spriteType ="GFX_srp_credits_earth_still"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "credits_earth"
+			position = { x = -389 y = 424 }
+			spriteType ="GFX_srp_credits_earth"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "credits_fade"
+			position = { x = -60 y = -60 }
+			spriteType ="GFX_srp_credits_fade"
+			alwaystransparent = yes
+		}
+
+		ButtonType = {
+			name = "back_button"
+			position = { x = 177 y = 505 }
+			quadTextureSprite ="GFX_srp_lobby_button_red_148"
+			buttonText = "BACK"
+			buttonFont = "hoi_20b"
+			Orientation = "UPPER_LEFT"
+			clicksound = click_close
+			shortcut = "ESCAPE"
+		}
+	}
+}

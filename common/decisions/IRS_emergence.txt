@@ -1,7 +1,7 @@
 IRS_hive = {
 
 	IRS_emerge_to_mainland = {
-		icon = GFX_decision_generic_prepare_civil_war
+		icon = GFX_decision_srp_h_emerge
 
 		fire_only_once = yes
 
@@ -34,7 +34,7 @@ IRS_hive = {
 
 
 	IRS_vector_northward = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_h_land
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_spread }
@@ -61,7 +61,7 @@ IRS_hive = {
 	}
 
 	IRS_vector_continental = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_h_roots
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_spread }
@@ -88,7 +88,7 @@ IRS_hive = {
 	}
 
 	IRS_vector_atlantic = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_h_sea
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_spread }
@@ -116,7 +116,7 @@ IRS_hive = {
 
 
 	IRS_cultivate_lineage = {
-		icon = GFX_decision_generic_construction
+		icon = GFX_decision_srp_h_lineage
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_spread }
@@ -168,7 +168,7 @@ IRS_hive = {
 
 
 	IRS_listen_signal_traffic = {
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_srp_h_signal
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_spread }

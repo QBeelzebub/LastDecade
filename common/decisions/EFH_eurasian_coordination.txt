@@ -2,10 +2,9 @@
 SRP_situation = {
 
 	EFH_sino_logistics_corridor = {
-		icon = generic_industry
+		icon = GFX_decision_srp_road
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
 		}
@@ -48,10 +47,9 @@ SRP_situation = {
 	}
 
 	EFH_sino_research_exchange = {
-		icon = generic_research
+		icon = GFX_decision_srp_research
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
 		}
@@ -85,10 +83,9 @@ SRP_situation = {
 	}
 
 	EFH_sino_eastern_intelligence = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_intel
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_abroad }
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
 		}

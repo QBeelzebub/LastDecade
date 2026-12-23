@@ -1,0 +1,133 @@
+entity = {
+	name = "srp_yelloweye_flier_entity"
+	pdxmesh = "srp_yelloweye_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "move"
+		event = { trigger_once = yes sound = { soundeffect = "srp_air_yelloweye" } }
+	}
+	state = { name = "fire"	animation = "attack" }
+	state = { name = "bomb"	animation = "move"
+		event = { time = 0 particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "firebomb"	animation = "move"
+		event = { time = 0 particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash"	animation = "death" }
+	state = { name = "explode"	animation = "death" }
+	scale = 1.0
+}
+
+entity = {
+	name = "srp_skymaw_flier_entity"
+	pdxmesh = "srp_yelloweye_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "move"
+		event = { trigger_once = yes sound = { soundeffect = "srp_air_skymaw" } }
+	}
+	state = { name = "fire"	animation = "attack" }
+	state = { name = "bomb"	animation = "move"
+		event = { time = 0 particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "firebomb"	animation = "move"
+		event = { time = 0 particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash"	animation = "death" }
+	state = { name = "explode"	animation = "death" }
+	scale = 1.15
+}
+
+entity = {
+	name = "srp_light_bomber_flier_entity"
+	pdxmesh = "srp_bomber_light_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "move"
+		event = { trigger_once = yes sound = { soundeffect = "srp_air_light_bomber" } }
+	}
+	state = { name = "fire"	animation = "attack" }
+	state = { name = "bomb"	animation = "move"
+		event = { time = 0 particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "firebomb"	animation = "move"
+		event = { time = 0 particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash"	animation = "death" }
+	state = { name = "explode"	animation = "death" }
+	scale = 1.4
+}
+
+entity = {
+	name = "srp_heavy_bomber_flier_entity"
+	pdxmesh = "srp_bomber_heavy_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "move"
+		event = { trigger_once = yes sound = { soundeffect = "srp_air_heavy_bomber" } }
+	}
+	state = { name = "fire"	animation = "attack" }
+	state = { name = "bomb"	animation = "move"
+		event = { time = 0 particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "firebomb"	animation = "move"
+		event = { time = 0 particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash"	animation = "death" }
+	state = { name = "explode"	animation = "death" }
+	scale = 1.7
+}
+
+entity = {
+	name = "srp_bogle_flier_entity"
+	pdxmesh = "srp_yelloweye_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "move"
+		event = { trigger_once = yes sound = { soundeffect = "srp_air_bogle" } }
+	}
+	state = { name = "fire"	animation = "attack" }
+	state = { name = "bomb"	animation = "move"
+		event = { time = 0 particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "firebomb"	animation = "move"
+		event = { time = 0 particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash"	animation = "death" }
+	state = { name = "explode"	animation = "death" }
+	scale = 0.9
+}
+
+entity = {
+	name = "srp_wraith_flier_entity"
+	pdxmesh = "srp_yelloweye_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "move"
+		event = { trigger_once = yes sound = { soundeffect = "srp_air_wraith" } }
+	}
+	state = { name = "fire"	animation = "attack" }
+	state = { name = "bomb"	animation = "move"
+		event = { time = 0 particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "firebomb"	animation = "move"
+		event = { time = 0 particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash"	animation = "death" }
+	state = { name = "explode"	animation = "death" }
+	scale = 1.1
+}
+
+entity = {
+	name = "srp_draconite_flier_entity"
+	pdxmesh = "srp_draconite_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "move"
+		event = { trigger_once = yes sound = { soundeffect = "srp_air_draconite" } }
+	}
+	state = { name = "fire"	animation = "attack" }
+	state = { name = "bomb"	animation = "move"
+		event = { time = 0 particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "firebomb"	animation = "move"
+		event = { time = 0 particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash"	animation = "death" }
+	state = { name = "explode"	animation = "death" }
+	scale = 0.35
+}
+

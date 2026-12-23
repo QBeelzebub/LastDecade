@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		IRS_hive_ascendant = {
-			picture = generic_production_bonus
+			picture = srp_h_emerge
 			allowed = { original_tag = IRS }
 			removal_cost = -1
 			research_bonus = {
@@ -21,7 +21,7 @@ ideas = {
 		}
 
 		overlord_wake_presence = {
-			picture = generic_army_tank
+			picture = srp_h_signal
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -32,7 +32,7 @@ ideas = {
 		}
 
 		dreadnaut_wake_presence = {
-			picture = generic_air_fighter
+			picture = srp_h_drive
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -44,7 +44,7 @@ ideas = {
 
 
 		IRS_evolution_0 = {
-			picture = generic_army_tank
+			picture = srp_h_stage
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -54,7 +54,7 @@ ideas = {
 		}
 
 		IRS_evolution_1 = {
-			picture = generic_army_tank
+			picture = srp_h_stage
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -72,7 +72,7 @@ ideas = {
 		}
 
 		IRS_evolution_2 = {
-			picture = generic_army_tank
+			picture = srp_h_stage
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -93,7 +93,7 @@ ideas = {
 		}
 
 		IRS_evolution_3 = {
-			picture = generic_army_tank
+			picture = srp_h_stage
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -116,7 +116,7 @@ ideas = {
 
 
 		IRS_phase0_construction_surge = {
-			picture = generic_production_bonus
+			picture = srp_h_biomass
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -126,7 +126,7 @@ ideas = {
 		}
 
 		IRS_phase0_biomass_pulse = {
-			picture = generic_production_bonus
+			picture = srp_h_biomass
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -137,7 +137,7 @@ ideas = {
 
 
 		IRS_early_biomass_idea = {
-			picture = generic_army_tank
+			picture = srp_h_biomass
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -146,7 +146,7 @@ ideas = {
 		}
 
 		IRS_root_network_idea = {
-			picture = generic_army_tank
+			picture = srp_h_roots
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -156,7 +156,7 @@ ideas = {
 		}
 
 		IRS_pheromone_sync_idea = {
-			picture = generic_army_tank
+			picture = srp_h_signal
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -166,7 +166,7 @@ ideas = {
 		}
 
 		IRS_soil_contamination_idea = {
-			picture = generic_army_tank
+			picture = srp_h_spores
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -176,7 +176,7 @@ ideas = {
 
 
 		IRS_rupter_assault_doctrine = {
-			picture = generic_army_tank
+			picture = srp_h_drive
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -187,7 +187,7 @@ ideas = {
 		}
 
 		IRS_wartime_surge = {
-			picture = generic_production_bonus
+			picture = srp_h_biomass
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -197,7 +197,7 @@ ideas = {
 		}
 
 		IRS_spore_drive_idea = {
-			picture = generic_production_bonus
+			picture = srp_h_spores
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -207,7 +207,7 @@ ideas = {
 		}
 
 		IRS_hive_resonance_idea = {
-			picture = generic_research
+			picture = srp_h_signal
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -217,7 +217,7 @@ ideas = {
 		}
 
 		IRS_calibrated_swarm_protocols = {
-			picture = generic_research_bonus
+			picture = srp_h_lattice
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -227,7 +227,7 @@ ideas = {
 		}
 
 		IRS_nocturnal_hunter_idea = {
-			picture = generic_army_tank
+			picture = srp_h_night
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -237,7 +237,7 @@ ideas = {
 		}
 
 		IRS_rupter_drive_idea = {
-			picture = generic_army_tank
+			picture = srp_h_drive
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -247,7 +247,7 @@ ideas = {
 		}
 
 		IRS_spore_dispersal_idea = {
-			picture = generic_army_tank
+			picture = srp_h_spores
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -256,7 +256,7 @@ ideas = {
 		}
 
 		IRS_adaptive_strain_idea = {
-			picture = generic_army_tank
+			picture = srp_h_lineage
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -265,7 +265,7 @@ ideas = {
 		}
 
 		IRS_territorial_drive_idea = {
-			picture = generic_army_tank
+			picture = srp_h_land
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -276,7 +276,7 @@ ideas = {
 
 
 		IRS_african_campaign_idea = {
-			picture = generic_army_tank
+			picture = srp_h_land
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -286,7 +286,7 @@ ideas = {
 		}
 
 		IRS_consumption_pace_idea = {
-			picture = generic_production_bonus
+			picture = srp_h_feed
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -297,7 +297,7 @@ ideas = {
 		}
 
 		IRS_consumption_wave_idea = {
-			picture = generic_army_tank
+			picture = srp_h_feed
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -307,7 +307,7 @@ ideas = {
 		}
 
 		IRS_coastal_seeding_idea = {
-			picture = generic_naval_production
+			picture = srp_h_sea
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -317,7 +317,7 @@ ideas = {
 		}
 
 		IRS_hive_signal_idea = {
-			picture = generic_research
+			picture = srp_h_signal
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -327,7 +327,7 @@ ideas = {
 		}
 
 		IRS_distributed_will_idea = {
-			picture = generic_research
+			picture = srp_h_lattice
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -338,7 +338,7 @@ ideas = {
 		}
 
 		IRS_assimilation_directive_idea = {
-			picture = generic_army_tank
+			picture = srp_h_feed
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -349,7 +349,7 @@ ideas = {
 		}
 
 		IRS_vector_mapping_idea = {
-			picture = generic_army_tank
+			picture = srp_h_land
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -359,7 +359,7 @@ ideas = {
 		}
 
 		IRS_dormant_transit_idea = {
-			picture = generic_army_tank
+			picture = srp_h_night
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -369,7 +369,7 @@ ideas = {
 		}
 
 		IRS_sac_foothold_idea = {
-			picture = generic_army_tank
+			picture = srp_h_land
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -379,7 +379,7 @@ ideas = {
 		}
 
 		IRS_devourer_feeding_grounds = {
-			picture = generic_naval_production
+			picture = srp_h_feed
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -388,7 +388,7 @@ ideas = {
 		}
 
 		IRS_sea_colony_tier_1 = {
-			picture = generic_naval_production
+			picture = srp_h_sea
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -397,7 +397,7 @@ ideas = {
 		}
 
 		IRS_sea_colony_tier_2 = {
-			picture = generic_naval_production
+			picture = srp_h_sea
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -406,7 +406,7 @@ ideas = {
 		}
 
 		IRS_sea_colony_tier_3 = {
-			picture = generic_naval_production
+			picture = srp_h_sea
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -415,7 +415,7 @@ ideas = {
 		}
 
 		IRS_sea_colony_tier_4 = {
-			picture = generic_naval_production
+			picture = srp_h_sea
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -425,7 +425,7 @@ ideas = {
 
 
 		IRS_west_african_mobilization_idea = {
-			picture = generic_army_tank
+			picture = srp_h_drive
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -437,7 +437,7 @@ ideas = {
 
 
 		IRS_phase3_expansion_idea = {
-			picture = generic_production_bonus
+			picture = srp_h_stage
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -448,7 +448,7 @@ ideas = {
 		}
 
 		IRS_south_american_vectors_idea = {
-			picture = generic_naval_production
+			picture = srp_h_sea
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -459,7 +459,7 @@ ideas = {
 		}
 
 		IRS_transoceanic_breach_idea = {
-			picture = generic_army_tank
+			picture = srp_h_emerge
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -471,7 +471,7 @@ ideas = {
 
 
 		IRS_vitreous_root_lattice = {
-			picture = generic_production_bonus
+			picture = srp_h_lattice
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -482,7 +482,7 @@ ideas = {
 		}
 
 		IRS_vitreous_subterranean_web = {
-			picture = generic_production_bonus
+			picture = srp_h_roots
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -493,7 +493,7 @@ ideas = {
 		}
 
 		IRS_vitreous_the_emergence = {
-			picture = generic_army_tank
+			picture = srp_h_emerge
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -505,7 +505,7 @@ ideas = {
 
 
 		IRS_tromos_hollow_networks = {
-			picture = generic_production_bonus
+			picture = srp_h_lattice
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -516,7 +516,7 @@ ideas = {
 		}
 
 		IRS_tromos_structural_memory = {
-			picture = generic_army_tank
+			picture = srp_h_stage
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -526,7 +526,7 @@ ideas = {
 		}
 
 		IRS_tromos_the_template = {
-			picture = generic_research
+			picture = srp_h_refined
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -538,7 +538,7 @@ ideas = {
 
 
 		IRS_deep_inland_surge = {
-			picture = generic_production_bonus
+			picture = srp_h_drive
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -549,7 +549,7 @@ ideas = {
 		}
 
 		IRS_global_signal_idea = {
-			picture = generic_research
+			picture = srp_h_signal
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -560,7 +560,7 @@ ideas = {
 		}
 
 		IRS_full_assimilation_idea = {
-			picture = generic_army_tank
+			picture = srp_h_feed
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -575,7 +575,7 @@ ideas = {
 		}
 
 		IRS_predation_doctrine_idea = {
-			picture = generic_morale_bonus
+			picture = srp_h_night
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -586,7 +586,7 @@ ideas = {
 		}
 
 		IRS_dispatcher_surge_idea = {
-			picture = generic_intel_agency
+			picture = srp_h_signal
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -596,7 +596,7 @@ ideas = {
 		}
 
 		IRS_manifestation_primer_idea = {
-			picture = generic_research
+			picture = srp_h_emerge
 			allowed = { tag = IRS }
 			removal_cost = -1
 			modifier = {
@@ -605,7 +605,7 @@ ideas = {
 		}
 
 		IRS_vagrant_4_surge_idea = {
-			picture = generic_army_war_college
+			picture = srp_h_drive
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -616,7 +616,7 @@ ideas = {
 		}
 
 		IRS_adapted_beckon_cultivation = {
-			picture = generic_production_bonus
+			picture = srp_h_roots
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -626,7 +626,7 @@ ideas = {
 		}
 
 		parasite_autonomic_sustenance_idea = {
-			picture = generic_army_tank
+			picture = srp_h_biomass
 			allowed = { is_parasite_nation = yes }
 			removal_cost = -1
 			modifier = {

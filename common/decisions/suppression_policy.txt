@@ -2,10 +2,9 @@
 SRP_situation = {
 
 	adopt_controlled_burns = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_fire
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { has_country_flag = is_parasite_nation }
 			is_ai = yes
 		}
@@ -32,10 +31,9 @@ SRP_situation = {
 	}
 
 	adopt_chemical_suppression = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_chemical
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { has_country_flag = is_parasite_nation }
 			is_ai = yes
 			has_tech = srp_chemical_suppression
@@ -43,7 +41,7 @@ SRP_situation = {
 
 		available = {
 			NOT = { has_idea = chemical_suppression_doctrine }
-			check_variable = { public_panic > 149 }
+			check_variable = { public_panic > 199 }
 			srp_law_srp_suppression_unlocked = yes
 		}
 
@@ -69,10 +67,9 @@ SRP_situation = {
 	}
 
 	adopt_dirty_bomb_protocol = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_dirty
 
 		visible = {
-			NOT = { has_country_flag = SRP_ui_hide_containment }
 			NOT = { has_country_flag = is_parasite_nation }
 			is_ai = yes
 			has_tech = srp_rtg_program
@@ -80,7 +77,7 @@ SRP_situation = {
 
 		available = {
 			NOT = { has_idea = dirty_bomb_doctrine }
-			check_variable = { public_panic > 299 }
+			check_variable = { public_panic > 399 }
 			srp_law_srp_suppression_unlocked = yes
 		}
 

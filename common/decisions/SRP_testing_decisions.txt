@@ -3,7 +3,7 @@ SRP_testing = {
 
 
 	SRP_testing_grant_evolution_points = {
-		icon = GFX_decision_generic_research
+		icon = GFX_decision_srp_genome
 		cost = 0
 		days_remove = 0
 		fire_only_once = no
@@ -20,7 +20,7 @@ SRP_testing = {
 	}
 
 	SRP_testing_clear_evolution_points = {
-		icon = GFX_decision_generic_research
+		icon = GFX_decision_srp_test
 		cost = 0
 		days_remove = 0
 		fire_only_once = no
@@ -34,6 +34,135 @@ SRP_testing = {
 
 		complete_effect = {
 			set_variable = { IRS_evolution_points = 0 }
+		}
+	}
+
+
+	SRP_testing_consortium_chair = {
+		icon = GFX_decision_srp_seats
+		cost = 0
+		days_remove = 0
+		fire_only_once = no
+
+		visible = {
+			NOT = { is_full_parasite = yes }
+			NOT = { has_country_flag = SRP_consortium_member }
+		}
+
+		ai_will_do = { factor = 0 }
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = { any_country = { has_country_flag = SRP_consortium_member } }
+					}
+					set_variable = { global.SRP_consortium_data = 0 }
+					set_variable = { global.SRP_consortium_data_needed = 12 }
+					set_variable = { global.SRP_consortium_bulletins = 0 }
+				}
+				every_country = {
+					limit = { has_country_flag = SRP_consortium_established }
+					clr_country_flag = SRP_consortium_established
+				}
+				clr_country_flag = SRP_consortium_barred
+				set_country_flag = SRP_consortium_established
+				SRP_consortium_join_effect = yes
+				every_country = {
+					limit = {
+						OR = {
+							original_tag = CHN
+							original_tag = IND
+							original_tag = SAC
+						}
+						NOT = { tag = ROOT }
+						NOT = { has_country_flag = SRP_consortium_member }
+					}
+					SRP_consortium_join_effect = yes
+				}
+				set_country_flag = SRP_consortium_contributed
+				set_variable = { global.SRP_consortium_data = global.SRP_consortium_data_needed }
+				SRP_consortium_monthly_effect = yes
+			}
+		}
+	}
+
+	SRP_testing_consortium_invite = {
+		icon = GFX_decision_srp_orders
+		cost = 0
+		days_remove = 0
+		fire_only_once = no
+
+		visible = {
+			NOT = { is_full_parasite = yes }
+			NOT = { has_country_flag = SRP_consortium_member }
+		}
+
+		ai_will_do = { factor = 0 }
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = { any_country = { has_country_flag = SRP_consortium_member } }
+					}
+					set_variable = { global.SRP_consortium_data = 0 }
+					set_variable = { global.SRP_consortium_data_needed = 12 }
+					set_variable = { global.SRP_consortium_bulletins = 0 }
+					random_country = {
+						limit = {
+							is_major = yes
+							NOT = { tag = ROOT }
+							NOT = { is_full_parasite = yes }
+						}
+						set_country_flag = SRP_consortium_established
+						SRP_consortium_join_effect = yes
+					}
+				}
+				clr_country_flag = SRP_consortium_barred
+				country_event = { id = srp_consortium.2 }
+			}
+		}
+	}
+
+	SRP_testing_consortium_bulletin = {
+		icon = GFX_decision_srp_outcry
+		cost = 0
+		days_remove = 0
+		fire_only_once = no
+
+		visible = {
+			NOT = { is_full_parasite = yes }
+			has_country_flag = SRP_consortium_member
+		}
+
+		ai_will_do = { factor = 0 }
+
+		complete_effect = {
+			hidden_effect = {
+				add_to_variable = { global.SRP_consortium_bulletins = 1 }
+				country_event = { id = srp_consortium.20 }
+			}
+		}
+	}
+
+	SRP_testing_panic_up = {
+		icon = GFX_decision_srp_unrest
+		cost = 0
+		days_remove = 0
+		fire_only_once = no
+
+		visible = {
+			NOT = { is_full_parasite = yes }
+		}
+
+		ai_will_do = { factor = 0 }
+
+		complete_effect = {
+			hidden_effect = {
+				add_to_variable = { public_panic = 200 }
+				SRP_recalculate_public_panic_effect = yes
+			}
 		}
 	}
 }

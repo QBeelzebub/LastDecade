@@ -1,5 +1,5 @@
 beckon_iris_buff = {
-    icon = "GFX_goal_generic_secret_weapon"
+    icon = "GFX_modifiers_srp_beckon_iris_buff"
 
     local_supplies_for_controller = iris_infestation_supply
     supply_factor = iris_infestation_supply_factor
@@ -16,46 +16,47 @@ beckon_iris_buff = {
 }
 
 beckon_hostile_debuff = {
-    icon = "GFX_goal_generic_dangerous_deal"
+    icon = "GFX_modifiers_srp_beckon_hostile_debuff"
 
     local_supplies = iris_infestation_penalty
     enemy_attrition = iris_infestation_attrition
     local_manpower = iris_infestation_attrition
+    local_factories = iris_beckon_idle
 }
 
 irs_hive_bloat = {
-    icon = "GFX_goal_generic_dangerous_deal"
+    icon = "GFX_idea_srp_mod_irs_hive_bloat"
     production_speed_buildings_factor = irs_bloat_construction
 }
 
 irs_consumed_state = {
-    icon = "GFX_goal_generic_occupy_states_ongoing_war"
+    icon = "GFX_modifiers_srp_irs_consumed_state"
 
     recruitable_population_factor = -1
 }
 
 knx_consumed_state = {
-    icon = "GFX_goal_generic_occupy_states_ongoing_war"
+    icon = "GFX_modifiers_srp_knx_consumed_state"
 
     recruitable_population_factor = -1
 }
 
 knx_integrated_ground_buff = {
-    icon = "GFX_goal_generic_fortify_city"
+    icon = "GFX_modifiers_srp_knx_integrated_ground_buff"
 
     local_supplies_for_controller = 0.10
     state_resource_parasite_biomass = 1
 }
 
 knx_integrated_ground_resistance = {
-    icon = "GFX_goal_generic_defence"
+    icon = "GFX_modifiers_srp_knx_integrated_ground_resistance"
 
     local_supplies = -0.05
     enemy_attrition = -0.02
 }
 
 knx_root_stronghold = {
-    icon = "GFX_goal_generic_fortify_city"
+    icon = "GFX_modifiers_srp_knx_root_stronghold"
 
     land_bunker_effectiveness_factor = 0.75
     local_supplies_for_controller = 1.50
@@ -65,13 +66,13 @@ knx_root_stronghold = {
 }
 
 EFH_boomer_fissile_plant_shift = {
-    icon = "GFX_focus_smiling_buddha"
+    icon = "GFX_modifiers_srp_EFH_boomer_fissile_plant_shift"
 
     state_resource_fissile_material = 6
 }
 
 spore_burst_contamination = {
-	icon = "GFX_goal_generic_dangerous_deal"
+	icon = "GFX_modifiers_srp_spore_burst_contamination"
 
 	local_supplies = -0.12
 	enemy_attrition = -0.04
@@ -79,14 +80,14 @@ spore_burst_contamination = {
 }
 
 IRS_tethysic_tide_modifier = {
-	icon = "GFX_goal_generic_dangerous_deal"
+	icon = "GFX_modifiers_srp_IRS_tethysic_tide_modifier"
 
 	local_supplies = -0.10
 	local_manpower = -0.05
 }
 
 IRS_scorched_coast = {
-	icon = "GFX_goal_generic_dangerous_deal"
+	icon = "GFX_modifiers_srp_IRS_scorched_coast"
 
 	local_manpower = -0.50
 	local_building_slots_factor = -0.25
@@ -94,7 +95,7 @@ IRS_scorched_coast = {
 }
 
 IRS_evolutionary_surge_modifier = {
-    icon = "GFX_goal_generic_secret_weapon"
+    icon = "GFX_idea_srp_mod_IRS_evolutionary_surge_modifier"
 
     army_attack_factor = 0.15
     breakthrough_factor = 0.10
@@ -102,7 +103,7 @@ IRS_evolutionary_surge_modifier = {
 }
 
 fallout_atomic = {
-    icon = "GFX_focus_generic_nuclear_development"
+    icon = "GFX_modifiers_srp_fallout_atomic"
 
     local_supplies = -0.15
     local_manpower = -0.15
@@ -110,7 +111,7 @@ fallout_atomic = {
 }
 
 fallout_thermonuclear = {
-    icon = "GFX_focus_generic_nuclear_development"
+    icon = "GFX_modifiers_srp_fallout_thermonuclear"
 
     local_supplies = -0.30
     local_manpower = -0.30
@@ -118,7 +119,7 @@ fallout_thermonuclear = {
 }
 
 public_panic_modifier = {
-    icon = "GFX_goal_generic_political_pressure"
+    icon = "GFX_idea_srp_mod_public_panic_modifier"
 
     stability_factor = public_panic_stab_factor
     political_power_factor = public_panic_pp_factor
@@ -131,7 +132,7 @@ public_panic_modifier = {
 }
 
 IRS_dormancy_adaptation = {
-    icon = "GFX_goal_generic_secret_weapon"
+    icon = "GFX_idea_srp_mod_IRS_dormancy_adaptation"
 
     army_defence_factor = IRS_adapt_deep
     army_attack_factor = IRS_adapt_surface
@@ -142,7 +143,7 @@ IRS_dormancy_adaptation = {
 }
 
 dispatcher_parasite_network = {
-    icon = "GFX_goal_generic_secret_weapon"
+    icon = "GFX_modifiers_srp_dispatcher_parasite_network"
 
     supply_factor = 0.50
     local_supplies_for_controller = 1.0

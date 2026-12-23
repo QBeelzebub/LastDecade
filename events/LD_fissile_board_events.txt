@@ -1,0 +1,140 @@
+add_namespace = ldfissile
+
+
+country_event = {
+	id = ldfissile.1
+	title = ldfissile.1.t
+	desc = ldfissile.1.d
+	picture = GFX_report_event_ow_reactor
+	is_triggered_only = yes
+
+	option = {
+		name = ldfissile.1.a
+		add_timed_idea = {
+			idea = LD_fissile_alloc_rounds
+			days = 365
+		}
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 4
+				has_war_with = IRS
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+
+	option = {
+		name = ldfissile.1.b
+		add_timed_idea = {
+			idea = LD_fissile_alloc_reserve
+			days = 365
+		}
+		if = {
+			limit = {
+				OR = {
+					original_tag = EFH
+					original_tag = USA
+				}
+				check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
+			}
+			custom_effect_tooltip = LD_fissile_warhead_plus_2_tt
+			hidden_effect = {
+				add_to_variable = { var = SRP_nuclear_warheads value = 2 }
+				clamp_variable = { var = SRP_nuclear_warheads min = 0 max = 999 }
+			}
+		}
+		ai_chance = {
+			base = 25
+			modifier = {
+				factor = 2
+				OR = {
+					original_tag = EFH
+					original_tag = USA
+				}
+			}
+		}
+	}
+
+	option = {
+		name = ldfissile.1.c
+		add_timed_idea = {
+			idea = LD_fissile_alloc_industry
+			days = 365
+		}
+		ai_chance = {
+			base = 30
+			modifier = {
+				factor = 0.5
+				has_war_with = IRS
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ldfissile.2
+	title = ldfissile.2.t
+	desc = ldfissile.2.d
+	picture = GFX_report_event_ow_reactor
+	is_triggered_only = yes
+
+	option = {
+		name = ldfissile.2.a
+		add_timed_idea = {
+			idea = LD_fissile_alloc_rounds_tight
+			days = 365
+		}
+		ai_chance = {
+			base = 40
+			modifier = {
+				factor = 3
+				has_war_with = IRS
+			}
+		}
+	}
+
+	option = {
+		name = ldfissile.2.b
+		add_timed_idea = {
+			idea = LD_fissile_alloc_reserve_tight
+			days = 365
+		}
+		if = {
+			limit = {
+				OR = {
+					original_tag = EFH
+					original_tag = USA
+				}
+				check_variable = { var = global.srp_nuclear_mode value = 2 compare = equals }
+			}
+			custom_effect_tooltip = LD_fissile_warhead_plus_1_tt
+			hidden_effect = {
+				add_to_variable = { var = SRP_nuclear_warheads value = 1 }
+				clamp_variable = { var = SRP_nuclear_warheads min = 0 max = 999 }
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+	}
+}
+
+country_event = {
+	id = ldfissile.3
+	title = ldfissile.3.t
+	desc = ldfissile.3.d
+	picture = GFX_report_event_ow_reactor
+	is_triggered_only = yes
+
+	option = {
+		name = ldfissile.3.a
+		add_timed_idea = {
+			idea = LD_fissile_alloc_depleted
+			days = 365
+		}
+	}
+}

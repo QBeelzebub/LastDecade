@@ -5,9 +5,15 @@ ld_fire_protocol_sections = {
 	icon = GFX_elastic_defence_medium
 	xp_cost = 100
 	xp_type = army
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	category_all_infantry = { defense = 0.05 }
 	rewards = {
 		ld_fire_teams = { category_all_infantry = { max_organisation = 5 } }
@@ -24,9 +30,15 @@ ld_rtg_contact_teams = {
 	icon = GFX_forward_observers_medium
 	xp_cost = 100
 	xp_type = army
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	category_all_infantry = { soft_attack = 0.05 hard_attack = 0.03 }
 	rewards = {
 		ld_penetrator_distribution = { category_all_infantry = { hard_attack = 0.08 } }
@@ -43,9 +55,15 @@ ld_deep_burn_engineering = {
 	icon = GFX_combined_arms_medium
 	xp_cost = 100
 	xp_type = army
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	category_support_battalions = { max_organisation = 5 }
 	army_morale = 0.04
 	rewards = {
@@ -63,9 +81,15 @@ ld_dispatcher_mapping_teams = {
 	icon = GFX_c3i_theory_medium
 	xp_cost = 100
 	xp_type = army
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	coordination_bonus = 0.05
 	rewards = {
 		ld_signal_plotting = { planning_speed = 0.05 }
@@ -101,9 +125,15 @@ ld_forward_beckon_suppression = {
 	icon = GFX_armored_operations_medium
 	xp_cost = 100
 	xp_type = army
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	army_speed_factor = 0.03
 	category_tanks = { soft_attack = 0.05 }
 	rewards = {
@@ -121,9 +151,15 @@ ld_quarantine_front_doctrine = {
 	icon = GFX_prepared_defense_medium
 	xp_cost = 100
 	xp_type = army
-	available = { NOT = { is_full_parasite = yes } }
+	available = {
+		NOT = { is_full_parasite = yes }
+		custom_trigger_tooltip = {
+			tooltip = parasites_emerged_focus_tt
+			has_global_flag = parasites_emerged
+		}
+	}
 	visible = { NOT = { is_full_parasite = yes } }
-	ai_will_do = { base = 1 }
+	ai_will_do = { base = 2 }
 	max_dig_in_factor = 0.05
 	rewards = {
 		ld_firebreak_lines = { dig_in_speed_factor = 0.05 }
@@ -317,7 +353,7 @@ ld_parasite_rupter_surge = {
 	track = parasite_broods
 	name = LD_SUBDOCTRINE_PARASITE_RUPTER_SURGE
 	description = LD_SUBDOCTRINE_PARASITE_RUPTER_SURGE_DESC
-	icon = GFX_elastic_defence_medium
+	icon = GFX_ld_parasite_rupter_surge_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -337,7 +373,7 @@ ld_parasite_assimilated_screen = {
 	track = parasite_broods
 	name = LD_SUBDOCTRINE_PARASITE_ASSIMILATED_SCREEN
 	description = LD_SUBDOCTRINE_PARASITE_ASSIMILATED_SCREEN_DESC
-	icon = GFX_forward_observers_medium
+	icon = GFX_ld_parasite_assimilated_screen_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -357,7 +393,7 @@ ld_parasite_bolster_web = {
 	track = parasite_organs
 	name = LD_SUBDOCTRINE_PARASITE_BOLSTER_WEB
 	description = LD_SUBDOCTRINE_PARASITE_BOLSTER_WEB_DESC
-	icon = GFX_combined_arms_medium
+	icon = GFX_ld_parasite_bolster_web_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -377,7 +413,7 @@ ld_parasite_summoner_anchor = {
 	track = parasite_organs
 	name = LD_SUBDOCTRINE_PARASITE_SUMMONER_ANCHOR
 	description = LD_SUBDOCTRINE_PARASITE_SUMMONER_ANCHOR_DESC
-	icon = GFX_c3i_theory_medium
+	icon = GFX_ld_parasite_summoner_anchor_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -397,7 +433,7 @@ ld_parasite_membrane_advance = {
 	track = parasite_warbeasts
 	name = LD_SUBDOCTRINE_PARASITE_MEMBRANE_ADVANCE
 	description = LD_SUBDOCTRINE_PARASITE_MEMBRANE_ADVANCE_DESC
-	icon = GFX_mechanised_offensive_medium
+	icon = GFX_ld_parasite_membrane_advance_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -417,7 +453,7 @@ ld_parasite_mangler_vanguard = {
 	track = parasite_warbeasts
 	name = LD_SUBDOCTRINE_PARASITE_MANGLER_VANGUARD
 	description = LD_SUBDOCTRINE_PARASITE_MANGLER_VANGUARD_DESC
-	icon = GFX_mobile_warfare_medium
+	icon = GFX_ld_parasite_mangler_vanguard_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -437,7 +473,7 @@ ld_parasite_beckon_command_web = {
 	track = parasite_web
 	name = LD_SUBDOCTRINE_PARASITE_BECKON_COMMAND_WEB
 	description = LD_SUBDOCTRINE_PARASITE_BECKON_COMMAND_WEB_DESC
-	icon = GFX_grand_battle_plan_medium
+	icon = GFX_ld_parasite_beckon_command_web_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -457,7 +493,7 @@ ld_parasite_dispatcher_grid = {
 	track = parasite_web
 	name = LD_SUBDOCTRINE_PARASITE_DISPATCHER_GRID
 	description = LD_SUBDOCTRINE_PARASITE_DISPATCHER_GRID_DESC
-	icon = GFX_mobile_warfare_medium
+	icon = GFX_ld_parasite_dispatcher_grid_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -477,7 +513,7 @@ ld_parasite_carrier_waves = {
 	track = parasite_broods
 	name = LD_SUBDOCTRINE_PARASITE_CARRIER_WAVES
 	description = LD_SUBDOCTRINE_PARASITE_CARRIER_WAVES_DESC
-	icon = GFX_mobile_warfare_medium
+	icon = GFX_ld_parasite_carrier_waves_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -496,7 +532,7 @@ ld_parasite_pure_infill = {
 	track = parasite_broods
 	name = LD_SUBDOCTRINE_PARASITE_PURE_INFILL
 	description = LD_SUBDOCTRINE_PARASITE_PURE_INFILL_DESC
-	icon = GFX_elastic_defence_medium
+	icon = GFX_ld_parasite_pure_infill_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -515,7 +551,7 @@ ld_parasite_membrane_hardening = {
 	track = parasite_organs
 	name = LD_SUBDOCTRINE_PARASITE_MEMBRANE_HARDENING
 	description = LD_SUBDOCTRINE_PARASITE_MEMBRANE_HARDENING_DESC
-	icon = GFX_prepared_defense_medium
+	icon = GFX_ld_parasite_membrane_hardening_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -534,7 +570,7 @@ ld_parasite_relay_spacing = {
 	track = parasite_organs
 	name = LD_SUBDOCTRINE_PARASITE_RELAY_SPACING
 	description = LD_SUBDOCTRINE_PARASITE_RELAY_SPACING_DESC
-	icon = GFX_c3i_theory_medium
+	icon = GFX_ld_parasite_relay_spacing_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -553,7 +589,7 @@ ld_parasite_apex_spearhead = {
 	track = parasite_warbeasts
 	name = LD_SUBDOCTRINE_PARASITE_APEX_SPEARHEAD
 	description = LD_SUBDOCTRINE_PARASITE_APEX_SPEARHEAD_DESC
-	icon = GFX_mechanised_offensive_medium
+	icon = GFX_ld_parasite_apex_spearhead_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -572,7 +608,7 @@ ld_parasite_siege_pressure = {
 	track = parasite_warbeasts
 	name = LD_SUBDOCTRINE_PARASITE_SIEGE_PRESSURE
 	description = LD_SUBDOCTRINE_PARASITE_SIEGE_PRESSURE_DESC
-	icon = GFX_armored_operations_medium
+	icon = GFX_ld_parasite_siege_pressure_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -591,7 +627,7 @@ ld_parasite_beckon_relay_line = {
 	track = parasite_web
 	name = LD_SUBDOCTRINE_PARASITE_BECKON_RELAY_LINE
 	description = LD_SUBDOCTRINE_PARASITE_BECKON_RELAY_LINE_DESC
-	icon = GFX_grand_battle_plan_medium
+	icon = GFX_ld_parasite_beckon_relay_line_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }
@@ -610,7 +646,7 @@ ld_parasite_eaten_ground = {
 	track = parasite_web
 	name = LD_SUBDOCTRINE_PARASITE_EATEN_GROUND
 	description = LD_SUBDOCTRINE_PARASITE_EATEN_GROUND_DESC
-	icon = GFX_tactical_control_medium
+	icon = GFX_ld_parasite_eaten_ground_medium
 	xp_cost = 100
 	xp_type = army
 	available = { is_parasite_nation = yes }

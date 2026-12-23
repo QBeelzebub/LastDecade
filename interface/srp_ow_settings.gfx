@@ -1,0 +1,35 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_srp_ow_settings_bg"
+		texturefile = "gfx/interface/ow_settings/srp_ow_settings_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_ow_opt_btn"
+		texturefile = "gfx/interface/ow_settings/srp_ow_opt_btn.dds"
+		noOfFrames = 3
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_dread_vignette_1"
+		size = { x = 512 y = 512 }
+		texturefile = "gfx/interface/ow_settings/srp_dread_vignette_1.dds"
+		borderSize = { x = 200 y = 200 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_dread_vignette_2"
+		size = { x = 512 y = 512 }
+		texturefile = "gfx/interface/ow_settings/srp_dread_vignette_2.dds"
+		borderSize = { x = 200 y = 200 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_srp_dread_vignette_3"
+		size = { x = 512 y = 512 }
+		texturefile = "gfx/interface/ow_settings/srp_dread_vignette_3.dds"
+		borderSize = { x = 200 y = 200 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+}

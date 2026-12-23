@@ -1,112 +1,134 @@
+
 SRP_consortium = {
 
-
 	SRP_establish_consortium = {
-		icon = generic_research_bonus
+		icon = GFX_decision_srp_research
 
 		visible = {
-			OR = {
-				tag = EFH tag = USA tag = CHN tag = JAP
-				tag = OCE tag = SAC tag = AFR tag = KNX
-			}
-			NOT = { has_country_flag = SRP_consortium_member }
-			NOT = { any_country = { has_country_flag = SRP_consortium_established } }
+			has_global_flag = parasites_emerged
+			SRP_consortium_eligible = yes
+			NOT = { is_full_parasite = yes }
+			NOT = { any_country = { has_country_flag = SRP_consortium_member } }
 		}
 
 		available = {
-			has_war_with = IRS
-			NOT = { has_country_flag = SRP_consortium_member }
+			custom_trigger_tooltip = {
+				tooltip = SRP_consortium_frontline_tt
+				SRP_consortium_frontline = yes
+			}
+			hidden_trigger = { SRP_consortium_frontline = yes }
 		}
 
-		fire_only_once = yes
-		cost = 150
+		cost = 100
+		fire_only_once = no
 
 		complete_effect = {
-			set_country_flag = SRP_consortium_established
-			set_country_flag = SRP_consortium_member
-			set_variable = { var = global.SRP_consortium_member_count value = 1 }
-			every_country = {
-				limit = {
-					OR = {
-						tag = EFH tag = USA tag = CHN tag = JAP
-						tag = OCE tag = SAC tag = AFR tag = KNX
+			custom_effect_tooltip = SRP_consortium_found_tt
+			hidden_effect = {
+				set_variable = { global.SRP_consortium_data = 0 }
+				set_variable = { global.SRP_consortium_data_needed = 12 }
+				set_variable = { global.SRP_consortium_bulletins = 0 }
+				set_country_flag = SRP_consortium_established
+				SRP_consortium_join_effect = yes
+				every_country = {
+					limit = {
+						SRP_consortium_eligible = yes
+						NOT = { has_country_flag = SRP_consortium_member }
 					}
-					NOT = { has_country_flag = SRP_consortium_member }
-					exists = yes
+					if = {
+						limit = { SRP_consortium_frontline = yes }
+						set_country_flag = SRP_consortium_invited
+					}
+					news_event = { id = srp_consortium.1 days = 1 }
 				}
-				news_event = { id = srp_consortium.1 days = 1 }
 			}
 		}
 
 		ai_will_do = {
-			base = 3
+			base = 0
+			modifier = {
+				add = 15
+				SRP_consortium_frontline = yes
+			}
+			modifier = {
+				add = 10
+				is_major = yes
+			}
 			modifier = {
 				factor = 0
-				NOT = { has_war_with = IRS }
+				NOT = { SRP_consortium_frontline = yes }
 			}
 		}
 	}
-
 
 	SRP_join_consortium = {
-		icon = generic_research_bonus
+		icon = GFX_decision_srp_treaty
 
 		visible = {
-			OR = {
-				tag = EFH tag = USA tag = CHN tag = JAP
-				tag = OCE tag = SAC tag = AFR tag = KNX
-			}
+			SRP_consortium_eligible = yes
 			NOT = { has_country_flag = SRP_consortium_member }
-			any_country = { has_country_flag = SRP_consortium_established }
+			any_country = { has_country_flag = SRP_consortium_member }
 		}
 
 		available = {
-			has_war_with = IRS
-			NOT = { has_country_flag = SRP_consortium_member }
+			custom_trigger_tooltip = {
+				tooltip = SRP_consortium_barred_tt
+				NOT = { has_country_flag = SRP_consortium_barred }
+			}
+			hidden_trigger = { NOT = { has_country_flag = SRP_consortium_barred } }
+			custom_trigger_tooltip = {
+				tooltip = SRP_consortium_blocked_tt
+				NOT = { SRP_consortium_blocked = yes }
+			}
+			hidden_trigger = { NOT = { SRP_consortium_blocked = yes } }
+			custom_trigger_tooltip = {
+				tooltip = SRP_consortium_frontline_tt
+				SRP_consortium_frontline = yes
+			}
+			hidden_trigger = { SRP_consortium_frontline = yes }
 		}
 
-		fire_only_once = yes
-		cost = 75
+		cost = 50
+		fire_only_once = no
 
 		complete_effect = {
-			set_country_flag = SRP_consortium_member
-			add_to_variable = { var = global.SRP_consortium_member_count value = 1 }
-			every_country = {
-				limit = { has_country_flag = SRP_consortium_member }
-				SRP_update_consortium_tier_effect = yes
-			}
+			custom_effect_tooltip = SRP_consortium_join_tt
+			hidden_effect = { SRP_consortium_join_effect = yes }
 		}
 
 		ai_will_do = {
-			base = 5
+			base = 0
+			modifier = {
+				add = 25
+				SRP_consortium_frontline = yes
+			}
 			modifier = {
 				factor = 0
-				NOT = { has_war_with = IRS }
+				NOT = { SRP_consortium_frontline = yes }
 			}
 		}
 	}
 
-
 	SRP_leave_consortium = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_severed
 
 		visible = {
 			has_country_flag = SRP_consortium_member
 		}
 
-		available = {
-			always = yes
-		}
-
-		cost = 50
+		cost = 25
+		fire_only_once = no
 
 		complete_effect = {
-			SRP_consortium_eject_self_effect = yes
+			custom_effect_tooltip = SRP_consortium_leave_tt
+			hidden_effect = {
+				SRP_consortium_eject_self_effect = yes
+				set_country_flag = { flag = SRP_consortium_barred value = 1 days = 180 }
+			}
 		}
 
 		ai_will_do = {
 			base = 0
 		}
 	}
-
 }

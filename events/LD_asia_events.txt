@@ -1,0 +1,699 @@
+
+add_namespace = ldasia
+
+country_event = {
+	id = ldasia.1
+	title = ldasia.1.t
+	desc = ldasia.1.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.1.a
+		ai_chance = { base = 40 }
+		add_political_power = -50
+		add_ideas = LDA_state_cover
+		set_country_flag = LDA_state_cover_flag
+	}
+
+	option = {
+		name = ldasia.1.b
+		trigger = {
+			ARU = { exists = yes }
+			NOT = { has_war_with = ARU }
+		}
+		ai_chance = { base = 35 }
+		add_timed_idea = { idea = LDA_western_freight days = 365 }
+		if = {
+			limit = { 266 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+			266 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+		set_country_flag = LDA_western_freight_flag
+	}
+
+	option = {
+		name = ldasia.1.c
+		ai_chance = { base = 25 }
+		add_timed_idea = { idea = LDA_quiet_yards days = 365 }
+		add_stability = -0.03
+		set_country_flag = LDA_quiet_yards_flag
+	}
+}
+
+country_event = {
+	id = ldasia.2
+	title = ldasia.2.t
+	desc = ldasia.2.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.2.a
+		ai_chance = { base = 50 }
+		add_political_power = -75
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ldasia.2.b
+		ai_chance = { base = 50 }
+		remove_ideas = LDA_state_cover
+		add_political_power = 50
+		add_stability = -0.04
+	}
+}
+
+country_event = {
+	id = ldasia.3
+	title = ldasia.3.t
+	desc = {
+		trigger = {
+			ARU = { has_war_with = IRS }
+		}
+		text = ldasia.3.d_war
+	}
+	desc = {
+		trigger = {
+			NOT = { ARU = { has_war_with = IRS } }
+		}
+		text = ldasia.3.d
+	}
+	picture = GFX_report_event_ow_container_train
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.3.a
+		ai_chance = { base = 60 }
+		add_timed_idea = { idea = LDA_army_trains days = 365 }
+	}
+
+	option = {
+		name = ldasia.3.b
+		ai_chance = { base = 40 }
+		add_timed_idea = { idea = LDA_freight_first days = 365 }
+	}
+}
+
+country_event = {
+	id = ldasia.4
+	title = ldasia.4.t
+	desc = ldasia.4.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.4.a
+		ai_chance = { base = 50 }
+		add_political_power = -50
+		add_stability = 0.03
+	}
+
+	option = {
+		name = ldasia.4.b
+		ai_chance = { base = 50 }
+		add_manpower = 150000
+		add_stability = -0.02
+	}
+}
+
+country_event = {
+	id = ldasia.5
+	title = ldasia.5.t
+	desc = ldasia.5.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.5.a
+		ai_chance = { base = 45 }
+		add_equipment_to_stockpile = { type = convoy_1 amount = -100 }
+		add_manpower = 60000
+		set_country_flag = LDA_java_ferries
+		custom_effect_tooltip = LDA_strait_later_tt
+		hidden_effect = { country_event = { id = ldasia.6 days = 120 } }
+	}
+
+	option = {
+		name = ldasia.5.b
+		ai_chance = { base = 40 }
+		add_timed_idea = { idea = LDA_sumatra_line days = 365 }
+		set_country_flag = LDA_java_line
+		custom_effect_tooltip = LDA_strait_later_tt
+		hidden_effect = { country_event = { id = ldasia.6 days = 120 } }
+	}
+
+	option = {
+		name = ldasia.5.c
+		ai_chance = { base = 15 }
+		add_political_power = 50
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		IND = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_mined_the_strait
+			}
+		}
+		OCE = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_mined_the_strait
+			}
+		}
+		set_country_flag = LDA_java_mines
+		custom_effect_tooltip = LDA_strait_later_tt
+		hidden_effect = { country_event = { id = ldasia.6 days = 120 } }
+	}
+}
+
+country_event = {
+	id = ldasia.6
+	title = ldasia.6.t
+	desc = {
+		trigger = {
+			has_country_flag = LDA_java_ferries
+		}
+		text = ldasia.6.d_ferries
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDA_java_line
+		}
+		text = ldasia.6.d_line
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDA_java_mines
+		}
+		text = ldasia.6.d_mines
+	}
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.6.a
+		trigger = {
+			has_country_flag = LDA_java_ferries
+		}
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		add_political_power = -40
+	}
+
+	option = {
+		name = ldasia.6.b
+		trigger = {
+			has_country_flag = LDA_java_ferries
+		}
+		ai_chance = { base = 40 }
+		add_manpower = 80000
+		add_stability = -0.02
+	}
+
+	option = {
+		name = ldasia.6.c
+		trigger = {
+			has_country_flag = LDA_java_line
+		}
+		ai_chance = { base = 60 }
+		army_experience = 25
+		add_war_support = 0.03
+	}
+
+	option = {
+		name = ldasia.6.e
+		trigger = {
+			has_country_flag = LDA_java_line
+		}
+		ai_chance = { base = 40 }
+		add_manpower = 40000
+		add_war_support = -0.03
+	}
+
+	option = {
+		name = ldasia.6.f
+		trigger = {
+			has_country_flag = LDA_java_mines
+		}
+		ai_chance = { base = 50 }
+		add_political_power = -50
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ldasia.6.g
+		trigger = {
+			has_country_flag = LDA_java_mines
+		}
+		ai_chance = { base = 50 }
+		navy_experience = 20
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = ldasia.7
+	title = ldasia.7.t
+	desc = ldasia.7.d
+	picture = GFX_report_event_ow_quarantine
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.7.a
+		ai_chance = { base = 45 }
+		add_political_power = -50
+		add_stability = -0.02
+		custom_effect_tooltip = LD_life_panic_down_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldasia.7.b
+		ai_chance = { base = 25 }
+		army_experience = 15
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldasia.7.c
+		ai_chance = { base = 30 }
+		add_political_power = 50
+		set_country_flag = LDA_fever_hidden
+		custom_effect_tooltip = LDA_fever_hidden_tt
+	}
+}
+
+country_event = {
+	id = ldasia.8
+	title = ldasia.8.t
+	desc = {
+		trigger = {
+			has_country_flag = LDA_fever_hidden
+		}
+		text = ldasia.8.d_hidden
+	}
+	desc = {
+		trigger = {
+			NOT = { has_country_flag = LDA_fever_hidden }
+		}
+		text = ldasia.8.d
+	}
+	picture = GFX_report_event_ow_new_year_train
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.8.a
+		ai_chance = { base = 35 }
+		add_stability = -0.05
+		custom_effect_tooltip = LD_life_panic_down_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldasia.8.b
+		trigger = {
+			NOT = { has_country_flag = LDA_fever_hidden }
+		}
+		ai_chance = { base = 35 }
+		add_stability = 0.04
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldasia.8.c
+		ai_chance = { base = 30 }
+		add_political_power = -60
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ldasia.8.e
+		trigger = {
+			has_country_flag = LDA_fever_hidden
+		}
+		ai_chance = { base = 35 }
+		add_stability = -0.03
+		add_war_support = -0.03
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		clr_country_flag = LDA_fever_hidden
+	}
+}
+
+country_event = {
+	id = ldasia.9
+	title = ldasia.9.t
+	desc = ldasia.9.d
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.9.a
+		ai_chance = { base = 45 }
+		add_timed_idea = { idea = LDA_rifles_first days = 365 }
+	}
+
+	option = {
+		name = ldasia.9.b
+		ai_chance = { base = 35 }
+		add_timed_idea = { idea = LDA_labour_corps days = 365 }
+	}
+
+	option = {
+		name = ldasia.9.c
+		trigger = {
+			ARU = {
+				exists = yes
+				has_war_with = IRS
+				has_capitulated = no
+			}
+		}
+		ai_chance = { base = 20 }
+		add_manpower = -100000
+		army_experience = 20
+		ARU = { add_manpower = 100000 }
+		ARU = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_sent_men
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ldasia.10
+	title = ldasia.10.t
+	desc = ldasia.10.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.10.a
+		ai_chance = { base = 40 }
+		add_manpower = -150000
+		add_political_power = 75
+		EFH = { add_manpower = 150000 }
+		EFH = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_sent_men
+			}
+		}
+	}
+
+	option = {
+		name = ldasia.10.b
+		ai_chance = { base = 35 }
+		add_political_power = -25
+		add_tech_bonus = { name = LDA_pact_drawings bonus = 0.75 uses = 1 technology = srp_logistics_1 technology = srp_logistics_2 }
+		air_experience = 15
+	}
+
+	option = {
+		name = ldasia.10.c
+		ai_chance = { base = 25 }
+		add_stability = 0.03
+		add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = ldasia.11
+	title = ldasia.11.t
+	desc = {
+		trigger = {
+			check_variable = { LDA_lost_ground < 1 }
+		}
+		text = ldasia.11.d_none
+	}
+	desc = {
+		trigger = {
+			check_variable = { LDA_lost_ground > 0 }
+			check_variable = { LDA_lost_ground < 6 }
+		}
+		text = ldasia.11.d_some
+	}
+	desc = {
+		trigger = {
+			check_variable = { LDA_lost_ground > 5 }
+		}
+		text = ldasia.11.d_many
+	}
+	picture = GFX_report_event_ow_hive_spread
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.11.a
+		ai_chance = { base = 50 }
+		add_war_support = 0.05
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldasia.11.b
+		ai_chance = { base = 50 }
+		add_stability = 0.03
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = ldasia.21
+	title = ldasia.21.t
+	desc = ldasia.21.d
+	picture = GFX_report_event_ow_famine
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.21.a
+		trigger = {
+			CHN = { exists = yes }
+			NOT = { has_war_with = CHN }
+		}
+		ai_chance = { base = 40 }
+		add_political_power = -40
+		add_stability = 0.02
+		CHN = { add_political_power = 40 }
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_bought_urea
+			}
+		}
+	}
+
+	option = {
+		name = ldasia.21.b
+		ai_chance = { base = 30 }
+		add_timed_idea = { idea = LDA_thin_harvest days = 300 }
+		add_political_power = 50
+	}
+
+	option = {
+		name = ldasia.21.c
+		ai_chance = { base = 30 }
+		add_political_power = -75
+		add_timed_idea = { idea = LDA_plant_orders days = 365 }
+	}
+}
+
+country_event = {
+	id = ldasia.22
+	title = ldasia.22.t
+	desc = ldasia.22.d
+	picture = GFX_report_event_ow_india
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.22.a
+		ai_chance = { base = 50 }
+		add_political_power = -75
+		add_manpower = 80000
+		set_country_flag = LDA_gulf_home
+		hidden_effect = { country_event = { id = ldasia.23 days = 150 } }
+	}
+
+	option = {
+		name = ldasia.22.b
+		ai_chance = { base = 50 }
+		add_stability = -0.02
+		ARU = { add_manpower = 60000 }
+		ARU = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_sent_men
+			}
+		}
+		set_country_flag = LDA_gulf_stayed
+		hidden_effect = { country_event = { id = ldasia.23 days = 150 } }
+	}
+}
+
+country_event = {
+	id = ldasia.23
+	title = ldasia.23.t
+	desc = {
+		trigger = {
+			has_country_flag = LDA_gulf_home
+		}
+		text = ldasia.23.d_home
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDA_gulf_stayed
+		}
+		text = ldasia.23.d_stayed
+	}
+	picture = GFX_report_event_ow_india
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.23.a
+		trigger = {
+			has_country_flag = LDA_gulf_home
+		}
+		ai_chance = { base = 50 }
+		add_political_power = -40
+		add_stability = 0.03
+	}
+
+	option = {
+		name = ldasia.23.b
+		trigger = {
+			has_country_flag = LDA_gulf_home
+		}
+		ai_chance = { base = 50 }
+		add_manpower = 60000
+		add_stability = -0.01
+	}
+
+	option = {
+		name = ldasia.23.c
+		trigger = {
+			has_country_flag = LDA_gulf_stayed
+		}
+		ai_chance = { base = 50 }
+		add_political_power = -60
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ldasia.23.e
+		trigger = {
+			has_country_flag = LDA_gulf_stayed
+		}
+		ai_chance = { base = 50 }
+		army_experience = 20
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = ldasia.24
+	title = ldasia.24.t
+	desc = ldasia.24.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.24.a
+		ai_chance = { base = 45 }
+		add_political_power = -50
+		add_manpower = 40000
+		add_stability = 0.01
+	}
+
+	option = {
+		name = ldasia.24.b
+		ai_chance = { base = 20 }
+		add_stability = -0.02
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_turned_boats
+			}
+		}
+	}
+
+	option = {
+		name = ldasia.24.c
+		ai_chance = { base = 35 }
+		navy_experience = 20
+		add_political_power = -25
+	}
+}
+
+country_event = {
+	id = ldasia.25
+	title = ldasia.25.t
+	desc = ldasia.25.d
+	picture = GFX_report_event_ow_quarantine
+	is_triggered_only = yes
+
+	option = {
+		name = ldasia.25.a
+		ai_chance = { base = 50 }
+		add_political_power = -60
+		custom_effect_tooltip = LD_life_panic_down_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldasia.25.b
+		ai_chance = { base = 50 }
+		add_political_power = 25
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}

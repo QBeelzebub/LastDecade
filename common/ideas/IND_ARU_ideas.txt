@@ -2,7 +2,7 @@ ideas = {
 	country = {
 
 		IND_one_india = {
-			picture = generic_political_support
+			picture = srp_india
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -14,7 +14,7 @@ ideas = {
 		}
 
 		IND_one_india_2 = {
-			picture = generic_political_support
+			picture = srp_india
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -25,7 +25,7 @@ ideas = {
 		}
 
 		IND_the_karakoram_ledger = {
-			picture = generic_production_bonus
+			picture = srp_anomaly
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -36,7 +36,7 @@ ideas = {
 		}
 
 		IND_the_coast_watch = {
-			picture = generic_navy_bonus
+			picture = srp_fleet
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -46,7 +46,7 @@ ideas = {
 		}
 
 		IND_tariff_round = {
-			picture = generic_production_bonus
+			picture = srp_slump
 			allowed = { always = no }
 			modifier = {
 				production_factory_max_efficiency_factor = 0.03
@@ -54,8 +54,19 @@ ideas = {
 			}
 		}
 
+		IND_the_gulf_command = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.10
+				army_core_defence_factor = -0.10
+				consumer_goods_factor = 0.03
+			}
+		}
+
 		ARU_nine_seats = {
-			picture = generic_economic_crisis
+			picture = srp_seats
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -66,7 +77,7 @@ ideas = {
 		}
 
 		ARU_the_compact = {
-			picture = generic_political_support
+			picture = srp_treaty
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -76,7 +87,7 @@ ideas = {
 		}
 
 		ARU_oil_for_wheat = {
-			picture = generic_production_bonus
+			picture = srp_harvest
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -86,7 +97,7 @@ ideas = {
 		}
 
 		ARU_contract_round = {
-			picture = generic_production_bonus
+			picture = srp_fuel
 			allowed = { always = no }
 			modifier = {
 				political_power_gain = 0.10
@@ -94,8 +105,20 @@ ideas = {
 			}
 		}
 
+		ARU_the_nile_army = {
+			picture = srp_warplan
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				supply_consumption_factor = -0.10
+				army_core_defence_factor = -0.10
+				consumer_goods_factor = 0.03
+			}
+		}
+
 		ARU_the_red_sea_watch = {
-			picture = generic_morale_bonus
+			picture = srp_fleet
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {

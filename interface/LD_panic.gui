@@ -1,0 +1,406 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "LD_panic_window"
+		position = { x = 0 y = 0 }
+		size = { width = 880 height = 600 }
+		Orientation = center
+		Origo = center
+		moveable = yes
+		click_to_front = yes
+		fade_time = 150
+		fade_type = linear
+		show_sound = menu_open_window
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_ld_panic_bg"
+		}
+
+		iconType = {
+			name = "panic_accent"
+			position = { x = 16 y = 72 }
+			spriteType = "GFX_ld_panic_accent"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "panic_scene"
+			position = { x = 20 y = 96 }
+			spriteType = "GFX_ld_panic_scenes"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_title"
+			position = { x = 24 y = 10 }
+			font = "hoi_30header"
+			text = "[ROOT.GetLDPanicTitle]"
+			maxWidth = 800
+			maxHeight = 34
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_sub"
+			position = { x = 25 y = 46 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanicSub]"
+			maxWidth = 800
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_body"
+			position = { x = 276 y = 106 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanicBody]"
+			maxWidth = 570
+			maxHeight = 124
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "panic_floor_text"
+			position = { x = 40 y = 254 }
+			font = "hoi_18mbs"
+			text = "LD_panic_floor"
+			maxWidth = 200
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "LD_panic_floor_tt"
+		}
+		instantTextBoxType = {
+			name = "panic_now_text"
+			position = { x = 640 y = 254 }
+			font = "hoi_18mbs"
+			text = "LD_panic_now"
+			maxWidth = 206
+			maxHeight = 20
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		containerWindowType = {
+			name = "panic_meter"
+			position = { x = 35 y = 295 }
+			size = { width = 810 height = 18 }
+			clipping = yes
+
+			iconType = {
+				name = "panic_cover"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_ld_panic_cover"
+				alwaystransparent = yes
+			}
+		}
+		iconType = {
+			name = "panic_floor_line"
+			position = { x = 34 y = 289 }
+			spriteType = "GFX_ld_panic_floor"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "panic_now_needle"
+			position = { x = 28 y = 289 }
+			spriteType = "GFX_ld_panic_needle"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_band_1"
+			position = { x = 32 y = 320 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanicBand1]"
+			maxWidth = 163
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_band_2"
+			position = { x = 195 y = 320 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanicBand2]"
+			maxWidth = 163
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_band_3"
+			position = { x = 358 y = 320 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanicBand3]"
+			maxWidth = 163
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_band_4"
+			position = { x = 521 y = 320 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanicBand4]"
+			maxWidth = 163
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_band_5"
+			position = { x = 684 y = 320 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanicBand5]"
+			maxWidth = 163
+			maxHeight = 20
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "panic_opt_icon_1"
+			position = { x = 26 y = 370 }
+			spriteType = "GFX_ld_panic_opts"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_name_1"
+			position = { x = 86 y = 372 }
+			font = "hoi_20bs"
+			text = "[ROOT.GetLDPanic1name]"
+			maxWidth = 200
+			maxHeight = 24
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_cost_1"
+			position = { x = 86 y = 398 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanic1cost]"
+			maxWidth = 200
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_fx_1"
+			position = { x = 28 y = 428 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanic1fx]"
+			maxWidth = 256
+			maxHeight = 64
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_land_text_1"
+			position = { x = 28 y = 492 }
+			font = "hoi_16mbs"
+			text = "LD_panic_lands_1"
+			maxWidth = 253
+			maxHeight = 18
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		containerWindowType = {
+			name = "panic_land_bar_1"
+			position = { x = 31 y = 515 }
+			size = { width = 247 height = 6 }
+			clipping = yes
+
+			iconType = {
+				name = "panic_land_cover_1"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_ld_panic_cover"
+				alwaystransparent = yes
+			}
+		}
+		iconType = {
+			name = "panic_land_needle_1"
+			position = { x = 26 y = 509 }
+			spriteType = "GFX_ld_panic_needle_small"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "panic_btn_1"
+			position = { x = 28 y = 536 }
+			quadTextureSprite = "GFX_ld_panic_btn_1"
+			buttonText = "[ROOT.GetLDPanic1btn]"
+			buttonFont = "hoi_18mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		iconType = {
+			name = "panic_opt_icon_2"
+			position = { x = 311 y = 370 }
+			spriteType = "GFX_ld_panic_opts"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_name_2"
+			position = { x = 371 y = 372 }
+			font = "hoi_20bs"
+			text = "[ROOT.GetLDPanic2name]"
+			maxWidth = 200
+			maxHeight = 24
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_cost_2"
+			position = { x = 371 y = 398 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanic2cost]"
+			maxWidth = 200
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_fx_2"
+			position = { x = 313 y = 428 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanic2fx]"
+			maxWidth = 256
+			maxHeight = 64
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_land_text_2"
+			position = { x = 313 y = 492 }
+			font = "hoi_16mbs"
+			text = "LD_panic_lands_2"
+			maxWidth = 253
+			maxHeight = 18
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		containerWindowType = {
+			name = "panic_land_bar_2"
+			position = { x = 316 y = 515 }
+			size = { width = 247 height = 6 }
+			clipping = yes
+
+			iconType = {
+				name = "panic_land_cover_2"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_ld_panic_cover"
+				alwaystransparent = yes
+			}
+		}
+		iconType = {
+			name = "panic_land_needle_2"
+			position = { x = 311 y = 509 }
+			spriteType = "GFX_ld_panic_needle_small"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "panic_btn_2"
+			position = { x = 313 y = 536 }
+			quadTextureSprite = "GFX_ld_panic_btn_2"
+			buttonText = "[ROOT.GetLDPanic2btn]"
+			buttonFont = "hoi_18mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		iconType = {
+			name = "panic_opt_icon_3"
+			position = { x = 597 y = 370 }
+			spriteType = "GFX_ld_panic_opts"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_name_3"
+			position = { x = 657 y = 372 }
+			font = "hoi_20bs"
+			text = "[ROOT.GetLDPanic3name]"
+			maxWidth = 200
+			maxHeight = 24
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_cost_3"
+			position = { x = 657 y = 398 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanic3cost]"
+			maxWidth = 200
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_opt_fx_3"
+			position = { x = 599 y = 428 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDPanic3fx]"
+			maxWidth = 256
+			maxHeight = 64
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "panic_land_text_3"
+			position = { x = 599 y = 492 }
+			font = "hoi_16mbs"
+			text = "LD_panic_lands_3"
+			maxWidth = 253
+			maxHeight = 18
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		containerWindowType = {
+			name = "panic_land_bar_3"
+			position = { x = 602 y = 515 }
+			size = { width = 247 height = 6 }
+			clipping = yes
+
+			iconType = {
+				name = "panic_land_cover_3"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_ld_panic_cover"
+				alwaystransparent = yes
+			}
+		}
+		iconType = {
+			name = "panic_land_needle_3"
+			position = { x = 597 y = 509 }
+			spriteType = "GFX_ld_panic_needle_small"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "panic_btn_3"
+			position = { x = 599 y = 536 }
+			quadTextureSprite = "GFX_ld_panic_btn_3"
+			buttonText = "[ROOT.GetLDPanic3btn]"
+			buttonFont = "hoi_18mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+	}
+}

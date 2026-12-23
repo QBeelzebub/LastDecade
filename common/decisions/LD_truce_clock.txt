@@ -2,7 +2,7 @@
 SRP_situation = {
 
 	LD_truce_clock = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_clock
 		priority = 70
 
 		allowed = { OR = { original_tag = EFH original_tag = USA } }
@@ -48,7 +48,7 @@ SRP_situation = {
 	}
 
 	LD_truce_early_efh = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_channel
 		priority = 69
 
 		allowed = { original_tag = EFH }
@@ -76,7 +76,7 @@ SRP_situation = {
 	}
 
 	LD_truce_early_usa = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_summit
 		priority = 69
 
 		allowed = { original_tag = USA }

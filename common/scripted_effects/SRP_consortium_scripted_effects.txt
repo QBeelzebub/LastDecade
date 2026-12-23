@@ -1,4 +1,164 @@
 
+SRP_consortium_join_effect = {
+	set_country_flag = SRP_consortium_member
+	set_country_flag = SRP_consortium_invited
+	add_to_tech_sharing_group = SRP_consortium_research
+	SRP_consortium_recount_effect = yes
+	if = {
+		limit = { is_debug = yes }
+		log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|join members=[?global.SRP_consortium_member_count|0]"
+	}
+}
+
+SRP_consortium_eject_self_effect = {
+	clr_country_flag = SRP_consortium_member
+	clr_country_flag = SRP_consortium_contributed
+	clr_country_flag = SRP_consortium_invited
+	clr_country_flag = SRP_consortium_established
+	remove_from_tech_sharing_group = SRP_consortium_research
+	if = {
+		limit = { has_idea = SRP_consortium_tier_1 }
+		remove_ideas = SRP_consortium_tier_1
+	}
+	if = {
+		limit = { has_idea = SRP_consortium_tier_2 }
+		remove_ideas = SRP_consortium_tier_2
+	}
+	if = {
+		limit = { has_idea = SRP_consortium_tier_3 }
+		remove_ideas = SRP_consortium_tier_3
+	}
+	SRP_consortium_recount_effect = yes
+	if = {
+		limit = { is_debug = yes }
+		log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|leave members=[?global.SRP_consortium_member_count|0]"
+	}
+}
+
+SRP_consortium_recount_effect = {
+	set_variable = { global.SRP_consortium_member_count = 0 }
+	every_country = {
+		limit = { has_country_flag = SRP_consortium_member }
+		add_to_variable = { global.SRP_consortium_member_count = 1 }
+	}
+	if = {
+		limit = {
+			any_country = { has_country_flag = SRP_consortium_member }
+			NOT = {
+				any_country = {
+					has_country_flag = SRP_consortium_member
+					has_country_flag = SRP_consortium_established
+				}
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = SRP_consortium_member
+					is_major = yes
+				}
+			}
+			random_country = {
+				limit = {
+					has_country_flag = SRP_consortium_member
+					is_major = yes
+				}
+				set_country_flag = SRP_consortium_established
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = SRP_consortium_member
+						has_country_flag = SRP_consortium_established
+					}
+				}
+			}
+			random_country = {
+				limit = { has_country_flag = SRP_consortium_member }
+				set_country_flag = SRP_consortium_established
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = SRP_consortium_member
+			has_country_flag = SRP_consortium_established
+		}
+		set_variable = { global.SRP_consortium_chair = THIS }
+	}
+	every_country = {
+		limit = { has_country_flag = SRP_consortium_member }
+		SRP_update_consortium_tier_effect = yes
+	}
+}
+
+SRP_consortium_monthly_effect = {
+	SRP_consortium_recount_effect = yes
+	every_country = {
+		limit = {
+			original_tag = KNX
+			has_country_flag = SRP_consortium_member
+			SRP_consortium_blocked = yes
+		}
+		SRP_consortium_eject_self_effect = yes
+		country_event = { id = srp_consortium.4 }
+	}
+	if = {
+		limit = { is_debug = yes }
+		log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|chair members=[?global.SRP_consortium_member_count|0] data=[?global.SRP_consortium_data|0]/[?global.SRP_consortium_data_needed|0] bulletins=[?global.SRP_consortium_bulletins|0]"
+	}
+	every_country = {
+		limit = {
+			has_country_flag = SRP_consortium_member
+			NOT = { is_full_parasite = yes }
+			SRP_consortium_frontline = yes
+		}
+		set_country_flag = SRP_consortium_contributed
+		if = {
+			limit = { SRP_consortium_iris_war = yes }
+			add_to_variable = { global.SRP_consortium_data = 1 }
+		}
+		if = {
+			limit = {
+				any_controlled_state = { check_variable = { iris_infestation_level > 24 } }
+			}
+			add_to_variable = { global.SRP_consortium_data = 1 }
+		}
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { global.SRP_consortium_data < global.SRP_consortium_data_needed } }
+		}
+		add_to_variable = { global.SRP_consortium_bulletins = 1 }
+		subtract_from_variable = { global.SRP_consortium_data = global.SRP_consortium_data_needed }
+		add_to_variable = { global.SRP_consortium_data_needed = 6 }
+		clamp_variable = {
+			var = global.SRP_consortium_data_needed
+			min = 12
+			max = 42
+		}
+		every_country = {
+			limit = { has_country_flag = SRP_consortium_contributed }
+			clr_country_flag = SRP_consortium_contributed
+			country_event = { id = srp_consortium.20 days = 1 }
+		}
+	}
+	every_country = {
+		limit = {
+			SRP_consortium_eligible = yes
+			NOT = { has_country_flag = SRP_consortium_member }
+			NOT = { has_country_flag = SRP_consortium_invited }
+			NOT = { has_country_flag = SRP_consortium_barred }
+			NOT = { SRP_consortium_blocked = yes }
+			SRP_consortium_frontline = yes
+		}
+		set_country_flag = SRP_consortium_invited
+		country_event = { id = srp_consortium.2 days = 1 }
+	}
+}
+
 SRP_update_consortium_tier_effect = {
 	if = {
 		limit = { has_idea = SRP_consortium_tier_1 }
@@ -29,34 +189,5 @@ SRP_update_consortium_tier_effect = {
 			NOT = { check_variable = { global.SRP_consortium_member_count > 3 } }
 		}
 		add_ideas = SRP_consortium_tier_1
-	}
-}
-
-SRP_consortium_eject_self_effect = {
-	clr_country_flag = SRP_consortium_member
-	add_to_variable = { var = global.SRP_consortium_member_count value = -1 }
-	if = {
-		limit = { has_idea = SRP_consortium_tier_1 }
-		remove_ideas = SRP_consortium_tier_1
-	}
-	if = {
-		limit = { has_idea = SRP_consortium_tier_2 }
-		remove_ideas = SRP_consortium_tier_2
-	}
-	if = {
-		limit = { has_idea = SRP_consortium_tier_3 }
-		remove_ideas = SRP_consortium_tier_3
-	}
-	if = {
-		limit = { has_country_flag = SRP_consortium_established }
-		clr_country_flag = SRP_consortium_established
-		random_country = {
-			limit = { has_country_flag = SRP_consortium_member }
-			set_country_flag = SRP_consortium_established
-		}
-	}
-	every_country = {
-		limit = { has_country_flag = SRP_consortium_member }
-		SRP_update_consortium_tier_effect = yes
 	}
 }

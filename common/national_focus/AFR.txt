@@ -13,198 +13,337 @@ focus_tree = {
 
 
 	focus = {
-		id = AFR_mobilize_the_nation
-		icon = GFX_focus_srp_generic_mobilize
-		x = 6
+		id = AFR_the_assembly
+		icon = GFX_srp_focus_hall
+		x = 14
 		y = 0
-		cost = 7.5
+		cost = 5
+		ai_will_do = { base = 30 }
 		completion_reward = {
+			add_ideas = AFR_many_armies
+			add_political_power = 50
 			add_stability = 0.05
-			add_war_support = 0.05
-			add_political_power = 50
-		}
-	}
-
-
-	focus = {
-		id = AFR_crisis_governance
-		icon = GFX_focus_srp_generic_crisis_governance
-		relative_position_id = AFR_mobilize_the_nation
-		x = -6
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_mobilize_the_nation }
-		completion_reward = {
-			add_stability = 0.10
-			add_political_power = 50
 		}
 	}
 
 	focus = {
-		id = AFR_popular_mandate
-		icon = GFX_focus_srp_generic_popular_mandate
-		relative_position_id = AFR_crisis_governance
-		x = 0
+		id = AFR_katanga_tender
+		icon = GFX_srp_focus_mining
+		relative_position_id = AFR_the_assembly
+		x = -12
 		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_crisis_governance }
+		cost = 5
+		prerequisite = { focus = AFR_the_assembly }
+		ai_will_do = { base = 30 }
 		completion_reward = {
-			add_stability = 0.05
-			add_war_support = 0.05
+			889 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
 			add_political_power = 25
 		}
 	}
 
 	focus = {
-		id = AFR_wartime_mandate
-		icon = GFX_focus_srp_generic_wartime_mandate
-		relative_position_id = AFR_popular_mandate
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_popular_mandate }
+		id = AFR_sell_to_amsterdam
+		icon = GFX_srp_focus_contract
+		relative_position_id = AFR_the_assembly
+		x = -14
+		y = 2
+		cost = 5
+		prerequisite = { focus = AFR_katanga_tender }
+		mutually_exclusive = { focus = AFR_open_the_auction }
+		available = {
+			NOT = { has_country_flag = AFR_tender_lapsed }
+		}
+		ai_will_do = { base = 30 }
 		completion_reward = {
-			add_war_support = 0.10
-			add_political_power = 50
+			set_country_flag = AFR_sold_to_amsterdam
+			add_ideas = AFR_amsterdam_contract
+			if = {
+				limit = { country_exists = EFH }
+				add_opinion_modifier = { target = EFH modifier = AFR_EFH_katanga }
+				EFH = { add_opinion_modifier = { target = ROOT modifier = AFR_EFH_katanga } }
+				add_equipment_to_stockpile = { type = infantry_equipment0 amount = 1500 producer = EFH }
+			}
+			custom_effect_tooltip = AFR_sell_to_amsterdam_tt
 		}
 	}
 
+	focus = {
+		id = AFR_open_the_auction
+		icon = GFX_srp_focus_market
+		relative_position_id = AFR_the_assembly
+		x = -10
+		y = 2
+		cost = 5
+		prerequisite = { focus = AFR_katanga_tender }
+		mutually_exclusive = { focus = AFR_sell_to_amsterdam }
+		available = {
+			NOT = { has_country_flag = AFR_tender_lapsed }
+		}
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			country_event = { id = afr.2 days = 1 }
+			custom_effect_tooltip = AFR_open_the_auction_tt
+		}
+	}
 
 	focus = {
-		id = AFR_industrial_base
-		icon = GFX_focus_srp_generic_industrial_base
-		relative_position_id = AFR_mobilize_the_nation
+		id = AFR_katanga_mines
+		icon = GFX_srp_focus_fissile
+		relative_position_id = AFR_the_assembly
+		x = -12
+		y = 3
+		cost = 7.5
+		prerequisite = { focus = AFR_sell_to_amsterdam focus = AFR_open_the_auction }
+		available = {
+			controls_state = 889
+		}
+		ai_will_do = { base = 5 }
+		completion_reward = {
+			889 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_resource = { type = fissile_material amount = 4 }
+				}
+			}
+			771 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_resource = { type = tungsten amount = 4 }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AFR_common_army
+		icon = GFX_srp_focus_union
+		relative_position_id = AFR_the_assembly
+		x = -6
+		y = 1
+		cost = 7.5
+		prerequisite = { focus = AFR_the_assembly }
+		ai_will_do = { base = 5 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = AFR_many_armies }
+				swap_ideas = { remove_idea = AFR_many_armies add_idea = AFR_common_army_idea }
+			}
+			add_doctrine_cost_reduction = {
+				name = AFR_common_army
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = AFR_state_workshops
+		icon = GFX_srp_focus_armsworks
+		relative_position_id = AFR_the_assembly
+		x = -6
+		y = 2
+		cost = 7.5
+		prerequisite = { focus = AFR_common_army }
+		ai_will_do = { base = 5 }
+		completion_reward = {
+			447 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					if = {
+						limit = { free_building_slots = { building = arms_factory size > 0 include_locked = no } }
+						add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+					}
+				}
+			}
+			275 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					if = {
+						limit = { free_building_slots = { building = arms_factory size > 0 include_locked = no } }
+						add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+					}
+				}
+			}
+			461 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					if = {
+						limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = no } }
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AFR_light_columns
+		icon = GFX_srp_focus_ready
+		relative_position_id = AFR_the_assembly
+		x = -6
+		y = 3
+		cost = 7
+		prerequisite = { focus = AFR_state_workshops }
+		available = {
+			has_global_flag = parasites_emerged
+		}
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			add_ideas = AFR_light_columns_idea
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = AFR_gezira_canals
+		icon = GFX_srp_focus_canal
+		relative_position_id = AFR_the_assembly
 		x = -2
 		y = 1
 		cost = 7.5
-		prerequisite = { focus = AFR_mobilize_the_nation }
+		prerequisite = { focus = AFR_the_assembly }
+		ai_will_do = { base = 20 }
 		completion_reward = {
-			capital_scope = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
+			551 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 2 instant_build = yes }
 				}
 			}
+			551 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					if = {
+						limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = no } }
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+			custom_effect_tooltip = AFR_gezira_canals_tt
 		}
 	}
 
 	focus = {
-		id = AFR_arms_manufacture
-		icon = GFX_focus_srp_generic_arms_manufacture
-		relative_position_id = AFR_industrial_base
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_industrial_base }
+		id = AFR_bread_ration
+		icon = GFX_srp_focus_ration
+		relative_position_id = AFR_the_assembly
+		x = -2
+		y = 2
+		cost = 5
+		prerequisite = { focus = AFR_gezira_canals }
+		available = {
+			has_country_flag = AFR_wheat_stopped
+		}
+		ai_will_do = { base = 30 }
 		completion_reward = {
-			capital_scope = {
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
+			if = {
+				limit = { has_idea = AFR_famine }
+				swap_ideas = { remove_idea = AFR_famine add_idea = AFR_bread_ration_idea }
 			}
+			if = {
+				limit = { NOT = { has_idea = AFR_bread_ration_idea } }
+				add_ideas = AFR_bread_ration_idea
+			}
+			custom_effect_tooltip = AFR_bread_ration_tt
 		}
 	}
 
 	focus = {
-		id = AFR_war_economy
-		icon = GFX_focus_srp_generic_war_economy
-		relative_position_id = AFR_arms_manufacture
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_arms_manufacture }
-		completion_reward = {
-			capital_scope = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
-
-
-	focus = {
-		id = AFR_infrastructure_push
-		icon = GFX_focus_srp_generic_infrastructure
-		relative_position_id = AFR_mobilize_the_nation
+		id = AFR_trunk_roads
+		icon = GFX_srp_focus_road
+		relative_position_id = AFR_the_assembly
 		x = 2
 		y = 1
 		cost = 7.5
-		prerequisite = { focus = AFR_mobilize_the_nation }
+		prerequisite = { focus = AFR_the_assembly }
+		ai_will_do = { base = 10 }
 		completion_reward = {
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			295 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
 			}
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			718 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
 			}
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			773 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
 			}
+			549 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			546 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			custom_effect_tooltip = AFR_trunk_roads_tt
 		}
 	}
 
 	focus = {
-		id = AFR_resource_extraction
-		icon = GFX_focus_srp_generic_resource_extraction
-		relative_position_id = AFR_infrastructure_push
+		id = AFR_road_stations
+		icon = GFX_srp_focus_evacuate
+		relative_position_id = AFR_the_assembly
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = AFR_trunk_roads }
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			set_country_flag = AFR_road_stations
+			custom_effect_tooltip = AFR_road_stations_tt
+		}
+	}
+
+	focus = {
+		id = AFR_where_to_stand
+		icon = GFX_srp_focus_warplan
+		relative_position_id = AFR_the_assembly
 		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_infrastructure_push }
+		y = 3
+		cost = 5
+		prerequisite = { focus = AFR_road_stations }
+		available = {
+			has_war_with = IRS
+			NOT = { has_country_flag = AFR_no_line }
+		}
+		ai_will_do = { base = 30 }
 		completion_reward = {
-			capital_scope = {
-				add_resource = { type = steel amount = 8 }
-				add_resource = { type = aluminium amount = 4 }
-			}
+			add_political_power = 50
+			custom_effect_tooltip = AFR_where_to_stand_tt
 		}
 	}
 
 	focus = {
-		id = AFR_logistics_network
-		icon = GFX_focus_srp_generic_logistics_network
-		relative_position_id = AFR_resource_extraction
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_resource_extraction }
-		completion_reward = {
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-			}
-			random_owned_controlled_state = {
-				limit = { infrastructure < 10 }
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-			}
-		}
-	}
-
-
-	focus = {
-		id = AFR_university_funding
-		icon = GFX_focus_srp_generic_university
-		relative_position_id = AFR_mobilize_the_nation
+		id = AFR_universities
+		icon = GFX_srp_focus_school
+		relative_position_id = AFR_the_assembly
 		x = 6
 		y = 1
 		cost = 7.5
-		prerequisite = { focus = AFR_mobilize_the_nation }
+		prerequisite = { focus = AFR_the_assembly }
+		ai_will_do = { base = 3 }
 		completion_reward = {
 			add_tech_bonus = {
-				name = AFR_university_funding
+				name = AFR_universities
 				bonus = 0.5
 				uses = 1
 				category = industry
@@ -213,33 +352,374 @@ focus_tree = {
 	}
 
 	focus = {
-		id = AFR_applied_sciences
-		icon = GFX_focus_srp_generic_applied_sciences
-		relative_position_id = AFR_university_funding
-		x = 0
-		y = 1
+		id = AFR_fever_laboratories
+		icon = GFX_srp_focus_lab
+		relative_position_id = AFR_the_assembly
+		x = 6
+		y = 2
 		cost = 7.5
-		prerequisite = { focus = AFR_university_funding }
+		prerequisite = { focus = AFR_universities }
+		ai_will_do = { base = 5 }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = AFR_bight_commission
+		icon = GFX_srp_focus_research
+		relative_position_id = AFR_the_assembly
+		x = 12
+		y = 1
+		cost = 5
+		prerequisite = { focus = AFR_the_assembly }
+		available = {
+			has_global_flag = parasites_emerged
+		}
+		ai_will_do = { base = 10 }
 		completion_reward = {
 			add_tech_bonus = {
-				name = AFR_applied_sciences
+				name = AFR_bight_commission
 				bonus = 0.5
 				uses = 1
-				category = land_doctrine
+				category = srp_parasite_tech
 			}
 		}
 	}
 
 	focus = {
-		id = AFR_tech_acceleration
-		icon = GFX_focus_srp_generic_tech_acceleration
-		relative_position_id = AFR_applied_sciences
-		x = 0
-		y = 1
-		cost = 7.5
-		prerequisite = { focus = AFR_applied_sciences }
+		id = AFR_niger_crews
+		icon = GFX_srp_focus_fire
+		relative_position_id = AFR_the_assembly
+		x = 12
+		y = 2
+		cost = 5
+		prerequisite = { focus = AFR_bight_commission }
+		ai_will_do = { base = 20 }
 		completion_reward = {
-			add_research_slot = 1
+			set_country_flag = SRP_uproot_crews
+			custom_effect_tooltip = AFR_niger_crews_tt
+		}
+	}
+
+	focus = {
+		id = AFR_recovery_wards
+		icon = GFX_srp_focus_hospital
+		relative_position_id = AFR_the_assembly
+		x = 12
+		y = 3
+		cost = 5
+		prerequisite = { focus = AFR_niger_crews }
+		available = {
+			has_country_flag = AFR_recoveries_known
+		}
+		ai_will_do = { base = 5 }
+		completion_reward = {
+			add_ideas = AFR_ward_rules
+		}
+	}
+
+	focus = {
+		id = AFR_the_nile
+		icon = GFX_srp_focus_dam
+		relative_position_id = AFR_the_assembly
+		x = -6
+		y = 4
+		cost = 5
+		prerequisite = { focus = AFR_where_to_stand }
+		mutually_exclusive = { focus = AFR_the_atlas focus = AFR_the_cape }
+		available = {
+			has_war_with = IRS
+			NOT = { has_country_flag = AFR_no_line }
+			controls_state = 907
+		}
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			set_country_flag = AFR_stand_chosen
+			set_country_flag = AFR_stand_nile
+			add_ideas = AFR_nile_idea
+			456 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 12071 instant_build = yes }
+				}
+			}
+			551 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 12806 instant_build = yes }
+				}
+			}
+			custom_effect_tooltip = AFR_the_nile_tt
+		}
+	}
+
+	focus = {
+		id = AFR_the_atlas
+		icon = GFX_srp_focus_mountains
+		relative_position_id = AFR_the_assembly
+		x = 0
+		y = 4
+		cost = 5
+		prerequisite = { focus = AFR_where_to_stand }
+		mutually_exclusive = { focus = AFR_the_nile focus = AFR_the_cape }
+		available = {
+			has_war_with = IRS
+			NOT = { has_country_flag = AFR_no_line }
+			controls_state = 459
+		}
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			set_country_flag = AFR_stand_chosen
+			set_country_flag = AFR_stand_atlas
+			add_ideas = AFR_atlas_idea
+			459 = {
+				if = {
+					limit = { is_owned_by = ROOT is_controlled_by = ROOT }
+					ROOT = { set_capital = { state = 459 } }
+				}
+			}
+			460 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 12051 instant_build = yes }
+				}
+			}
+			461 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 7069 instant_build = yes }
+				}
+			}
+			custom_effect_tooltip = AFR_the_atlas_tt
+		}
+	}
+
+	focus = {
+		id = AFR_the_cape
+		icon = GFX_srp_focus_port
+		relative_position_id = AFR_the_assembly
+		x = 6
+		y = 4
+		cost = 5
+		prerequisite = { focus = AFR_where_to_stand }
+		mutually_exclusive = { focus = AFR_the_nile focus = AFR_the_atlas }
+		available = {
+			has_war_with = IRS
+			NOT = { has_country_flag = AFR_no_line }
+			controls_state = 275
+		}
+		ai_will_do = { base = 5 }
+		completion_reward = {
+			set_country_flag = AFR_stand_chosen
+			set_country_flag = AFR_stand_cape
+			add_ideas = AFR_cape_idea
+			275 = {
+				if = {
+					limit = { is_owned_by = ROOT is_controlled_by = ROOT }
+					ROOT = { set_capital = { state = 275 } }
+				}
+			}
+			custom_effect_tooltip = AFR_the_cape_tt
+		}
+	}
+
+	focus = {
+		id = AFR_aswan_line
+		icon = GFX_srp_focus_redoubt
+		relative_position_id = AFR_the_assembly
+		x = -8
+		y = 5
+		cost = 5
+		prerequisite = { focus = AFR_the_nile }
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			456 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 12071 instant_build = yes }
+				}
+			}
+			551 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 12806 instant_build = yes }
+				}
+			}
+			907 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 7011 instant_build = yes }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AFR_canal_road
+		icon = GFX_srp_focus_freight
+		relative_position_id = AFR_the_assembly
+		x = -4
+		y = 5
+		cost = 5
+		prerequisite = { focus = AFR_the_nile }
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			907 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			447 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+			if = {
+				limit = { country_exists = ARU NOT = { has_war_with = ARU } }
+				ARU = {
+					add_opinion_modifier = { target = ROOT modifier = AFR_ARU_canal_road }
+					send_equipment = { equipment = infantry_equipment amount = 500 target = ROOT }
+				}
+			}
+			if = {
+				limit = { country_exists = EFH NOT = { has_war_with = EFH } }
+				add_equipment_to_stockpile = { type = infantry_equipment0 amount = 1500 producer = EFH }
+			}
+		}
+	}
+
+	focus = {
+		id = AFR_the_crossing
+		icon = GFX_srp_focus_convoy
+		relative_position_id = AFR_the_assembly
+		x = -2
+		y = 5
+		cost = 5
+		prerequisite = { focus = AFR_the_atlas }
+		available = {
+			country_exists = EFH
+			NOT = { has_war_with = EFH }
+			OR = {
+				has_country_flag = AFR_sold_to_amsterdam
+				has_political_power > 99
+			}
+		}
+		ai_will_do = { base = 30 }
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_country_flag = AFR_sold_to_amsterdam } }
+				add_political_power = -100
+			}
+			set_country_flag = AFR_crossing_open
+			custom_effect_tooltip = AFR_the_crossing_tt
+		}
+	}
+
+	focus = {
+		id = AFR_the_harbours
+		icon = GFX_srp_focus_yard
+		relative_position_id = AFR_the_assembly
+		x = 2
+		y = 5
+		cost = 5
+		prerequisite = { focus = AFR_the_atlas }
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			458 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = naval_base level = 1 province = 9994 instant_build = yes }
+				}
+			}
+			459 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = naval_base level = 2 province = 7132 instant_build = yes }
+				}
+			}
+			set_country_flag = AFR_harbours
+			custom_effect_tooltip = AFR_the_harbours_tt
+		}
+	}
+
+	focus = {
+		id = AFR_rand_workshops
+		icon = GFX_srp_focus_factory
+		relative_position_id = AFR_the_assembly
+		x = 4
+		y = 5
+		cost = 5
+		prerequisite = { focus = AFR_the_cape }
+		ai_will_do = { base = 30 }
+		completion_reward = {
+			275 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					if = {
+						limit = { free_building_slots = { building = arms_factory size > 0 include_locked = no } }
+						add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+					}
+				}
+			}
+			set_country_flag = AFR_workers
+			custom_effect_tooltip = AFR_rand_workshops_tt
+		}
+	}
+
+	focus = {
+		id = AFR_zambezi_line
+		icon = GFX_srp_focus_cordon
+		relative_position_id = AFR_the_assembly
+		x = 8
+		y = 5
+		cost = 5
+		prerequisite = { focus = AFR_the_cape }
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			771 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 3 province = 5199 instant_build = yes }
+				}
+			}
+			545 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 3 province = 10929 instant_build = yes }
+				}
+			}
+			275 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = { type = bunker level = 2 province = 10400 instant_build = yes }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AFR_copies_of_the_register
+		icon = GFX_srp_focus_orders
+		relative_position_id = AFR_the_assembly
+		x = 0
+		y = 6
+		cost = 5
+		prerequisite = { focus = AFR_aswan_line focus = AFR_canal_road focus = AFR_the_crossing focus = AFR_the_harbours focus = AFR_rand_workshops focus = AFR_zambezi_line }
+		available = {
+			has_country_flag = AFR_register_open
+			OR = {
+				num_of_controlled_states < 50
+				date > 2022.12.31
+			}
+		}
+		ai_will_do = { base = 30 }
+		completion_reward = {
+			set_country_flag = AFR_register_copied
+			add_war_support = 0.05
+			custom_effect_tooltip = AFR_copies_of_the_register_tt
 		}
 	}
 }

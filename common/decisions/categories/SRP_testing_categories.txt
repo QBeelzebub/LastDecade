@@ -1,10 +1,14 @@
 
 SRP_testing = {
-	icon = generic_research
+	icon = GFX_decision_category_srp_test
 	priority = 1000
 	visible_when_empty = yes
 
 	visible = {
 		is_ai = no
+		OR = {
+			is_debug = yes
+			has_global_flag = SRP_show_testing
+		}
 	}
 }

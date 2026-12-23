@@ -1,7 +1,7 @@
 
 
 USA_lockheed_mio = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_USA_lockheed_mio
 
 	allowed = { original_tag = USA }
 	equipment_type = { mio_cat_eq_all_small_plane srp_fighter_airframe }
@@ -18,7 +18,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_root
 		name = USA_lockheed_root
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_lab
 
 		position = { x = 2 y = 0 }
 
@@ -37,7 +37,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t2a
 		name = USA_lockheed_t2a
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_wing
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_lockheed_root
@@ -57,7 +57,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t2b
 		name = USA_lockheed_t2b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_bomber
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_lockheed_root
@@ -73,7 +73,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t3a
 		name = USA_lockheed_t3a
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_srp_stealth_coating
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_lockheed_t2a
@@ -92,7 +92,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t3c
 		name = USA_lockheed_t3c
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_w_delta
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_lockheed_t2a
@@ -111,7 +111,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t3b
 		name = USA_lockheed_t3b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_bomb_locks
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_lockheed_t2b
@@ -130,7 +130,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t4
 		name = USA_lockheed_t4
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_w_lo
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_lockheed_t3a
@@ -151,7 +151,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t4b
 		name = USA_lockheed_t4b
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_factory
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_lockheed_t4
@@ -174,7 +174,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t5a
 		name = USA_lockheed_t5a
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_spaceplane
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_lockheed_t4b
@@ -190,7 +190,7 @@ USA_lockheed_mio = {
 	trait = {
 		token = USA_lockheed_t5b
 		name = USA_lockheed_t5b
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_contract
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_lockheed_t4b
@@ -206,7 +206,7 @@ USA_lockheed_mio = {
 
 
 USA_boeing_mio = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_USA_boeing_mio
 
 	allowed = { original_tag = USA }
 	equipment_type = { mio_cat_eq_all_large_plane }
@@ -223,7 +223,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_root
 		name = USA_boeing_root
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_servers
 
 		position = { x = 2 y = 0 }
 
@@ -242,7 +242,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t2a
 		name = USA_boeing_t2a
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_helo_chaingun
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_boeing_root
@@ -258,7 +258,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t2b
 		name = USA_boeing_t2b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_drop_tanks
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_boeing_root
@@ -274,7 +274,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t3a
 		name = USA_boeing_t3a
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_bomber
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_boeing_t2a
@@ -293,7 +293,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t3b
 		name = USA_boeing_t3b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_anti_ship_missile
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_boeing_t2b
@@ -312,7 +312,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t4
 		name = USA_boeing_t4
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_distributed_aperture
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_boeing_t3a
@@ -335,7 +335,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t5a
 		name = USA_boeing_t5a
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_freight
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_boeing_t4
@@ -351,7 +351,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t5b
 		name = USA_boeing_t5b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_srp_bomb_bay
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_boeing_t4
@@ -367,7 +367,7 @@ USA_boeing_mio = {
 	trait = {
 		token = USA_boeing_t6
 		name = USA_boeing_t6
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_airlift
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_boeing_t5a
@@ -390,7 +390,7 @@ USA_boeing_mio = {
 
 
 USA_northrop_mio = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_USA_northrop_mio
 
 	allowed = { original_tag = USA }
 	equipment_type = { srp_strategic_bomber_airframe }
@@ -407,7 +407,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_root
 		name = USA_northrop_root
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_reach
 
 		position = { x = 2 y = 0 }
 
@@ -427,7 +427,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t2a
 		name = USA_northrop_t2a
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_w_lo
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_northrop_root
@@ -443,7 +443,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t2b
 		name = USA_northrop_t2b
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_srp_nuclear_bomb_bay
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_northrop_root
@@ -459,7 +459,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t3a
 		name = USA_northrop_t3a
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_bomber
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_northrop_t2a
@@ -478,7 +478,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t3b
 		name = USA_northrop_t3b
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_warplan
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_northrop_t2b
@@ -497,7 +497,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t4
 		name = USA_northrop_t4
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_command
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_northrop_t3a
@@ -521,7 +521,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t5a
 		name = USA_northrop_t5a
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_srp_stealth_coating
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_northrop_t4
@@ -537,7 +537,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t5b
 		name = USA_northrop_t5b
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_servers
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_northrop_t4
@@ -553,7 +553,7 @@ USA_northrop_mio = {
 	trait = {
 		token = USA_northrop_t6
 		name = USA_northrop_t6
-		icon = GFX_generic_mio_department_icon_plane_strategic_bomber
+		icon = GFX_srp_trait_drop_tanks
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_northrop_t5a
@@ -576,7 +576,7 @@ USA_northrop_mio = {
 
 
 USA_raytheon_mio = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_USA_raytheon_mio
 
 	allowed = { original_tag = USA }
 	equipment_type = {
@@ -596,7 +596,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_root
 		name = USA_raytheon_root
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_advanced_optics
 
 		position = { x = 2 y = 0 }
 
@@ -616,7 +616,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t2a
 		name = USA_raytheon_t2a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_aa
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_raytheon_root
@@ -634,7 +634,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t2b
 		name = USA_raytheon_t2b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_lraam
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_raytheon_root
@@ -650,7 +650,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t3a
 		name = USA_raytheon_t3a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_missiles
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_raytheon_t2a
@@ -671,7 +671,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t3b
 		name = USA_raytheon_t3b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_helo_atgm
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_raytheon_t2b
@@ -691,7 +691,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t4
 		name = USA_raytheon_t4
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_radar
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_raytheon_t3a
@@ -715,7 +715,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t5a
 		name = USA_raytheon_t5a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_advanced_optics
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_raytheon_t4
@@ -731,7 +731,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t5b
 		name = USA_raytheon_t5b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_crate
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_raytheon_t4
@@ -747,7 +747,7 @@ USA_raytheon_mio = {
 	trait = {
 		token = USA_raytheon_t6
 		name = USA_raytheon_t6
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_naval_sam_lr
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_raytheon_t5a
@@ -770,7 +770,7 @@ USA_raytheon_mio = {
 
 
 USA_general_dynamics_mio = {
-	icon = GFX_idea_generic_tank_manufacturer_2
+	icon = GFX_idea_srp_logo_USA_general_dynamics_mio
 
 	allowed = { original_tag = USA }
 	equipment_type = { srp_mbt_chassis srp_ifv_equipment }
@@ -786,7 +786,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_root
 		name = USA_general_dynamics_root
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_gears
 
 		position = { x = 2 y = 0 }
 
@@ -806,7 +806,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t2a
 		name = USA_general_dynamics_t2a
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_composite_armor
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_general_dynamics_root
@@ -822,7 +822,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t2b
 		name = USA_general_dynamics_t2b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_gas_turbine
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_general_dynamics_root
@@ -838,7 +838,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t3a
 		name = USA_general_dynamics_t3a
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_era_plating
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_general_dynamics_t2a
@@ -858,7 +858,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t3b
 		name = USA_general_dynamics_t3b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_130mm_hv_cannon
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_general_dynamics_t2b
@@ -878,7 +878,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t4
 		name = USA_general_dynamics_t4
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_armour
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_general_dynamics_t3a
@@ -902,7 +902,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t5a
 		name = USA_general_dynamics_t5a
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_nanocomposite
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_general_dynamics_t4
@@ -918,7 +918,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t5b
 		name = USA_general_dynamics_t5b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_autoloader
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_general_dynamics_t4
@@ -934,7 +934,7 @@ USA_general_dynamics_mio = {
 	trait = {
 		token = USA_general_dynamics_t6
 		name = USA_general_dynamics_t6
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_ready
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_general_dynamics_t5a
@@ -957,7 +957,7 @@ USA_general_dynamics_mio = {
 
 
 USA_hii_mio = {
-	icon = GFX_idea_generic_naval_manufacturer_2
+	icon = GFX_idea_srp_logo_USA_hii_mio
 
 	allowed = { original_tag = USA }
 	equipment_type = { srp_carrier_hull srp_submarine_hull srp_destroyer_hull srp_battleship_hull }
@@ -973,7 +973,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_root
 		name = USA_hii_root
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_yard
 
 		position = { x = 2 y = 0 }
 
@@ -994,7 +994,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t2a
 		name = USA_hii_t2a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_carrier
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_hii_root
@@ -1010,7 +1010,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t2b
 		name = USA_hii_t2b
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_submarine
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_hii_root
@@ -1026,7 +1026,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t3a
 		name = USA_hii_t3a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_carrier
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_hii_t2a
@@ -1046,7 +1046,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t3b
 		name = USA_hii_t3b
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_submarine
 
 		position = { x = 0 y = 1 }
 		relative_position_id = USA_hii_t2b
@@ -1065,7 +1065,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t4
 		name = USA_hii_t4
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_fleet
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_hii_t3a
@@ -1088,7 +1088,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t5a
 		name = USA_hii_t5a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_reactor
 
 		position = { x = -1 y = 1 }
 		relative_position_id = USA_hii_t4
@@ -1104,7 +1104,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t5b
 		name = USA_hii_t5b
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_factory
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_hii_t4
@@ -1123,7 +1123,7 @@ USA_hii_mio = {
 	trait = {
 		token = USA_hii_t6
 		name = USA_hii_t6
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_reach
 
 		position = { x = 1 y = 1 }
 		relative_position_id = USA_hii_t5a

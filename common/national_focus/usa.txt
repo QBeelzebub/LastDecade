@@ -14,7 +14,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_american_century
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_states
 		x = 10
 		y = -7
 		cost = 3.75
@@ -32,7 +32,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_atlantic_vigilance
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_fleet
 		relative_position_id = USA_american_century
 		x = -8
 		y = 1
@@ -48,7 +48,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_the_european_question
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_union
 		relative_position_id = USA_atlantic_vigilance
 		x = 0
 		y = 1
@@ -63,7 +63,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_nuclear_superiority
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_warhead
 		relative_position_id = USA_the_european_question
 		x = -1
 		y = 1
@@ -92,7 +92,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_conventional_overmatch
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_armour
 		relative_position_id = USA_the_european_question
 		x = 1
 		y = 1
@@ -114,7 +114,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_containment_posture
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_cordon
 		relative_position_id = USA_nuclear_superiority
 		x = 1
 		y = 1
@@ -130,7 +130,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_atlantic_intelligence
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_intel
 		relative_position_id = USA_containment_posture
 		x = 2
 		y = 1
@@ -145,7 +145,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_strategic_readiness
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_srp_focus_ready
 		relative_position_id = USA_containment_posture
 		x = 0
 		y = 1
@@ -160,7 +160,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_cold_war_footing
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_standoff
 		relative_position_id = USA_strategic_readiness
 		x = 0
 		y = 1
@@ -188,7 +188,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_state_of_the_union
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_podium
 		relative_position_id = USA_american_century
 		x = 4
 		y = 1
@@ -202,7 +202,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_the_national_mood
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_trust
 		relative_position_id = USA_state_of_the_union
 		x = 0
 		y = 1
@@ -217,7 +217,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_populist_surge
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_horn
 		relative_position_id = USA_the_national_mood
 		x = -1
 		y = 1
@@ -241,7 +241,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_establishment_consensus
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_hall
 		relative_position_id = USA_the_national_mood
 		x = 1
 		y = 1
@@ -264,7 +264,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_govern_the_union
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_stable
 		relative_position_id = USA_populist_surge
 		x = 1
 		y = 1
@@ -281,7 +281,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_federal_authority
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_decree
 		relative_position_id = USA_govern_the_union
 		x = 0
 		y = 1
@@ -296,7 +296,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_domestic_agenda
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_home
 		relative_position_id = USA_federal_authority
 		x = 0
 		y = 1
@@ -312,7 +312,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_pentagon_review
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_scales
 		relative_position_id = USA_american_century
 		x = 8
 		y = 1
@@ -326,7 +326,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_defense_appropriations
-		icon = GFX_focus_USA_defense_budget_expansion
+		icon = GFX_srp_focus_funds
 		relative_position_id = USA_pentagon_review
 		x = 0
 		y = 1
@@ -341,7 +341,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_procurement_debate
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_funds
 		relative_position_id = USA_defense_appropriations
 		x = 0
 		y = 1
@@ -357,7 +357,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_technological_edge
-		icon = GFX_focus_USA_darpa_programs
+		icon = GFX_srp_focus_compute
 		relative_position_id = USA_procurement_debate
 		x = -1
 		y = 1
@@ -383,7 +383,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_arsenal_of_democracy
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_srp_focus_armsworks
 		relative_position_id = USA_procurement_debate
 		x = 1
 		y = 1
@@ -403,7 +403,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_modern_us_military
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_tankforce
 		relative_position_id = USA_technological_edge
 		x = 1
 		y = 1
@@ -412,9 +412,9 @@ focus_tree = {
 		prerequisite = { focus = USA_technological_edge focus = USA_arsenal_of_democracy }
 		completion_reward = {
 			army_experience = 30
-			add_tech_bonus = {
+			add_doctrine_cost_reduction = {
 				name = USA_modern_us_military
-				bonus = 0.5
+				cost_reduction = 0.5
 				uses = 1
 				category = land_doctrine
 			}
@@ -424,7 +424,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_force_projection_command
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_srp_focus_airlift
 		relative_position_id = USA_modern_us_military
 		x = 0
 		y = 1
@@ -456,7 +456,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_peace_dividend
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_evacuate
 		relative_position_id = USA_state_of_the_union
 		x = -2
 		y = 1
@@ -475,7 +475,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_homeland_exercise_program
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_ready
 		relative_position_id = USA_defense_appropriations
 		x = 2
 		y = 1
@@ -491,7 +491,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_national_war_college
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_school
 		relative_position_id = USA_modern_us_military
 		x = -2
 		y = 1
@@ -510,7 +510,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_war_plan_north
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_srp_focus_warplan
 		relative_position_id = USA_containment_posture
 		x = -2
 		y = 1
@@ -527,7 +527,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_union_on_the_eve
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_clock
 		relative_position_id = USA_govern_the_union
 		x = -2
 		y = 1
@@ -549,7 +549,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_continental_sovereignty
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_srp_focus_states
 		relative_position_id = USA_cold_war_footing
 		x = 0
 		y = 1
@@ -569,7 +569,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_summit_skepticism
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_srp_focus_severed
 		relative_position_id = USA_continental_sovereignty
 		x = -2
 		y = 1
@@ -586,7 +586,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_summit_acceptance
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_summit
 		relative_position_id = USA_continental_sovereignty
 		x = 2
 		y = 1
@@ -607,7 +607,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_domestic_stability
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_orders
 		relative_position_id = USA_continental_sovereignty
 		x = 0
 		y = 2
@@ -632,7 +632,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_cold_war_extension
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_standoff
 		relative_position_id = USA_domestic_stability
 		x = 0
 		y = 1
@@ -666,7 +666,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_fire_protocol_adoption
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_fire
 		relative_position_id = USA_cold_war_extension
 		x = -1
 		y = 1
@@ -697,7 +697,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_continental_incident_reporting
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_siren
 		relative_position_id = USA_fire_protocol_adoption
 		x = 0
 		y = 1
@@ -718,7 +718,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_incendiary_stockpile_program
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_srp_focus_crate
 		relative_position_id = USA_fire_protocol_adoption
 		x = -2
 		y = 1
@@ -738,7 +738,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_joint_containment_boards
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_cordon
 		relative_position_id = USA_continental_incident_reporting
 		x = 0
 		y = 1
@@ -754,7 +754,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_canadian_theater_pre_positioning
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_srp_focus_redoubt
 		relative_position_id = USA_cold_war_extension
 		x = 1
 		y = 1
@@ -780,7 +780,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_northern_logistics_command
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_srp_focus_road
 		relative_position_id = USA_canadian_theater_pre_positioning
 		x = 0
 		y = 1
@@ -798,7 +798,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_fossil_fuel_expansion
-		icon = GFX_focus_USA_fossil_fuel_expansion
+		icon = GFX_srp_focus_rig
 		x = 7
 		y = 0
 		cost = 5.25
@@ -817,7 +817,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_wartime_mobilization
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_srp_focus_surge
 		relative_position_id = USA_fossil_fuel_expansion
 		x = -1
 		y = 1
@@ -840,7 +840,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_civilian_resilience
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_home
 		relative_position_id = USA_fossil_fuel_expansion
 		x = 1
 		y = 1
@@ -864,7 +864,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_fissile_energy_program
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_reactor
 		relative_position_id = USA_fossil_fuel_expansion
 		x = 0
 		y = 2
@@ -886,7 +886,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_federal_research_grants
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_research
 		x = 10
 		y = 0
 		cost = 3.75
@@ -903,7 +903,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_darpa_programs
-		icon = GFX_focus_USA_darpa_programs
+		icon = GFX_srp_focus_weakpoint
 		relative_position_id = USA_federal_research_grants
 		x = 0
 		y = 1
@@ -915,14 +915,14 @@ focus_tree = {
 				name = USA_darpa_programs
 				bonus = 0.5
 				uses = 1
-				category = armor
+				category = srp_armor_tech
 			}
 		}
 	}
 
 	focus = {
 		id = USA_cyber_dominance
-		icon = GFX_focus_USA_cyber_dominance
+		icon = GFX_srp_focus_servers
 		relative_position_id = USA_darpa_programs
 		x = -1
 		y = 1
@@ -943,7 +943,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_incendiary_doctrine
-		icon = GFX_focus_USA_incendiary_doctrine
+		icon = GFX_srp_focus_fire
 		relative_position_id = USA_darpa_programs
 		x = 1
 		y = 1
@@ -965,7 +965,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_deregulation_act
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_scales
 		relative_position_id = USA_domestic_agenda
 		x = 0
 		y = 1
@@ -979,7 +979,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_populist_economics
-		icon = GFX_focus_USA_corporate_tax_reform
+		icon = GFX_srp_focus_factory
 		relative_position_id = USA_deregulation_act
 		x = -1
 		y = 1
@@ -1007,7 +1007,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_market_liberalization
-		icon = GFX_focus_USA_economic_freedom_mandate
+		icon = GFX_srp_focus_market
 		relative_position_id = USA_deregulation_act
 		x = 1
 		y = 1
@@ -1035,7 +1035,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_economic_freedom_mandate
-		icon = GFX_focus_USA_economic_freedom_mandate
+		icon = GFX_srp_focus_growth
 		relative_position_id = USA_deregulation_act
 		x = 0
 		y = 2
@@ -1051,7 +1051,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_defense_budget_expansion
-		icon = GFX_focus_USA_defense_budget_expansion
+		icon = GFX_srp_focus_funds
 		relative_position_id = USA_force_projection_command
 		x = 0
 		y = 1
@@ -1077,7 +1077,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_hemispheric_primacy
-		icon = GFX_focus_USA_hemispheric_primacy
+		icon = GFX_srp_focus_reach
 		relative_position_id = USA_joint_containment_boards
 		x = -1
 		y = 1
@@ -1097,7 +1097,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_secure_the_approaches
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_srp_focus_redoubt
 		relative_position_id = USA_hemispheric_primacy
 		x = -1
 		y = 1
@@ -1114,7 +1114,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_pan_american_pressure
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_slump
 		relative_position_id = USA_hemispheric_primacy
 		x = -1
 		y = 2
@@ -1133,7 +1133,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_domestic_containment_doctrine
-		icon = GFX_focus_USA_domestic_containment_doctrine
+		icon = GFX_srp_focus_siren
 		relative_position_id = USA_hemispheric_primacy
 		x = 1
 		y = 1
@@ -1162,7 +1162,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_federal_quarantine_authority
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_cordon
 		relative_position_id = USA_hemispheric_primacy
 		x = 1
 		y = 2
@@ -1182,7 +1182,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_continental_defense_command
-		icon = GFX_focus_USA_continental_defense_command
+		icon = GFX_srp_focus_warplan
 		relative_position_id = USA_hemispheric_primacy
 		x = 0
 		y = 3
@@ -1201,7 +1201,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_doctrine_reckoning
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_doctrine
 		relative_position_id = USA_joint_containment_boards
 		x = 3
 		y = 1
@@ -1218,7 +1218,7 @@ focus_tree = {
 			custom_effect_tooltip = USA_for_doctrine_reckoning_tt
 			create_intelligence_agency = {
 				name = "Office of Special Threat Intelligence"
-				icon = GFX_intelligence_agency_logo_usa
+				icon = GFX_intelligence_agency_logo_ld_usa
 			}
 			news_event = { id = usa.4 days = 1 }
 		}
@@ -1226,7 +1226,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_own_the_failure
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_podium
 		relative_position_id = USA_doctrine_reckoning
 		x = -1
 		y = 1
@@ -1259,7 +1259,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_bury_the_findings
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_scandal
 		relative_position_id = USA_doctrine_reckoning
 		x = 1
 		y = 1
@@ -1283,7 +1283,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_root_clearance_doctrine
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_srp_focus_fire
 		relative_position_id = USA_doctrine_reckoning
 		x = 0
 		y = 2
@@ -1309,7 +1309,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_knox_county_response
-		icon = GFX_focus_USA_knox_county_response
+		icon = GFX_srp_focus_k_county
 		relative_position_id = USA_root_clearance_doctrine
 		x = 0
 		y = 1
@@ -1340,7 +1340,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_appalachian_cordon
-		icon = GFX_focus_USA_appalachian_cordon
+		icon = GFX_srp_focus_cordon
 		relative_position_id = USA_knox_county_response
 		x = -1
 		y = 1
@@ -1361,7 +1361,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_knox_backchannel
-		icon = GFX_goal_generic_dangerous_deal
+		icon = GFX_srp_focus_channel
 		relative_position_id = USA_knox_county_response
 		x = 3
 		y = 1
@@ -1384,7 +1384,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_incendiary_clearance_push
-		icon = GFX_focus_USA_incendiary_clearance_push
+		icon = GFX_srp_focus_fire
 		relative_position_id = USA_knox_county_response
 		x = -1
 		y = 2
@@ -1405,7 +1405,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_burn_knox_county
-		icon = GFX_focus_USA_burn_knox_county
+		icon = GFX_srp_focus_fire
 		relative_position_id = USA_knox_county_response
 		x = -1
 		y = 3
@@ -1436,7 +1436,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_great_power_doctrine
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_srp_focus_star
 		x = 22
 		y = 0
 		cost = 3.75
@@ -1454,7 +1454,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_monroe_doctrine_reassertion
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_reach
 		relative_position_id = USA_great_power_doctrine
 		x = -2
 		y = 1
@@ -1480,7 +1480,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_expel_EFH_influence
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_severed
 		relative_position_id = USA_monroe_doctrine_reassertion
 		x = 0
 		y = 1
@@ -1499,7 +1499,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_western_hemisphere_bloc
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_treaty
 		relative_position_id = USA_expel_EFH_influence
 		x = 0
 		y = 1
@@ -1527,7 +1527,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_pacific_containment
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_carrier
 		relative_position_id = USA_great_power_doctrine
 		x = 2
 		y = 1
@@ -1546,7 +1546,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_beijing_confrontation
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_standoff
 		relative_position_id = USA_pacific_containment
 		x = 0
 		y = 1
@@ -1564,7 +1564,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_pacific_war_authorization
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_warplan
 		relative_position_id = USA_beijing_confrontation
 		x = 0
 		y = 1

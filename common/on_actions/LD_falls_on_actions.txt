@@ -1,0 +1,164 @@
+
+on_actions = {
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					is_full_parasite = yes
+					FROM = { NOT = { is_full_parasite = yes } }
+					FROM.FROM = {
+						OR = {
+							state = 907
+							state = 291
+							state = 439
+							state = 326
+							state = 613
+							state = 1021
+							state = 797
+						}
+					}
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 907 }
+						NOT = { has_global_flag = LDF_1_fired }
+					}
+					set_global_flag = LDF_1_fired
+					log = "LDASIA|ldfall.1|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.1 hours = 14 }
+				}
+				else_if = {
+					limit = {
+						FROM.FROM = { state = 291 }
+						NOT = { has_global_flag = LDF_2_fired }
+					}
+					set_global_flag = LDF_2_fired
+					log = "LDASIA|ldfall.2|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.2 hours = 14 }
+				}
+				else_if = {
+					limit = {
+						FROM.FROM = { state = 439 }
+						NOT = { has_global_flag = LDF_3_fired }
+					}
+					set_global_flag = LDF_3_fired
+					log = "LDASIA|ldfall.3|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.3 hours = 14 }
+				}
+				else_if = {
+					limit = {
+						FROM.FROM = { state = 326 }
+						NOT = { has_global_flag = LDF_4_fired }
+					}
+					set_global_flag = LDF_4_fired
+					log = "LDASIA|ldfall.4|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.4 hours = 14 }
+				}
+				else_if = {
+					limit = {
+						FROM.FROM = { state = 613 }
+						NOT = { has_global_flag = LDF_5_fired }
+					}
+					set_global_flag = LDF_5_fired
+					log = "LDASIA|ldfall.5|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.5 hours = 14 }
+					LDF_shanghai_boats = yes
+				}
+				else_if = {
+					limit = {
+						FROM.FROM = { state = 1021 }
+						NOT = { has_global_flag = LDF_6_fired }
+					}
+					set_global_flag = LDF_6_fired
+					log = "LDASIA|ldfall.6|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.6 hours = 14 }
+				}
+				else_if = {
+					limit = {
+						FROM.FROM = { state = 797 }
+						NOT = { has_global_flag = LDF_7_fired }
+					}
+					set_global_flag = LDF_7_fired
+					log = "LDASIA|ldfall.7|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.7 hours = 14 }
+				}
+			}
+		}
+	}
+
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = { FROM = { is_full_parasite = yes } }
+				if = {
+					limit = {
+						original_tag = ARU
+						NOT = { has_global_flag = LDF_11_fired }
+					}
+					set_global_flag = LDF_11_fired
+					log = "LDASIA|ldfall.11|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.11 hours = 18 }
+					LDF_arab_columns = yes
+				}
+				else_if = {
+					limit = {
+						original_tag = IND
+						NOT = { has_global_flag = LDF_12_fired }
+					}
+					set_global_flag = LDF_12_fired
+					log = "LDASIA|ldfall.12|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.12 hours = 18 }
+					LDF_indian_passes = yes
+				}
+				else_if = {
+					limit = {
+						original_tag = CHN
+						NOT = { has_global_flag = LDF_13_fired }
+					}
+					set_global_flag = LDF_13_fired
+					log = "LDASIA|ldfall.13|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.13 hours = 18 }
+					LDF_shanghai_boats = yes
+					LDF_american_shelves = yes
+				}
+				else_if = {
+					limit = {
+						original_tag = JAP
+						NOT = { has_global_flag = LDF_14_fired }
+					}
+					set_global_flag = LDF_14_fired
+					log = "LDASIA|ldfall.14|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.14 hours = 18 }
+				}
+				else_if = {
+					limit = {
+						original_tag = OCE
+						NOT = { has_global_flag = LDF_15_fired }
+					}
+					set_global_flag = LDF_15_fired
+					log = "LDASIA|ldfall.15|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.15 hours = 18 }
+				}
+				else_if = {
+					limit = {
+						original_tag = USA
+						NOT = { has_global_flag = LDF_16_fired }
+					}
+					set_global_flag = LDF_16_fired
+					log = "LDASIA|ldfall.16|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.16 hours = 18 }
+				}
+				else_if = {
+					limit = {
+						original_tag = EFH
+						NOT = { has_global_flag = LDF_17_fired }
+					}
+					set_global_flag = LDF_17_fired
+					log = "LDASIA|ldfall.17|[This.GetTag]|[GetDateText]"
+					news_event = { id = ldfall.17 hours = 18 }
+				}
+			}
+		}
+	}
+}

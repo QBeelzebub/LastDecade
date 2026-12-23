@@ -1,0 +1,44 @@
+SRP_grow_living_walls = {
+	if = {
+		limit = {
+			has_war = yes
+			has_tech = biological_construction_methods
+		}
+		set_temp_variable = { walls_left = 2 }
+		if = {
+			limit = { has_tech = advanced_biological_construction }
+			set_temp_variable = { walls_left = 5 }
+		}
+		for_loop_effect = {
+			end = walls_left
+			value = wall_i
+			random_controlled_state = {
+				limit = {
+					NOT = { has_state_flag = SRP_wall_grew }
+					any_neighbor_state = {
+						controller = { has_war_with = ROOT }
+					}
+				}
+				set_state_flag = { flag = SRP_wall_grew value = 1 days = 25 }
+				set_state_flag = SRP_living_wall
+				if = {
+					limit = { ROOT = { has_tech = advanced_biological_construction } }
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = { all_provinces = yes limit_to_border = yes level < 5 }
+					}
+				}
+				else = {
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = { all_provinces = yes limit_to_border = yes level < 3 }
+					}
+				}
+			}
+		}
+	}
+}

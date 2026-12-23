@@ -1,5 +1,5 @@
 SRP_situation = {
-	icon = generic_crisis
+	icon = GFX_decision_category_srp_standoff
 	priority = 300
 	visible_when_empty = yes
 
@@ -15,7 +15,7 @@ SRP_situation = {
 }
 
 SRP_space = {
-	icon = generic_research
+	icon = GFX_decision_category_srp_moon
 	priority = 180
 	visible_when_empty = yes
 	allowed = {
@@ -29,14 +29,31 @@ SRP_space = {
 }
 
 SRP_consortium = {
-	icon = generic_research_bonus
+	icon = GFX_decision_category_srp_research
 	priority = 60
 	visible_when_empty = no
 
 	allowed = {
 		OR = {
-			tag = EFH tag = USA tag = CHN tag = JAP
-			tag = OCE tag = SAC tag = AFR tag = KNX
+			NOT = { SRP_is_parasite_tag = yes }
+			original_tag = KNX
 		}
+	}
+
+	visible = {
+		OR = {
+			has_global_flag = parasites_emerged
+			has_country_flag = SRP_consortium_member
+		}
+	}
+}
+
+SRP_cyber_operations = {
+	icon = GFX_decision_category_srp_research
+	priority = 40
+	allowed = { NOT = { SRP_is_parasite_tag = yes } }
+	visible = {
+		has_tech = srp_cyber_1
+		NOT = { is_full_parasite = yes }
 	}
 }

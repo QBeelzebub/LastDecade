@@ -1,0 +1,106 @@
+defined_text = {
+	name = GetOwSetVignette
+	text = {
+		trigger = { has_country_flag = ow_set_vig_off }
+		localization_key = OW_OPT_OFF
+	}
+	text = {
+		trigger = { has_country_flag = ow_set_vig_subtle }
+		localization_key = OW_OPT_SUBTLE
+	}
+	text = {
+		localization_key = OW_OPT_REACTIVE
+	}
+}
+
+defined_text = {
+	name = GetOwSetOst
+	text = {
+		trigger = { has_country_flag = ow_set_ost_off }
+		localization_key = OW_OPT_OFF
+	}
+	text = {
+		localization_key = OW_OPT_ON
+	}
+}
+
+defined_text = {
+	name = GetOwSetStingers
+	text = {
+		trigger = { has_country_flag = ow_set_stingers_off }
+		localization_key = OW_OPT_OFF
+	}
+	text = {
+		localization_key = OW_OPT_ON
+	}
+}
+
+defined_text = {
+	name = GetOwSetCombatReports
+	text = {
+		trigger = { has_country_flag = ow_set_combat_reports_off }
+		localization_key = OW_OPT_OFF
+	}
+	text = {
+		localization_key = OW_OPT_ON
+	}
+}
+
+defined_text = {
+	name = GetOwSetInfestWarn
+	text = {
+		trigger = { has_country_flag = ow_set_infest_warn_off }
+		localization_key = OW_OPT_OFF
+	}
+	text = {
+		trigger = { has_country_flag = ow_set_infest_warn_crit }
+		localization_key = OW_OPT_CRITICAL_ONLY
+	}
+	text = {
+		localization_key = OW_OPT_ALL
+	}
+}
+
+defined_text = {
+	name = GetOwSetLawRemind
+	text = {
+		trigger = { has_country_flag = ow_set_law_remind_off }
+		localization_key = OW_OPT_OFF
+	}
+	text = {
+		localization_key = OW_OPT_ON
+	}
+}
+
+defined_text = {
+	name = GetOwSetUiTheme
+	text = {
+		trigger = { has_country_flag = ow_set_ui_neutral }
+		localization_key = OW_OPT_NEUTRAL_STEEL
+	}
+	text = {
+		localization_key = OW_OPT_FACTION_AUTO
+	}
+}
+
+defined_text = {
+	name = GetOwSetGlobe
+	text = {
+		trigger = { has_country_flag = ow_set_globe_hidden }
+		localization_key = OW_OPT_HIDDEN
+	}
+	text = {
+		localization_key = OW_OPT_REACTIVE
+	}
+}
+
+defined_text = {
+	name = GetOwSetRing
+	text = {
+		trigger = { has_country_flag = ow_set_ring_hidden }
+		localization_key = OW_OPT_OFF
+	}
+	text = {
+		localization_key = OW_OPT_ON
+	}
+}

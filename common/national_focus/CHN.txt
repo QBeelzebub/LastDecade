@@ -14,7 +14,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_business_as_usual
-		icon = GFX_focus_CHN_business_as_usual
+		icon = GFX_srp_focus_company
 		mutually_exclusive = { focus = CHN_power_seeking }
 		x = 16
 		y = 0
@@ -42,7 +42,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHN_Moore_Threads_investment
-		icon = GFX_focus_CHN_Moore_Threads_investment
+		icon = GFX_srp_focus_compute
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 10
 		y = 1
@@ -71,7 +71,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_export_mentality
-		icon = GFX_focus_CHN_export_mentality
+		icon = GFX_srp_focus_freight
 		prerequisite = { focus = CHN_resource_contracts }
 		x = 2
 		y = 4
@@ -92,7 +92,7 @@ focus_tree = {
  
 	focus = {
 		id = CHN_power_seeking
-		icon = GFX_focus_CHN_power_seeking
+		icon = GFX_srp_focus_star
 		mutually_exclusive = { focus = CHN_business_as_usual }
 		x = 20
 		y = 0
@@ -121,7 +121,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_align_EFH
-		icon = GFX_focus_CHN_align_EFH
+		icon = GFX_srp_focus_treaty
 		prerequisite = { focus = CHN_business_as_usual }
 		x = 30
 		y = 1
@@ -140,12 +140,12 @@ focus_tree = {
 		ai_will_do = { base = 1 }
 		completion_reward = {
 			CHN_request_efh_partnership_effect = yes
-			set_country_flag = { flag = CHN_efh_retry_cd days = 180 }
+			set_country_flag = { flag = CHN_efh_retry_cd value = 1 days = 180 }
 		}
 	}
 	focus = {
 		id = CHN_align_USA
-		icon = GFX_focus_CHN_align_USA
+		icon = GFX_srp_focus_swap
 		prerequisite = { focus = CHN_business_as_usual }
 		mutually_exclusive = { focus = CHN_european_pact }
 		x = 34
@@ -168,7 +168,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			CHN_request_usa_partnership_effect = yes
-			set_country_flag = { flag = CHN_usa_retry_cd days = 180 }
+			set_country_flag = { flag = CHN_usa_retry_cd value = 1 days = 180 }
 		}
 	}
 
@@ -177,7 +177,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_shangai_industrial_investment
-		icon = GFX_focus_CHN_shangai_industrial_investment
+		icon = GFX_srp_focus_factory
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 6
 		y = 1
@@ -206,7 +206,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_offshore_oil_drilling
-		icon = GFX_focus_CHN_offshore_oil_drilling
+		icon = GFX_srp_focus_rig
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 2
 		y = 1
@@ -232,7 +232,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHN_fissile_materials
-		icon = GFX_focus_CHN_fissile_materials
+		icon = GFX_srp_focus_fissile
 		prerequisite = { focus = CHN_offshore_oil_drilling }
 		x = 0
 		y = 2
@@ -251,7 +251,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_inland_investment
-		icon = GFX_focus_CHN_inland_investment
+		icon = GFX_srp_focus_funds
 		prerequisite = { focus = CHN_shangai_industrial_investment }
 		x = 6
 		y = 2
@@ -274,7 +274,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_precision_tooling
-		icon = GFX_focus_CHN_precision_tooling
+		icon = GFX_srp_focus_gears
 		prerequisite = { focus = CHN_inland_investment }
 		x = 6
 		y = 3
@@ -287,7 +287,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_industrial_continuity
-		icon = GFX_focus_CHN_industrial_continuity
+		icon = GFX_srp_focus_factory
 		prerequisite = { focus = CHN_precision_tooling }
 		x = 6
 		y = 4
@@ -312,7 +312,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_strategic_metals
-		icon = GFX_focus_CHN_strategic_metals
+		icon = GFX_srp_focus_mining
 		prerequisite = { focus = CHN_offshore_oil_drilling }
 		x = 2
 		y = 2
@@ -329,7 +329,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_extraction_plants
-		icon = GFX_focus_CHN_extraction_plants
+		icon = GFX_srp_focus_refine
 		prerequisite = { focus = CHN_fissile_materials }
 		x = 0
 		y = 3
@@ -346,7 +346,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_resource_contracts
-		icon = GFX_focus_CHN_resource_contracts
+		icon = GFX_srp_focus_contract
 		prerequisite = { focus = CHN_strategic_metals }
 		prerequisite = { focus = CHN_fissile_materials }
 		x = 2
@@ -361,7 +361,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_wafer_fabrication
-		icon = GFX_focus_CHN_wafer_fabrication
+		icon = GFX_srp_focus_fab
 		prerequisite = { focus = CHN_Moore_Threads_investment }
 		x = 10
 		y = 2
@@ -378,7 +378,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_advanced_packaging
-		icon = GFX_focus_CHN_advanced_packaging
+		icon = GFX_srp_focus_wafer
 		prerequisite = { focus = CHN_wafer_fabrication }
 		prerequisite = { focus = CHN_precision_tooling }
 		x = 10
@@ -393,7 +393,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_compute_research
-		icon = GFX_focus_CHN_compute_research
+		icon = GFX_srp_focus_lab
 		prerequisite = { focus = CHN_Moore_Threads_investment }
 		x = 12
 		y = 2
@@ -406,7 +406,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_data_centers
-		icon = GFX_focus_CHN_data_centers
+		icon = GFX_srp_focus_servers
 		prerequisite = { focus = CHN_compute_research }
 		x = 12
 		y = 3
@@ -423,7 +423,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_advanced_compute
-		icon = GFX_focus_CHN_advanced_compute
+		icon = GFX_srp_focus_compute
 		prerequisite = { focus = CHN_data_centers }
 		x = 12
 		y = 4
@@ -437,7 +437,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_chip_dominance
-		icon = GFX_focus_CHN_chip_dominance
+		icon = GFX_srp_focus_wafer
 		prerequisite = { focus = CHN_advanced_packaging }
 		prerequisite = { focus = CHN_advanced_compute }
 		x = 10
@@ -453,7 +453,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_technical_colleges
-		icon = GFX_focus_CHN_technical_colleges
+		icon = GFX_srp_focus_school
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 14
 		y = 1
@@ -466,7 +466,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_national_laboratories
-		icon = GFX_focus_CHN_national_laboratories
+		icon = GFX_srp_focus_research
 		prerequisite = { focus = CHN_technical_colleges }
 		prerequisite = { focus = CHN_compute_research }
 		x = 14
@@ -478,7 +478,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_efh_trade
-		icon = GFX_focus_CHN_efh_trade
+		icon = GFX_srp_focus_contract
 		prerequisite = { focus = CHN_align_EFH }
 		x = 32
 		y = 5
@@ -501,7 +501,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_fusion_licence
-		icon = GFX_focus_CHN_fusion_licence
+		icon = GFX_srp_focus_fusion
 		prerequisite = { focus = CHN_align_EFH }
 		x = 30
 		y = 3
@@ -523,13 +523,13 @@ focus_tree = {
 		ai_will_do = { base = 1 }
 		completion_reward = {
 			CHN_request_fusion_licence_effect = yes
-			set_country_flag = { flag = CHN_fusion_retry_cd days = 180 }
+			set_country_flag = { flag = CHN_fusion_retry_cd value = 1 days = 180 }
 		}
 	}
 
 	focus = {
 		id = CHN_fusion_construction
-		icon = GFX_focus_CHN_fusion_construction
+		icon = GFX_srp_focus_fusion
 		prerequisite = { focus = CHN_fissile_materials }
 		x = 4
 		y = 3
@@ -549,7 +549,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_canal_initiative
-		icon = GFX_focus_CHN_canal_initiative
+		icon = GFX_srp_focus_canal
 		prerequisite = { focus = CHN_efh_trade }
 		x = 32
 		y = 6
@@ -605,7 +605,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_european_pact
-		icon = GFX_focus_CHN_european_pact
+		icon = GFX_srp_focus_union
 		prerequisite = { focus = CHN_efh_trade }
 		mutually_exclusive = { focus = CHN_align_USA }
 		x = 34
@@ -646,7 +646,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_army_review
-		icon = GFX_focus_CHN_army_review
+		icon = GFX_srp_focus_ready
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 18
 		y = 1
@@ -657,7 +657,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_army_logistics
-		icon = GFX_focus_CHN_army_logistics
+		icon = GFX_srp_focus_road
 		prerequisite = { focus = CHN_army_review }
 		x = 18
 		y = 2
@@ -671,7 +671,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_field_workshops
-		icon = GFX_focus_CHN_field_workshops
+		icon = GFX_srp_focus_test
 		prerequisite = { focus = CHN_army_logistics }
 		x = 18
 		y = 3
@@ -685,7 +685,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_inland_supply
-		icon = GFX_focus_CHN_inland_supply
+		icon = GFX_srp_focus_road
 		prerequisite = { focus = CHN_army_logistics }
 		x = 16
 		y = 3
@@ -707,7 +707,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_reserve_depots
-		icon = GFX_focus_CHN_reserve_depots
+		icon = GFX_srp_focus_crate
 		prerequisite = { focus = CHN_inland_supply }
 		prerequisite = { focus = CHN_field_workshops }
 		x = 18
@@ -723,7 +723,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_domestic_aircraft
-		icon = GFX_focus_CHN_domestic_aircraft
+		icon = GFX_srp_focus_wing
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 22
 		y = 1
@@ -737,7 +737,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_aircraft_production
-		icon = GFX_focus_CHN_aircraft_production
+		icon = GFX_srp_focus_armsworks
 		prerequisite = { focus = CHN_domestic_aircraft }
 		x = 22
 		y = 2
@@ -754,7 +754,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_dispersed_airfields
-		icon = GFX_focus_CHN_dispersed_airfields
+		icon = GFX_srp_focus_airbase
 		prerequisite = { focus = CHN_aircraft_production }
 		x = 22
 		y = 3
@@ -772,7 +772,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_escort_design
-		icon = GFX_focus_CHN_escort_design
+		icon = GFX_srp_focus_convoy
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 26
 		y = 1
@@ -786,7 +786,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_escort_yards
-		icon = GFX_focus_CHN_escort_yards
+		icon = GFX_srp_focus_yard
 		prerequisite = { focus = CHN_escort_design }
 		x = 26
 		y = 2
@@ -803,7 +803,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_coastal_defense
-		icon = GFX_focus_CHN_coastal_defense
+		icon = GFX_srp_focus_coast
 		prerequisite = { focus = CHN_escort_yards }
 		x = 26
 		y = 3
@@ -821,7 +821,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_coastal_air_defense
-		icon = GFX_focus_CHN_coastal_air_defense
+		icon = GFX_srp_focus_aa
 		prerequisite = { focus = CHN_coastal_defense }
 		prerequisite = { focus = CHN_aircraft_production }
 		x = 24
@@ -840,7 +840,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_public_survival_plan
-		icon = GFX_focus_CHN_public_survival_plan
+		icon = GFX_srp_focus_home
 		prerequisite = { focus = CHN_business_as_usual focus = CHN_power_seeking }
 		x = 20
 		y = 1
@@ -856,7 +856,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_civil_defense
-		icon = GFX_focus_CHN_civil_defense
+		icon = GFX_srp_focus_siren
 		prerequisite = { focus = CHN_public_survival_plan }
 		x = 20
 		y = 2
@@ -871,7 +871,7 @@ focus_tree = {
 
 	focus = {
 		id = CHN_emergency_coordination
-		icon = GFX_focus_CHN_emergency_coordination
+		icon = GFX_srp_focus_horn
 		prerequisite = { focus = CHN_civil_defense }
 		x = 20
 		y = 3

@@ -1,0 +1,321 @@
+
+LD_2024_tick = {
+	if = {
+		limit = {
+			date > 2023.12.31
+			date < 2024.10.2
+			has_global_flag = parasites_emerged
+		}
+
+		if = {
+			limit = {
+				date > 2024.5.31
+				NOT = { has_global_flag = LD24_june_counted }
+			}
+			set_global_flag = LD24_june_counted
+			set_variable = { global.LD24_june_states = global.LD_hive_states }
+		}
+
+		if = {
+			limit = { original_tag = EFH }
+			LD24_descent_sailings_month = yes
+
+			if = {
+				limit = {
+					date > 2023.12.31
+					date < 2024.4.1
+					NOT = { has_country_flag = LD24_1_fired }
+					country_exists = SAC
+				}
+				set_country_flag = LD24_1_fired
+				log = "LD24|ld24.1|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.1 days = 8 }
+			}
+			if = {
+				limit = {
+					date > 2024.1.31
+					date < 2024.6.1
+					NOT = { has_country_flag = LD24_6_fired }
+					country_exists = USA
+					country_exists = KNX
+					USA = { has_completed_focus = USA_incendiary_clearance_push }
+					NOT = { has_war_with = USA }
+					NOT = { has_war_with = KNX }
+					USA = { NOT = { has_war_with = KNX } }
+				}
+				set_country_flag = LD24_6_fired
+				log = "LD24|ld24.6|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.6 days = 6 }
+			}
+			if = {
+				limit = {
+					date > 2024.2.29
+					date < 2024.6.1
+					NOT = { has_country_flag = LD24_8_fired }
+					has_war = yes
+				}
+				set_country_flag = LD24_8_fired
+				log = "LD24|ld24.8|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.8 days = 4 }
+			}
+			if = {
+				limit = {
+					date > 2024.4.30
+					date < 2024.5.15
+					NOT = { has_country_flag = LD24_11_fired }
+				}
+				set_country_flag = LD24_11_fired
+				log = "LD24|ld24.11|[This.GetTag]|[GetDateText]"
+				news_event = { id = ld24.12 days = 20 }
+				country_event = { id = ld24.13 days = 21 }
+				country_event = { id = ld24.11 days = 1 }
+			}
+			if = {
+				limit = {
+					date > 2024.6.30
+					date < 2024.9.1
+					NOT = { has_country_flag = LD24_4_fired }
+					OR = {
+						has_country_flag = EFH_descent_frozen
+						has_country_flag = EFH_descent_capped
+					}
+				}
+				set_country_flag = LD24_4_fired
+				log = "LD24|ld24.4|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.4 days = 12 }
+			}
+			if = {
+				limit = {
+					date > 2024.7.31
+					date < 2024.9.15
+					NOT = { has_country_flag = LD24_17_fired }
+					NOT = { has_war_with = KNX }
+				}
+				set_country_flag = LD24_17_fired
+				log = "LD24|ld24.17|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.17 days = 9 }
+			}
+		}
+
+		if = {
+			limit = { original_tag = USA }
+			if = {
+				limit = {
+					date > 2023.12.31
+					date < 2024.4.1
+					NOT = { has_country_flag = LD24_9_fired }
+					369 = { is_controlled_by = KNX }
+				}
+				set_country_flag = LD24_9_fired
+				log = "LD24|ld24.9|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.9 days = 10 }
+			}
+		}
+
+		if = {
+			limit = { original_tag = KNX }
+			if = {
+				limit = {
+					date > 2024.1.31
+					date < 2024.6.1
+					NOT = { has_country_flag = LD24_7_fired }
+					USA = { has_country_flag = USA_knox_cordon_active }
+					NOT = { has_war_with = USA }
+				}
+				set_country_flag = LD24_7_fired
+				log = "LD24|ld24.7|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.7 days = 5 }
+			}
+		}
+
+		if = {
+			limit = { original_tag = IRS }
+			if = {
+				limit = {
+					date > 2024.5.31
+					date < 2024.8.1
+					NOT = { has_country_flag = LD24_15_fired }
+					has_war = yes
+				}
+				set_country_flag = LD24_15_fired
+				log = "LD24|ld24.15|[This.GetTag]|[GetDateText]"
+				country_event = { id = ld24.15 days = 2 }
+			}
+		}
+
+		if = {
+			limit = {
+				date > 2024.1.31
+				date < 2024.5.1
+				NOT = { has_country_flag = LD24_5_fired }
+				is_ai = no
+				check_variable = { global.LD_hive_states > 0 }
+				NOT = { is_full_parasite = yes }
+				NOT = { original_tag = KNX }
+			}
+			set_country_flag = LD24_5_fired
+			log = "LD24|ld24.5|[This.GetTag]|[GetDateText]"
+			country_event = { id = ld24.5 days = 14 }
+		}
+
+		if = {
+			limit = {
+				date > 2024.3.31
+				date < 2024.5.15
+				NOT = { has_country_flag = LD24_10_fired }
+				is_ai = no
+				has_war = yes
+				NOT = { is_full_parasite = yes }
+				NOT = { original_tag = KNX }
+			}
+			set_country_flag = LD24_10_fired
+			log = "LD24|ld24.10|[This.GetTag]|[GetDateText]"
+			country_event = { id = ld24.10 days = 3 }
+		}
+
+		if = {
+			limit = {
+				date > 2024.5.31
+				date < 2024.8.1
+				NOT = { has_country_flag = LD24_14_fired }
+				has_war_with = IRS
+				NOT = { is_full_parasite = yes }
+				NOT = { original_tag = KNX }
+			}
+			set_country_flag = LD24_14_fired
+			log = "LD24|ld24.14|[This.GetTag]|[GetDateText]"
+			country_event = { id = ld24.14 days = 3 }
+		}
+
+		if = {
+			limit = {
+				date > 2024.8.31
+				date < 2024.9.15
+				NOT = { has_country_flag = LD24_16_fired }
+				is_ai = no
+				has_country_flag = LD24_14_fired
+				NOT = { is_full_parasite = yes }
+				NOT = { original_tag = KNX }
+			}
+			set_country_flag = LD24_16_fired
+			log = "LD24|ld24.16|[This.GetTag]|[GetDateText]"
+			LD24_count_summer = yes
+			country_event = { id = ld24.16 days = 5 }
+		}
+	}
+}
+
+LD24_descent_sailings_month = {
+	if = {
+		limit = { has_country_flag = EFH_descent_carried }
+		if = {
+			limit = { check_variable = { num_equipment@convoy > 999 } }
+			add_equipment_to_stockpile = { type = convoy_1 amount = -350 }
+			add_manpower = 12000
+			log = "LD24|sailing|convoys=[?num_equipment@convoy|0]|[GetDateText]"
+		}
+		else = {
+			clr_country_flag = EFH_descent_carried
+			set_country_flag = EFH_descent_frozen
+			log = "LD24|sailings_stop|convoys=[?num_equipment@convoy|0]|[GetDateText]"
+			country_event = { id = ld24.2 days = 1 }
+		}
+	}
+}
+
+LD24_pension_bill = {
+	if = {
+		limit = { has_country_flag = LD24_funds_in }
+		add_stability = -0.04
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+	if = {
+		limit = { has_country_flag = LD24_funds_capped }
+		add_stability = 0.02
+	}
+}
+
+LD24_summer_burn = {
+	every_controlled_state = {
+		random_select_amount = 3
+		limit = { check_variable = { iris_infestation_level > 0 } }
+		add_to_variable = { var = iris_infestation_level value = -10 }
+		clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+		SRP_refresh_infestation_state = yes
+	}
+}
+
+LD24_long_light_roots = {
+	every_state = {
+		random_select_amount = 12
+		limit = {
+			check_variable = { iris_infestation_level > 0 }
+			check_variable = { iris_infestation_level < 80 }
+			controller = { NOT = { is_full_parasite = yes } }
+			any_neighbor_state = { is_controlled_by = IRS }
+		}
+		add_to_variable = { var = iris_infestation_level value = 15 }
+		clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+		SRP_refresh_infestation_state = yes
+	}
+}
+
+LD24_count_summer = {
+	set_variable = { LD24_summer_delta = global.LD_hive_states }
+	subtract_from_variable = { LD24_summer_delta = global.LD24_june_states }
+	log = "LD24|summer|june=[?global.LD24_june_states|0]|now=[?global.LD_hive_states|0]|[This.GetTag]"
+}
+
+LD24_test_all = {
+	if = {
+		limit = { NOT = { has_global_flag = LD24_june_counted } }
+		set_global_flag = LD24_june_counted
+		set_variable = { global.LD24_june_states = global.LD_hive_states }
+	}
+	LD24_count_summer = yes
+	if = {
+		limit = { original_tag = EFH }
+		country_event = { id = ld24.1 days = 1 }
+		country_event = { id = ld24.5 days = 2 }
+		country_event = { id = ld24.6 days = 3 }
+		country_event = { id = ld24.8 days = 4 }
+		country_event = { id = ld24.10 days = 5 }
+		country_event = { id = ld24.11 days = 6 }
+		news_event = { id = ld24.12 days = 7 }
+		country_event = { id = ld24.13 days = 8 }
+		country_event = { id = ld24.14 days = 9 }
+		country_event = { id = ld24.4 days = 10 }
+		country_event = { id = ld24.17 days = 11 }
+		country_event = { id = ld24.16 days = 12 }
+		country_event = { id = ld24.2 days = 13 }
+		country_event = { id = ld24.3 days = 14 }
+	}
+	else_if = {
+		limit = { original_tag = USA }
+		country_event = { id = ld24.9 days = 1 }
+		country_event = { id = ld24.5 days = 2 }
+		country_event = { id = ld24.10 days = 3 }
+		news_event = { id = ld24.12 days = 4 }
+		country_event = { id = ld24.14 days = 5 }
+		country_event = { id = ld24.16 days = 6 }
+	}
+	else_if = {
+		limit = { original_tag = KNX }
+		country_event = { id = ld24.7 days = 1 }
+	}
+	else_if = {
+		limit = { original_tag = IRS }
+		country_event = { id = ld24.15 days = 1 }
+	}
+	else = {
+		country_event = { id = ld24.5 days = 1 }
+		country_event = { id = ld24.10 days = 2 }
+		country_event = { id = ld24.14 days = 3 }
+		country_event = { id = ld24.16 days = 4 }
+	}
+}

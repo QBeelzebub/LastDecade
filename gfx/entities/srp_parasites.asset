@@ -1,0 +1,427 @@
+entity = {
+	name = "building_beckon_cluster"
+	pdxmesh = "srp_beckon_adapted_mesh"
+	locator = { name = "bulb"	position = { 0.0 9.2 0.0 } }
+	default_state = "idle"
+	state = { name = "idle"
+		event = { time = 0.1 node = "bulb" particle = "srp_beckon_glow_particle" light = "srp_beckon_light" keep_particle = yes trigger_once = yes }
+	}
+	state = { name = "damaged"
+		event = { time = 0.1 node = "bulb" particle = "building_damaged_particle" keep_particle = yes trigger_once = yes }
+	}
+}
+
+entity = {
+	name = "building_beckon_spawn"
+	pdxmesh = "srp_beckon_adapted_mesh"
+	locator = { name = "bulb"	position = { 0.0 9.2 0.0 } }
+	default_state = "idle"
+	state = { name = "idle"
+		event = { time = 0.1 node = "bulb" particle = "srp_beckon_glow_particle" light = "srp_beckon_light" keep_particle = yes trigger_once = yes }
+	}
+	state = { name = "damaged"
+		event = { time = 0.1 node = "bulb" particle = "building_damaged_particle" keep_particle = yes trigger_once = yes }
+	}
+}
+
+entity = {
+	name = "building_EFH_contained_beckon_cluster"
+	pdxmesh = "srp_beckon_adapted_mesh"
+	locator = { name = "bulb"	position = { 0.0 9.2 0.0 } }
+	default_state = "idle"
+	state = { name = "idle"
+		event = { time = 0.1 node = "bulb" particle = "srp_beckon_glow_particle" light = "srp_beckon_light" keep_particle = yes trigger_once = yes }
+	}
+	state = { name = "damaged"
+		event = { time = 0.1 node = "bulb" particle = "building_damaged_particle" keep_particle = yes trigger_once = yes }
+	}
+	scale = 0.75
+}
+
+entity = {
+	name = "building_dispatcher"
+	pdxmesh = "srp_dispatcher_mesh"
+	locator = { name = "trunk"	position = { 0.0 3.0 0.0 } }
+	default_state = "idle"
+	state = { name = "idle" }
+	state = { name = "damaged"
+		event = { time = 0.1 node = "trunk" particle = "building_damaged_particle" keep_particle = yes trigger_once = yes }
+	}
+}
+
+entity = {
+	name = "building_dispatcher_spawn"
+	pdxmesh = "srp_dispatcher_mesh"
+	locator = { name = "trunk"	position = { 0.0 3.0 0.0 } }
+	default_state = "idle"
+	state = { name = "idle" }
+	state = { name = "damaged"
+		event = { time = 0.1 node = "trunk" particle = "building_damaged_particle" keep_particle = yes trigger_once = yes }
+	}
+}
+
+light = {
+	name = "srp_beckon_light"
+	color = {
+		r = { 0.25 }
+		g = { 1.0 }
+		b = { 0.15 }
+	}
+	intensity = 3, fade
+	radius = 16
+	falloff = 2
+	position = { x = 0 y = 0 z = 0 }
+	animation = {
+		name = "fade"
+		start = 0
+		duration = 6
+		repeat = yes
+		op = "MUL"
+		minValue = 0.7
+		maxValue = 1
+		curve = {
+			0	0.7
+			0.5	1
+			1	0.7
+		}
+	}
+}
+
+entity = {
+	name = "srp_rupter_entity"
+	pdxmesh = "srp_rupter_mesh"
+	locator = { name = "pack_2"	position = { 2.7 0.0 2.2 } rotation = { 0 24 0 } }
+	locator = { name = "pack_3"	position = { -2.5 0.0 2.8 } rotation = { 0 -31 0 } }
+	attach = { name = "rupter_2" pack_2 = "srp_rupter_follower_entity" }
+	attach = { name = "rupter_3" pack_3 = "srp_rupter_follower_entity" }
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "move"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "defend"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "support_attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "retreat"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "training"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "death"	animation = "death"	animation_blend_time = 0.1 looping = no }
+}
+
+entity = {
+	name = "srp_rupter_follower_entity"
+	pdxmesh = "srp_rupter_mesh"
+	get_state_from_parent = yes
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "move"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "defend"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "support_attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "retreat"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "training"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "death"	animation = "death"	animation_blend_time = 0.1 looping = no }
+	scale = 0.88
+}
+
+entity = {
+	name = "srp_marauder_entity"
+	pdxmesh = "srp_marauder_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "move"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "defend"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "support_attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "retreat"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "training"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "death"	animation = "death"	animation_blend_time = 0.1 looping = no }
+}
+
+entity = {
+	name = "srp_overseer_entity"
+	pdxmesh = "srp_overseer_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "move"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "defend"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "support_attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "retreat"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "training"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "death"	animation = "death"	animation_blend_time = 0.1 looping = no }
+}
+
+entity = {
+	name = "srp_mangler_entity"
+	pdxmesh = "srp_mangler_mesh"
+	locator = { name = "pack_2"	position = { 4.0 0.0 3.6 } rotation = { 0 21 0 } }
+	attach = { name = "mangler_2" pack_2 = "srp_mangler_follower_entity" }
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "move"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "defend"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "support_attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "retreat"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "training"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "death"	animation = "death"	animation_blend_time = 0.1 looping = no }
+}
+
+entity = {
+	name = "srp_mangler_follower_entity"
+	pdxmesh = "srp_mangler_mesh"
+	get_state_from_parent = yes
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "move"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "defend"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "support_attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "retreat"	animation = "move"	animation_blend_time = 0.2 }
+	state = { name = "training"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "death"	animation = "death"	animation_blend_time = 0.1 looping = no }
+	scale = 0.85
+}
+
+entity = {
+	name = "srp_carrier_heavy_entity"
+	pdxmesh = "srp_carrier_heavy_mesh"
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "move"	animation = "move"	animation_blend_time = 0.3 }
+	state = { name = "attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "defend"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "support_attack"	animation = "attack"	animation_blend_time = 0.2 }
+	state = { name = "retreat"	animation = "move"	animation_blend_time = 0.3 }
+	state = { name = "training"	animation = "idle"	animation_blend_time = 0.3 }
+	state = { name = "death"	animation = "death"	animation_blend_time = 0.1 looping = no }
+}
+
+entity = { 
+	name = "srp_colossant_entity"
+	pdxmesh = "srp_colossant_mesh" 
+	
+	default_state = idle
+	state = { name = "idle"	animation = "idle" animation_blend_time = 0.3 
+		event = { time = 0 particle = "ship_idle_particle"  keep_particle = yes  }
+		}
+	
+	state = { name = "move"	animation = "move" animation_blend_time = 0.3 
+		event = { time = 0 node="front_moving_water_effect" particle = "ship_moving_front_fleet_particle"  keep_particle = yes trigger_once = yes }
+		event = { time = 0 node="back_moving_water_effect" particle = "ship_moving_back_fleet_particle"  keep_particle = yes trigger_once = yes }
+	}
+
+	state = { name = "attack"				animation = "attack"   animation_blend_time = 0.3 		
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = big }
+			hitmiss_effect = { time = 0.2 type = big }
+		}
+	}
+	
+	state = { name = "defend"				animation = "defend"   animation_blend_time = 0.3
+		
+		event = { time = 0 particle = "ship_fire_water_shockwave_particle"  keep_particle = yes }
+
+		event = { time = 0 node="front1_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		event = { time = 0.2 node="front2_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		event = { time = 0.35 node="back2_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		event = { time = 0.55 node="back1_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = big }
+			hitmiss_effect = { time = 0.3 type = big }
+			hitmiss_effect = { time = 0.6 type = big }
+			hitmiss_effect = { time = 0.8 type = big }
+		}
+	}
+	
+	state = { name = "damaged_attack" looping = no animation = "damaged_attack" state_time = 3 next_state = damaged_attack_looping
+		event = { time = 0 sound = { soundeffect = super_heavy_battleship_attacked }}
+		event = { time = 0 node="hit_effect_locator2" particle = "ship_explosion_particle"  keep_particle = yes }	
+		
+	}
+	
+	state = { name = "damaged_attack_looping"				animation = "damaged_attack"   animation_blend_time = 0.3 
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = big }
+			hitmiss_effect = { time = 0.2 type = big }
+		}
+	}
+	
+	state = { name = "damaged_defend" looping = no animation = "damaged_defend" state_time = 3 next_state = damaged_defend_loop
+		event = { time = 0 node="hit_effect_locator1" particle = "ship_explosion_particle"  keep_particle = yes }	
+		event = { time = 0.5 node="hit_effect_locator2" particle = "ship_explosion_particle"  keep_particle = yes }	
+		event = { time = 0 sound = { soundeffect = super_heavy_battleship_attacked }}
+
+	}
+	
+	state = { name = "damaged_defend_loop"				animation = "damaged_defend"   animation_blend_time = 0.3 
+		
+		event = { time = 0 particle = "ship_fire_water_shockwave_particle"  keep_particle = yes }
+		
+		event = { time = 0 node="front1_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		event = { time = 0.2 node="front2_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		event = { time = 0.35 node="back2_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		event = { time = 0.55 node="back1_cannon_watereffect" particle = "ship_fire_water_particle"  keep_particle = yes }
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = big }
+			hitmiss_effect = { time = 0.3 type = big }
+			hitmiss_effect = { time = 0.6 type = big }
+			hitmiss_effect = { time = 0.8 type = big }
+		}
+	}
+	
+	state = { name = "death"	animation = "death"   animation_blend_time = 0.3  looping = no
+	
+		event = { time = 0 node="hit_effect_locator1" particle = "ship_explosion_particle"  keep_particle = yes }
+		event = { time = 0.7 node="hit_effect_locator3" particle = "ship_explosion_particle"  keep_particle = yes }
+		event = { time = 1.2 node="hit_effect_locator2" particle = "ship_explosion_particle"  keep_particle = yes }
+		event = { time = 0 sound = { soundeffect = super_heavy_battleship_destroyed }}
+	}
+	scale = 2.0
+}
+
+entity = { 
+	name = "srp_devourer_entity"
+	pdxmesh = "srp_devourer_mesh"
+	
+	default_state = idle
+	state = { name = "idle"	animation = "idle" animation_blend_time = 0.3 
+		event = { time = 0 particle = "submarine_idle_particle"  keep_particle = yes  }
+	}
+	
+	state = { name = "move"	animation = "move" animation_blend_time = 0.3 
+		event = { time = 0 node="front_moving_water_effect" particle = "ship_moving_front_fleet_particle"  keep_particle = yes trigger_once = yes }
+		event = { time = 0 node="back_moving_water_effect" particle = "ship_moving_back_fleet_particle"  keep_particle = yes trigger_once = yes }
+	}
+
+	state = { name = "attack"				animation = "attack"   animation_blend_time = 0.3 	
+		
+		game_data = {
+			hitmiss_effect = { time = 0.15 type = small }
+		}
+	}
+	
+	state = { name = "defend"				animation = "defend"   animation_blend_time = 0.3 
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = small }
+		}
+	}
+	
+	state = { name = damaged_attack looping = no animation = "damaged_attack" state_time = 3 next_state = damaged_attack_looping
+		
+		event = { time = 0 node="hit_effect_locator2" particle = "ship_explosion_particle"  keep_particle = yes }	
+		
+		event = { sound = { soundeffect = "ships_light_cruiser_attacked" } }
+		
+		game_data = {
+			hitmiss_effect = { time = 0.15 type = small }
+		}
+	}
+	
+	state = { name = "damaged_attack_looping"				animation = "damaged_attack"   animation_blend_time = 0.3 
+		
+		game_data = {
+			hitmiss_effect = { time = 0.15 type = small }
+		}
+	}
+	
+	state = { name = damaged_defend looping = no animation = "damaged_defend" state_time = 3 next_state = damaged_defend_loop
+		
+		event = { time = 0 node="hit_effect_locator1" particle = "ship_explosion_particle"  keep_particle = yes }
+		
+		event = { sound = { soundeffect = "ships_light_cruiser_attacked" } }
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = small }
+		}
+	}
+	
+	state = { name = "damaged_defend_loop"				animation = "damaged_defend"   animation_blend_time = 0.3 
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = small }
+		}
+	}
+	
+	state = { name = "death"	animation = "death"   animation_blend_time = 0.3  looping = no
+		event = { time = 0 particle = "ship_explosion_particle"  keep_particle = yes }
+		event = { sound = { soundeffect = "ships_destroyer_death" } }
+	}
+	
+	scale = 2.0
+}
+
+entity = { 
+	name = "srp_abyssant_entity"
+	pdxmesh = "srp_abyssant_mesh"
+	
+	default_state = idle
+	state = { name = "idle"	animation = "idle" animation_blend_time = 0.3 
+		event = { time = 0 particle = "submarine_idle_particle"  keep_particle = yes  }
+	}
+	
+	state = { name = "move"	animation = "move" animation_blend_time = 0.3 
+		event = { time = 0 node="front_moving_water_effect" particle = "ship_moving_front_fleet_particle"  keep_particle = yes trigger_once = yes }
+		event = { time = 0 node="back_moving_water_effect" particle = "ship_moving_back_fleet_particle"  keep_particle = yes trigger_once = yes }
+	}
+
+	state = { name = "attack"				animation = "attack"   animation_blend_time = 0.3 	
+		
+		game_data = {
+			hitmiss_effect = { time = 0.15 type = small }
+		}
+	}
+	
+	state = { name = "defend"				animation = "defend"   animation_blend_time = 0.3 
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = small }
+		}
+	}
+	
+	state = { name = damaged_attack looping = no animation = "damaged_attack" state_time = 3 next_state = damaged_attack_looping
+		
+		event = { time = 0 node="hit_effect_locator2" particle = "ship_explosion_particle"  keep_particle = yes }	
+		
+		event = { sound = { soundeffect = "ships_light_cruiser_attacked" } }
+		
+		game_data = {
+			hitmiss_effect = { time = 0.15 type = small }
+		}
+	}
+	
+	state = { name = "damaged_attack_looping"				animation = "damaged_attack"   animation_blend_time = 0.3 
+		
+		game_data = {
+			hitmiss_effect = { time = 0.15 type = small }
+		}
+	}
+	
+	state = { name = damaged_defend looping = no animation = "damaged_defend" state_time = 3 next_state = damaged_defend_loop
+		
+		event = { time = 0 node="hit_effect_locator1" particle = "ship_explosion_particle"  keep_particle = yes }
+		
+		event = { sound = { soundeffect = "ships_light_cruiser_attacked" } }
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = small }
+		}
+	}
+	
+	state = { name = "damaged_defend_loop"				animation = "damaged_defend"   animation_blend_time = 0.3 
+		
+		game_data = {
+			hitmiss_effect = { time = 0.1 type = small }
+		}
+	}
+	
+	state = { name = "death"	animation = "death"   animation_blend_time = 0.3  looping = no
+		event = { time = 0 particle = "ship_explosion_particle"  keep_particle = yes }
+		event = { sound = { soundeffect = "ships_destroyer_death" } }
+	}
+	
+	scale = 2.0
+}

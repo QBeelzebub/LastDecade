@@ -238,7 +238,8 @@ CHN_resolve_canal_effect = {
 			}
 			add_war_support = 0.05
 			USA_trust_low_gain_effect = yes
-			news_event = { id = ldwar.42 days = 1 }
+			set_temp_variable = { srp_super_id = 7 }
+			SRP_super_event = yes
 		}
 		if = {
 			limit = { NOT = { has_country_flag = CHN_canal_refusal } }

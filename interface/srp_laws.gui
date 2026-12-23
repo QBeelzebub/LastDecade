@@ -287,7 +287,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "srp_law_row_99"
 		position = { x = 0 y = 0 }
-		size = { width = 262 height = 74 }
+		size = { width = 0 height = 0 }
 		clipping = no
 	}
 	containerWindowType = {
@@ -1826,7 +1826,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_601_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_civilian_economy"
+			spriteType = "GFX_idea_srp_law_srp_civil_society_intact"
 			pdx_tooltip = "srp_civil_society_intact_desc"
 		}
 		buttonType = {
@@ -1892,7 +1892,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_602_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_low_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_srp_emergency_legislation"
 			pdx_tooltip = "srp_emergency_legislation_desc"
 		}
 		buttonType = {
@@ -1958,7 +1958,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_603_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_conscription"
+			spriteType = "GFX_idea_srp_law_srp_security_state"
 			pdx_tooltip = "srp_security_state_desc"
 		}
 		buttonType = {
@@ -2024,7 +2024,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_604_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_service_by_requirement"
+			spriteType = "GFX_idea_srp_law_srp_martial_law"
 			pdx_tooltip = "srp_martial_law_desc"
 		}
 		buttonType = {
@@ -2090,7 +2090,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_605_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_tot_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_srp_total_emergency_regime"
 			pdx_tooltip = "srp_total_emergency_regime_desc"
 		}
 		buttonType = {
@@ -2156,7 +2156,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_101_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_volunteer_only"
+			spriteType = "GFX_idea_srp_law_srp_professional_force"
 			pdx_tooltip = "srp_professional_force_desc"
 		}
 		buttonType = {
@@ -2222,7 +2222,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_102_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_conscription"
+			spriteType = "GFX_idea_srp_law_srp_selective_service"
 			pdx_tooltip = "srp_selective_service_desc"
 		}
 		buttonType = {
@@ -2288,7 +2288,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_103_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_extensive_conscription"
+			spriteType = "GFX_idea_srp_law_srp_national_service_requirement"
 			pdx_tooltip = "srp_national_service_requirement_desc"
 		}
 		buttonType = {
@@ -2354,7 +2354,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_104_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_service_by_requirement"
+			spriteType = "GFX_idea_srp_law_srp_universal_conscription"
 			pdx_tooltip = "srp_universal_conscription_desc"
 		}
 		buttonType = {
@@ -2420,7 +2420,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_105_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_all_adults_serve"
+			spriteType = "GFX_idea_srp_law_srp_nogov_every_hand_armed"
 			pdx_tooltip = "srp_nogov_every_hand_armed_desc"
 		}
 		buttonType = {
@@ -2486,7 +2486,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_106_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_all_adults_serve"
+			spriteType = "GFX_idea_srp_law_srp_desperate_enlistment"
 			pdx_tooltip = "srp_desperate_enlistment_desc"
 		}
 		buttonType = {
@@ -2552,7 +2552,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_107_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_volunteer_only"
+			spriteType = "GFX_idea_srp_law_IRS_dormant_emergence"
 			pdx_tooltip = "IRS_dormant_emergence_desc"
 		}
 		buttonType = {
@@ -2618,7 +2618,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_108_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_conscription"
+			spriteType = "GFX_idea_srp_law_IRS_coordinated_brood"
 			pdx_tooltip = "IRS_coordinated_brood_desc"
 		}
 		buttonType = {
@@ -2684,7 +2684,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_109_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_service_by_requirement"
+			spriteType = "GFX_idea_srp_law_IRS_hive_convergence"
 			pdx_tooltip = "IRS_hive_convergence_desc"
 		}
 		buttonType = {
@@ -2750,7 +2750,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_110_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_all_adults_serve"
+			spriteType = "GFX_idea_srp_law_IRS_total_swarm_state"
 			pdx_tooltip = "IRS_total_swarm_state_desc"
 		}
 		buttonType = {
@@ -2816,7 +2816,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_111_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_volunteer_only"
+			spriteType = "GFX_idea_srp_law_KNX_minimal_strain"
 			pdx_tooltip = "KNX_minimal_strain_desc"
 		}
 		buttonType = {
@@ -2882,7 +2882,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_112_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_conscription"
+			spriteType = "GFX_idea_srp_law_KNX_selective_cultivation"
 			pdx_tooltip = "KNX_selective_cultivation_desc"
 		}
 		buttonType = {
@@ -2948,7 +2948,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_113_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_service_by_requirement"
+			spriteType = "GFX_idea_srp_law_KNX_full_brood_expansion"
 			pdx_tooltip = "KNX_full_brood_expansion_desc"
 		}
 		buttonType = {
@@ -3014,7 +3014,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_114_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_all_adults_serve"
+			spriteType = "GFX_idea_srp_law_KNX_emergency_spawning"
 			pdx_tooltip = "KNX_emergency_spawning_desc"
 		}
 		buttonType = {
@@ -3080,7 +3080,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_115_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_conscription"
+			spriteType = "GFX_idea_srp_law_TET_brood_spawning"
 			pdx_tooltip = "TET_brood_spawning_desc"
 		}
 		buttonType = {
@@ -3146,7 +3146,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_201_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_economic_increase"
+			spriteType = "GFX_idea_srp_law_srp_suppression_none"
 			pdx_tooltip = "srp_suppression_none_desc"
 		}
 		buttonType = {
@@ -3212,7 +3212,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_202_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_economic_increase"
+			spriteType = "GFX_idea_srp_law_controlled_burns_doctrine"
 			pdx_tooltip = "controlled_burns_doctrine_desc"
 		}
 		buttonType = {
@@ -3278,7 +3278,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_203_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_economic_increase"
+			spriteType = "GFX_idea_srp_law_chemical_suppression_doctrine"
 			pdx_tooltip = "chemical_suppression_doctrine_desc"
 		}
 		buttonType = {
@@ -3344,7 +3344,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_204_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_economic_increase"
+			spriteType = "GFX_idea_srp_law_dirty_bomb_doctrine"
 			pdx_tooltip = "dirty_bomb_doctrine_desc"
 		}
 		buttonType = {
@@ -3410,7 +3410,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_301_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_civilian_economy"
+			spriteType = "GFX_idea_srp_law_srp_peacetime_economy"
 			pdx_tooltip = "srp_peacetime_economy_desc"
 		}
 		buttonType = {
@@ -3476,7 +3476,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_302_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_low_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_srp_crisis_mobilization"
 			pdx_tooltip = "srp_crisis_mobilization_desc"
 		}
 		buttonType = {
@@ -3542,7 +3542,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_303_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_partial_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_srp_wartime_direction"
 			pdx_tooltip = "srp_wartime_direction_desc"
 		}
 		buttonType = {
@@ -3608,7 +3608,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_304_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_war_economy"
+			spriteType = "GFX_idea_srp_law_srp_total_war_production"
 			pdx_tooltip = "srp_total_war_production_desc"
 		}
 		buttonType = {
@@ -3674,7 +3674,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_305_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_civilian_economy"
+			spriteType = "GFX_idea_srp_law_srp_nogov_salvage_economy"
 			pdx_tooltip = "srp_nogov_salvage_economy_desc"
 		}
 		buttonType = {
@@ -3740,7 +3740,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_306_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_tot_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_srp_emergency_command_economy"
 			pdx_tooltip = "srp_emergency_command_economy_desc"
 		}
 		buttonType = {
@@ -3806,7 +3806,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_307_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_production_bonus"
+			spriteType = "GFX_idea_srp_law_IRS_passive_accumulation"
 			pdx_tooltip = "IRS_passive_accumulation_desc"
 		}
 		buttonType = {
@@ -3872,7 +3872,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_308_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_IRS_cultivation_focus"
 			pdx_tooltip = "IRS_cultivation_focus_desc"
 		}
 		buttonType = {
@@ -3938,7 +3938,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_309_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_war_economy"
+			spriteType = "GFX_idea_srp_law_IRS_surge_directive"
 			pdx_tooltip = "IRS_surge_directive_desc"
 		}
 		buttonType = {
@@ -4004,7 +4004,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_310_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_tot_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_IRS_apex_consumption"
 			pdx_tooltip = "IRS_apex_consumption_desc"
 		}
 		buttonType = {
@@ -4070,7 +4070,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_311_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_spy_intel"
+			spriteType = "GFX_idea_srp_law_KNX_hidden_reserve"
 			pdx_tooltip = "KNX_hidden_reserve_desc"
 		}
 		buttonType = {
@@ -4136,7 +4136,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_312_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_political_advisor_europe_2"
+			spriteType = "GFX_idea_srp_law_KNX_opportunist_footing"
 			pdx_tooltip = "KNX_opportunist_footing_desc"
 		}
 		buttonType = {
@@ -4202,7 +4202,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_313_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_partial_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_KNX_active_expansion"
 			pdx_tooltip = "KNX_active_expansion_desc"
 		}
 		buttonType = {
@@ -4268,7 +4268,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_314_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_war_economy"
+			spriteType = "GFX_idea_srp_law_KNX_open_campaign"
 			pdx_tooltip = "KNX_open_campaign_desc"
 		}
 		buttonType = {
@@ -4334,7 +4334,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_315_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_production_bonus"
+			spriteType = "GFX_idea_srp_law_TET_brood_husbandry"
 			pdx_tooltip = "TET_brood_husbandry_desc"
 		}
 		buttonType = {
@@ -4400,7 +4400,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_401_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_free_trade"
+			spriteType = "GFX_idea_srp_law_srp_open_global_market"
 			pdx_tooltip = "srp_open_global_market_desc"
 		}
 		buttonType = {
@@ -4466,7 +4466,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_402_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_export_focus"
+			spriteType = "GFX_idea_srp_law_srp_managed_imports"
 			pdx_tooltip = "srp_managed_imports_desc"
 		}
 		buttonType = {
@@ -4532,7 +4532,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_403_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_exports"
+			spriteType = "GFX_idea_srp_law_srp_strategic_protectionism"
 			pdx_tooltip = "srp_strategic_protectionism_desc"
 		}
 		buttonType = {
@@ -4598,7 +4598,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_404_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_exports"
+			spriteType = "GFX_idea_srp_law_srp_emergency_rationing"
 			pdx_tooltip = "srp_emergency_rationing_desc"
 		}
 		buttonType = {
@@ -4664,7 +4664,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_405_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_isolation"
+			spriteType = "GFX_idea_srp_law_srp_nogov_no_exports"
 			pdx_tooltip = "srp_nogov_no_exports_desc"
 		}
 		buttonType = {
@@ -4730,7 +4730,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_406_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_isolation"
+			spriteType = "GFX_idea_srp_law_srp_total_supply_lockdown"
 			pdx_tooltip = "srp_total_supply_lockdown_desc"
 		}
 		buttonType = {
@@ -4796,7 +4796,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_407_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_free_trade"
+			spriteType = "GFX_idea_srp_law_IRS_measured_digestion"
 			pdx_tooltip = "IRS_measured_digestion_desc"
 		}
 		buttonType = {
@@ -4862,7 +4862,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_408_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_exports"
+			spriteType = "GFX_idea_srp_law_IRS_aggressive_absorption"
 			pdx_tooltip = "IRS_aggressive_absorption_desc"
 		}
 		buttonType = {
@@ -4928,7 +4928,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_409_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_isolation"
+			spriteType = "GFX_idea_srp_law_IRS_total_assimilation"
 			pdx_tooltip = "IRS_total_assimilation_desc"
 		}
 		buttonType = {
@@ -4994,7 +4994,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_410_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_tot_economic_mobilisation"
+			spriteType = "GFX_idea_srp_law_IRS_ecological_dominion"
 			pdx_tooltip = "IRS_ecological_dominion_desc"
 		}
 		buttonType = {
@@ -5060,7 +5060,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_411_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_isolation"
+			spriteType = "GFX_idea_srp_law_KNX_complete_isolation"
 			pdx_tooltip = "KNX_complete_isolation_desc"
 		}
 		buttonType = {
@@ -5126,7 +5126,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_412_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_spy_intel"
+			spriteType = "GFX_idea_srp_law_KNX_silent_observation"
 			pdx_tooltip = "KNX_silent_observation_desc"
 		}
 		buttonType = {
@@ -5192,7 +5192,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_413_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_political_advisor_europe_2"
+			spriteType = "GFX_idea_srp_law_KNX_selective_dialogue"
 			pdx_tooltip = "KNX_selective_dialogue_desc"
 		}
 		buttonType = {
@@ -5258,7 +5258,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_414_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_political_advisor_europe_1"
+			spriteType = "GFX_idea_srp_law_KNX_strategic_alignment"
 			pdx_tooltip = "KNX_strategic_alignment_desc"
 		}
 		buttonType = {
@@ -5324,7 +5324,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_415_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_isolation"
+			spriteType = "GFX_idea_srp_law_TET_bound_supply"
 			pdx_tooltip = "TET_bound_supply_desc"
 		}
 		buttonType = {
@@ -5390,7 +5390,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_501_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_free_trade"
+			spriteType = "GFX_idea_srp_law_srp_laissez_faire"
 			pdx_tooltip = "srp_laissez_faire_desc"
 		}
 		buttonType = {
@@ -5456,7 +5456,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_502_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_export_focus"
+			spriteType = "GFX_idea_srp_law_srp_keynesian_intervention"
 			pdx_tooltip = "srp_keynesian_intervention_desc"
 		}
 		buttonType = {
@@ -5522,7 +5522,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_503_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_limited_exports"
+			spriteType = "GFX_idea_srp_law_srp_social_democracy"
 			pdx_tooltip = "srp_social_democracy_desc"
 		}
 		buttonType = {
@@ -5588,7 +5588,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_504_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_war_economy"
+			spriteType = "GFX_idea_srp_law_srp_austerity_measures"
 			pdx_tooltip = "srp_austerity_measures_desc"
 		}
 		buttonType = {
@@ -5654,7 +5654,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_505_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_isolation"
+			spriteType = "GFX_idea_srp_law_srp_war_socialism"
 			pdx_tooltip = "srp_war_socialism_desc"
 		}
 		buttonType = {
@@ -5720,7 +5720,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_701_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_mi_prohibited"
 			pdx_tooltip = "srp_mi_prohibited_desc"
 		}
 		buttonType = {
@@ -5786,7 +5786,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_702_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_mi_restricted"
 			pdx_tooltip = "srp_mi_restricted_desc"
 		}
 		buttonType = {
@@ -5852,7 +5852,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_703_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_mi_licensed"
 			pdx_tooltip = "srp_mi_licensed_desc"
 		}
 		buttonType = {
@@ -5918,7 +5918,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_704_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_mi_integrated"
 			pdx_tooltip = "srp_mi_integrated_desc"
 		}
 		buttonType = {
@@ -5984,7 +5984,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_705_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_mi_unrestricted"
 			pdx_tooltip = "srp_mi_unrestricted_desc"
 		}
 		buttonType = {
@@ -6050,7 +6050,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_801_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_constitutional_guarantees"
+			spriteType = "GFX_idea_srp_law_srp_press_free"
 			pdx_tooltip = "srp_press_free_desc"
 		}
 		buttonType = {
@@ -6116,7 +6116,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_802_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_intel_bonus"
+			spriteType = "GFX_idea_srp_law_srp_press_emergency_broadcast"
 			pdx_tooltip = "srp_press_emergency_broadcast_desc"
 		}
 		buttonType = {
@@ -6182,7 +6182,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_803_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_spy_political"
+			spriteType = "GFX_idea_srp_law_srp_press_censorship"
 			pdx_tooltip = "srp_press_censorship_desc"
 		}
 		buttonType = {
@@ -6248,7 +6248,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_804_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_secret_police"
+			spriteType = "GFX_idea_srp_law_srp_press_state_media"
 			pdx_tooltip = "srp_press_state_media_desc"
 		}
 		buttonType = {
@@ -6314,7 +6314,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_901_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_local_self_management"
+			spriteType = "GFX_idea_srp_law_srp_move_free"
 			pdx_tooltip = "srp_move_free_desc"
 		}
 		buttonType = {
@@ -6380,7 +6380,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_902_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_spy_intel"
+			spriteType = "GFX_idea_srp_law_srp_move_registration"
 			pdx_tooltip = "srp_move_registration_desc"
 		}
 		buttonType = {
@@ -6446,7 +6446,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_903_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_oppression"
+			spriteType = "GFX_idea_srp_law_srp_move_curfews"
 			pdx_tooltip = "srp_move_curfews_desc"
 		}
 		buttonType = {
@@ -6512,7 +6512,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_904_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_secret_police"
+			spriteType = "GFX_idea_srp_law_srp_move_internal_passports"
 			pdx_tooltip = "srp_move_internal_passports_desc"
 		}
 		buttonType = {
@@ -6578,7 +6578,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1001_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_manpower_bonus"
+			spriteType = "GFX_idea_srp_law_srp_exempt_none"
 			pdx_tooltip = "srp_exempt_none_desc"
 		}
 		buttonType = {
@@ -6644,7 +6644,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1002_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_production_bonus"
+			spriteType = "GFX_idea_srp_law_srp_exempt_reserved"
 			pdx_tooltip = "srp_exempt_reserved_desc"
 		}
 		buttonType = {
@@ -6710,7 +6710,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1003_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_reserve_divisions"
+			spriteType = "GFX_idea_srp_law_srp_exempt_standard"
 			pdx_tooltip = "srp_exempt_standard_desc"
 		}
 		buttonType = {
@@ -6776,7 +6776,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1004_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_exempt_scientific"
 			pdx_tooltip = "srp_exempt_scientific_desc"
 		}
 		buttonType = {
@@ -6842,7 +6842,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1005_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_goods_red_bonus"
+			spriteType = "GFX_idea_srp_law_srp_exempt_generous"
 			pdx_tooltip = "srp_exempt_generous_desc"
 		}
 		buttonType = {
@@ -6908,7 +6908,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1101_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_army_war_college"
+			spriteType = "GFX_idea_srp_law_srp_train_extended"
 			pdx_tooltip = "srp_train_extended_desc"
 		}
 		buttonType = {
@@ -6974,7 +6974,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1102_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_infantry_bonus"
+			spriteType = "GFX_idea_srp_law_srp_train_standard"
 			pdx_tooltip = "srp_train_standard_desc"
 		}
 		buttonType = {
@@ -7040,7 +7040,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1103_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_war_preparation"
+			spriteType = "GFX_idea_srp_law_srp_train_shortened"
 			pdx_tooltip = "srp_train_shortened_desc"
 		}
 		buttonType = {
@@ -7106,7 +7106,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1104_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_manpower_bonus"
+			spriteType = "GFX_idea_srp_law_srp_train_basic_only"
 			pdx_tooltip = "srp_train_basic_only_desc"
 		}
 		buttonType = {
@@ -7172,7 +7172,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1201_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_constitutional_guarantees"
+			spriteType = "GFX_idea_srp_law_srp_roe_restrictive"
 			pdx_tooltip = "srp_roe_restrictive_desc"
 		}
 		buttonType = {
@@ -7238,7 +7238,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1202_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_morale_bonus"
+			spriteType = "GFX_idea_srp_law_srp_roe_standard"
 			pdx_tooltip = "srp_roe_standard_desc"
 		}
 		buttonType = {
@@ -7304,7 +7304,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1203_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_armor"
+			spriteType = "GFX_idea_srp_law_srp_roe_permissive"
 			pdx_tooltip = "srp_roe_permissive_desc"
 		}
 		buttonType = {
@@ -7370,7 +7370,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1204_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_deal_with_the_devil"
+			spriteType = "GFX_idea_srp_law_srp_roe_free_fire"
 			pdx_tooltip = "srp_roe_free_fire_desc"
 		}
 		buttonType = {
@@ -7436,7 +7436,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1301_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_free_trade"
+			spriteType = "GFX_idea_srp_law_srp_ration_none"
 			pdx_tooltip = "srp_ration_none_desc"
 		}
 		buttonType = {
@@ -7502,7 +7502,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1302_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_exploit_mines"
+			spriteType = "GFX_idea_srp_law_srp_ration_fuel"
 			pdx_tooltip = "srp_ration_fuel_desc"
 		}
 		buttonType = {
@@ -7568,7 +7568,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1303_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_can_wartime_prices_and_trade_board"
+			spriteType = "GFX_idea_srp_law_srp_ration_points"
 			pdx_tooltip = "srp_ration_points_desc"
 		}
 		buttonType = {
@@ -7634,7 +7634,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1304_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_raj_risk_of_famine"
+			spriteType = "GFX_idea_srp_law_srp_ration_total"
 			pdx_tooltip = "srp_ration_total_desc"
 		}
 		buttonType = {
@@ -7700,7 +7700,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1401_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_local_self_management"
+			spriteType = "GFX_idea_srp_law_srp_labour_free"
 			pdx_tooltip = "srp_labour_free_desc"
 		}
 		buttonType = {
@@ -7766,7 +7766,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1402_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_production_bonus"
+			spriteType = "GFX_idea_srp_law_srp_labour_extended_hours"
 			pdx_tooltip = "srp_labour_extended_hours_desc"
 		}
 		buttonType = {
@@ -7832,7 +7832,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1403_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_central_management"
+			spriteType = "GFX_idea_srp_law_srp_labour_essential_work"
 			pdx_tooltip = "srp_labour_essential_work_desc"
 		}
 		buttonType = {
@@ -7898,7 +7898,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1404_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_oppression"
+			spriteType = "GFX_idea_srp_law_srp_labour_conscription"
 			pdx_tooltip = "srp_labour_conscription_desc"
 		}
 		buttonType = {
@@ -7964,7 +7964,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1501_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_goods_red_bonus"
+			spriteType = "GFX_idea_srp_law_srp_med_civilian_first"
 			pdx_tooltip = "srp_med_civilian_first_desc"
 		}
 		buttonType = {
@@ -8030,7 +8030,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1502_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_pp_unity_bonus"
+			spriteType = "GFX_idea_srp_law_srp_med_shared"
 			pdx_tooltip = "srp_med_shared_desc"
 		}
 		buttonType = {
@@ -8096,7 +8096,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1503_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_morale_bonus"
+			spriteType = "GFX_idea_srp_law_srp_med_military_first"
 			pdx_tooltip = "srp_med_military_first_desc"
 		}
 		buttonType = {
@@ -8162,7 +8162,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1504_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_manpower_bonus"
+			spriteType = "GFX_idea_srp_law_srp_med_triage"
 			pdx_tooltip = "srp_med_triage_desc"
 		}
 		buttonType = {
@@ -8228,7 +8228,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1601_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_pp_unity_bonus"
+			spriteType = "GFX_idea_srp_law_srp_dp_open"
 			pdx_tooltip = "srp_dp_open_desc"
 		}
 		buttonType = {
@@ -8294,7 +8294,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1602_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_ast_classify_aliens"
+			spriteType = "GFX_idea_srp_law_srp_dp_vetted"
 			pdx_tooltip = "srp_dp_vetted_desc"
 		}
 		buttonType = {
@@ -8360,7 +8360,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1603_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_wall_line"
+			spriteType = "GFX_idea_srp_law_srp_dp_camps"
 			pdx_tooltip = "srp_dp_camps_desc"
 		}
 		buttonType = {
@@ -8426,7 +8426,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1604_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_fortify_the_borders"
+			spriteType = "GFX_idea_srp_law_srp_dp_closed"
 			pdx_tooltip = "srp_dp_closed_desc"
 		}
 		buttonType = {
@@ -8492,7 +8492,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1701_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_build_infrastructure"
+			spriteType = "GFX_idea_srp_law_srp_cd_minimal"
 			pdx_tooltip = "srp_cd_minimal_desc"
 		}
 		buttonType = {
@@ -8558,7 +8558,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1702_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_ast_volunteer_defence_corps"
+			spriteType = "GFX_idea_srp_law_srp_cd_wardens"
 			pdx_tooltip = "srp_cd_wardens_desc"
 		}
 		buttonType = {
@@ -8624,7 +8624,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1703_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_war_preparation"
+			spriteType = "GFX_idea_srp_law_srp_cd_drills"
 			pdx_tooltip = "srp_cd_drills_desc"
 		}
 		buttonType = {
@@ -8690,7 +8690,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1704_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_stiff_upper_lip"
+			spriteType = "GFX_idea_srp_law_srp_cd_total"
 			pdx_tooltip = "srp_cd_total_desc"
 		}
 		buttonType = {
@@ -8756,7 +8756,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1801_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_oppression"
+			spriteType = "GFX_idea_srp_law_srp_lgbt_criminalised"
 			pdx_tooltip = "srp_lgbt_criminalised_desc"
 		}
 		buttonType = {
@@ -8822,7 +8822,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1802_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_disjointed_gov"
+			spriteType = "GFX_idea_srp_law_srp_lgbt_unrecognised"
 			pdx_tooltip = "srp_lgbt_unrecognised_desc"
 		}
 		buttonType = {
@@ -8888,7 +8888,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1803_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_pp_unity_bonus"
+			spriteType = "GFX_idea_srp_law_srp_lgbt_civil_unions"
 			pdx_tooltip = "srp_lgbt_civil_unions_desc"
 		}
 		buttonType = {
@@ -8954,7 +8954,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1804_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_constitutional_guarantees"
+			spriteType = "GFX_idea_srp_law_srp_lgbt_equal_marriage"
 			pdx_tooltip = "srp_lgbt_equal_marriage_desc"
 		}
 		buttonType = {
@@ -9020,7 +9020,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1805_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_democratic_drift_bonus"
+			spriteType = "GFX_idea_srp_law_srp_lgbt_full_equality"
 			pdx_tooltip = "srp_lgbt_full_equality_desc"
 		}
 		buttonType = {
@@ -9086,7 +9086,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1901_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_disjointed_gov"
+			spriteType = "GFX_idea_srp_law_srp_women_excluded"
 			pdx_tooltip = "srp_women_excluded_desc"
 		}
 		buttonType = {
@@ -9152,7 +9152,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1902_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_army_war_college"
+			spriteType = "GFX_idea_srp_law_srp_women_support_roles"
 			pdx_tooltip = "srp_women_support_roles_desc"
 		}
 		buttonType = {
@@ -9218,7 +9218,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1903_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_infantry_bonus"
+			spriteType = "GFX_idea_srp_law_srp_women_combat_roles"
 			pdx_tooltip = "srp_women_combat_roles_desc"
 		}
 		buttonType = {
@@ -9284,7 +9284,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_1904_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_manpower_bonus"
+			spriteType = "GFX_idea_srp_law_srp_women_universal_service"
 			pdx_tooltip = "srp_women_universal_service_desc"
 		}
 		buttonType = {
@@ -9350,7 +9350,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2001_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_edu_public"
 			pdx_tooltip = "srp_edu_public_desc"
 		}
 		buttonType = {
@@ -9416,7 +9416,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2002_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_air_research"
+			spriteType = "GFX_idea_srp_law_srp_edu_free_higher"
 			pdx_tooltip = "srp_edu_free_higher_desc"
 		}
 		buttonType = {
@@ -9482,7 +9482,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2003_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_production_bonus"
+			spriteType = "GFX_idea_srp_law_srp_edu_technical_priority"
 			pdx_tooltip = "srp_edu_technical_priority_desc"
 		}
 		buttonType = {
@@ -9548,7 +9548,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2004_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_manpower_bonus"
+			spriteType = "GFX_idea_srp_law_srp_edu_schools_closed"
 			pdx_tooltip = "srp_edu_schools_closed_desc"
 		}
 		buttonType = {
@@ -9614,7 +9614,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2101_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_constitutional_guarantees"
+			spriteType = "GFX_idea_srp_law_srp_penal_rehabilitation"
 			pdx_tooltip = "srp_penal_rehabilitation_desc"
 		}
 		buttonType = {
@@ -9680,7 +9680,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2102_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_secret_police"
+			spriteType = "GFX_idea_srp_law_srp_penal_incarceration"
 			pdx_tooltip = "srp_penal_incarceration_desc"
 		}
 		buttonType = {
@@ -9746,7 +9746,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2103_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_exploit_mines"
+			spriteType = "GFX_idea_srp_law_srp_penal_labour"
 			pdx_tooltip = "srp_penal_labour_desc"
 		}
 		buttonType = {
@@ -9812,7 +9812,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2104_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_reserve_divisions"
+			spriteType = "GFX_idea_srp_law_srp_penal_battalions"
 			pdx_tooltip = "srp_penal_battalions_desc"
 		}
 		buttonType = {
@@ -9878,7 +9878,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2201_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_manpower_bonus"
+			spriteType = "GFX_idea_srp_law_srp_relay_sparse"
 			pdx_tooltip = "srp_relay_sparse_desc"
 		}
 		buttonType = {
@@ -9944,7 +9944,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2202_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_intel_bonus"
+			spriteType = "GFX_idea_srp_law_srp_relay_even"
 			pdx_tooltip = "srp_relay_even_desc"
 		}
 		buttonType = {
@@ -10010,7 +10010,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2203_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_morale_bonus"
+			spriteType = "GFX_idea_srp_law_srp_relay_dense"
 			pdx_tooltip = "srp_relay_dense_desc"
 		}
 		buttonType = {
@@ -10076,7 +10076,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2204_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_armor"
+			spriteType = "GFX_idea_srp_law_srp_relay_saturated"
 			pdx_tooltip = "srp_relay_saturated_desc"
 		}
 		buttonType = {
@@ -10142,7 +10142,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2301_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_research_bonus"
+			spriteType = "GFX_idea_srp_law_srp_lineage_none"
 			pdx_tooltip = "srp_lineage_none_desc"
 		}
 		buttonType = {
@@ -10208,7 +10208,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2302_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_production_bonus"
+			spriteType = "GFX_idea_srp_law_srp_lineage_iris"
 			pdx_tooltip = "srp_lineage_iris_desc"
 		}
 		buttonType = {
@@ -10274,7 +10274,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2303_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_exploit_mines"
+			spriteType = "GFX_idea_srp_law_srp_lineage_vitreous"
 			pdx_tooltip = "srp_lineage_vitreous_desc"
 		}
 		buttonType = {
@@ -10340,7 +10340,7 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_2304_icon"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_generic_fortify_the_borders"
+			spriteType = "GFX_idea_srp_law_srp_lineage_tromos"
 			pdx_tooltip = "srp_lineage_tromos_desc"
 		}
 		buttonType = {
@@ -10374,12 +10374,12 @@ guiTypes = {
 			name = "srp_law_opt_5001_name"
 			position = { x = 14 y = 10 }
 			font = "hoi_24header"
-			text = "srp_cab_cand_EFH_reinhard_voss_hab_name"
+			text = "srp_cab_cand_EFH_ashley_woods_hab_name"
 			maxWidth = 500
 			maxHeight = 30
 			format = left
 			fixedsize = yes
-			pdx_tooltip = "EFH_reinhard_voss_hab_desc"
+			pdx_tooltip = "EFH_ashley_woods_hab_desc"
 		}
 		instantTextBoxType = {
 			name = "srp_law_opt_5001_seat"
@@ -10406,8 +10406,8 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_5001_portrait"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_europe_generic_3"
-			pdx_tooltip = "EFH_reinhard_voss_hab_desc"
+			spriteType = "GFX_idea_europe_generic_operative_female_22"
+			pdx_tooltip = "EFH_ashley_woods_hab_desc"
 		}
 		buttonType = {
 			name = "srp_law_opt_5001_enact"
@@ -10447,12 +10447,12 @@ guiTypes = {
 			name = "srp_law_opt_5002_name"
 			position = { x = 14 y = 10 }
 			font = "hoi_24header"
-			text = "srp_cab_cand_EFH_ashley_woods_hab_name"
+			text = "srp_cab_cand_EFH_pieter_vandenbroucke_hab_name"
 			maxWidth = 500
 			maxHeight = 30
 			format = left
 			fixedsize = yes
-			pdx_tooltip = "EFH_ashley_woods_hab_desc"
+			pdx_tooltip = "EFH_pieter_vandenbroucke_hab_desc"
 		}
 		instantTextBoxType = {
 			name = "srp_law_opt_5002_seat"
@@ -10479,8 +10479,8 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_5002_portrait"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_europe_generic_operative_female_22"
-			pdx_tooltip = "EFH_ashley_woods_hab_desc"
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_pieter_vandenbroucke_hab_desc"
 		}
 		buttonType = {
 			name = "srp_law_opt_5002_enact"
@@ -10520,12 +10520,12 @@ guiTypes = {
 			name = "srp_law_opt_5003_name"
 			position = { x = 14 y = 10 }
 			font = "hoi_24header"
-			text = "srp_cab_cand_EFH_matthias_kroger_hab_name"
+			text = "srp_cab_cand_EFH_theo_bremner_hab_name"
 			maxWidth = 500
 			maxHeight = 30
 			format = left
 			fixedsize = yes
-			pdx_tooltip = "EFH_matthias_kroger_hab_desc"
+			pdx_tooltip = "EFH_theo_bremner_hab_desc"
 		}
 		instantTextBoxType = {
 			name = "srp_law_opt_5003_seat"
@@ -10552,8 +10552,8 @@ guiTypes = {
 		iconType = {
 			name = "srp_law_opt_5003_portrait"
 			position = { x = 600 y = 14 }
-			spriteType = "GFX_idea_europe_generic_6"
-			pdx_tooltip = "EFH_matthias_kroger_hab_desc"
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_theo_bremner_hab_desc"
 		}
 		buttonType = {
 			name = "srp_law_opt_5003_enact"
@@ -10565,6 +10565,1028 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "srp_law_opt_5003_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5004"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5004_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5004_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5004_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_henrik_berg_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_henrik_berg_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5004_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5004_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5004_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5004_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_henrik_berg_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5004_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5004_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5005"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5005_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5005_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5005_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_felix_brandt_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_felix_brandt_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5005_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5005_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5005_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5005_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_felix_brandt_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5005_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5005_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5006"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5006_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5006_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5006_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_jana_hofmeister_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_jana_hofmeister_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5006_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5006_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5006_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5006_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_jana_hofmeister_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5006_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5006_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5007"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5007_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5007_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5007_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_tobias_ernst_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_tobias_ernst_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5007_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5007_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5007_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5007_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_tobias_ernst_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5007_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5007_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5008"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5008_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5008_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5008_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_claudia_wendt_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_claudia_wendt_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5008_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5008_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5008_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5008_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_claudia_wendt_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5008_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5008_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5009"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5009_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5009_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5009_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_nilay_ozturk_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_nilay_ozturk_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5009_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5009_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5009_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5009_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_nilay_ozturk_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5009_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5009_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5010"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5010_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5010_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5010_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_marta_kowalczyk_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_marta_kowalczyk_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5010_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5010_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5010_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5010_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_marta_kowalczyk_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5010_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5010_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5011"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5011_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5011_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5011_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_lena_bruckner_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_lena_bruckner_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5011_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5011_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5011_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5011_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_lena_bruckner_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5011_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5011_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5012"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5012_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5012_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5012_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_sebastian_haas_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_sebastian_haas_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5012_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5012_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5012_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5012_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_sebastian_haas_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5012_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5012_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5013"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5013_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5013_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5013_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_monika_weber_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_monika_weber_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5013_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5013_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5013_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5013_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_monika_weber_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5013_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5013_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5014"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5014_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5014_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5014_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_lukas_brandt_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_lukas_brandt_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5014_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5014_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5014_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5014_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_lukas_brandt_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5014_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5014_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5015"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5015_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5015_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5015_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_agnieszka_zielinska_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_agnieszka_zielinska_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5015_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5015_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5015_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5015_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_agnieszka_zielinska_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5015_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5015_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5016"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5016_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5016_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5016_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_petra_lindner_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_petra_lindner_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5016_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5016_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5016_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5016_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_unknown"
+			pdx_tooltip = "EFH_petra_lindner_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5016_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5016_dismiss"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_dismiss_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "srp_law_opt_5017"
+		position = { x = 0 y = 0 }
+		size = { width = 690 height = 152 }
+		clipping = no
+		iconType = {
+			name = "srp_law_opt_5017_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5017_current"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_srp_law_option_current"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5017_name"
+			position = { x = 14 y = 10 }
+			font = "hoi_24header"
+			text = "srp_cab_cand_EFH_matthias_kroger_hab_name"
+			maxWidth = 500
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "EFH_matthias_kroger_hab_desc"
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5017_seat"
+			position = { x = 14 y = 40 }
+			font = "hoi_16mbs"
+			text = "srp_cab_seat_staff"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "srp_law_opt_5017_status"
+			position = { x = 14 y = 62 }
+			font = "hoi_16mbs"
+			text = "[srp_law_opt_5017_status]"
+			maxWidth = 500
+			maxHeight = 20
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "srp_law_opt_5017_portrait"
+			position = { x = 600 y = 14 }
+			spriteType = "GFX_idea_europe_generic_6"
+			pdx_tooltip = "EFH_matthias_kroger_hab_desc"
+		}
+		buttonType = {
+			name = "srp_law_opt_5017_enact"
+			position = { x = 556 y = 114 }
+			quadTextureSprite = "GFX_srp_law_button_wide"
+			buttonText = "srp_cab_hab_hire_btn"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "srp_law_opt_5017_dismiss"
 			position = { x = 556 y = 114 }
 			quadTextureSprite = "GFX_srp_law_button_wide"
 			buttonText = "srp_cab_dismiss_btn"

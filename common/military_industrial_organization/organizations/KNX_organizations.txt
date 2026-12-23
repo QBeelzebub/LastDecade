@@ -1,6 +1,6 @@
 
 KNX_vagrant_genome_mio = {
-	icon = GFX_idea_generic_electronics_concern_2
+	icon = GFX_idea_srp_logo_KNX_vagrant_genome_mio
 
 	allowed = { original_tag = KNX }
 	equipment_type = { basic_parasite_equipment pure_parasite_equipment preeminent_parasite_equipment arbiter_equipment culler_equipment magistrate_equipment }
@@ -17,7 +17,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_genome_core
 		name = KNX_vagrant_genome_core
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_lineage
 
 		position = { x = 2 y = 0 }
 
@@ -38,7 +38,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_dual_target
 		name = KNX_vagrant_dual_target
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_accord
 
 		position = { x = -1 y = 1 }
 		relative_position_id = KNX_vagrant_genome_core
@@ -55,7 +55,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_adaptive_resilience
 		name = KNX_vagrant_adaptive_resilience
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_brood
 
 		position = { x = 1 y = 1 }
 		relative_position_id = KNX_vagrant_genome_core
@@ -72,7 +72,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_arbiter_release
 		name = KNX_vagrant_arbiter_release
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_guard
 
 		position = { x = 0 y = 1 }
 		relative_position_id = KNX_vagrant_dual_target
@@ -96,7 +96,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_culler_protocol
 		name = KNX_vagrant_culler_protocol
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_county
 
 		position = { x = 0 y = 1 }
 		relative_position_id = KNX_vagrant_adaptive_resilience
@@ -120,7 +120,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_sovereignty
 		name = KNX_vagrant_sovereignty
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_school
 
 		position = { x = 1 y = 1 }
 		relative_position_id = KNX_vagrant_arbiter_release
@@ -150,7 +150,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_root_bastion
 		name = KNX_vagrant_root_bastion
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_roots
 
 		position = { x = 1 y = 0 }
 		relative_position_id = KNX_vagrant_culler_protocol
@@ -173,7 +173,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_culler_lines
 		name = KNX_vagrant_culler_lines
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_guard
 
 		position = { x = 0 y = 1 }
 		relative_position_id = KNX_vagrant_culler_protocol
@@ -192,7 +192,7 @@ KNX_vagrant_genome_mio = {
 	trait = {
 		token = KNX_vagrant_long_horizon
 		name = KNX_vagrant_long_horizon
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_k_signal
 
 		position = { x = 0 y = 1 }
 		relative_position_id = KNX_vagrant_sovereignty

@@ -1,0 +1,316 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "srp_ow_settings_menu_btn_window"
+		position = { x = 16 y = 138 }
+		size = { width = 288 height = 36 }
+
+		buttonType = {
+			name = "ow_open_settings_btn"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_srp_menu_button_purple"
+			buttonText = "OW_SETTINGS_BTN"
+			buttonFont = "hoi_24header"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SETTINGS_BTN_TT"
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_ow_settings_window"
+		position = { x = 0 y = 0 }
+		size = { width = 560 height = 580 }
+		Orientation = center
+		Origo = center
+		moveable = yes
+		fade_time = 150
+		fade_type = linear
+		show_sound = menu_open_window
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_ow_settings_bg"
+		}
+
+		instantTextBoxType = {
+			name = "ow_settings_title"
+			position = { x = 24 y = 14 }
+			font = "hoi_24header"
+			text = "OW_SETTINGS_TITLE"
+			maxWidth = 512
+			maxHeight = 28
+			format = centre
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "ow_sec_atmo"
+			position = { x = 30 y = 58 }
+			font = "hoi_18mbs"
+			text = "OW_SETTINGS_SEC_ATMO"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_vignette"
+			position = { x = 32 y = 95 }
+			font = "hoi_16mbs"
+			text = "OW_SET_VIGNETTE"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_VIGNETTE_TT"
+		}
+		buttonType = {
+			name = "ow_btn_vignette"
+			position = { x = 354 y = 90 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetVignette]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_VIGNETTE_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_ost"
+			position = { x = 32 y = 131 }
+			font = "hoi_16mbs"
+			text = "OW_SET_OST"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_OST_TT"
+		}
+		buttonType = {
+			name = "ow_btn_ost"
+			position = { x = 354 y = 126 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetOst]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_OST_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_stingers"
+			position = { x = 32 y = 167 }
+			font = "hoi_16mbs"
+			text = "OW_SET_STINGERS"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_STINGERS_TT"
+		}
+		buttonType = {
+			name = "ow_btn_stingers"
+			position = { x = 354 y = 162 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetStingers]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_STINGERS_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_sec_popups"
+			position = { x = 30 y = 192 }
+			font = "hoi_18mbs"
+			text = "OW_SETTINGS_SEC_POPUPS"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_combat_reports"
+			position = { x = 32 y = 229 }
+			font = "hoi_16mbs"
+			text = "OW_SET_COMBAT_REPORTS"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_COMBAT_REPORTS_TT"
+		}
+		buttonType = {
+			name = "ow_btn_combat_reports"
+			position = { x = 354 y = 224 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetCombatReports]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_COMBAT_REPORTS_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_infest_warn"
+			position = { x = 32 y = 265 }
+			font = "hoi_16mbs"
+			text = "OW_SET_INFEST_WARN"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_INFEST_WARN_TT"
+		}
+		buttonType = {
+			name = "ow_btn_infest_warn"
+			position = { x = 354 y = 260 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetInfestWarn]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_INFEST_WARN_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_law_remind"
+			position = { x = 32 y = 301 }
+			font = "hoi_16mbs"
+			text = "OW_SET_LAW_REMIND"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_LAW_REMIND_TT"
+		}
+		buttonType = {
+			name = "ow_btn_law_remind"
+			position = { x = 354 y = 296 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetLawRemind]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_LAW_REMIND_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_sec_hud"
+			position = { x = 30 y = 326 }
+			font = "hoi_18mbs"
+			text = "OW_SETTINGS_SEC_HUD"
+			maxWidth = 400
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_ui_theme"
+			position = { x = 32 y = 363 }
+			font = "hoi_16mbs"
+			text = "OW_SET_UI_THEME"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_UI_THEME_TT"
+		}
+		buttonType = {
+			name = "ow_btn_ui_theme"
+			position = { x = 354 y = 358 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetUiTheme]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_UI_THEME_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_globe"
+			position = { x = 32 y = 399 }
+			font = "hoi_16mbs"
+			text = "OW_SET_GLOBE"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_GLOBE_TT"
+		}
+		buttonType = {
+			name = "ow_btn_globe"
+			position = { x = 354 y = 394 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetGlobe]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_GLOBE_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_ring"
+			position = { x = 32 y = 435 }
+			font = "hoi_16mbs"
+			text = "OW_SET_RING"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_RING_TT"
+		}
+		buttonType = {
+			name = "ow_btn_ring"
+			position = { x = 354 y = 430 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetRing]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_RING_TT"
+		}
+
+		buttonType = {
+			name = "ow_btn_close"
+			position = { x = 136 y = 528 }
+			quadTextureSprite = "GFX_srp_menu_button_steel"
+			buttonFont = "hoi_24header"
+			buttonText = "CLOSE"
+			shortcut = "ESCAPE"
+			clicksound = click_close
+			oversound = ui_menu_over
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dread_vignette_1_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_dread_vignette_1"
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dread_vignette_2_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_dread_vignette_2"
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "srp_dread_vignette_3_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100%% height = 100%% }
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_dread_vignette_3"
+			alwaystransparent = yes
+		}
+	}
+}

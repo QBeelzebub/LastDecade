@@ -1,0 +1,303 @@
+
+characters = {
+	EFH_pieter_vandenbroucke = {
+		name = EFH_pieter_vandenbroucke
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_pieter_vandenbroucke_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_pieter_vandenbroucke_hab = yes }
+			traits = { srp_hab_field_lead }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_pieter_vandenbroucke_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_pieter_vandenbroucke_hab = yes } }
+		}
+	}
+	EFH_theo_bremner = {
+		name = EFH_theo_bremner
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_theo_bremner_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_theo_bremner_hab = yes }
+			traits = { EFH_ha_liaison }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_theo_bremner_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_theo_bremner_hab = yes } }
+		}
+	}
+	EFH_henrik_berg = {
+		name = EFH_henrik_berg
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_henrik_berg_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_henrik_berg_hab = yes }
+			traits = { srp_hab_department_head }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_henrik_berg_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_henrik_berg_hab = yes } }
+		}
+	}
+	EFH_felix_brandt = {
+		name = EFH_felix_brandt
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_felix_brandt_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_felix_brandt_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_felix_brandt_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_felix_brandt_hab = yes } }
+		}
+	}
+	EFH_jana_hofmeister = {
+		name = EFH_jana_hofmeister
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_jana_hofmeister_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_jana_hofmeister_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_jana_hofmeister_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_jana_hofmeister_hab = yes } }
+		}
+	}
+	EFH_tobias_ernst = {
+		name = EFH_tobias_ernst
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_tobias_ernst_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_tobias_ernst_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_tobias_ernst_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_tobias_ernst_hab = yes } }
+		}
+	}
+	EFH_claudia_wendt = {
+		name = EFH_claudia_wendt
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_claudia_wendt_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_claudia_wendt_hab = yes }
+			traits = { srp_hab_administrator }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_claudia_wendt_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_claudia_wendt_hab = yes } }
+		}
+	}
+	EFH_nilay_ozturk = {
+		name = EFH_nilay_ozturk
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_nilay_ozturk_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_nilay_ozturk_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_nilay_ozturk_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_nilay_ozturk_hab = yes } }
+		}
+	}
+	EFH_marta_kowalczyk = {
+		name = EFH_marta_kowalczyk
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_marta_kowalczyk_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_marta_kowalczyk_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_marta_kowalczyk_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_marta_kowalczyk_hab = yes } }
+		}
+	}
+	EFH_lena_bruckner = {
+		name = EFH_lena_bruckner
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_lena_bruckner_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_lena_bruckner_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_lena_bruckner_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_lena_bruckner_hab = yes } }
+		}
+	}
+	EFH_sebastian_haas = {
+		name = EFH_sebastian_haas
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_sebastian_haas_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_sebastian_haas_hab = yes }
+			traits = { srp_hab_field_lead }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_sebastian_haas_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_sebastian_haas_hab = yes } }
+		}
+	}
+	EFH_monika_weber = {
+		name = EFH_monika_weber
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_monika_weber_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_monika_weber_hab = yes }
+			traits = { srp_hab_administrator }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_monika_weber_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_monika_weber_hab = yes } }
+		}
+	}
+	EFH_lukas_brandt = {
+		name = EFH_lukas_brandt
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_lukas_brandt_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_lukas_brandt_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_lukas_brandt_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_lukas_brandt_hab = yes } }
+		}
+	}
+	EFH_agnieszka_zielinska = {
+		name = EFH_agnieszka_zielinska
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_agnieszka_zielinska_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_agnieszka_zielinska_hab = yes }
+			traits = { srp_hab_researcher }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_agnieszka_zielinska_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_agnieszka_zielinska_hab = yes } }
+		}
+	}
+	EFH_petra_lindner = {
+		name = EFH_petra_lindner
+		portraits = {
+			civilian = { large = GFX_portrait_unknown_civil }
+			army = { small = GFX_idea_unknown }
+		}
+		advisor = {
+			slot = srp_hab_staff
+			idea_token = EFH_petra_lindner_hab
+			allowed = {
+				original_tag = EFH
+			}
+			available = { srp_cab_avail_EFH_petra_lindner_hab = yes }
+			traits = { srp_hab_administrator }
+			cost = 100
+			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_petra_lindner_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_petra_lindner_hab = yes } }
+		}
+	}
+}

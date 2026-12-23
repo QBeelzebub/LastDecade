@@ -48,6 +48,26 @@ on_actions = {
 
 			if = {
 				limit = {
+					has_global_flag = ARU_on_the_nile
+					OR = {
+						AND = { ROOT = { OR = { tag = CHN tag = EFH } } FROM = { OR = { tag = IRS is_puppet_of = IRS } } }
+						AND = { FROM = { OR = { tag = CHN tag = EFH } } ROOT = { OR = { tag = IRS is_puppet_of = IRS } } }
+					}
+					country_exists = IRS
+					country_exists = IND
+					IND = {
+						NOT = { has_war_with = IRS }
+						NOT = { has_country_flag = IND_called_to_the_gulf }
+					}
+				}
+				IND = {
+					set_country_flag = IND_called_to_the_gulf
+					country_event = { id = ind.1 days = 3 }
+				}
+			}
+
+			if = {
+				limit = {
 					OR = {
 						AND = { ROOT = { tag = EFH } FROM = { tag = IRS } }
 						AND = { ROOT = { tag = IRS } FROM = { tag = EFH } }

@@ -1,0 +1,30 @@
+
+SRP_situation = {
+
+	LD24_last_sailing = {
+		icon = GFX_decision_srp_clock
+
+		allowed = { original_tag = EFH }
+
+		activation = { has_country_flag = EFH_descent_carried }
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		visible = { has_country_flag = EFH_descent_carried }
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 240
+		is_good = yes
+		fire_only_once = yes
+
+		timeout_effect = {
+			clr_country_flag = EFH_descent_carried
+			country_event = { id = ld24.3 days = 1 }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+}

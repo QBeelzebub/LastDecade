@@ -1,0 +1,362 @@
+
+add_namespace = ldjap
+
+country_event = {
+	id = ldjap.1
+	title = ldjap.1.t
+	desc = ldjap.1.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.1.a
+		ai_chance = { base = 45 }
+		add_political_power = -40
+		navy_experience = 10
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldjap.1.b
+		ai_chance = { base = 25 }
+		add_political_power = -75
+		add_stability = 0.02
+		add_manpower = 4000
+		set_country_flag = LDJ_islands_emptied
+	}
+
+	option = {
+		name = ldjap.1.c
+		ai_chance = { base = 30 }
+		add_political_power = 25
+		set_country_flag = LDJ_same_report
+		custom_effect_tooltip = LDJ_same_report_tt
+	}
+}
+
+country_event = {
+	id = ldjap.2
+	title = ldjap.2.t
+	desc = ldjap.2.d
+	picture = GFX_report_event_ow_hive_spread
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.2.a
+		ai_chance = { base = 55 }
+		add_stability = -0.02
+		add_war_support = 0.04
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldjap.2.b
+		ai_chance = { base = 45 }
+		add_political_power = -50
+		add_stability = -0.04
+		navy_experience = -10
+	}
+}
+
+country_event = {
+	id = ldjap.3
+	title = ldjap.3.t
+	desc = ldjap.3.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.3.a
+		ai_chance = { base = 40 }
+		add_political_power = -60
+		add_stability = 0.02
+		add_war_support = -0.02
+		set_country_flag = LDJ_children_north
+	}
+
+	option = {
+		name = ldjap.3.b
+		ai_chance = { base = 40 }
+		add_timed_idea = { idea = LDJ_digging_on_okinawa days = 270 }
+		526 = {
+			add_building_construction = {
+				type = air_base
+				level = 1
+				instant_build = yes
+			}
+		}
+		set_country_flag = LDJ_shelters_dug
+	}
+
+	option = {
+		name = ldjap.3.c
+		ai_chance = { base = 20 }
+		add_political_power = 25
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		set_country_flag = LDJ_okinawa_waits
+	}
+}
+
+country_event = {
+	id = ldjap.4
+	title = ldjap.4.t
+	desc = {
+		trigger = {
+			has_country_flag = LDJ_children_north
+		}
+		text = ldjap.4.d_children
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDJ_shelters_dug
+		}
+		text = ldjap.4.d_shelters
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDJ_okinawa_waits
+		}
+		text = ldjap.4.d_waits
+	}
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.4.a
+		trigger = {
+			has_country_flag = LDJ_children_north
+		}
+		ai_chance = { base = 50 }
+		add_stability = 0.02
+		add_political_power = -40
+	}
+
+	option = {
+		name = ldjap.4.b
+		trigger = {
+			has_country_flag = LDJ_children_north
+		}
+		ai_chance = { base = 50 }
+		add_war_support = 0.03
+		add_manpower = 6000
+	}
+
+	option = {
+		name = ldjap.4.c
+		trigger = {
+			has_country_flag = LDJ_shelters_dug
+		}
+		ai_chance = { base = 50 }
+		add_war_support = 0.04
+		army_experience = 10
+	}
+
+	option = {
+		name = ldjap.4.e
+		trigger = {
+			has_country_flag = LDJ_shelters_dug
+		}
+		ai_chance = { base = 50 }
+		add_stability = 0.02
+		add_political_power = -30
+	}
+
+	option = {
+		name = ldjap.4.f
+		trigger = {
+			has_country_flag = LDJ_okinawa_waits
+		}
+		ai_chance = { base = 50 }
+		add_timed_idea = { idea = LDJ_digging_on_okinawa days = 270 }
+		add_political_power = -50
+	}
+}
+
+country_event = {
+	id = ldjap.5
+	title = ldjap.5.t
+	desc = ldjap.5.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.5.a
+		ai_chance = { base = 50 }
+		add_political_power = 40
+		EFH = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_same_table
+			}
+		}
+		USA = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_same_table
+			}
+		}
+	}
+
+	option = {
+		name = ldjap.5.b
+		ai_chance = { base = 30 }
+		add_political_power = 25
+		EFH = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_first_seat
+			}
+		}
+		USA = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_second_seat
+			}
+		}
+	}
+
+	option = {
+		name = ldjap.5.c
+		ai_chance = { base = 20 }
+		add_stability = 0.02
+		add_political_power = -10
+	}
+}
+
+country_event = {
+	id = ldjap.6
+	title = ldjap.6.t
+	desc = ldjap.6.d
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.6.a
+		ai_chance = { base = 45 }
+		add_timed_idea = { idea = LDJ_chinese_hulls days = 270 }
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_lent_docks
+			}
+		}
+		CHN = {
+			navy_experience = 15
+		}
+	}
+
+	option = {
+		name = ldjap.6.b
+		ai_chance = { base = 35 }
+		add_political_power = 50
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_charged_for_docks
+			}
+		}
+		set_country_flag = LDJ_charged
+	}
+
+	option = {
+		name = ldjap.6.c
+		ai_chance = { base = 20 }
+		navy_experience = 10
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_docks_full
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ldjap.7
+	title = ldjap.7.t
+	desc = ldjap.7.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.7.a
+		ai_chance = { base = 40 }
+		add_manpower = 12000
+		add_political_power = -50
+		add_stability = 0.02
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_took_families
+			}
+		}
+	}
+
+	option = {
+		name = ldjap.7.b
+		ai_chance = { base = 40 }
+		add_timed_idea = { idea = LDJ_yard_passes days = 365 }
+		add_stability = -0.02
+	}
+
+	option = {
+		name = ldjap.7.c
+		ai_chance = { base = 20 }
+		add_political_power = 25
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDJ_closed_ferry
+			}
+		}
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}
+
+country_event = {
+	id = ldjap.8
+	title = ldjap.8.t
+	desc = ldjap.8.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = ldjap.8.a
+		ai_chance = { base = 50 }
+		add_stability = 0.03
+		add_political_power = -30
+	}
+
+	option = {
+		name = ldjap.8.b
+		ai_chance = { base = 30 }
+		add_stability = 0.01
+	}
+
+	option = {
+		name = ldjap.8.c
+		ai_chance = { base = 20 }
+		add_war_support = 0.03
+		add_stability = -0.01
+	}
+}

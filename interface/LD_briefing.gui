@@ -1,0 +1,261 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "LD_briefing_topbar_window"
+		position = { x = -124 y = 32 }
+		size = { width = 24 height = 24 }
+		Orientation = UPPER_RIGHT
+
+		buttonType = {
+			name = "brief_topbar_btn"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_srp_briefing_topbar_btn"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "LD_BRIEFING_TOPBAR_TT"
+		}
+	}
+
+	containerWindowType = {
+		name = "LD_briefing_window"
+		position = { x = 0 y = 0 }
+		size = { width = 900 height = 520 }
+		Orientation = center
+		Origo = center
+		moveable = yes
+		click_to_front = yes
+		fade_time = 150
+		fade_type = linear
+		show_sound = menu_open_window
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_srp_briefing_bg"
+		}
+
+		iconType = {
+			name = "brief_flag"
+			position = { x = 20 y = 14 }
+			spriteType = "GFX_shield_medium"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "brief_accent_rule"
+			position = { x = 16 y = 74 }
+			quadTextureSprite = "GFX_srp_briefing_accent_strip"
+			scale = 2.0
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "brief_country_name"
+			position = { x = 114 y = 12 }
+			font = "hoi_30header"
+			text = "[ROOT.GetNameDefCap]"
+			maxWidth = 374
+			maxHeight = 32
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "brief_country_subtitle"
+			position = { x = 116 y = 45 }
+			font = "hoi_16mbs"
+			text = "[ROOT.GetLDBriefingSubtitle]"
+			maxWidth = 372
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "brief_tab_1"
+			position = { x = 496 y = 20 }
+			quadTextureSprite = "GFX_srp_briefing_tab_btn"
+			buttonText = "LD_BRIEFING_TAB_1"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "LD_BRIEFING_TAB_1_TT"
+		}
+
+		buttonType = {
+			name = "brief_tab_2"
+			position = { x = 614 y = 20 }
+			quadTextureSprite = "GFX_srp_briefing_tab_btn"
+			buttonText = "LD_BRIEFING_TAB_2"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "LD_BRIEFING_TAB_2_TT"
+		}
+
+		buttonType = {
+			name = "brief_tab_3"
+			position = { x = 732 y = 20 }
+			quadTextureSprite = "GFX_srp_briefing_tab_btn"
+			buttonText = "LD_BRIEFING_TAB_3"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "LD_BRIEFING_TAB_3_TT"
+		}
+
+		buttonType = {
+			name = "brief_close_x"
+			position = { x = 856 y = 14 }
+			quadTextureSprite = "GFX_closebutton"
+			shortcut = "ESCAPE"
+			clicksound = click_close
+			pdx_tooltip = "CLOSE"
+		}
+
+		instantTextBoxType = {
+			name = "brief_nav_header"
+			position = { x = 28 y = 96 }
+			font = "hoi_18mbs"
+			text = "[ROOT.GetLDBriefingNavHeader]"
+			maxWidth = 204
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "brief_entry_1"
+			position = { x = 28 y = 132 }
+			quadTextureSprite = "GFX_srp_briefing_entry_btn"
+			buttonText = "[ROOT.GetLDBriefingEntry1Label]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		buttonType = {
+			name = "brief_entry_2"
+			position = { x = 28 y = 182 }
+			quadTextureSprite = "GFX_srp_briefing_entry_btn"
+			buttonText = "[ROOT.GetLDBriefingEntry2Label]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		buttonType = {
+			name = "brief_entry_3"
+			position = { x = 28 y = 232 }
+			quadTextureSprite = "GFX_srp_briefing_entry_btn"
+			buttonText = "[ROOT.GetLDBriefingEntry3Label]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		buttonType = {
+			name = "brief_entry_4"
+			position = { x = 28 y = 282 }
+			quadTextureSprite = "GFX_srp_briefing_entry_btn"
+			buttonText = "[ROOT.GetLDBriefingEntry4Label]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		instantTextBoxType = {
+			name = "brief_profile_header"
+			position = { x = 34 y = 351 }
+			font = "hoi_16mbs"
+			text = "LD_BRIEFING_PROFILE_HDR"
+			maxWidth = 192
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "brief_profile_body"
+			position = { x = 34 y = 374 }
+			font = "hoi_16mbs"
+			text = "LD_BRIEFING_PROFILE_BODY"
+			maxWidth = 196
+			maxHeight = 62
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "brief_page_title"
+			position = { x = 276 y = 100 }
+			font = "hoi_24header"
+			text = "[ROOT.GetLDBriefingTitle]"
+			maxWidth = 588
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+
+		containerWindowType = {
+			name = "brief_body_scroll"
+			position = { x = 266 y = 144 }
+			size = { width = 610 height = 296 }
+			margin = { top = 4 left = 10 bottom = 8 right = 18 }
+			verticalScrollbar = "right_vertical_slider"
+			scroll_wheel_factor = 40
+			smooth_scrolling = yes
+
+			background = {
+				name = "Background"
+				quadTextureSprite = "GFX_tiled_window_transparent"
+			}
+
+			instantTextBoxType = {
+				name = "brief_page_body"
+				position = { x = 0 y = 0 }
+				font = "hoi_18mbs"
+				text = "[ROOT.GetLDBriefingBody]"
+				maxWidth = 568
+				maxHeight = 800
+				format = left
+			}
+		}
+
+		instantTextBoxType = {
+			name = "brief_footer_hint"
+			position = { x = 22 y = 478 }
+			font = "hoi_16mbs"
+			text = "LD_BRIEFING_FOOTER_HINT"
+			maxWidth = 380
+			maxHeight = 22
+			format = left
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "brief_year_btn"
+			position = { x = 412 y = 470 }
+			quadTextureSprite = "GFX_ldy_btn"
+			buttonFont = "hoi_18mbs"
+			buttonText = "LDY_BRIEF_BTN"
+			pdx_tooltip = "LDY_BRIEF_BTN_TT"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		buttonType = {
+			name = "brief_close_btn"
+			position = { x = 660 y = 470 }
+			quadTextureSprite = "GFX_srp_briefing_close_btn"
+			buttonFont = "hoi_18mbs"
+			buttonText = "[ROOT.GetLDBriefingCloseText]"
+			clicksound = click_close
+			oversound = ui_menu_over
+		}
+	}
+}

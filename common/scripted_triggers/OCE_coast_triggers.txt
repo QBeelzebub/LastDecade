@@ -1,0 +1,19 @@
+OCE_is_growing_shore = {
+	OR = {
+		state = 520
+		state = 872
+		state = 522
+		state = 521
+		state = 519
+	}
+}
+
+OCE_southern_winter = {
+	OR = {
+		AND = { date > 2022.5.31 date < 2022.9.1 }
+		AND = { date > 2023.5.31 date < 2023.9.1 }
+		AND = { date > 2024.5.31 date < 2024.9.1 }
+		AND = { date > 2025.5.31 date < 2025.9.1 }
+		AND = { date > 2026.5.31 date < 2026.9.1 }
+	}
+}

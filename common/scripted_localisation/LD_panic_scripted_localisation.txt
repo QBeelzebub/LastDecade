@@ -1,0 +1,147 @@
+defined_text = {
+	name = GetLDPanicTitle
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_1_title }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_2_title }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_3_title }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_4_title }
+}
+defined_text = {
+	name = GetLDPanicSub
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_1_sub }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_2_sub }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_3_sub }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_4_sub }
+}
+defined_text = {
+	name = GetLDPanicBody
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_1_body }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_2_body }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_3_body }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_4_body }
+}
+defined_text = {
+	name = GetLDPanic1name
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_11_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_21_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_31_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } tag = CHN } localization_key = LD_panic_41_CHN_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_41_name }
+}
+defined_text = {
+	name = GetLDPanic1cost
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_11_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_21_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_31_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } tag = CHN } localization_key = LD_panic_41_CHN_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_41_cost }
+}
+defined_text = {
+	name = GetLDPanic1fx
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_11_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_21_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_31_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } tag = CHN } localization_key = LD_panic_41_CHN_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_41_fx }
+}
+defined_text = {
+	name = GetLDPanic1btn
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_11_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_21_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_31_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } tag = CHN } localization_key = LD_panic_41_CHN_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_41_btn }
+}
+defined_text = {
+	name = GetLDPanic2name
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_12_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_22_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_32_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_42_name }
+}
+defined_text = {
+	name = GetLDPanic2cost
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_12_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_22_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_32_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_42_cost }
+}
+defined_text = {
+	name = GetLDPanic2fx
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_12_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_22_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_32_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_42_fx }
+}
+defined_text = {
+	name = GetLDPanic2btn
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_12_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_22_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_32_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_42_btn }
+}
+defined_text = {
+	name = GetLDPanic3name
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_13_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_23_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = EFH } localization_key = LD_panic_33_EFH_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = USA } localization_key = LD_panic_33_USA_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = CHN } localization_key = LD_panic_33_CHN_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_33_name }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_43_name }
+}
+defined_text = {
+	name = GetLDPanic3cost
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_13_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_23_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = EFH } localization_key = LD_panic_33_EFH_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = USA } localization_key = LD_panic_33_USA_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = CHN } localization_key = LD_panic_33_CHN_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_33_cost }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_43_cost }
+}
+defined_text = {
+	name = GetLDPanic3fx
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_13_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_23_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = EFH } localization_key = LD_panic_33_EFH_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = USA } localization_key = LD_panic_33_USA_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = CHN } localization_key = LD_panic_33_CHN_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_33_fx }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_43_fx }
+}
+defined_text = {
+	name = GetLDPanic3btn
+	text = { trigger = { check_variable = { LD_panic_window_band = 1 } } localization_key = LD_panic_13_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 2 } } localization_key = LD_panic_23_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = EFH } localization_key = LD_panic_33_EFH_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = USA } localization_key = LD_panic_33_USA_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } tag = CHN } localization_key = LD_panic_33_CHN_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 3 } } localization_key = LD_panic_33_btn }
+	text = { trigger = { check_variable = { LD_panic_window_band = 4 } } localization_key = LD_panic_43_btn }
+}
+
+defined_text = {
+	name = GetLDPanicBand1
+	text = { trigger = { check_variable = { public_panic < 199.99 } } localization_key = LD_panic_band_1_on }
+	text = { localization_key = LD_panic_band_1 }
+}
+defined_text = {
+	name = GetLDPanicBand2
+	text = { trigger = { check_variable = { public_panic > 199.99 } check_variable = { public_panic < 399.99 } } localization_key = LD_panic_band_2_on }
+	text = { localization_key = LD_panic_band_2 }
+}
+defined_text = {
+	name = GetLDPanicBand3
+	text = { trigger = { check_variable = { public_panic > 399.99 } check_variable = { public_panic < 599.99 } } localization_key = LD_panic_band_3_on }
+	text = { localization_key = LD_panic_band_3 }
+}
+defined_text = {
+	name = GetLDPanicBand4
+	text = { trigger = { check_variable = { public_panic > 599.99 } check_variable = { public_panic < 799.99 } } localization_key = LD_panic_band_4_on }
+	text = { localization_key = LD_panic_band_4 }
+}
+defined_text = {
+	name = GetLDPanicBand5
+	text = { trigger = { check_variable = { public_panic > 799.99 } } localization_key = LD_panic_band_5_on }
+	text = { localization_key = LD_panic_band_5 }
+}

@@ -2,6 +2,8 @@ IRS_grant_ai_templates = {
 	if = {
 		limit = {
 			has_tech = early_primitive_parasites
+			has_equipment = { primitive_longarms_equipment > 199 }
+			has_equipment = { primitive_reeker_equipment > 199 }
 			NOT = { has_template = "Primitive Host" }
 		}
 		division_template = {
@@ -25,6 +27,8 @@ IRS_grant_ai_templates = {
 	if = {
 		limit = {
 			has_tech = early_primitive_parasites
+			has_equipment = { primitive_longarms_equipment > 199 }
+			has_equipment = { primitive_reeker_equipment > 199 }
 			NOT = { has_template = "Landing Host" }
 		}
 		division_template = {
@@ -119,6 +123,153 @@ IRS_grant_ai_templates = {
 	}
 	if = {
 		limit = {
+			has_tech = late_primitive_parasites
+			NOT = { has_template = "Manducater Brood" }
+		}
+		division_template = {
+			name = "Manducater Brood"
+			force_allow_recruiting = yes
+			regiments = {
+				primitive_longarms = { x = 0 y = 0 }
+				primitive_longarms = { x = 0 y = 1 }
+				primitive_longarms = { x = 0 y = 2 }
+				primitive_reeker = { x = 0 y = 3 }
+				primitive_reeker = { x = 0 y = 4 }
+				primitive_reeker = { x = 1 y = 0 }
+				primitive_manducater = { x = 1 y = 1 }
+				primitive_manducater = { x = 1 y = 2 }
+				primitive_manducater = { x = 1 y = 3 }
+				primitive_manducater = { x = 1 y = 4 }
+				primitive_summoner = { x = 2 y = 0 }
+				primitive_summoner = { x = 2 y = 1 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = advanced_preeminent_parasites
+			has_tech = deterrent_parasites
+			NOT = { has_template = "Haunter Host" }
+		}
+		division_template = {
+			name = "Haunter Host"
+			force_allow_recruiting = yes
+			regiments = {
+				haunter_titan = { x = 0 y = 0 }
+				haunter_titan = { x = 0 y = 1 }
+				monarch_hunter = { x = 0 y = 2 }
+				monarch_hunter = { x = 0 y = 3 }
+				monarch_hunter = { x = 0 y = 4 }
+				monarch_hunter = { x = 1 y = 0 }
+				vigilante_battery = { x = 1 y = 1 }
+				vigilante_battery = { x = 1 y = 2 }
+				primitive_tozoon = { x = 1 y = 3 }
+				primitive_tozoon = { x = 1 y = 4 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = IRS_vitreous_unlock_host
+			NOT = { has_template = "Host Swarm" }
+		}
+		division_template = {
+			name = "Host Swarm"
+			force_allow_recruiting = yes
+			regiments = {
+				host_parasite = { x = 0 y = 0 }
+				host_parasite = { x = 0 y = 1 }
+				host_parasite = { x = 0 y = 2 }
+				host_parasite = { x = 0 y = 3 }
+				host_parasite = { x = 0 y = 4 }
+				host_parasite = { x = 1 y = 0 }
+				primitive_longarms = { x = 1 y = 1 }
+				primitive_longarms = { x = 1 y = 2 }
+				primitive_longarms = { x = 1 y = 3 }
+				primitive_reeker = { x = 1 y = 4 }
+				primitive_reeker = { x = 2 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = IRS_vitreous_unlock_host
+			has_tech = IRS_vitreous_unlock_herd
+			NOT = { has_template = "Herd Host" }
+		}
+		division_template = {
+			name = "Herd Host"
+			force_allow_recruiting = yes
+			regiments = {
+				herd_parasite = { x = 0 y = 0 }
+				herd_parasite = { x = 0 y = 1 }
+				herd_parasite = { x = 0 y = 2 }
+				herd_parasite = { x = 0 y = 3 }
+				host_parasite = { x = 0 y = 4 }
+				host_parasite = { x = 1 y = 0 }
+				host_parasite = { x = 1 y = 1 }
+				host_parasite = { x = 1 y = 2 }
+				primitive_longarms = { x = 1 y = 3 }
+				primitive_longarms = { x = 1 y = 4 }
+				primitive_longarms = { x = 2 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = IRS_tromos_unlock_hollower
+			NOT = { has_template = "Hollower Pack" }
+		}
+		division_template = {
+			name = "Hollower Pack"
+			force_allow_recruiting = yes
+			regiments = {
+				hollower = { x = 0 y = 0 }
+				hollower = { x = 0 y = 1 }
+				hollower = { x = 0 y = 2 }
+				hollower = { x = 0 y = 3 }
+				hollower = { x = 0 y = 4 }
+				hollower = { x = 1 y = 0 }
+				mangler_pack = { x = 1 y = 1 }
+				mangler_pack = { x = 1 y = 2 }
+				mangler_pack = { x = 1 y = 3 }
+				mangler_pack = { x = 1 y = 4 }
+				mangler_pack = { x = 2 y = 0 }
+				mangler_pack = { x = 2 y = 1 }
+				primitive_reeker = { x = 2 y = 2 }
+				primitive_reeker = { x = 2 y = 3 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = IRS_tromos_unlock_hollower
+			has_tech = IRS_tromos_unlock_scourer
+			NOT = { has_template = "Scourer Pack" }
+		}
+		division_template = {
+			name = "Scourer Pack"
+			force_allow_recruiting = yes
+			regiments = {
+				scourer = { x = 0 y = 0 }
+				scourer = { x = 0 y = 1 }
+				scourer = { x = 0 y = 2 }
+				scourer = { x = 0 y = 3 }
+				hollower = { x = 0 y = 4 }
+				hollower = { x = 1 y = 0 }
+				hollower = { x = 1 y = 1 }
+				hollower = { x = 1 y = 2 }
+				mangler_pack = { x = 1 y = 3 }
+				mangler_pack = { x = 1 y = 4 }
+				mangler_pack = { x = 2 y = 0 }
+				mangler_pack = { x = 2 y = 1 }
+				mangler_pack = { x = 2 y = 2 }
+				mangler_pack = { x = 2 y = 3 }
+			}
+		}
+	}
+	if = {
+		limit = {
 			has_tech = late_preeminent_parasites
 			NOT = { has_template = "Adapted Strike" }
 		}
@@ -137,6 +288,9 @@ IRS_grant_ai_templates = {
 			}
 			support = {
 				adapted_summoner = { x = 0 y = 0 }
+			}
+			regimental_support = {
+				srp_bolster_regimental = { x = 0 y = 0 }
 			}
 		}
 	}
@@ -185,6 +339,7 @@ IRS_grant_ai_templates = {
 	if = {
 		limit = {
 			has_tech = late_preeminent_parasites
+			has_tech = deterrent_parasites
 			NOT = { has_template = "Adapted Phalanx" }
 		}
 		division_template = {
@@ -202,11 +357,44 @@ IRS_grant_ai_templates = {
 			support = {
 				adapted_summoner = { x = 0 y = 0 }
 			}
+			regimental_support = {
+				srp_bolster_regimental = { x = 0 y = 0 }
+				srp_summoner_regimental = { x = 1 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_tech = late_preeminent_parasites
+			has_tech = deterrent_parasites
+			has_tech = pure_overseer_parasites
+			NOT = { has_template = "Overseer Phalanx" }
+		}
+		division_template = {
+			name = "Overseer Phalanx"
+			force_allow_recruiting = yes
+			regiments = {
+				adapted_warden = { x = 0 y = 0 }
+				adapted_warden = { x = 0 y = 1 }
+				adapted_bolster = { x = 0 y = 2 }
+				adapted_bolster = { x = 0 y = 3 }
+				overseer_caller = { x = 1 y = 0 }
+				overseer_caller = { x = 1 y = 1 }
+				adapted_burrower = { x = 1 y = 2 }
+			}
+			support = {
+				adapted_summoner = { x = 0 y = 0 }
+			}
+			regimental_support = {
+				srp_bolster_regimental = { x = 0 y = 0 }
+				srp_summoner_regimental = { x = 1 y = 0 }
+			}
 		}
 	}
 	if = {
 		limit = {
 			has_tech = apex_preeminent_parasites
+			has_tech = pure_overseer_parasites
 			NOT = { has_template = "Apex Host" }
 		}
 		division_template = {
@@ -277,4 +465,24 @@ IRS_grant_ai_templates = {
 			}
 		}
 	}
+	if = { limit = { has_template = "Primitive Host" } set_division_force_allow_recruiting = { division_template = "Primitive Host" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Landing Host" } set_division_force_allow_recruiting = { division_template = "Landing Host" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Pure Swarm" } set_division_force_allow_recruiting = { division_template = "Pure Swarm" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Mangler Assault" } set_division_force_allow_recruiting = { division_template = "Mangler Assault" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Evolved Assault" } set_division_force_allow_recruiting = { division_template = "Evolved Assault" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Manducater Brood" } set_division_force_allow_recruiting = { division_template = "Manducater Brood" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Haunter Host" } set_division_force_allow_recruiting = { division_template = "Haunter Host" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Host Swarm" } set_division_force_allow_recruiting = { division_template = "Host Swarm" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Herd Host" } set_division_force_allow_recruiting = { division_template = "Herd Host" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Hollower Pack" } set_division_force_allow_recruiting = { division_template = "Hollower Pack" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Scourer Pack" } set_division_force_allow_recruiting = { division_template = "Scourer Pack" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Adapted Strike" } set_division_force_allow_recruiting = { division_template = "Adapted Strike" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Marauder Assault" } set_division_force_allow_recruiting = { division_template = "Marauder Assault" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Landing Vanguard" } set_division_force_allow_recruiting = { division_template = "Landing Vanguard" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Adapted Phalanx" } set_division_force_allow_recruiting = { division_template = "Adapted Phalanx" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Overseer Phalanx" } set_division_force_allow_recruiting = { division_template = "Overseer Phalanx" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Apex Host" } set_division_force_allow_recruiting = { division_template = "Apex Host" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Hibernal Line" } set_division_force_allow_recruiting = { division_template = "Hibernal Line" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Cordon Line" } set_division_force_allow_recruiting = { division_template = "Cordon Line" force_allow_recruiting = yes } }
+	if = { limit = { has_template = "Ancient Line" } set_division_force_allow_recruiting = { division_template = "Ancient Line" force_allow_recruiting = yes } }
 }

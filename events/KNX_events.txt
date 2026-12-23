@@ -3,24 +3,19 @@ add_namespace = knx
 
 country_event = {
 	id = knx.1
-	title = knx.1.t
-	desc = {
-		text = knx.1.d
-		trigger = { tag = USA }
-	}
-	desc = {
-		text = knx.1.d_other
-		trigger = { NOT = { tag = USA } }
-	}
-	picture = GFX_report_event_generic_read_write
+	hidden = yes
 	is_triggered_only = yes
 
 	immediate = {
 		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|knox_emerged" }
-		hidden_effect = { play_song = "ow_knox_county" }
+		hidden_effect = {
+			set_temp_variable = { srp_super_id = 5 }
+			SRP_super_event = yes
+		}
 		hidden_effect = {
 			KNX = {
 				set_country_flag = KNX_emerged
+				SRP_hive_starting_doctrine = yes
 				add_named_threat = { threat = 3 name = SRP_threat_knox_emergence }
 				add_ideas = KNX_anomalous_infestation
 				add_ideas = KNX_civilization_project
@@ -110,10 +105,6 @@ country_event = {
 		}
 		hidden_effect = { SRP_offer_knox_to_players = yes }
 	}
-
-	option = {
-		name = knx.1.a
-	}
 }
 
 
@@ -121,7 +112,7 @@ country_event = {
 	id = knx.2
 	title = knx.2.t
 	desc = knx.2.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 	trigger = { tag = USA }
 
@@ -138,7 +129,7 @@ country_event = {
 	id = knx.3
 	title = knx.3.t
 	desc = knx.3.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_spy
 	is_triggered_only = yes
 
 	option = {
@@ -152,7 +143,7 @@ country_event = {
 	id = knx.4
 	title = knx.4.t
 	desc = knx.4.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	immediate = {
@@ -171,7 +162,7 @@ country_event = {
 	id = knx.5
 	title = knx.5.t
 	desc = knx.5.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -196,7 +187,7 @@ country_event = {
 	id = knx.6
 	title = knx.6.t
 	desc = knx.6.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -224,7 +215,7 @@ country_event = {
 	id = knx.7
 	title = knx.7.t
 	desc = knx.7.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_evacuation
 	is_triggered_only = yes
 
 	option = {
@@ -244,7 +235,7 @@ country_event = {
 	id = knx.8
 	title = knx.8.t
 	desc = knx.8.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -302,7 +293,7 @@ country_event = {
 	id = knx.9
 	title = knx.9.t
 	desc = knx.9.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -314,7 +305,7 @@ country_event = {
 	id = knx.900
 	title = knx.900.t
 	desc = knx.900.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {
@@ -335,7 +326,7 @@ country_event = {
 	id = knx.901
 	title = knx.901.t
 	desc = knx.901.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
 	option = {

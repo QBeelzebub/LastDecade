@@ -1,6 +1,6 @@
 EFH_balance_of_power_category = {
 	EFH_first_federal_election_mission = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_mandate
 		allowed = { original_tag = EFH }
 		activation = {
 			has_country_flag = EFH_party_system_initialized
@@ -30,7 +30,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_regular_federal_election_mission = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_mandate
 		allowed = { original_tag = EFH }
 		activation = {
 			has_country_flag = EFH_regular_federal_elections_active
@@ -58,7 +58,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_campaign_for_astra = {
-		icon = generic_research
+		icon = GFX_decision_srp_party
 		allowed = { original_tag = EFH }
 		visible = { has_country_flag = EFH_party_system_initialized }
 		available = { NOT = { has_country_flag = EFH_campaign_astra_cooldown } }
@@ -71,7 +71,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_campaign_for_volt = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_party
 		allowed = { original_tag = EFH }
 		visible = { has_country_flag = EFH_party_system_initialized }
 		available = { NOT = { has_country_flag = EFH_campaign_volt_cooldown } }
@@ -84,7 +84,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_campaign_for_ave = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_party
 		allowed = { original_tag = EFH }
 		visible = { has_country_flag = EFH_party_system_initialized }
 		available = { NOT = { has_country_flag = EFH_campaign_ave_cooldown } }
@@ -97,7 +97,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_campaign_for_continuity = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_party
 		allowed = { original_tag = EFH }
 		visible = { has_country_flag = EFH_party_system_initialized }
 		available = { NOT = { has_country_flag = EFH_campaign_continuity_cooldown } }
@@ -110,7 +110,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_campaign_for_social_green = {
-		icon = generic_industry
+		icon = GFX_decision_srp_party
 		allowed = { original_tag = EFH }
 		visible = { has_country_flag = EFH_party_system_initialized }
 		available = { NOT = { has_country_flag = EFH_campaign_social_green_cooldown } }
@@ -123,7 +123,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_campaign_for_sovereigntists = {
-		icon = generic_crisis
+		icon = GFX_decision_srp_party
 		allowed = { original_tag = EFH }
 		visible = { has_country_flag = EFH_party_system_initialized }
 		available = { NOT = { has_country_flag = EFH_campaign_sovereigntist_cooldown } }
@@ -136,7 +136,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_reassure_member_nations = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_trust
 		allowed = { original_tag = EFH }
 		visible = {
 			check_variable = { var = EFH_separatist_pressure value = 40 compare = greater_than_or_equals }
@@ -155,7 +155,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_convene_constitutional_convention = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_seats
 		allowed = { original_tag = EFH }
 		visible = {
 			check_variable = { var = EFH_separatist_pressure value = 60 compare = greater_than_or_equals }
@@ -174,7 +174,7 @@ EFH_balance_of_power_category = {
 	}
 
 	EFH_authorize_restoration_referenda = {
-		icon = generic_crisis
+		icon = GFX_decision_srp_mandate
 		allowed = { original_tag = EFH }
 		visible = {
 			check_variable = { var = EFH_separatist_pressure value = 60 compare = greater_than_or_equals }

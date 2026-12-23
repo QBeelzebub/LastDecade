@@ -1,7 +1,7 @@
 SRP_space = {
 
 	SRP_deploy_warhead_to_active = {
-		icon = generic_industry
+		icon = GFX_decision_srp_warhead
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_orbit }
@@ -33,7 +33,7 @@ SRP_space = {
 	}
 
 	SRP_return_nuke_to_stockpile = {
-		icon = generic_industry
+		icon = GFX_decision_srp_fissile
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_orbit }

@@ -1961,97 +1961,380 @@ defined_text = {
 }
 defined_text = {
 	name = srp_cab_hab_director_name
-	text = { trigger = { check_variable = { srp_cab_hab_director = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_director = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_director = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
 	name = srp_cab_hab_director_portrait
-	text = { trigger = { check_variable = { srp_cab_hab_director = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_director = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_director = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
 	name = srp_cab_hab_staff_1_name
-	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
 	name = srp_cab_hab_staff_1_portrait
-	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
 	name = srp_cab_hab_staff_2_name
-	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
 	name = srp_cab_hab_staff_2_portrait
-	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
 	name = srp_cab_hab_staff_3_name
-	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
 	name = srp_cab_hab_staff_3_portrait
-	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
 	name = srp_cab_hab_staff_4_name
-	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
 	name = srp_cab_hab_staff_4_portrait
-	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5001 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5002 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
-	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5003 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5001 } } localization_key = srp_cab_cand_EFH_ashley_woods_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5002 } } localization_key = srp_cab_cand_EFH_pieter_vandenbroucke_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5003 } } localization_key = srp_cab_cand_EFH_theo_bremner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5004 } } localization_key = srp_cab_cand_EFH_henrik_berg_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5005 } } localization_key = srp_cab_cand_EFH_felix_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5006 } } localization_key = srp_cab_cand_EFH_jana_hofmeister_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5007 } } localization_key = srp_cab_cand_EFH_tobias_ernst_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5008 } } localization_key = srp_cab_cand_EFH_claudia_wendt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5009 } } localization_key = srp_cab_cand_EFH_nilay_ozturk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5010 } } localization_key = srp_cab_cand_EFH_marta_kowalczyk_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5011 } } localization_key = srp_cab_cand_EFH_lena_bruckner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5012 } } localization_key = srp_cab_cand_EFH_sebastian_haas_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5013 } } localization_key = srp_cab_cand_EFH_monika_weber_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5014 } } localization_key = srp_cab_cand_EFH_lukas_brandt_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
 	name = srp_law_opt_5001_status
-	text = { trigger = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes has_country_flag = srp_cab_EFH_reinhard_voss_hab_locked } localization_key = srp_cab_status_locked_in }
-	text = { trigger = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { srp_cab_is_seated_EFH_ashley_woods_hab = yes has_country_flag = srp_cab_EFH_ashley_woods_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_ashley_woods_hab = yes } localization_key = srp_cab_status_seated }
 	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_ashley_woods_hab = yes } } localization_key = srp_cab_status_not_yet }
 	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
 	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
 	text = { localization_key = srp_cab_status_open }
 }
 defined_text = {
 	name = srp_law_opt_5002_status
-	text = { trigger = { srp_cab_is_seated_EFH_ashley_woods_hab = yes has_country_flag = srp_cab_EFH_ashley_woods_hab_locked } localization_key = srp_cab_status_locked_in }
-	text = { trigger = { srp_cab_is_seated_EFH_ashley_woods_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = yes has_country_flag = srp_cab_EFH_pieter_vandenbroucke_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_pieter_vandenbroucke_hab = yes } localization_key = srp_cab_status_seated }
 	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_pieter_vandenbroucke_hab = yes } } localization_key = srp_cab_status_not_yet }
 	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
 	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
 	text = { localization_key = srp_cab_status_open }
 }
 defined_text = {
 	name = srp_law_opt_5003_status
+	text = { trigger = { srp_cab_is_seated_EFH_theo_bremner_hab = yes has_country_flag = srp_cab_EFH_theo_bremner_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_theo_bremner_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_theo_bremner_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5004_status
+	text = { trigger = { srp_cab_is_seated_EFH_henrik_berg_hab = yes has_country_flag = srp_cab_EFH_henrik_berg_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_henrik_berg_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_henrik_berg_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5005_status
+	text = { trigger = { srp_cab_is_seated_EFH_felix_brandt_hab = yes has_country_flag = srp_cab_EFH_felix_brandt_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_felix_brandt_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_felix_brandt_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5006_status
+	text = { trigger = { srp_cab_is_seated_EFH_jana_hofmeister_hab = yes has_country_flag = srp_cab_EFH_jana_hofmeister_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_jana_hofmeister_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_jana_hofmeister_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5007_status
+	text = { trigger = { srp_cab_is_seated_EFH_tobias_ernst_hab = yes has_country_flag = srp_cab_EFH_tobias_ernst_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_tobias_ernst_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_tobias_ernst_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5008_status
+	text = { trigger = { srp_cab_is_seated_EFH_claudia_wendt_hab = yes has_country_flag = srp_cab_EFH_claudia_wendt_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_claudia_wendt_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_claudia_wendt_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5009_status
+	text = { trigger = { srp_cab_is_seated_EFH_nilay_ozturk_hab = yes has_country_flag = srp_cab_EFH_nilay_ozturk_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_nilay_ozturk_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_nilay_ozturk_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5010_status
+	text = { trigger = { srp_cab_is_seated_EFH_marta_kowalczyk_hab = yes has_country_flag = srp_cab_EFH_marta_kowalczyk_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_marta_kowalczyk_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_marta_kowalczyk_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5011_status
+	text = { trigger = { srp_cab_is_seated_EFH_lena_bruckner_hab = yes has_country_flag = srp_cab_EFH_lena_bruckner_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_lena_bruckner_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_lena_bruckner_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5012_status
+	text = { trigger = { srp_cab_is_seated_EFH_sebastian_haas_hab = yes has_country_flag = srp_cab_EFH_sebastian_haas_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_sebastian_haas_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_sebastian_haas_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5013_status
+	text = { trigger = { srp_cab_is_seated_EFH_monika_weber_hab = yes has_country_flag = srp_cab_EFH_monika_weber_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_monika_weber_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_monika_weber_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5014_status
+	text = { trigger = { srp_cab_is_seated_EFH_lukas_brandt_hab = yes has_country_flag = srp_cab_EFH_lukas_brandt_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_lukas_brandt_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_lukas_brandt_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5015_status
+	text = { trigger = { srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes has_country_flag = srp_cab_EFH_agnieszka_zielinska_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_agnieszka_zielinska_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5016_status
+	text = { trigger = { srp_cab_is_seated_EFH_petra_lindner_hab = yes has_country_flag = srp_cab_EFH_petra_lindner_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_petra_lindner_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_petra_lindner_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5017_status
 	text = { trigger = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes has_country_flag = srp_cab_EFH_matthias_kroger_hab_locked } localization_key = srp_cab_status_locked_in }
 	text = { trigger = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes } localization_key = srp_cab_status_seated }
 	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_matthias_kroger_hab = yes } } localization_key = srp_cab_status_not_yet }
 	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
 	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
 	text = { localization_key = srp_cab_status_open }

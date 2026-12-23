@@ -6,10 +6,10 @@ ideas = {
 		LD_containment_strain_1 = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_army_problems
+			picture = srp_cordon
 
 			modifier = {
-				stability_factor = -0.05
+				stability_factor = -0.03
 				political_power_gain = -0.15
 			}
 		}
@@ -17,10 +17,10 @@ ideas = {
 		LD_containment_strain_2 = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_army_problems
+			picture = srp_cordon
 
 			modifier = {
-				stability_factor = -0.10
+				stability_factor = -0.06
 				war_support_factor = -0.05
 				political_power_gain = -0.30
 			}
@@ -29,10 +29,10 @@ ideas = {
 		LD_containment_strain_3 = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_army_problems
+			picture = srp_cordon
 
 			modifier = {
-				stability_factor = -0.18
+				stability_factor = -0.10
 				war_support_factor = -0.10
 				political_power_gain = -0.50
 				production_speed_buildings_factor = -0.10

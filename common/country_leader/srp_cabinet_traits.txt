@@ -1,0 +1,28 @@
+
+leader_traits = {
+	srp_hab_field_lead = {
+		sprite = 13
+		random = no
+		research_speed_factor = 0.03
+		ai_will_do = { base = 0 }
+	}
+	srp_hab_researcher = {
+		sprite = 13
+		random = no
+		research_speed_factor = 0.02
+		ai_will_do = { base = 0 }
+	}
+	srp_hab_department_head = {
+		sprite = 13
+		random = no
+		research_speed_factor = 0.04
+		political_power_factor = -0.02
+		ai_will_do = { base = 0 }
+	}
+	srp_hab_administrator = {
+		sprite = 13
+		random = no
+		political_power_factor = 0.03
+		ai_will_do = { base = 0 }
+	}
+}

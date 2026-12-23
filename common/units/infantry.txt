@@ -130,7 +130,7 @@ sub_units = {
 
 	motorized = {
 		abbreviation = "MOT"
-		sprite = motorized
+		sprite = srp_truck
 		map_icon_category = infantry
 
 		priority = 600
@@ -164,7 +164,7 @@ sub_units = {
 
 	mechanized = {
 		abbreviation = "MEC"
-		sprite = motorized
+		sprite = srp_ifv
 		map_icon_category = armored
 
 		priority = 600
@@ -198,7 +198,7 @@ sub_units = {
 
 	srp_atgm_brigade = {
 		abbreviation = "ATG"
-		sprite = anti_tank
+		sprite = srp_howitzer
 		map_icon_category = infantry
 
 		priority = 650
@@ -229,7 +229,7 @@ sub_units = {
 
 	srp_atgm_support = {
 		abbreviation = "ATS"
-		sprite = anti_tank
+		sprite = srp_howitzer
 		map_icon_category = infantry
 
 		priority = 0
@@ -335,7 +335,7 @@ sub_units = {
 
 	adapted_summoner = {
 		abbreviation = "SUM"
-		sprite = infantry
+		sprite = srp_overseer
 		map_icon_category = infantry
 
 		priority = 0
@@ -372,12 +372,12 @@ sub_units = {
 
 		same_support_type = adapted_summoner
 
-		need = { srp_summoner_support_chassis_1 = 8 }
+		need = { srp_summoner_support_chassis = 8 }
 	}
 
 	srp_spg_brigade = {
 		abbreviation = "SPG"
-		sprite = artillery
+		sprite = srp_spg
 		map_icon_category = infantry
 
 		priority = 0
@@ -450,7 +450,7 @@ sub_units = {
 
 	srp_atgm_regimental = {
 		abbreviation = "RATM"
-		sprite = anti_tank
+		sprite = srp_howitzer
 		map_icon_category = infantry
 
 		priority = 0
@@ -532,7 +532,7 @@ sub_units = {
 
 	srp_summoner_regimental = {
 		abbreviation = "RSUM"
-		sprite = infantry
+		sprite = srp_overseer
 		map_icon_category = infantry
 
 		priority = 0
@@ -566,12 +566,12 @@ sub_units = {
 
 		same_support_type = srp_summoner_regimental
 
-		need = { srp_summoner_support_chassis_1 = 4 }
+		need = { srp_summoner_support_chassis = 4 }
 	}
 
 	srp_bolster_regimental = {
 		abbreviation = "RBOL"
-		sprite = infantry
+		sprite = srp_carrier_heavy
 		map_icon_category = infantry
 
 		priority = 0
@@ -612,6 +612,6 @@ sub_units = {
 
 		same_support_type = srp_bolster_regimental
 
-		need = { srp_bolster_chassis_1 = 4 }
+		need = { srp_bolster_chassis = 4 }
 	}
 }

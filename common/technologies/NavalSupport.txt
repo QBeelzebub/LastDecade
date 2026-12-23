@@ -65,8 +65,10 @@ technologies = {
 			srp_naval_tech
 		}
 
-		naval_strike_targetting_factor = 0.25
-		navy_capital_ship_attack_factor = 0.08
+		enable_equipment_modules = { srp_surface_missile_launcher }
+
+		navy_screen_attack_factor = 0.10
+		navy_capital_ship_attack_factor = 0.05
 		strike_force_movement_org_loss = -0.05
 
 		ai_will_do = { base = 3 }
@@ -88,7 +90,9 @@ technologies = {
 			srp_electronics_tech
 		}
 
-		navy_anti_air_attack_factor = 0.14
+		enable_equipment_modules = { srp_jammer_mast }
+
+		navy_anti_air_attack_factor = 0.08
 		naval_torpedo_reveal_chance_factor = -0.05
 
 		navy_capital_ship_defence_factor = 0.04
@@ -113,7 +117,9 @@ technologies = {
 			naval_minelaying
 		}
 
-		mines_planting_by_fleets_factor = 0.25
+		enable_equipment_modules = { srp_smart_mine_rails srp_minehunter_drones }
+
+		mines_planting_by_fleets_factor = 0.10
 		naval_detection = 0.03
 
 		convoy_escort_efficiency = 0.05

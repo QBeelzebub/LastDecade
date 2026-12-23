@@ -4,7 +4,7 @@ country_event = {
 	id = efh_advisor.1
 	title = efh_advisor.1.t
 	desc = efh_advisor.1.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_lettuce
 	is_triggered_only = yes
 
 	trigger = { has_country_flag = EFH_truss_in_office }
@@ -19,7 +19,7 @@ country_event = {
 	id = efh_advisor.2
 	title = efh_advisor.2.t
 	desc = efh_advisor.2.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_cat
 	is_triggered_only = yes
 
 	option = {
@@ -31,7 +31,7 @@ country_event = {
 	id = efh_advisor.3
 	title = efh_advisor.3.t
 	desc = efh_advisor.3.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_tractor
 	is_triggered_only = yes
 
 	trigger = { has_country_flag = EFH_clarkson_in_office }

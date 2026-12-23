@@ -1,0 +1,52 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ld_panic_bg"
+		texturefile = "gfx/interface/ld_panic/ld_panic_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_ld_panic_accent"
+		texturefile = "gfx/interface/ld_panic/ld_panic_accent.dds"
+		noOfFrames = 4
+	}
+	spriteType = {
+		name = "GFX_ld_panic_scenes"
+		texturefile = "gfx/interface/ld_panic/ld_panic_scenes.dds"
+		noOfFrames = 4
+	}
+	spriteType = {
+		name = "GFX_ld_panic_opts"
+		texturefile = "gfx/interface/ld_panic/ld_panic_opts.dds"
+		noOfFrames = 13
+	}
+	spriteType = {
+		name = "GFX_ld_panic_cover"
+		texturefile = "gfx/interface/ld_panic/ld_panic_cover.dds"
+	}
+	spriteType = {
+		name = "GFX_ld_panic_needle"
+		texturefile = "gfx/interface/ld_panic/ld_panic_needle.dds"
+	}
+	spriteType = {
+		name = "GFX_ld_panic_needle_small"
+		texturefile = "gfx/interface/ld_panic/ld_panic_needle_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ld_panic_floor"
+		texturefile = "gfx/interface/ld_panic/ld_panic_floor.dds"
+	}
+	spriteType = {
+		name = "GFX_ld_panic_btn_1"
+		texturefile = "gfx/interface/ld_panic/ld_panic_btn_1.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_ld_panic_btn_2"
+		texturefile = "gfx/interface/ld_panic/ld_panic_btn_2.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_ld_panic_btn_3"
+		texturefile = "gfx/interface/ld_panic/ld_panic_btn_3.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+}

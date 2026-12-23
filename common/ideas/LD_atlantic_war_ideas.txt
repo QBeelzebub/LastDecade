@@ -3,7 +3,7 @@ ideas = {
 	country = {
 
 		LD_canal_zone_agitation = {
-			picture = generic_political_support
+			picture = srp_canal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -13,7 +13,7 @@ ideas = {
 		}
 
 		LD_opportunist_offensive = {
-			picture = generic_army_tank
+			picture = srp_warplan
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -24,7 +24,7 @@ ideas = {
 		}
 
 		LD_war_before_the_ground = {
-			picture = generic_production_bonus
+			picture = srp_armour
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -35,7 +35,7 @@ ideas = {
 		}
 
 		LD_armed_truce = {
-			picture = generic_economic_increase
+			picture = srp_standoff
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -49,7 +49,7 @@ ideas = {
 		}
 
 		LD_joint_offensive = {
-			picture = generic_army_tank
+			picture = srp_warplan
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -61,7 +61,7 @@ ideas = {
 		}
 
 		LD_federation_air_offensive = {
-			picture = generic_air_bonus
+			picture = srp_airlift
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -77,7 +77,7 @@ ideas = {
 		}
 
 		LD_second_war_mobilisation = {
-			picture = generic_production_bonus
+			picture = srp_unrest
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -88,7 +88,7 @@ ideas = {
 		}
 
 		LD_let_knox_burn = {
-			picture = generic_army_problems
+			picture = srp_severed
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -100,7 +100,7 @@ ideas = {
 
 
 		LD_canal_accord = {
-			picture = generic_political_support
+			picture = srp_canal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -112,7 +112,7 @@ ideas = {
 		}
 
 		LD_canal_expeditionary = {
-			picture = generic_air_bonus
+			picture = srp_fleet
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -126,7 +126,7 @@ ideas = {
 		}
 
 		LD_canal_conceded = {
-			picture = generic_army_problems
+			picture = srp_canal
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -138,7 +138,7 @@ ideas = {
 		}
 
 		LD_six_weeks_cooperation = {
-			picture = generic_research_bonus
+			picture = srp_intel
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -147,7 +147,7 @@ ideas = {
 		}
 
 		LD_maritimes_forward = {
-			picture = generic_fortify_the_borders
+			picture = srp_redoubt
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -157,7 +157,7 @@ ideas = {
 		}
 
 		LD_canadian_line_forward = {
-			picture = generic_fortify_the_borders
+			picture = srp_cordon
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {

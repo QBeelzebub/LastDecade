@@ -37,6 +37,11 @@ on_actions = {
                 }
                 SRP_public_panic_own_floor_effect = yes
                 if = {
+                    limit = { check_variable = { LD_panic_relief > 0 } }
+                    add_to_variable = { var = LD_panic_relief value = -10 }
+                    clamp_variable = { var = LD_panic_relief min = 0 max = 1000 }
+                }
+                if = {
                     limit = { check_variable = { public_panic > 0 } }
                     add_to_variable = { var = public_panic value = -10 }
                 }

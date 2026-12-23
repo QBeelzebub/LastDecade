@@ -1,0 +1,261 @@
+
+AFR_register_monthly = {
+	if = {
+		limit = { has_country_flag = AFR_register_open }
+		set_temp_variable = { afr_month = 0 }
+		every_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				NOT = { has_state_flag = AFR_emptied }
+				infrastructure > 0
+				check_variable = { iris_infestation_level < 50 }
+				any_neighbor_state = { is_controlled_by = IRS }
+			}
+			set_temp_variable = { afr_move = state_population_k }
+			set_temp_variable = { afr_most = state_population_k }
+			multiply_temp_variable = { afr_move = 0.01 }
+			multiply_temp_variable = { afr_move = building_level@infrastructure }
+			if = {
+				limit = { ROOT = { has_country_flag = AFR_road_stations } }
+				multiply_temp_variable = { afr_move = 1.5 }
+			}
+			if = {
+				limit = { ROOT = { has_country_flag = AFR_roads_open } }
+				multiply_temp_variable = { afr_move = 1.25 }
+			}
+			add_to_temp_variable = { afr_month = afr_move }
+			add_to_variable = { AFR_sent = afr_move }
+
+			multiply_temp_variable = { afr_most = 0.4 }
+			if = {
+				limit = { check_variable = { AFR_sent > afr_most } }
+				set_state_flag = AFR_emptied
+				add_dynamic_modifier = { modifier = AFR_emptied_modifier }
+				add_to_variable = { var = iris_infestation_level value = 15 }
+				clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+				SRP_refresh_infestation_state = yes
+			}
+		}
+		add_to_variable = { AFR_register = afr_month }
+		add_to_variable = { AFR_mouths = afr_month }
+
+		set_temp_variable = { afr_recruits = afr_month }
+		multiply_temp_variable = { afr_recruits = 30 }
+		round_temp_variable = afr_recruits
+		if = {
+			limit = { check_variable = { afr_recruits > 0 } }
+			add_manpower = afr_recruits
+		}
+
+		AFR_crossing_monthly = yes
+		AFR_update_load = yes
+
+		if = {
+			limit = { is_debug = yes }
+			log = "LDLOG|[GetDate]|AFR|register|moved_k=[?AFR_register|0] fed_k=[?AFR_mouths|0] crossed_k=[?AFR_crossed|0]"
+		}
+	}
+}
+
+AFR_crossing_monthly = {
+	if = {
+		limit = {
+			has_country_flag = AFR_crossing_open
+			country_exists = EFH
+			NOT = { has_war_with = EFH }
+			OR = {
+				controls_state = 458
+				controls_state = 459
+			}
+			check_variable = { AFR_mouths > 0 }
+		}
+		set_temp_variable = { afr_boats = 60 }
+		if = {
+			limit = { has_country_flag = AFR_harbours }
+			set_temp_variable = { afr_boats = 120 }
+		}
+		if = {
+			limit = { check_variable = { afr_boats > AFR_mouths } }
+			set_temp_variable = { afr_boats = AFR_mouths }
+		}
+		subtract_from_variable = { AFR_mouths = afr_boats }
+		add_to_variable = { AFR_crossed = afr_boats }
+		set_temp_variable = { afr_landed = afr_boats }
+		multiply_temp_variable = { afr_landed = 10 }
+		round_temp_variable = afr_landed
+		EFH = { add_manpower = afr_landed }
+	}
+}
+
+AFR_update_load = {
+	set_variable = { AFR_register_m = AFR_register }
+	divide_variable = { AFR_register_m = 1000 }
+	set_variable = { AFR_mouths_m = AFR_mouths }
+	divide_variable = { AFR_mouths_m = 1000 }
+	set_variable = { AFR_crossed_m = AFR_crossed }
+	divide_variable = { AFR_crossed_m = 1000 }
+
+	set_temp_variable = { afr_load = AFR_mouths_m }
+	if = {
+		limit = { has_idea = AFR_bread_ration_idea }
+		multiply_temp_variable = { afr_load = 0.5 }
+	}
+	if = {
+		limit = {
+			has_country_flag = AFR_stand_nile
+			controls_state = 551
+		}
+		multiply_temp_variable = { afr_load = 0.5 }
+	}
+
+	set_variable = { AFR_load_goods = afr_load }
+	multiply_variable = { AFR_load_goods = 0.01 }
+	clamp_variable = { var = AFR_load_goods min = 0 max = 0.15 }
+	set_variable = { AFR_load_stability = afr_load }
+	multiply_variable = { AFR_load_stability = -0.01 }
+	clamp_variable = { var = AFR_load_stability min = -0.10 max = 0 }
+
+	set_variable = { AFR_load_work = 0 }
+	if = {
+		limit = { has_country_flag = AFR_workers }
+		set_variable = { AFR_load_work = AFR_mouths_m }
+		multiply_variable = { AFR_load_work = 0.02 }
+		clamp_variable = { var = AFR_load_work min = 0 max = 0.15 }
+	}
+	force_update_dynamic_modifier = yes
+}
+
+AFR_open_register = {
+	if = {
+		limit = { NOT = { has_country_flag = AFR_register_open } }
+		set_country_flag = AFR_register_open
+		set_variable = { AFR_register = 0 }
+		set_variable = { AFR_mouths = 0 }
+		set_variable = { AFR_crossed = 0 }
+		AFR_update_load = yes
+		add_ideas = AFR_the_register
+		add_dynamic_modifier = { modifier = AFR_register_modifier }
+	}
+}
+
+AFR_start_famine = {
+	if = {
+		limit = { has_idea = AFR_bread_ration_idea }
+		remove_ideas = AFR_bread_ration_idea
+	}
+	if = {
+		limit = { NOT = { has_idea = AFR_famine } }
+		add_ideas = AFR_famine
+	}
+	every_controlled_state = {
+		limit = {
+			OR = {
+				state = 907
+				state = 447
+				state = 456
+				state = 452
+				state = 448
+				state = 458
+				state = 459
+				state = 460
+				state = 461
+			}
+			NOT = { has_dynamic_modifier = { modifier = AFR_famine_modifier } }
+		}
+		add_dynamic_modifier = { modifier = AFR_famine_modifier days = 730 }
+	}
+}
+
+AFR_events_monthly = {
+	if = {
+		limit = {
+			has_global_flag = parasites_emerged
+			NOT = { has_country_flag = AFR_walkers_asked }
+		}
+		set_country_flag = AFR_walkers_asked
+		country_event = { id = afr.3 days = 10 }
+	}
+	if = {
+		limit = {
+			date > 2021.2.28
+			has_global_flag = parasites_emerged
+			NOT = { has_country_flag = AFR_wheat_stopped }
+		}
+		set_country_flag = AFR_wheat_stopped
+		country_event = { id = afr.5 days = 5 }
+	}
+	if = {
+		limit = {
+			has_country_flag = AFR_bread_secured
+			NOT = { controls_state = 551 }
+			NOT = { has_country_flag = AFR_famine_started }
+		}
+		set_country_flag = AFR_famine_started
+		country_event = { id = afr.6 days = 3 }
+	}
+	if = {
+		limit = {
+			date > 2021.5.31
+			has_war_with = IRS
+			NOT = { has_country_flag = AFR_recoveries_known }
+		}
+		set_country_flag = AFR_recoveries_known
+		country_event = { id = afr.7 days = 5 }
+	}
+	if = {
+		limit = {
+			date > 2021.8.31
+			has_war_with = IRS
+			country_exists = EFH
+			NOT = { has_war_with = EFH }
+			NOT = { has_country_flag = AFR_federation_left }
+		}
+		set_country_flag = AFR_federation_left
+		country_event = { id = afr.8 days = 5 }
+	}
+	if = {
+		limit = {
+			date > 2022.1.31
+			has_war_with = IRS
+			OR = {
+				controls_state = 546
+				controls_state = 547
+				controls_state = 771
+				controls_state = 542
+			}
+			NOT = { has_country_flag = AFR_herds_seen }
+		}
+		set_country_flag = AFR_herds_seen
+		country_event = { id = afr.9 days = 5 }
+	}
+	if = {
+		limit = {
+			country_exists = IRS
+			IRS = { controls_state = 295 }
+			NOT = { has_global_flag = AFR_kinshasa_lost }
+		}
+		set_global_flag = AFR_kinshasa_lost
+		news_event = { id = afr.10 days = 2 }
+	}
+	if = {
+		limit = {
+			has_country_flag = AFR_register_open
+			NOT = { has_country_flag = AFR_register_closed }
+			OR = {
+				num_of_controlled_states < 20
+				date > 2023.11.30
+			}
+		}
+		set_country_flag = AFR_register_closed
+		country_event = { id = afr.12 days = 2 }
+	}
+}
+
+AFR_test_register = {
+	AFR_open_register = yes
+	set_country_flag = AFR_road_stations
+	add_to_variable = { AFR_register = 4000 }
+	add_to_variable = { AFR_mouths = 4000 }
+	AFR_register_monthly = yes
+	AFR_update_load = yes
+}

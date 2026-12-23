@@ -1,0 +1,35 @@
+on_actions = {
+	on_monthly_AFR = {
+		effect = {
+			AFR_register_monthly = yes
+			AFR_events_monthly = yes
+		}
+	}
+
+	on_war_relation_added = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = { tag = IRS }
+					FROM = { tag = AFR }
+					FROM = { NOT = { has_country_flag = AFR_war_told } }
+				}
+				FROM = {
+					set_country_flag = AFR_war_told
+					country_event = { id = afr.4 days = 1 }
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { tag = AFR }
+					FROM = { tag = IRS }
+					ROOT = { NOT = { has_country_flag = AFR_war_told } }
+				}
+				ROOT = {
+					set_country_flag = AFR_war_told
+					country_event = { id = afr.4 days = 1 }
+				}
+			}
+		}
+	}
+}

@@ -121,8 +121,18 @@ faction_goal_unlock_research = {
 	description = faction_goal_unlock_research_desc
 	category = short_term
 	group = FOCUS_FILTER_INTERNAL_AFFAIRS
-	visible = { always = no }
-	completed = { always = no }
+	visible = {
+		FROM = {
+			NOT = { is_full_parasite = yes }
+			has_faction_research_unlocked = no
+		}
+	}
+	completed = { num_faction_members > 1 }
+	complete_effect = {
+		set_faction_research_unlocked = yes
+		add_faction_initiative = 1
+	}
+	ai_will_do = { base = 100 }
 }
 
 faction_goal_unlock_military = {
@@ -130,8 +140,18 @@ faction_goal_unlock_military = {
 	description = faction_goal_unlock_military_desc
 	category = short_term
 	group = FOCUS_FILTER_INTERNAL_AFFAIRS
-	visible = { always = no }
-	completed = { always = no }
+	visible = {
+		FROM = {
+			NOT = { is_full_parasite = yes }
+			has_faction_military_unlocked = no
+		}
+	}
+	completed = { num_faction_members > 1 }
+	complete_effect = {
+		set_faction_military_unlocked = yes
+		add_faction_initiative = 1
+	}
+	ai_will_do = { base = 100 }
 }
 
 faction_goal_secure_chinese_waters = {

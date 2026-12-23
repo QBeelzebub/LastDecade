@@ -5,7 +5,7 @@ equipments = {
 
 		is_archetype = yes
 		is_convertable = yes
-		picture = archetype_helicopter_equipment
+		picture = srp_arch_srp_helicopter_airframe
 		is_buildable = no
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -16,7 +16,7 @@ equipments = {
 			air_transport
 		}
 		group_by = archetype
-		sprite = light_plane
+		sprite = srp_gunship
 		air_map_icon_frame = 6
 		interface_category = interface_category_air
 
@@ -101,7 +101,7 @@ equipments = {
 		abbreviation = "helo1"
 		derived_variant_name = helicopter_equipment_1
 		year = 2018
-		sprite = light_plane
+		sprite = srp_gunship
 		archetype = srp_helicopter_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -163,7 +163,7 @@ equipments = {
 		abbreviation = "helo2"
 		derived_variant_name = helicopter_equipment_1
 		year = 2021
-		sprite = light_plane
+		sprite = srp_gunship
 		archetype = srp_helicopter_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot
@@ -242,7 +242,7 @@ equipments = {
 		abbreviation = "helo3"
 		derived_variant_name = helicopter_equipment_1
 		year = 2025
-		sprite = light_plane
+		sprite = srp_utility
 		archetype = srp_helicopter_airframe
 		type = cas
 		type_override = fixed_main_weapon_slot

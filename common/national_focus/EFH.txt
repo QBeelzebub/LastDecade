@@ -22,7 +22,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_end_of_long_peace
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_evacuate
 		x = 18
 		y = -7
 		cost = 3.75
@@ -44,7 +44,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federal_state_of_the_union
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_union
 		relative_position_id = EFH_end_of_long_peace
 		x = 10
 		y = 1
@@ -59,7 +59,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_consolidate_federal_authority
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_srp_focus_union
 		relative_position_id = EFH_federal_state_of_the_union
 		x = 0
 		y = 1
@@ -80,7 +80,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_the_federal_question
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_scales
 		relative_position_id = EFH_consolidate_federal_authority
 		x = 0
 		y = 1
@@ -98,7 +98,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federalist_coalition
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_mandate
 		relative_position_id = EFH_the_federal_question
 		x = -1
 		y = 1
@@ -123,7 +123,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_sovereigntist_bloc
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_outcry
 		relative_position_id = EFH_the_federal_question
 		x = 1
 		y = 1
@@ -148,7 +148,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_govern_the_federation
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_stable
 		relative_position_id = EFH_federalist_coalition
 		x = 1
 		y = 1
@@ -168,7 +168,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_member_state_accord
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_treaty
 		relative_position_id = EFH_govern_the_federation
 		x = 0
 		y = 1
@@ -188,7 +188,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_long_peace_dividend
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_growth
 		relative_position_id = EFH_federal_state_of_the_union
 		x = -3
 		y = 1
@@ -208,7 +208,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_continental_defense_review
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_warplan
 		relative_position_id = EFH_end_of_long_peace
 		x = 14
 		y = 1
@@ -223,7 +223,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_standing_force_reform
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_srp_focus_ready
 		relative_position_id = EFH_continental_defense_review
 		x = 0
 		y = 1
@@ -243,7 +243,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_force_structure_debate
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_scales
 		relative_position_id = EFH_standing_force_reform
 		x = 0
 		y = 1
@@ -262,7 +262,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_professional_army
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_srp_focus_soldier
 		relative_position_id = EFH_force_structure_debate
 		x = -1
 		y = 1
@@ -278,9 +278,9 @@ focus_tree = {
 			custom_effect_tooltip = EFH_mil_professional_army_tt
 			set_country_flag = EFH_doctrine_professional
 			custom_effect_tooltip = EFH_later_doctrine_professional_tt
-			add_tech_bonus = {
+			add_doctrine_cost_reduction = {
 				name = EFH_professional_army
-				bonus = 0.5
+				cost_reduction = 0.5
 				uses = 1
 				category = land_doctrine
 			}
@@ -290,7 +290,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_mass_mobilization_base
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_srp_focus_volunteer
 		relative_position_id = EFH_force_structure_debate
 		x = 1
 		y = 1
@@ -312,7 +312,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_modern_federal_army
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_commando
 		relative_position_id = EFH_professional_army
 		x = 1
 		y = 1
@@ -321,9 +321,9 @@ focus_tree = {
 		prerequisite = { focus = EFH_professional_army focus = EFH_mass_mobilization_base }
 		completion_reward = {
 			army_experience = 30
-			add_tech_bonus = {
+			add_doctrine_cost_reduction = {
 				name = EFH_modern_federal_army
-				bonus = 0.5
+				cost_reduction = 0.5
 				uses = 1
 				category = land_doctrine
 			}
@@ -333,7 +333,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_combined_arms_command
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_srp_focus_orders
 		relative_position_id = EFH_modern_federal_army
 		x = 0
 		y = 1
@@ -357,7 +357,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_atlantic_rivalry_doctrine
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_standoff
 		relative_position_id = EFH_end_of_long_peace
 		x = -17
 		y = 1
@@ -377,7 +377,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_the_standoff
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_standoff
 		relative_position_id = EFH_atlantic_rivalry_doctrine
 		x = 0
 		y = 1
@@ -393,7 +393,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_nuclear_brinkmanship
-		icon = GFX_focus_EFH_nuclear_deterrence_posture
+		icon = GFX_srp_focus_deterrent
 		relative_position_id = EFH_the_standoff
 		x = -1
 		y = 1
@@ -417,7 +417,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_conventional_primacy
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_tankforce
 		relative_position_id = EFH_the_standoff
 		x = 1
 		y = 1
@@ -445,7 +445,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_brinkmanship_posture
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_deterrent
 		relative_position_id = EFH_nuclear_brinkmanship
 		x = 1
 		y = 1
@@ -460,7 +460,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_northern_intelligence_posture
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_intel
 		relative_position_id = EFH_brinkmanship_posture
 		x = 2
 		y = 1
@@ -479,7 +479,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_canal_zone_watch
-		icon = GFX_goal_generic_navy_doctrines_tactics
+		icon = GFX_srp_focus_canal
 		relative_position_id = EFH_brinkmanship_posture
 		x = -2
 		y = 1
@@ -498,7 +498,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_war_readiness_directive
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_srp_focus_siren
 		relative_position_id = EFH_brinkmanship_posture
 		x = 0
 		y = 2
@@ -522,7 +522,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_alignment_initiative
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_treaty
 		relative_position_id = EFH_end_of_long_peace
 		x = 24
 		y = 1
@@ -542,7 +542,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_tokyo_dialogue
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_summit
 		relative_position_id = EFH_alignment_initiative
 		x = 0
 		y = 1
@@ -560,7 +560,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_pacific_security_cooperation
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_srp_focus_reach
 		relative_position_id = EFH_tokyo_dialogue
 		x = -1
 		y = 1
@@ -583,7 +583,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_techno_industrial_compact
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_gears
 		relative_position_id = EFH_tokyo_dialogue
 		x = 1
 		y = 1
@@ -610,7 +610,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_efh_japan_axis
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_reach
 		relative_position_id = EFH_pacific_security_cooperation
 		x = 1
 		y = 1
@@ -628,7 +628,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_eastern_outreach
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_channel
 		relative_position_id = EFH_alignment_initiative
 		x = -2
 		y = 1
@@ -655,7 +655,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federation_on_the_eve
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_clock
 		relative_position_id = EFH_govern_the_federation
 		x = 2
 		y = 1
@@ -680,7 +680,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federal_war_college
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_school
 		relative_position_id = EFH_modern_federal_army
 		x = 2
 		y = 1
@@ -693,9 +693,9 @@ focus_tree = {
 				EFH_mil_war_college = yes
 			}
 			custom_effect_tooltip = EFH_mil_war_college_tt
-			add_tech_bonus = {
+			add_doctrine_cost_reduction = {
 				name = EFH_federal_war_college
-				bonus = 0.5
+				cost_reduction = 0.5
 				uses = 1
 				category = land_doctrine
 			}
@@ -706,7 +706,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_continental_war_plan
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_srp_focus_warplan
 		relative_position_id = EFH_brinkmanship_posture
 		x = -4
 		y = 1
@@ -725,7 +725,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_pacific_framework
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_reach
 		relative_position_id = EFH_efh_japan_axis
 		x = 2
 		y = 1
@@ -749,7 +749,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_the_brittle_hegemon
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_states
 		relative_position_id = EFH_end_of_long_peace
 		x = 4
 		y = 1
@@ -766,7 +766,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_a_continental_demos
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_union
 		relative_position_id = EFH_the_brittle_hegemon
 		x = -1
 		y = 1
@@ -791,7 +791,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_a_union_of_homelands
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_home
 		relative_position_id = EFH_the_brittle_hegemon
 		x = 1
 		y = 1
@@ -817,7 +817,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_the_prosperity_dividend
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_growth
 		relative_position_id = EFH_a_continental_demos
 		x = 1
 		y = 1
@@ -838,7 +838,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_public_institutions_first
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_hall
 		relative_position_id = EFH_the_prosperity_dividend
 		x = -1
 		y = 1
@@ -859,7 +859,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_the_corporate_commons
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_company
 		relative_position_id = EFH_the_prosperity_dividend
 		x = 1
 		y = 1
@@ -886,7 +886,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_a_society_on_the_eve
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_outcry
 		relative_position_id = EFH_public_institutions_first
 		x = 1
 		y = 1
@@ -918,7 +918,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federal_health_security
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_hospital
 		relative_position_id = EFH_end_of_long_peace
 		x = -12
 		y = 1
@@ -935,7 +935,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_continental_disease_surveillance
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_clinic
 		relative_position_id = EFH_federal_health_security
 		x = 0
 		y = 1
@@ -956,7 +956,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_strategic_biocontainment
-		icon = GFX_goal_generic_defence
+		icon = GFX_srp_focus_cordon
 		relative_position_id = EFH_continental_disease_surveillance
 		x = 0
 		y = 1
@@ -978,7 +978,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_kaltkrieg_opening_posture
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_srp_focus_arms
 		relative_position_id = EFH_war_readiness_directive
 		x = 0
 		y = 1
@@ -1003,7 +1003,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_summit_position
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_summit
 		relative_position_id = EFH_kaltkrieg_opening_posture
 		x = 1
 		y = 1
@@ -1026,7 +1026,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_summit_failure_response
-		icon = GFX_focus_EFH_summit_failure_response
+		icon = GFX_srp_focus_scales
 		relative_position_id = EFH_summit_position
 		x = 0
 		y = 1
@@ -1048,7 +1048,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_northern_theater_preparation
-		icon = GFX_focus_EFH_northern_theater_preparation
+		icon = GFX_srp_focus_mountains
 		relative_position_id = EFH_summit_failure_response
 		x = 0
 		y = 1
@@ -1089,7 +1089,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_northern_supply_groundwork
-		icon = GFX_focus_EFH_northern_supply_groundwork
+		icon = GFX_srp_focus_orders
 		relative_position_id = EFH_northern_theater_preparation
 		x = -2
 		y = 1
@@ -1146,7 +1146,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_northern_war_authorization
-		icon = GFX_focus_EFH_northern_war_authorization
+		icon = GFX_srp_focus_warhead
 		relative_position_id = EFH_northern_theater_preparation
 		x = 0
 		y = 1
@@ -1164,7 +1164,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_northern_air_campaign
-		icon = GFX_focus_EFH_northern_air_campaign
+		icon = GFX_srp_focus_wing
 		relative_position_id = EFH_northern_war_authorization
 		x = 0
 		y = 1
@@ -1184,7 +1184,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_northern_air_doctrine
-		icon = GFX_focus_EFH_northern_air_doctrine
+		icon = GFX_srp_focus_fleet
 		relative_position_id = EFH_northern_air_campaign
 		x = 0
 		y = 1
@@ -1206,7 +1206,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_kaltkrieg_doctrine_reform
-		icon = GFX_focus_EFH_kaltkrieg_doctrine_reform
+		icon = GFX_srp_focus_orders
 		relative_position_id = EFH_kaltkrieg_opening_posture
 		x = -1
 		y = 1
@@ -1230,7 +1230,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_nuclear_deterrence_posture
-		icon = GFX_focus_EFH_nuclear_deterrence_posture
+		icon = GFX_srp_focus_deterrent
 		relative_position_id = EFH_kaltkrieg_doctrine_reform
 		x = 0
 		y = 1
@@ -1267,7 +1267,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_sphere_retention_japan
-		icon = GFX_focus_EFH_sphere_retention_japan
+		icon = GFX_srp_focus_reach
 		relative_position_id = EFH_kaltkrieg_opening_posture
 		x = 5
 		y = 1
@@ -1289,7 +1289,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_trade_bloc_offensive
-		icon = GFX_focus_EFH_trade_bloc_offensive
+		icon = GFX_srp_focus_freight
 		relative_position_id = EFH_sphere_retention_japan
 		x = 0
 		y = 1
@@ -1315,7 +1315,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_economic_pressure_campaign
-		icon = GFX_focus_EFH_economic_pressure_campaign
+		icon = GFX_srp_focus_market
 		relative_position_id = EFH_trade_bloc_offensive
 		x = 0
 		y = 1
@@ -1338,7 +1338,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_africa_resources
-		icon = GFX_focus_EFH_africa_resources
+		icon = GFX_srp_focus_jungle
 		relative_position_id = EFH_economic_pressure_campaign
 		x = 0
 		y = 1
@@ -1355,7 +1355,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_panama_pressure
-		icon = GFX_focus_EFH_panama_pressure
+		icon = GFX_srp_focus_canal
 		relative_position_id = EFH_northern_theater_preparation
 		x = 2
 		y = 1
@@ -1377,7 +1377,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_panama_deals
-		icon = GFX_focus_EFH_panama_deals
+		icon = GFX_srp_focus_company
 		relative_position_id = EFH_panama_pressure
 		x = 0
 		y = 1
@@ -1395,7 +1395,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_panama_cores
-		icon = GFX_focus_EFH_panama_cores
+		icon = GFX_srp_focus_warplan
 		relative_position_id = EFH_panama_deals
 		x = 0
 		y = 1
@@ -1415,7 +1415,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_panama_resistance
-		icon = GFX_focus_EFH_panama_resistance
+		icon = GFX_srp_focus_crate
 		relative_position_id = EFH_panama_cores
 		x = 0
 		y = 1
@@ -1448,7 +1448,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_second_space_race
-		icon = GFX_focus_EFH_second_space_race
+		icon = GFX_srp_focus_launch
 		x = 10
 		y = 0
 		cost = 5
@@ -1470,7 +1470,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_runway_to_orbit_feasibility
-		icon = GFX_focus_EFH_runway_to_orbit_feasibility
+		icon = GFX_srp_focus_spaceplane
 		relative_position_id = EFH_second_space_race
 		x = 0
 		y = 1
@@ -1487,7 +1487,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_laytheo_prototype_authorization
-		icon = GFX_focus_EFH_laytheo_prototype_authorization
+		icon = GFX_srp_focus_spaceplane
 		relative_position_id = EFH_runway_to_orbit_feasibility
 		x = 0
 		y = 1
@@ -1505,7 +1505,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_laytheo_first_flight
-		icon = GFX_focus_EFH_laytheo_first_flight
+		icon = GFX_srp_focus_spaceplane
 		relative_position_id = EFH_laytheo_prototype_authorization
 		x = 0
 		y = 1
@@ -1535,7 +1535,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_laytheo_surveillance_network
-		icon = GFX_focus_EFH_laytheo_surveillance_network
+		icon = GFX_srp_focus_orbit
 		relative_position_id = EFH_laytheo_first_flight
 		x = -1
 		y = 1
@@ -1555,7 +1555,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_laytheo_orbital_logistics
-		icon = GFX_focus_EFH_laytheo_military_integration
+		icon = GFX_srp_focus_launch
 		relative_position_id = EFH_laytheo_first_flight
 		x = 1
 		y = 1
@@ -1578,7 +1578,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_HA_hyperbiology_founded
-		icon = GFX_focus_EFH_HA_hyperbiology_founded
+		icon = GFX_srp_focus_company
 		x = 14
 		y = 0
 		cost = @EFH_HA_hyper_founded_weeks
@@ -1626,7 +1626,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_HA_hyperbiology_research_fund
-		icon = GFX_focus_EFH_HA_hyperbiology_research_fund
+		icon = GFX_srp_focus_funds
 		relative_position_id = EFH_HA_hyperbiology_founded
 		x = 0
 		y = 1
@@ -1667,7 +1667,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_HA_laytheo_ha_integration
-		icon = GFX_focus_EFH_HA_laytheo_ha_integration
+		icon = GFX_srp_focus_treaty
 		relative_position_id = EFH_laytheo_first_flight
 		x = 3
 		y = 1
@@ -1710,7 +1710,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_HA_hyperbiology_initial_findings
-		icon = GFX_focus_EFH_HA_hyperbiology_initial_findings
+		icon = GFX_srp_focus_anomaly
 		relative_position_id = EFH_HA_hyperbiology_research_fund
 		x = 0
 		y = 1
@@ -1752,7 +1752,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_expand_hyperbiology
-		icon = GFX_focus_EFH_expand_hyperbiology
+		icon = GFX_srp_focus_build
 		relative_position_id = EFH_HA_hyperbiology_initial_findings
 		x = 4
 		y = 1
@@ -1790,7 +1790,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_hyperbiology_facilities
-		icon = GFX_focus_EFH_hyperbiology_facilities
+		icon = GFX_srp_focus_hospital
 		relative_position_id = EFH_expand_hyperbiology
 		x = -1
 		y = 1
@@ -1809,7 +1809,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_live_specimen_acquisition
-		icon = GFX_focus_EFH_live_specimen_acquisition
+		icon = GFX_srp_focus_steal
 		relative_position_id = EFH_expand_hyperbiology
 		x = 1
 		y = 1
@@ -1830,7 +1830,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_declare_on_the_hive
-		icon = GFX_goal_generic_major_war
+		icon = GFX_srp_focus_doctrine
 		relative_position_id = EFH_live_specimen_acquisition
 		x = 1
 		y = 1
@@ -1853,7 +1853,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_branch_parasite_study
-		icon = GFX_focus_EFH_branch_parasite_study
+		icon = GFX_srp_focus_genome
 		relative_position_id = EFH_expand_hyperbiology
 		x = 0
 		y = 2
@@ -1875,7 +1875,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_terms_of_appointment
-		icon = GFX_focus_EFH_terms_of_appointment
+		icon = GFX_srp_focus_contract
 		relative_position_id = EFH_branch_parasite_study
 		x = 0
 		y = 1
@@ -1887,7 +1887,12 @@ focus_tree = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = EFH_terms_of_appointment_tt
-			hidden_effect = { play_song = "ow_i_like_it_here" }
+			hidden_effect = {
+				if = {
+					limit = { NOT = { any_country = { is_ai = no has_country_flag = ow_set_ost_off } } }
+					play_song = "ow_i_like_it_here"
+				}
+			}
 			EFH_bop_medium_ha_effect = yes
 			hidden_effect = {
 				set_country_flag = EFH_directorate_formed
@@ -1910,7 +1915,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_HNA_independence
-		icon = GFX_focus_EFH_HNA_independence
+		icon = GFX_srp_focus_company
 		relative_position_id = EFH_HA_hyperbiology_founded
 		x = 2
 		y = 1
@@ -1928,7 +1933,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_HNA_autonomous_placeholder
-		icon = GFX_focus_HA_base
+		icon = GFX_srp_focus_moon
 		relative_position_id = EFH_HNA_independence
 		text_icon = GER_inner_circle_focus_style
 		x = 0
@@ -1981,7 +1986,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_eter_completion
-		icon = GFX_focus_EFH_eter_completion
+		icon = GFX_srp_focus_union
 		x = 20
 		y = 0
 		cost = 5
@@ -2000,7 +2005,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_fusion_licensing_act
-		icon = GFX_focus_EFH_eter_completion
+		icon = GFX_srp_focus_fusion
 		relative_position_id = EFH_eter_completion
 		x = -2
 		y = 1
@@ -2017,7 +2022,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_industrial_surge
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_surge
 		relative_position_id = EFH_eter_completion
 		x = 1
 		y = 1
@@ -2033,7 +2038,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_construction_acceleration
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_build
 		relative_position_id = EFH_eter_completion
 		x = 1
 		y = 2
@@ -2049,7 +2054,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_defense_conversion
-		icon = GFX_focus_EFH_defense_conversion
+		icon = GFX_srp_focus_gears
 		relative_position_id = EFH_eter_completion
 		x = 1
 		y = 3
@@ -2065,7 +2070,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_research_coordination
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_research
 		x = 16
 		y = -5
 		cost = 3.75
@@ -2082,7 +2087,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_industrial_rnd
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_lab
 		relative_position_id = EFH_research_coordination
 		x = 0
 		y = 1
@@ -2101,7 +2106,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_doctrine_investment
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_srp_focus_orders
 		relative_position_id = EFH_industrial_rnd
 		x = -1
 		y = 1
@@ -2110,9 +2115,9 @@ focus_tree = {
 		mutually_exclusive = { focus = EFH_parasite_early_research }
 		ai_will_do = { base = 30 }
 		completion_reward = {
-			add_tech_bonus = {
+			add_doctrine_cost_reduction = {
 				name = EFH_doctrine_investment
-				bonus = 0.75
+				cost_reduction = 0.75
 				uses = 1
 				category = land_doctrine
 			}
@@ -2121,7 +2126,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_parasite_early_research
-		icon = GFX_focus_EFH_parasite_early_research
+		icon = GFX_srp_focus_anomaly
 		relative_position_id = EFH_industrial_rnd
 		x = 1
 		y = 1
@@ -2148,7 +2153,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_joint_training_command
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_srp_focus_school
 		relative_position_id = EFH_doctrine_investment
 		x = 0
 		y = 1
@@ -2166,7 +2171,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_xenobiology_directorate
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_anomaly
 		relative_position_id = EFH_parasite_early_research
 		x = 0
 		y = 1
@@ -2185,7 +2190,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federal_research_institute
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_research
 		relative_position_id = EFH_xenobiology_directorate
 		x = -1
 		y = 1
@@ -2201,7 +2206,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_industrial_procurement_strategy
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_contract
 		relative_position_id = EFH_member_state_accord
 		x = -4
 		y = 1
@@ -2219,7 +2224,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_ha_research_consortium
-		icon = GFX_goal_generic_research_tech
+		icon = GFX_srp_focus_company
 		relative_position_id = EFH_industrial_procurement_strategy
 		x = -1
 		y = 1
@@ -2239,7 +2244,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_ha_supply_dominance
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_freight
 		relative_position_id = EFH_industrial_procurement_strategy
 		x = 1
 		y = 1
@@ -2262,7 +2267,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_market_resource_agreements
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_fuel
 		relative_position_id = EFH_ha_supply_dominance
 		x = -1
 		y = 1
@@ -2285,7 +2290,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_standing_procurement_framework
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_contract
 		relative_position_id = EFH_market_resource_agreements
 		x = -1
 		y = 1
@@ -2317,7 +2322,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federal_mandate
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_srp_focus_stable
 		relative_position_id = EFH_member_state_accord
 		x = 0
 		y = 1
@@ -2339,7 +2344,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_centralize_emergency_powers
-		icon = GFX_focus_EFH_parliamentary_reform
+		icon = GFX_srp_focus_decree
 		relative_position_id = EFH_federal_mandate
 		x = -1
 		y = 1
@@ -2367,7 +2372,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_member_state_compact
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_treaty
 		relative_position_id = EFH_federal_mandate
 		x = 1
 		y = 1
@@ -2390,7 +2395,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_parliamentary_consolidation
-		icon = GFX_focus_generic_manpower
+		icon = GFX_srp_focus_hall
 		relative_position_id = EFH_federal_mandate
 		x = 0
 		y = 2
@@ -2400,9 +2405,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = EFH_gate_panic_elevated_tt
-				check_variable = { public_panic > 149 }
+				check_variable = { public_panic > 199 }
 			}
-			check_variable = { public_panic > 149 }
+			check_variable = { public_panic > 199 }
 		}
 		completion_reward = {
 			add_political_power = 100
@@ -2412,7 +2417,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_arsenal_of_regulation
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_scales
 		relative_position_id = EFH_federal_mandate
 		x = -2
 		y = 3
@@ -2431,7 +2436,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_parasite_threat_assessment
-		icon = GFX_focus_EFH_parasite_threat_assessment
+		icon = GFX_srp_focus_anomaly
 		x = 0
 		y = 3
 		cost = 3.75
@@ -2462,7 +2467,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_continental_monitoring_network
-		icon = GFX_focus_EFH_continental_monitoring_network
+		icon = GFX_srp_focus_radar
 		relative_position_id = EFH_parasite_threat_assessment
 		x = 0
 		y = 1
@@ -2491,7 +2496,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federal_emergency_protocols
-		icon = GFX_focus_EFH_federal_emergency_protocols
+		icon = GFX_srp_focus_siren
 		relative_position_id = EFH_parasite_threat_assessment
 		x = 0
 		y = 2
@@ -2525,7 +2530,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_joint_anti_parasite_command
-		icon = GFX_focus_EFH_joint_anti_parasite_command
+		icon = GFX_srp_focus_doctrine
 		relative_position_id = EFH_parasite_threat_assessment
 		x = 0
 		y = 3
@@ -2547,7 +2552,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_federal_cordon_doctrine
-		icon = GFX_goal_generic_defence
+		icon = GFX_srp_focus_cordon
 		relative_position_id = EFH_joint_anti_parasite_command
 		x = -1
 		y = 1
@@ -2574,7 +2579,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_contracted_field_response
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_srp_focus_contract
 		relative_position_id = EFH_joint_anti_parasite_command
 		x = 1
 		y = 1
@@ -2598,7 +2603,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_continental_containment_exercise
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_srp_focus_ready
 		relative_position_id = EFH_joint_anti_parasite_command
 		x = 0
 		y = 2
@@ -2628,7 +2633,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_modernization_program
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_srp_focus_gears
 		relative_position_id = EFH_combined_arms_command
 		x = 0
 		y = 1
@@ -2651,7 +2656,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_board_reorientation
-		icon = GFX_focus_EFH_board_reorientation
+		icon = GFX_srp_focus_seats
 		x = -3
 		y = 1
 		cost = 3.75
@@ -2680,7 +2685,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_thermonuclear_priority
-		icon = GFX_focus_EFH_nuclear_deterrence_posture
+		icon = GFX_srp_focus_missiles
 		relative_position_id = EFH_board_reorientation
 		x = -1
 		y = 1
@@ -2701,7 +2706,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_logistics_militarization
-		icon = GFX_focus_EFH_logistics_militarization
+		icon = GFX_srp_focus_road
 		relative_position_id = EFH_board_reorientation
 		x = 1
 		y = 1
@@ -2721,7 +2726,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_governance_suspension
-		icon = GFX_focus_EFH_governance_suspension
+		icon = GFX_srp_focus_severed
 		relative_position_id = EFH_board_reorientation
 		x = 0
 		y = 2
@@ -2731,9 +2736,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = EFH_gate_panic_high_tt
-				check_variable = { public_panic > 199 }
+				check_variable = { public_panic > 399 }
 			}
-			check_variable = { public_panic > 199 }
+			check_variable = { public_panic > 399 }
 		}
 		completion_reward = {
 			add_political_power = 40
@@ -2749,7 +2754,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_rtg_penetrator_program
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_srp_focus_round
 		relative_position_id = EFH_board_reorientation
 		x = 0
 		y = 3
@@ -2776,7 +2781,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_integration_agreement
-		icon = GFX_focus_EFH_integration_agreement
+		icon = GFX_srp_focus_contract
 		relative_position_id = EFH_board_reorientation
 		x = 0
 		y = 4
@@ -2794,7 +2799,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_dispatcher_identified
-		icon = GFX_focus_EFH_dispatcher_identified
+		icon = GFX_srp_focus_h_flower
 		x = 2
 		y = 1
 		cost = 5
@@ -2806,14 +2811,14 @@ focus_tree = {
 			country_event = { id = efh.32 days = 1 }
 			create_intelligence_agency = {
 				name = "Federal Intelligence Directorate"
-				icon = GFX_intelligence_agency_logo_generic_4
+				icon = GFX_intelligence_agency_logo_ld_efh
 			}
 		}
 	}
 
 	focus = {
 		id = EFH_root_network_revision
-		icon = GFX_focus_EFH_root_network_revision
+		icon = GFX_srp_focus_clock
 		relative_position_id = EFH_dispatcher_identified
 		x = 0
 		y = 1
@@ -2835,7 +2840,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_defensible_lines
-		icon = GFX_goal_generic_defence
+		icon = GFX_srp_focus_redoubt
 		relative_position_id = EFH_dispatcher_identified
 		x = 0
 		y = 2
@@ -2855,7 +2860,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_naval_modernization
-		icon = GFX_goal_generic_navy_doctrines_tactics
+		icon = GFX_srp_focus_fleet
 		relative_position_id = EFH_modernization_program
 		x = -2
 		y = 3
@@ -2881,7 +2886,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_blue_water_doctrine
-		icon = GFX_goal_generic_navy_doctrines_tactics
+		icon = GFX_srp_focus_carrier
 		relative_position_id = EFH_naval_modernization
 		x = -2
 		y = 1
@@ -2906,7 +2911,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_ha_naval_integration
-		icon = GFX_goal_generic_navy_doctrines_tactics
+		icon = GFX_srp_focus_company
 		relative_position_id = EFH_naval_modernization
 		x = 0
 		y = 1
@@ -2930,7 +2935,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_air_force_modernization
-		icon = GFX_goal_generic_air_doctrine
+		icon = GFX_srp_focus_wing
 		relative_position_id = EFH_modernization_program
 		x = 1
 		y = 3
@@ -2956,7 +2961,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_strategic_air_doctrine
-		icon = GFX_goal_generic_air_doctrine
+		icon = GFX_srp_focus_bomber
 		relative_position_id = EFH_air_force_modernization
 		x = 0
 		y = 1
@@ -2981,7 +2986,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_ha_aerospace_integration
-		icon = GFX_goal_generic_air_doctrine
+		icon = GFX_srp_focus_contract
 		relative_position_id = EFH_air_force_modernization
 		x = 2
 		y = 1
@@ -3005,7 +3010,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_industrial_core_expansion
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_surge
 		relative_position_id = EFH_eter_completion
 		x = 1
 		y = 4
@@ -3021,7 +3026,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_fissile_foundation
-		icon = GFX_focus_EFH_eter_completion
+		icon = GFX_srp_focus_fissile
 		relative_position_id = EFH_eter_completion
 		x = 2
 		y = 5
@@ -3036,7 +3041,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_fissile_plant_program
-		icon = GFX_focus_EFH_eter_completion
+		icon = GFX_srp_focus_reactor
 		relative_position_id = EFH_fissile_foundation
 		x = -1
 		y = 1
@@ -3056,7 +3061,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_civil_expansion
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_factory
 		relative_position_id = EFH_fissile_foundation
 		x = 1
 		y = 1
@@ -3076,7 +3081,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_nuclear_fuel_cycle
-		icon = GFX_focus_EFH_eter_completion
+		icon = GFX_srp_focus_cooling
 		relative_position_id = EFH_fissile_plant_program
 		x = 0
 		y = 1
@@ -3094,7 +3099,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_reconstruction_bureau
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_build
 		relative_position_id = EFH_civil_expansion
 		x = 0
 		y = 1
@@ -3114,7 +3119,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_global_positioning
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_orbit
 		relative_position_id = EFH_alignment_initiative
 		x = -4
 		y = 6
@@ -3136,7 +3141,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_pacific_partnership
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_srp_focus_reach
 		relative_position_id = EFH_global_positioning
 		x = -2
 		y = 1
@@ -3162,7 +3167,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_japan_tech_exchange
-		icon = GFX_focus_research
+		icon = GFX_srp_focus_swap
 		relative_position_id = EFH_pacific_partnership
 		x = 0
 		y = 1
@@ -3180,7 +3185,7 @@ focus_tree = {
 				name = EFH_japan_tech_exchange
 				bonus = 0.5
 				uses = 1
-				category = armor
+				category = srp_armor_tech
 			}
 			hidden_effect = {
 				EFH_res_japan_tech_coop = yes
@@ -3192,7 +3197,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_pacific_defense_pact
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_treaty
 		relative_position_id = EFH_japan_tech_exchange
 		x = 0
 		y = 1
@@ -3239,7 +3244,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_south_american_outreach
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_reach
 		relative_position_id = EFH_global_positioning
 		x = 0
 		y = 2
@@ -3265,7 +3270,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_SAC_infrastructure_program
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_srp_focus_bridge
 		relative_position_id = EFH_south_american_outreach
 		x = 0
 		y = 1
@@ -3286,7 +3291,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_hemispheric_challenge
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_srp_focus_standoff
 		relative_position_id = EFH_SAC_infrastructure_program
 		x = 0
 		y = 1
@@ -3311,7 +3316,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_beijing_channel
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_srp_focus_channel
 		relative_position_id = EFH_global_positioning
 		x = 2
 		y = 1
@@ -3338,7 +3343,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_trade_normalization
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_srp_focus_freight
 		relative_position_id = EFH_beijing_channel
 		x = 0
 		y = 1
@@ -3359,7 +3364,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_eurasian_buffer_doctrine
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_srp_focus_redoubt
 		relative_position_id = EFH_trade_normalization
 		x = 0
 		y = 1

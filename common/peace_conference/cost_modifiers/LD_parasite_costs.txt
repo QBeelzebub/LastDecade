@@ -12,4 +12,16 @@ peace_action_modifiers = {
 		cost_multiplier = 999
 	}
 
+	ld_parasites_force_no_government = {
+		peace_action_type = force_government
+
+		enable = {
+			FROM = {
+				is_full_parasite = yes
+			}
+		}
+
+		cost_multiplier = 999
+	}
+
 }

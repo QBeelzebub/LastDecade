@@ -1,0 +1,679 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_srp_trait_IRMissile"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_IRMissile.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_aa"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_aa.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_airlift"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_airlift.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_anomaly"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_anomaly.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_armour"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_armour.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_arms"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_arms.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_armsworks"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_armsworks.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_bomb_locks"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_bomb_locks.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_bomber"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_bomber.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_carrier"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_clinic"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_clinic.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_command"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_command.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_commando"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_commando.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_company"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_company.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_contract"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_contract.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_convoy"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_convoy.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_cordon"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_cordon.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_crate"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_crate.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_deterrent"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_deterrent.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_doctrine"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_doctrine.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_drop_tanks"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_drop_tanks.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_factory"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_factory.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_fissile"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_fissile.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_fleet"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_fleet.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_freight"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_freight.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_fuel"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_fuel.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_gears"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_gears.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_genome"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_genome.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_geophone"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_geophone.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_growth"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_growth.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_guns"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_guns.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_biomass"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_biomass.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_broken"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_broken.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_drive"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_drive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_emerge"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_emerge.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_feed"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_feed.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_frost"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_frost.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_land"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_land.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_lattice"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_lattice.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_lineage"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_lineage.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_night"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_night.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_refined"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_refined.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_roots"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_roots.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_sea"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_sea.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_signal"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_signal.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_stage"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_stage.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_sun"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_sun.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_h_water"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_h_water.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_howitzer"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_howitzer.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_intel"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_intel.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_accord"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_accord.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_brood"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_brood.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_county"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_county.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_guard"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_guard.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_lineage"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_lineage.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_roots"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_roots.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_school"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_school.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_k_signal"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_k_signal.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_lab"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_lab.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_mine"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_mine.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_missiles"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_missiles.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_orders"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_orders.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_radar"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_radar.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_radio"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_ration"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_ration.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_reach"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_reach.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_reactor"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_reactor.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_ready"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_ready.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_redoubt"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_redoubt.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_refit"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_refit.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_research"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_research.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_road"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_road.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_round"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_round.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_scales"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_scales.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_school"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_school.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_servers"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_servers.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_sight"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_sight.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_silo"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_silo.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_soldier"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_soldier.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_spaceplane"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_spaceplane.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_120mm_smoothbore"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_120mm_smoothbore.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_130mm_hv_cannon"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_130mm_hv_cannon.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_adapted_limb_cluster_1"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_adapted_limb_cluster_1.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_advanced_optics"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_advanced_optics.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_aesa_radar"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_aesa_radar.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_anti_ship_missile"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_anti_ship_missile.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_aps"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_aps.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_armored_mbt_turret"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_armored_mbt_turret.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_autoloader"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_autoloader.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_bolster_crushing_limbs"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_bolster_crushing_limbs.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_bolster_resonant_maul"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_bolster_resonant_maul.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_bomb_bay"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_bomb_bay.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_bomb_sights"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_bomb_sights.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_brood_bomb_sacs"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_brood_bomb_sacs.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_broodling_payload"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_broodling_payload.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_burrower_venom_spike"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_burrower_venom_spike.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_burst"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_burst.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_carapace_plating_1"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_carapace_plating_1.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_carrier_fuel_synthesis"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_carrier_fuel_synthesis.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_colony_spawner_node_1"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_colony_spawner_node_1.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_composite_armor"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_composite_armor.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_countermeasures"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_countermeasures.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_depth"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_depth.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_diesel"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_diesel.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_distributed_aperture"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_distributed_aperture.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_divex"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_divex.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_draconite_saliva_jet"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_draconite_saliva_jet.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_dreadnaut_predator_instinct"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_dreadnaut_predator_instinct.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_dreadnaut_rending_talons"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_dreadnaut_rending_talons.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_drone"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_drone.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_era_plating"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_era_plating.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_ew_suite"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_ew_suite.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_exo"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_exo.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_flame_projector"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_flame_projector.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_fusion_microcore"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_fusion_microcore.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_gas_turbine"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_gas_turbine.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_ground_radar"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_ground_radar.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_helo_atgm"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_helo_atgm.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_helo_chaingun"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_helo_chaingun.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_helo_dipping_sonar"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_helo_dipping_sonar.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_hunt"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_hunt.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_hybrid_drive"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_hybrid_drive.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_kamikaze_charge"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_kamikaze_charge.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_lraam"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_lraam.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_mawc"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_mawc.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_modern_howitzer"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_modern_howitzer.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_nanocomposite"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_nanocomposite.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_naval_sam_lr"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_naval_sam_lr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_naval_sam_sr"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_naval_sam_sr.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_nuclear_bomb_bay"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_nuclear_bomb_bay.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_nuclear_naval_battery"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_nuclear_naval_battery.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_overlord_command_node_1"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_overlord_command_node_1.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_parasite_interface_turret"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_parasite_interface_turret.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_railgun_prototype"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_railgun_prototype.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_recon_camera"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_recon_camera.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_remote_weapon_station"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_remote_weapon_station.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_rotor_single"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_rotor_single.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_school"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_school.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_sealed_crew_compartment"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_sealed_crew_compartment.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_shredder"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_shredder.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_skymaw_dense_carapace"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_skymaw_dense_carapace.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_skymaw_great_maw"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_skymaw_great_maw.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_skymaw_storm_wings"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_skymaw_storm_wings.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_stealth_coating"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_stealth_coating.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_strategic_engine"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_strategic_engine.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_succor_brood_pouch"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_succor_brood_pouch.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_thermal"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_thermal.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_towed_sonar"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_towed_sonar.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_warden_siege_glands"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_warden_siege_glands.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_warden_siege_maw"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_warden_siege_maw.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_yelloweye_acid_glands"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_yelloweye_acid_glands.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_yelloweye_eye_cluster"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_yelloweye_eye_cluster.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_yelloweye_propulsion_1"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_yelloweye_propulsion_1.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_yelloweye_regrowth_tissue"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_yelloweye_regrowth_tissue.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_srp_yelloweye_wing_membrane_1"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_srp_yelloweye_wing_membrane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_star"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_star.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_submarine"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_swap"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_swap.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_test"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_test.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_treaty"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_treaty.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_union"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_union.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_w_canard"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_w_canard.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_w_delta"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_w_delta.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_w_eu"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_w_eu.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_w_lo"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_w_lo.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_warhead"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_warhead.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_warplan"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_warplan.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_wing"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_wing.dds"
+	}
+	spriteType = {
+		name = "GFX_srp_trait_yard"
+		texturefile = "gfx/interface/military_industrial_organization/srp/srp_trait_yard.dds"
+	}
+}

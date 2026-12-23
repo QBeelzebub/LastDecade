@@ -480,7 +480,7 @@ operation_capture_cipher = {
 			value > 25
 		}
 		has_tech = srp_compute_1
-		has_done_agency_upgrade = upgrade_form_department
+		OR = { has_done_agency_upgrade = upgrade_LD_field_decryption has_done_agency_upgrade = upgrade_LD_hive_signals }
 		NOT = {
 			ROOT = { is_fully_decrypted = FROM }
 		}
@@ -1114,6 +1114,12 @@ operation_coup_government = {
 					PREV.ROOT = { has_government = neutrality }
 				}
 				neutrality > 0.2
+			}
+			if = {
+				limit = {
+					PREV.ROOT = { has_government = srp_hive }
+				}
+				always = no
 			}
 			
 			OR = {

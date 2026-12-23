@@ -5,7 +5,7 @@ country_event = {
 	id = world.1
 	title = world.1.t
 	desc = world.1.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_nuclear
 	is_triggered_only = yes
 
 	option = {
@@ -30,7 +30,7 @@ news_event = {
 	id = world.2
 	title = world.2.t
 	desc = world.2.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive
 	major = yes
 	is_triggered_only = yes
 
@@ -48,7 +48,7 @@ news_event = {
 	id = world.3
 	title = world.3.t
 	desc = world.3.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_quarantine
 	major = yes
 	is_triggered_only = yes
 
@@ -66,9 +66,11 @@ news_event = {
 	id = world.4
 	title = world.4.t
 	desc = world.4.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.4.a
@@ -85,7 +87,7 @@ news_event = {
 	id = world.5
 	title = world.5.t
 	desc = world.5.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive
 	major = yes
 	is_triggered_only = yes
 
@@ -103,7 +105,7 @@ news_event = {
 	id = world.6
 	title = world.6.t
 	desc = world.6.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_quarantine
 	major = yes
 	is_triggered_only = yes
 
@@ -121,9 +123,11 @@ news_event = {
 	id = world.7
 	title = world.7.t
 	desc = world.7.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.7.a
@@ -140,7 +144,7 @@ news_event = {
 	id = world.8
 	title = world.8.t
 	desc = world.8.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive
 	major = yes
 	is_triggered_only = yes
 
@@ -158,7 +162,7 @@ news_event = {
 	id = world.9
 	title = world.9.t
 	desc = world.9.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_quarantine
 	major = yes
 	is_triggered_only = yes
 
@@ -176,9 +180,11 @@ news_event = {
 	id = world.10
 	title = world.10.t
 	desc = world.10.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.10.a
@@ -195,7 +201,7 @@ news_event = {
 	id = world.11
 	title = world.11.t
 	desc = world.11.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive
 	major = yes
 	is_triggered_only = yes
 
@@ -213,7 +219,7 @@ news_event = {
 	id = world.12
 	title = world.12.t
 	desc = world.12.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_quarantine
 	major = yes
 	is_triggered_only = yes
 
@@ -231,9 +237,11 @@ news_event = {
 	id = world.13
 	title = world.13.t
 	desc = world.13.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.13.a
@@ -250,7 +258,7 @@ news_event = {
 	id = world.14
 	title = world.14.t
 	desc = world.14.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive
 	major = yes
 	is_triggered_only = yes
 
@@ -268,7 +276,7 @@ news_event = {
 	id = world.15
 	title = world.15.t
 	desc = world.15.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_evacuation
 	major = yes
 	is_triggered_only = yes
 
@@ -286,9 +294,11 @@ news_event = {
 	id = world.16
 	title = world.16.t
 	desc = world.16.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.16.a
@@ -305,7 +315,7 @@ news_event = {
 	id = world.17
 	title = world.17.t
 	desc = world.17.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive
 	major = yes
 	is_triggered_only = yes
 
@@ -323,7 +333,7 @@ news_event = {
 	id = world.18
 	title = world.18.t
 	desc = world.18.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_america
 	major = yes
 	is_triggered_only = yes
 
@@ -341,9 +351,11 @@ news_event = {
 	id = world.19
 	title = world.19.t
 	desc = world.19.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.19.a
@@ -360,7 +372,7 @@ news_event = {
 	id = world.20
 	title = world.20.t
 	desc = world.20.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive
 	major = yes
 	is_triggered_only = yes
 
@@ -378,7 +390,7 @@ news_event = {
 	id = world.21
 	title = world.21.t
 	desc = world.21.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_quarantine
 	major = yes
 	is_triggered_only = yes
 
@@ -396,9 +408,11 @@ news_event = {
 	id = world.22
 	title = world.22.t
 	desc = world.22.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.22.a
@@ -412,32 +426,14 @@ news_event = {
 
 
 news_event = {
-	id = world.30
-	title = world.30.t
-	desc = world.30.d
-	picture = GFX_news_event_generic_read_write
-	major = yes
-	is_triggered_only = yes
-
-	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|arrival" } }
-
-	option = {
-		name = world.30.a
-		trigger = { NOT = { tag = IRS } }
-	}
-	option = {
-		name = world.30.b
-		trigger = { tag = IRS }
-	}
-}
-
-news_event = {
 	id = world.31
 	title = world.31.t
 	desc = world.31.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_ow_hive_spread
 	major = yes
 	is_triggered_only = yes
+
+	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = world.31.a
@@ -460,7 +456,7 @@ country_event = {
 	id = world.32
 	title = world.32.t
 	desc = world.32.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_hive_spread
 	is_triggered_only = yes
 
 	option = {

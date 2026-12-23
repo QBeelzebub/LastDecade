@@ -1,0 +1,241 @@
+
+defined_text = {
+	name = GetLDBriefingSubtitle
+	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_SUB_EFH }
+	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_SUB_USA }
+	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_SUB_IRS }
+	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_SUB_RSF }
+	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_SUB_CHN }
+	text = { trigger = { original_tag = JAP } localization_key = LD_BRIEF_SUB_JAP }
+	text = { trigger = { original_tag = IND } localization_key = LD_BRIEF_SUB_IND }
+	text = { trigger = { original_tag = ARU } localization_key = LD_BRIEF_SUB_ARU }
+	text = { trigger = { original_tag = SAC } localization_key = LD_BRIEF_SUB_SAC }
+	text = { trigger = { original_tag = KNX } localization_key = LD_BRIEF_SUB_KNX }
+	text = { localization_key = LD_BRIEF_SUB_GENERIC }
+}
+
+defined_text = {
+	name = GetLDBriefingNavHeader
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } } localization_key = LD_BRIEF_NAV_WORLD }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } } localization_key = LD_BRIEF_NAV_ABOUT }
+	text = { localization_key = LD_BRIEF_NAV_DOSSIER }
+}
+
+defined_text = {
+	name = GetLDBriefingCloseText
+	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_CLOSE_EFH }
+	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_CLOSE_USA }
+	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_CLOSE_IRS }
+	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_CLOSE_RSF }
+	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CLOSE_CHN }
+	text = { trigger = { original_tag = JAP } localization_key = LD_BRIEF_CLOSE_JAP }
+	text = { trigger = { original_tag = IND } localization_key = LD_BRIEF_CLOSE_IND }
+	text = { trigger = { original_tag = ARU } localization_key = LD_BRIEF_CLOSE_ARU }
+	text = { trigger = { original_tag = SAC } localization_key = LD_BRIEF_CLOSE_SAC }
+	text = { trigger = { original_tag = KNX } localization_key = LD_BRIEF_CLOSE_KNX }
+	text = { localization_key = LD_BRIEF_CLOSE_GENERIC }
+}
+
+defined_text = {
+	name = GetLDBriefingEntry1Label
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } } localization_key = LD_BRIEF_W1_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } } localization_key = LD_BRIEF_A1_T }
+	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_EFH_1_T }
+	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_USA_1_T }
+	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_IRS_1_T }
+	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_RSF_1_T }
+	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CHN_1_T }
+	text = { trigger = { original_tag = JAP } localization_key = LD_BRIEF_JAP_1_T }
+	text = { trigger = { original_tag = IND } localization_key = LD_BRIEF_IND_1_T }
+	text = { trigger = { original_tag = ARU } localization_key = LD_BRIEF_ARU_1_T }
+	text = { trigger = { original_tag = SAC } localization_key = LD_BRIEF_SAC_1_T }
+	text = { trigger = { original_tag = KNX } localization_key = LD_BRIEF_KNX_1_T }
+	text = { localization_key = LD_BRIEF_GEN_1_T }
+}
+
+defined_text = {
+	name = GetLDBriefingEntry2Label
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } } localization_key = LD_BRIEF_W2_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } } localization_key = LD_BRIEF_A2_T }
+	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_EFH_2_T }
+	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_USA_2_T }
+	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_IRS_2_T }
+	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_RSF_2_T }
+	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CHN_2_T }
+	text = { trigger = { original_tag = JAP } localization_key = LD_BRIEF_JAP_2_T }
+	text = { trigger = { original_tag = IND } localization_key = LD_BRIEF_IND_2_T }
+	text = { trigger = { original_tag = ARU } localization_key = LD_BRIEF_ARU_2_T }
+	text = { trigger = { original_tag = SAC } localization_key = LD_BRIEF_SAC_2_T }
+	text = { trigger = { original_tag = KNX } localization_key = LD_BRIEF_KNX_2_T }
+	text = { localization_key = LD_BRIEF_GEN_2_T }
+}
+
+defined_text = {
+	name = GetLDBriefingEntry3Label
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } } localization_key = LD_BRIEF_W3_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } } localization_key = LD_BRIEF_A3_T }
+	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_EFH_3_T }
+	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_USA_3_T }
+	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_IRS_3_T }
+	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_RSF_3_T }
+	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CHN_3_T }
+	text = { trigger = { original_tag = JAP } localization_key = LD_BRIEF_JAP_3_T }
+	text = { trigger = { original_tag = IND } localization_key = LD_BRIEF_IND_3_T }
+	text = { trigger = { original_tag = ARU } localization_key = LD_BRIEF_ARU_3_T }
+	text = { trigger = { original_tag = SAC } localization_key = LD_BRIEF_SAC_3_T }
+	text = { trigger = { original_tag = KNX } localization_key = LD_BRIEF_KNX_3_T }
+	text = { localization_key = LD_BRIEF_GEN_3_T }
+}
+
+defined_text = {
+	name = GetLDBriefingEntry4Label
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } } localization_key = LD_BRIEF_W4_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } } localization_key = LD_BRIEF_A4_T }
+	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_EFH_4_T }
+	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_USA_4_T }
+	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_IRS_4_T }
+	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_RSF_4_T }
+	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CHN_4_T }
+	text = { trigger = { original_tag = JAP } localization_key = LD_BRIEF_JAP_4_T }
+	text = { trigger = { original_tag = IND } localization_key = LD_BRIEF_IND_4_T }
+	text = { trigger = { original_tag = ARU } localization_key = LD_BRIEF_ARU_4_T }
+	text = { trigger = { original_tag = SAC } localization_key = LD_BRIEF_SAC_4_T }
+	text = { trigger = { original_tag = KNX } localization_key = LD_BRIEF_KNX_4_T }
+	text = { localization_key = LD_BRIEF_GEN_4_T }
+}
+
+defined_text = {
+	name = GetLDBriefingTitle
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_W1_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_W2_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_W3_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_W4_T }
+
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_A1_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_A2_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_A3_T }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_A4_T }
+
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_EFH_1_T }
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_EFH_2_T }
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_EFH_3_T }
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_EFH_4_T }
+
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_USA_1_T }
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_USA_2_T }
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_USA_3_T }
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_USA_4_T }
+
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IRS_1_T }
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_IRS_2_T }
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_IRS_3_T }
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IRS_4_T }
+
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_RSF_1_T }
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_RSF_2_T }
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_RSF_3_T }
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_RSF_4_T }
+
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_CHN_1_T }
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_CHN_2_T }
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_CHN_3_T }
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_CHN_4_T }
+
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_JAP_1_T }
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_JAP_2_T }
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_JAP_3_T }
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_JAP_4_T }
+
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IND_1_T }
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_IND_2_T }
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_IND_3_T }
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IND_4_T }
+
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_ARU_1_T }
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_ARU_2_T }
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_ARU_3_T }
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_ARU_4_T }
+
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_SAC_1_T }
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_SAC_2_T }
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_SAC_3_T }
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_SAC_4_T }
+
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_KNX_1_T }
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_KNX_2_T }
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_KNX_3_T }
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_KNX_4_T }
+
+	text = { trigger = { check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_GEN_2_T }
+	text = { trigger = { check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_GEN_3_T }
+	text = { trigger = { check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_GEN_4_T }
+	text = { localization_key = LD_BRIEF_GEN_1_T }
+}
+
+defined_text = {
+	name = GetLDBriefingBody
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_W1_D }
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_W2_D }
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_W3_D }
+	text = { trigger = { check_variable = { LD_briefing_tab = 2 } check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_W4_D }
+
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_A1_D }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_A2_D }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_A3_D }
+	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_A4_D }
+
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_EFH_1_D }
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_EFH_2_D }
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_EFH_3_D }
+	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_EFH_4_D }
+
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_USA_1_D }
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_USA_2_D }
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_USA_3_D }
+	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_USA_4_D }
+
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IRS_1_D }
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_IRS_2_D }
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_IRS_3_D }
+	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IRS_4_D }
+
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_RSF_1_D }
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_RSF_2_D }
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_RSF_3_D }
+	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_RSF_4_D }
+
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_CHN_1_D }
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_CHN_2_D }
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_CHN_3_D }
+	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_CHN_4_D }
+
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_JAP_1_D }
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_JAP_2_D }
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_JAP_3_D }
+	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_JAP_4_D }
+
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IND_1_D }
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_IND_2_D }
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_IND_3_D }
+	text = { trigger = { original_tag = IND check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IND_4_D }
+
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_ARU_1_D }
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_ARU_2_D }
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_ARU_3_D }
+	text = { trigger = { original_tag = ARU check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_ARU_4_D }
+
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_SAC_1_D }
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_SAC_2_D }
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_SAC_3_D }
+	text = { trigger = { original_tag = SAC check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_SAC_4_D }
+
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_KNX_1_D }
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_KNX_2_D }
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_KNX_3_D }
+	text = { trigger = { original_tag = KNX check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_KNX_4_D }
+
+	text = { trigger = { check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_GEN_2_D }
+	text = { trigger = { check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_GEN_3_D }
+	text = { trigger = { check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_GEN_4_D }
+	text = { localization_key = LD_BRIEF_GEN_1_D }
+}

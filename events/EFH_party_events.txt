@@ -80,7 +80,7 @@ news_event = {
 	major = yes
 	title = efh_party.2.t
 	desc = efh_party.2.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_news_event_election_vote
 	is_triggered_only = yes
 	option = { name = efh_party.2.a }
 }
@@ -90,7 +90,7 @@ news_event = {
 	major = yes
 	title = efh_party.3.t
 	desc = efh_party.3.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_news_event_election_vote
 	is_triggered_only = yes
 	option = { name = efh_party.3.a }
 }
@@ -100,7 +100,7 @@ news_event = {
 	major = yes
 	title = efh_party.4.t
 	desc = efh_party.4.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_news_event_election_vote
 	is_triggered_only = yes
 	option = { name = efh_party.4.a }
 }
@@ -110,7 +110,7 @@ news_event = {
 	major = yes
 	title = efh_party.5.t
 	desc = efh_party.5.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_news_event_election_vote
 	is_triggered_only = yes
 	option = { name = efh_party.5.a }
 }
@@ -120,7 +120,7 @@ news_event = {
 	major = yes
 	title = efh_party.6.t
 	desc = efh_party.6.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_news_event_election_vote
 	is_triggered_only = yes
 	option = { name = efh_party.6.a }
 }
@@ -130,7 +130,7 @@ news_event = {
 	major = yes
 	title = efh_party.7.t
 	desc = efh_party.7.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_news_event_election_vote
 	is_triggered_only = yes
 	option = { name = efh_party.7.a }
 }
@@ -140,7 +140,7 @@ news_event = {
 	id = efh_party.20
 	title = efh_party.20.t
 	desc = efh_party.20.d
-	picture = GFX_news_event_generic_rally
+	picture = GFX_news_event_ow_water_cannon
 	is_triggered_only = yes
 	option = { name = efh_party.20.a }
 }
@@ -149,7 +149,7 @@ news_event = {
 	id = efh_party.21
 	title = efh_party.21.t
 	desc = efh_party.21.d
-	picture = GFX_news_event_gathering_protest
+	picture = GFX_news_event_ow_water_cannon
 	is_triggered_only = yes
 	option = { name = efh_party.21.a }
 }
@@ -167,7 +167,7 @@ news_event = {
 	id = efh_party.23
 	title = efh_party.23.t
 	desc = efh_party.23.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_event_generic_parliament
 	is_triggered_only = yes
 	option = { name = efh_party.23.a }
 }
@@ -176,11 +176,15 @@ country_event = {
 	id = efh_party.30
 	title = efh_party.30.t
 	desc = efh_party.30.d
-	picture = GFX_report_event_generic_read_write
+	picture = GFX_report_event_ow_federation
 	is_triggered_only = yes
 
 	option = {
 		name = efh_party.30.a
+		hidden_effect = {
+			set_temp_variable = { srp_super_id = 9 }
+			SRP_super_event = yes
+		}
 		ai_chance = { base = 20 }
 		EFH_release_old_nations_effect = yes
 		set_country_flag = EFH_old_nations_released
@@ -213,6 +217,8 @@ country_event = {
 	immediate = {
 		hidden_effect = {
 			EFH_war_old_nations_effect = yes
+			set_temp_variable = { srp_super_id = 8 }
+			SRP_super_event = yes
 		}
 	}
 }

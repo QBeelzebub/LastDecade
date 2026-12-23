@@ -1,0 +1,309 @@
+IRS_hive = {
+
+	IRS_strip_city = {
+		icon = GFX_decision_srp_h_feed
+
+		state_target = yes
+		on_map_mode = map_only
+		target_array = controlled_states
+
+		target_root_trigger = {
+			has_tech = biomass_processing
+		}
+
+		target_trigger = {
+			FROM = {
+				industrial_complex > 1
+				NOT = { is_core_of = ROOT }
+			}
+		}
+
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
+			has_country_flag = IRS_phase_0_active
+			has_tech = biomass_processing
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = SRP_strip_city_ready_tt
+				NOT = { has_country_flag = IRS_strip_city_cd }
+			}
+			FROM = { is_controlled_by = ROOT }
+		}
+
+		cost = 15
+		fire_only_once = no
+
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|IRS_strip_city" }
+			set_country_flag = { flag = IRS_strip_city_cd value = 1 days = 30 }
+			hidden_effect = {
+				FROM = {
+					remove_building = { type = industrial_complex level = 2 }
+					add_to_variable = { var = iris_infestation_level value = 10 }
+					clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+					SRP_refresh_infestation_state = yes
+				}
+			}
+			custom_effect_tooltip = IRS_strip_city_tt
+			if = {
+				limit = { has_tech = advanced_biomass_synthesis }
+				add_equipment_to_stockpile = { type = rupter_equipment amount = 400 }
+			}
+			else = {
+				add_equipment_to_stockpile = { type = rupter_equipment amount = 200 }
+			}
+			set_variable = { var = IRS_ep_gain_tmp value = 10 }
+			IRS_grant_scaled_ep = yes
+		}
+
+		ai_will_do = {
+			base = 15
+			modifier = { factor = 0 has_political_power < 20 }
+		}
+	}
+
+	IRS_spill_the_nests = {
+		icon = GFX_decision_srp_h_spores
+
+		state_target = yes
+		on_map_mode = map_only
+		target_array = controlled_states
+
+		target_root_trigger = {
+			has_tech = parasite_production_efficiency
+			has_war = yes
+		}
+
+		target_trigger = {
+			FROM = { beckon_cluster > 1 }
+		}
+
+		visible = {
+			NOT = { has_country_flag = SRP_ui_hide_growth }
+			has_country_flag = IRS_phase_0_active
+			has_tech = parasite_production_efficiency
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = SRP_spill_ready_tt
+				NOT = { has_country_flag = IRS_spill_cd }
+			}
+			FROM = { is_controlled_by = ROOT }
+		}
+
+		cost = 40
+		fire_only_once = no
+
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|IRS_spill_the_nests" }
+			set_country_flag = { flag = IRS_spill_cd value = 1 days = 60 }
+			if = {
+				limit = { has_tech = nexus_industrial_coordination }
+				custom_effect_tooltip = SRP_spill_three_tt
+			}
+			else = {
+				custom_effect_tooltip = SRP_spill_two_tt
+			}
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_template = "Spilled Brood" } }
+					division_template = {
+						name = "Spilled Brood"
+						is_locked = yes
+						regiments = {
+							rupter_pack = { x = 0 y = 0 }
+							rupter_pack = { x = 0 y = 1 }
+							rupter_pack = { x = 0 y = 2 }
+							rupter_pack = { x = 1 y = 0 }
+							rupter_pack = { x = 1 y = 1 }
+							rupter_pack = { x = 1 y = 2 }
+						}
+					}
+				}
+				FROM = {
+					if = {
+						limit = { ROOT = { has_tech = nexus_industrial_coordination } }
+						create_unit = {
+							division = "division_template = \"Spilled Brood\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+							owner = ROOT
+							count = 3
+						}
+					}
+					else = {
+						create_unit = {
+							division = "division_template = \"Spilled Brood\" start_experience_factor = 0.1 start_equipment_factor = 1.0"
+							owner = ROOT
+							count = 2
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_political_power > 44
+				FROM = {
+					any_neighbor_state = { controller = { has_war_with = ROOT } }
+				}
+			}
+		}
+	}
+}
+
+KNX_county = {
+
+	KNX_strip_city = {
+		icon = GFX_decision_srp_h_feed
+
+		state_target = yes
+		on_map_mode = map_only
+		target_array = controlled_states
+
+		target_root_trigger = {
+			has_tech = biomass_processing
+		}
+
+		target_trigger = {
+			FROM = {
+				industrial_complex > 1
+				NOT = { is_core_of = ROOT }
+			}
+		}
+
+		visible = {
+			has_tech = biomass_processing
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = SRP_strip_city_ready_tt
+				NOT = { has_country_flag = KNX_strip_city_cd }
+			}
+			FROM = { is_controlled_by = ROOT }
+		}
+
+		cost = 15
+		fire_only_once = no
+
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|KNX_strip_city" }
+			set_country_flag = { flag = KNX_strip_city_cd value = 1 days = 30 }
+			hidden_effect = {
+				FROM = {
+					remove_building = { type = industrial_complex level = 2 }
+					add_to_variable = { var = iris_infestation_level value = 10 }
+					clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+					SRP_refresh_infestation_state = yes
+				}
+			}
+			custom_effect_tooltip = KNX_strip_city_tt
+			if = {
+				limit = { has_tech = advanced_biomass_synthesis }
+				add_equipment_to_stockpile = { type = rupter_equipment amount = 400 }
+			}
+			else = {
+				add_equipment_to_stockpile = { type = rupter_equipment amount = 200 }
+			}
+		}
+
+		ai_will_do = {
+			base = 15
+			modifier = { factor = 0 has_political_power < 20 }
+		}
+	}
+
+	KNX_spill_the_nests = {
+		icon = GFX_decision_srp_h_spores
+
+		state_target = yes
+		on_map_mode = map_only
+		target_array = controlled_states
+
+		target_root_trigger = {
+			has_tech = parasite_production_efficiency
+			has_war = yes
+		}
+
+		target_trigger = {
+			FROM = { beckon_cluster > 1 }
+		}
+
+		visible = {
+			has_tech = parasite_production_efficiency
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = SRP_spill_ready_tt
+				NOT = { has_country_flag = KNX_spill_cd }
+			}
+			FROM = { is_controlled_by = ROOT }
+		}
+
+		cost = 40
+		fire_only_once = no
+
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|KNX_spill_the_nests" }
+			set_country_flag = { flag = KNX_spill_cd value = 1 days = 60 }
+			if = {
+				limit = { has_tech = nexus_industrial_coordination }
+				custom_effect_tooltip = SRP_spill_three_tt
+			}
+			else = {
+				custom_effect_tooltip = SRP_spill_two_tt
+			}
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_template = "Spilled Brood" } }
+					division_template = {
+						name = "Spilled Brood"
+						is_locked = yes
+						regiments = {
+							rupter_pack = { x = 0 y = 0 }
+							rupter_pack = { x = 0 y = 1 }
+							rupter_pack = { x = 0 y = 2 }
+							rupter_pack = { x = 1 y = 0 }
+							rupter_pack = { x = 1 y = 1 }
+							rupter_pack = { x = 1 y = 2 }
+						}
+					}
+				}
+				FROM = {
+					if = {
+						limit = { ROOT = { has_tech = nexus_industrial_coordination } }
+						create_unit = {
+							division = "division_template = \"Spilled Brood\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+							owner = ROOT
+							count = 3
+						}
+					}
+					else = {
+						create_unit = {
+							division = "division_template = \"Spilled Brood\" start_experience_factor = 0.1 start_equipment_factor = 1.0"
+							owner = ROOT
+							count = 2
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_political_power > 44
+				FROM = {
+					any_neighbor_state = { controller = { has_war_with = ROOT } }
+				}
+			}
+		}
+	}
+}

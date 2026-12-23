@@ -1,0 +1,82 @@
+LD_briefing_refresh_frames = {
+	if = {
+		limit = { NOT = { has_variable = LD_briefing_tab } }
+		set_variable = { LD_briefing_tab = 1 }
+	}
+	if = {
+		limit = { NOT = { has_variable = LD_briefing_entry } }
+		set_variable = { LD_briefing_entry = 1 }
+	}
+
+	if = { limit = { check_variable = { LD_briefing_tab = 1 } } set_variable = { LD_briefing_tab1_frame = 2 } }
+	else = { set_variable = { LD_briefing_tab1_frame = 1 } }
+	if = { limit = { check_variable = { LD_briefing_tab = 2 } } set_variable = { LD_briefing_tab2_frame = 2 } }
+	else = { set_variable = { LD_briefing_tab2_frame = 1 } }
+	if = { limit = { check_variable = { LD_briefing_tab = 3 } } set_variable = { LD_briefing_tab3_frame = 2 } }
+	else = { set_variable = { LD_briefing_tab3_frame = 1 } }
+
+	if = { limit = { check_variable = { LD_briefing_entry = 1 } } set_variable = { LD_briefing_e1_frame = 2 } }
+	else = { set_variable = { LD_briefing_e1_frame = 1 } }
+	if = { limit = { check_variable = { LD_briefing_entry = 2 } } set_variable = { LD_briefing_e2_frame = 2 } }
+	else = { set_variable = { LD_briefing_e2_frame = 1 } }
+	if = { limit = { check_variable = { LD_briefing_entry = 3 } } set_variable = { LD_briefing_e3_frame = 2 } }
+	else = { set_variable = { LD_briefing_e3_frame = 1 } }
+	if = { limit = { check_variable = { LD_briefing_entry = 4 } } set_variable = { LD_briefing_e4_frame = 2 } }
+	else = { set_variable = { LD_briefing_e4_frame = 1 } }
+
+	if = {
+		limit = { has_country_flag = ow_set_ui_neutral }
+		set_variable = { LD_briefing_accent_frame = 1 }
+	}
+	else_if = {
+		limit = { original_tag = EFH }
+		set_variable = { LD_briefing_accent_frame = 2 }
+	}
+	else_if = {
+		limit = { original_tag = USA }
+		set_variable = { LD_briefing_accent_frame = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				original_tag = IRS
+				original_tag = TET
+			}
+		}
+		set_variable = { LD_briefing_accent_frame = 4 }
+	}
+	else_if = {
+		limit = { original_tag = KNX }
+		set_variable = { LD_briefing_accent_frame = 5 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				original_tag = CHN
+				original_tag = RSF
+				original_tag = ARU
+			}
+		}
+		set_variable = { LD_briefing_accent_frame = 6 }
+	}
+	else_if = {
+		limit = { original_tag = IND }
+		set_variable = { LD_briefing_accent_frame = 7 }
+	}
+	else_if = {
+		limit = { original_tag = SAC }
+		set_variable = { LD_briefing_accent_frame = 8 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				original_tag = JAP
+				original_tag = OCE
+			}
+		}
+		set_variable = { LD_briefing_accent_frame = 9 }
+	}
+	else = {
+		set_variable = { LD_briefing_accent_frame = 1 }
+	}
+}

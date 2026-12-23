@@ -14,7 +14,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_the_council
-		icon = GFX_focus_SAC_the_council
+		icon = GFX_srp_focus_seats
 		x = 10
 		y = 0
 		cost = 5
@@ -27,7 +27,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_common_tariff
-		icon = GFX_focus_SAC_common_tariff
+		icon = GFX_srp_focus_freight
 		relative_position_id = SAC_the_council
 		x = -8
 		y = 1
@@ -53,7 +53,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_neutral_in_law
-		icon = GFX_focus_SAC_neutral_in_law
+		icon = GFX_srp_focus_stable
 		relative_position_id = SAC_common_tariff
 		x = 0
 		y = 1
@@ -81,7 +81,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_resettle_the_north
-		icon = GFX_focus_SAC_resettle_the_north
+		icon = GFX_srp_focus_evacuate
 		relative_position_id = SAC_neutral_in_law
 		x = 0
 		y = 1
@@ -99,7 +99,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_amazon_working_group
-		icon = GFX_focus_SAC_amazon_working_group
+		icon = GFX_srp_focus_jungle
 		relative_position_id = SAC_the_council
 		x = -3
 		y = 1
@@ -122,7 +122,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_operacao_rocado
-		icon = GFX_focus_SAC_operacao_rocado
+		icon = GFX_srp_focus_fire
 		relative_position_id = SAC_amazon_working_group
 		x = 0
 		y = 1
@@ -144,7 +144,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_paid_crews
-		icon = GFX_focus_SAC_paid_crews
+		icon = GFX_srp_focus_funds
 		relative_position_id = SAC_operacao_rocado
 		x = -2
 		y = 1
@@ -159,7 +159,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_jungle_warfare_centre
-		icon = GFX_focus_SAC_jungle_warfare_centre
+		icon = GFX_srp_focus_jungle
 		relative_position_id = SAC_operacao_rocado
 		x = 2
 		y = 1
@@ -167,9 +167,9 @@ focus_tree = {
 		prerequisite = { focus = SAC_operacao_rocado }
 		completion_reward = {
 			army_experience = 20
-			add_tech_bonus = {
+			add_doctrine_cost_reduction = {
 				name = SAC_jungle_warfare_centre
-				bonus = 0.5
+				cost_reduction = 0.5
 				uses = 1
 				category = land_doctrine
 			}
@@ -178,7 +178,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_dry_season_burns
-		icon = GFX_focus_SAC_dry_season_burns
+		icon = GFX_srp_focus_fire
 		relative_position_id = SAC_paid_crews
 		x = 0
 		y = 1
@@ -201,7 +201,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_forward_clearing_belt
-		icon = GFX_focus_SAC_forward_clearing_belt
+		icon = GFX_srp_focus_cordon
 		relative_position_id = SAC_operacao_rocado
 		x = 0
 		y = 3
@@ -228,7 +228,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_flex_fuel
-		icon = GFX_focus_SAC_flex_fuel
+		icon = GFX_srp_focus_fuel
 		relative_position_id = SAC_the_council
 		x = 2
 		y = 1
@@ -241,7 +241,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_food_stays_home
-		icon = GFX_focus_SAC_food_stays_home
+		icon = GFX_srp_focus_harvest
 		relative_position_id = SAC_flex_fuel
 		x = 0
 		y = 1
@@ -261,7 +261,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_fertiliser_rationing
-		icon = GFX_focus_SAC_fertiliser_rationing
+		icon = GFX_srp_focus_ration
 		relative_position_id = SAC_food_stays_home
 		x = 0
 		y = 1
@@ -281,7 +281,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_iguacu_grid
-		icon = GFX_focus_SAC_iguacu_grid
+		icon = GFX_srp_focus_dam
 		relative_position_id = SAC_fertiliser_rationing
 		x = 0
 		y = 1
@@ -313,7 +313,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_ha_do_brasil
-		icon = GFX_focus_SAC_ha_do_brasil
+		icon = GFX_srp_focus_company
 		relative_position_id = SAC_the_council
 		x = 6
 		y = 1
@@ -332,7 +332,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_resende_fuel_plant
-		icon = GFX_focus_SAC_resende_fuel_plant
+		icon = GFX_srp_focus_cooling
 		relative_position_id = SAC_ha_do_brasil
 		x = 0
 		y = 1
@@ -345,7 +345,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_caetite_mine
-		icon = GFX_focus_SAC_caetite_mine
+		icon = GFX_srp_focus_mining
 		relative_position_id = SAC_resende_fuel_plant
 		x = 0
 		y = 1
@@ -358,7 +358,7 @@ focus_tree = {
 
 	focus = {
 		id = SAC_count_the_ponds
-		icon = GFX_focus_SAC_count_the_ponds
+		icon = GFX_srp_focus_intel
 		relative_position_id = SAC_caetite_mine
 		x = 0
 		y = 1

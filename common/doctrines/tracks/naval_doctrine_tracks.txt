@@ -49,3 +49,31 @@ submarines = {
 		}
 	}
 }
+
+
+parasite_shoals = {
+	name = DOCTRINE_TRACK_PARASITE_SHOALS
+	background = "GFX_doctrine_bg_parasite_shoals"
+	icon = "GFX_doctrine_milestone_parasite_shoals"
+	icon_frame = "GFX_doctrine_decor_naval"
+	mastery = {
+		multiplier = 3.0
+		equipment = {
+			submarine
+		}
+	}
+}
+
+parasite_landings = {
+	name = DOCTRINE_TRACK_PARASITE_LANDINGS
+	background = "GFX_doctrine_bg_parasite_landings"
+	icon = "GFX_doctrine_milestone_parasite_landings"
+	icon_frame = "GFX_doctrine_decor_naval"
+	mastery = {
+		multiplier = 2.0
+		equipment = {
+			submarine
+			capital_ship
+		}
+	}
+}

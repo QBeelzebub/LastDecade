@@ -1,0 +1,38 @@
+
+SRP_human_starting_doctrines = {
+	EFH = { set_grand_doctrine = ld_combined_arms_maneuver }
+	USA = { set_grand_doctrine = ld_precision_strike_group }
+	CHN = { set_grand_doctrine = ld_precision_strike_group }
+	RSF = { set_grand_doctrine = ld_combined_arms_maneuver }
+	JAP = { set_grand_doctrine = ld_last_urban_network }
+	IND = { set_grand_doctrine = ld_combined_arms_maneuver }
+	ARU = { set_grand_doctrine = ld_combined_arms_maneuver }
+	AFR = { set_grand_doctrine = ld_last_urban_network }
+}
+
+SRP_hive_starting_doctrine = {
+	if = {
+		limit = { NOT = { has_country_flag = srp_hive_doctrine_given } }
+		set_country_flag = srp_hive_doctrine_given
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = IRS_archetype_tromos
+					has_country_flag = IRS_archetype_telotic
+					original_tag = KNX
+				}
+			}
+			set_grand_doctrine = ld_parasite_few
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = IRS_archetype_vitreous
+					has_country_flag = IRS_archetype_adaptive
+				}
+			}
+			set_grand_doctrine = ld_parasite_network
+		}
+		else = { set_grand_doctrine = ld_parasite_tide }
+	}
+}

@@ -1,0 +1,108 @@
+SRP_cyber_operations = {
+
+	SRP_cyber_blackout = {
+		icon = GFX_decision_srp_severed
+		target_trigger = {
+			FROM = { exists = yes }
+			SRP_cyber_target = yes
+		}
+		visible = { has_tech = srp_cyber_1 }
+		cost = 40
+		days_re_enable = 180
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|SRP_cyber_blackout" }
+			if = {
+				limit = { FROM = { has_tech = srp_cyber_2 } }
+				FROM = { add_timed_idea = { idea = srp_grid_blackout days = 30 } }
+			}
+			else = {
+				FROM = { add_timed_idea = { idea = srp_grid_blackout days = 60 } }
+			}
+			FROM = { country_event = { id = srp_cyber.1 hours = 6 random_hours = 12 } }
+		}
+		ai_will_do = {
+			base = 4
+			modifier = { factor = 0 has_political_power < 45 }
+			modifier = {
+				factor = 12
+				OR = {
+					AND = { original_tag = EFH FROM = { original_tag = USA } }
+					AND = { original_tag = USA FROM = { original_tag = EFH } }
+				}
+			}
+		}
+	}
+
+	SRP_cyber_theft = {
+		icon = GFX_decision_srp_steal
+		target_trigger = {
+			FROM = { exists = yes }
+			SRP_cyber_target = yes
+		}
+		visible = { has_tech = srp_cyber_2 }
+		cost = 60
+		days_re_enable = 270
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|SRP_cyber_theft" }
+			add_tech_bonus = {
+				name = SRP_cyber_theft
+				bonus = 0.5
+				uses = 1
+				category = srp_land_tech
+				category = srp_air_tech
+				category = srp_industry_tech
+				category = srp_electronics_tech
+			}
+			custom_effect_tooltip = SRP_cyber_theft_tt
+			hidden_effect = {
+				random = {
+					chance = 40
+					FROM = { country_event = { id = srp_cyber.2 days = 3 random_days = 10 } }
+				}
+			}
+		}
+		ai_will_do = {
+			base = 3
+			modifier = { factor = 0 has_political_power < 65 }
+			modifier = {
+				factor = 12
+				OR = {
+					AND = { original_tag = EFH FROM = { original_tag = USA } }
+					AND = { original_tag = USA FROM = { original_tag = EFH } }
+				}
+			}
+		}
+	}
+
+	SRP_cyber_blind = {
+		icon = GFX_decision_srp_radar
+		target_trigger = {
+			FROM = { exists = yes }
+			SRP_cyber_target = yes
+		}
+		visible = { has_tech = srp_cyber_4 }
+		cost = 60
+		days_re_enable = 240
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|SRP_cyber_blind" }
+			if = {
+				limit = { FROM = { has_tech = srp_cyber_2 } }
+				FROM = { add_timed_idea = { idea = srp_networks_blind days = 30 } }
+			}
+			else = {
+				FROM = { add_timed_idea = { idea = srp_networks_blind days = 60 } }
+			}
+		}
+		ai_will_do = {
+			base = 4
+			modifier = { factor = 0 has_political_power < 65 }
+			modifier = {
+				factor = 12
+				OR = {
+					AND = { original_tag = EFH FROM = { original_tag = USA } }
+					AND = { original_tag = USA FROM = { original_tag = EFH } }
+				}
+			}
+		}
+	}
+}

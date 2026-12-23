@@ -1,0 +1,114 @@
+
+
+SRP_pp_on_what_matters = {
+	enable = { always = yes }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = pp_spend_amount  id = idea      value = 100 }
+	ai_strategy = { type = pp_spend_amount  id = decision  value = 100 }
+}
+
+SRP_recruit_land_scientist = {
+	enable = {
+		any_controlled_state = { land_facility > 0 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = recruit_scientist  id = specialization_land  value = 100 }
+}
+
+SRP_recruit_naval_scientist = {
+	enable = {
+		any_controlled_state = { naval_facility > 0 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = recruit_scientist  id = specialization_naval  value = 100 }
+}
+
+SRP_recruit_air_scientist = {
+	enable = {
+		any_controlled_state = { air_facility > 0 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = recruit_scientist  id = specialization_air  value = 100 }
+}
+
+SRP_recruit_nuclear_scientist = {
+	enable = {
+		any_controlled_state = { nuclear_facility > 0 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = recruit_scientist  id = specialization_nuclear  value = 100 }
+}
+
+SRP_build_land_facility = {
+	allowed = { NOT = { OR = { original_tag = KNX original_tag = TET } } }
+	enable = {
+		num_of_civilian_factories > 25
+		num_of_military_factories > 15
+		NOT = { any_controlled_state = { land_facility > 0 } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = build_building  id = land_facility  value = 10 }
+}
+
+SRP_build_air_facility = {
+	allowed = { NOT = { OR = { original_tag = KNX original_tag = TET } } }
+	enable = {
+		num_of_civilian_factories > 25
+		num_of_military_factories > 15
+		NOT = { any_controlled_state = { air_facility > 0 } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = build_building  id = air_facility  value = 10 }
+}
+
+SRP_build_naval_facility = {
+	allowed = { NOT = { OR = { original_tag = KNX original_tag = TET original_tag = IRS } } }
+	enable = {
+		num_of_civilian_factories > 25
+		num_of_military_factories > 20
+		num_of_naval_factories > 5
+		NOT = { any_controlled_state = { naval_facility > 0 } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = build_building  id = naval_facility  value = 10 }
+}
+
+SRP_faction_jobs = {
+	enable = { is_in_faction = yes }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = become_head_of_crypto          value = 2 }
+	ai_strategy = { type = become_head_of_operations      value = 2 }
+	ai_strategy = { type = become_head_of_counter_intel   value = 2 }
+	ai_strategy = { type = spent_faction_initiative_priority  id = unlock_faction_commander  value = 2 }
+	ai_strategy = { type = spent_faction_initiative_priority  id = program                   value = 5 }
+	ai_strategy = { type = spent_faction_initiative_priority  id = unlock_doctrine_sharing   value = 10 }
+}
+
+SRP_faction_spymaster = {
+	enable = { is_in_faction = yes is_major = yes }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = become_spymaster  value = 30 }
+}
+
+SRP_do_not_sell_the_war = {
+	enable = { has_war = yes }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_market_for_sale_threshold  id = infantry   value = 20000 }
+	ai_strategy = { type = equipment_market_for_sale_threshold  id = support    value = 6000 }
+	ai_strategy = { type = equipment_market_for_sale_threshold  id = artillery  value = 1000 }
+	ai_strategy = { type = equipment_market_for_sale_threshold  id = fighter    value = 200 }
+	ai_strategy = { type = equipment_market_for_sale_threshold  id = motorized  value = 1000 }
+	ai_strategy = { type = equipment_market_for_sale_threshold  id = train      value = 50 }
+	ai_strategy = { type = equipment_market_for_sale_threshold  id = convoy     value = 50 }
+}

@@ -1,0 +1,536 @@
+
+add_namespace = ldarr
+
+country_event = {
+	id = ldarr.1
+	title = ldarr.1.t
+	desc = {
+		trigger = {
+			check_variable = { global.LDA_arrivals_m > 2.99 }
+		}
+		text = ldarr.1.d_many
+	}
+	desc = {
+		trigger = {
+			check_variable = { global.LDA_arrivals_m < 3 }
+		}
+		text = ldarr.1.d_few
+	}
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.1.a
+		ai_chance = { base = 45 }
+		add_political_power = -75
+		hidden_effect = { srp_law_srp_dp_vetted_force = yes }
+		custom_effect_tooltip = LDA_law_vetted_tt
+		set_country_flag = LDA_arr_vetted
+		hidden_effect = { country_event = { id = ldarr.2 days = 60 } }
+	}
+
+	option = {
+		name = ldarr.1.b
+		ai_chance = { base = 20 }
+		add_manpower = 100000
+		add_stability = -0.03
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		hidden_effect = { srp_law_srp_dp_open_force = yes }
+		custom_effect_tooltip = LDA_law_open_tt
+		hidden_effect = { EFH_party_social_green_campaign_effect = yes }
+		custom_effect_tooltip = LDA_party_social_green_tt
+		set_country_flag = LDA_arr_open
+		hidden_effect = { country_event = { id = ldarr.2 days = 60 } }
+	}
+
+	option = {
+		name = ldarr.1.c
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		hidden_effect = { srp_law_srp_dp_camps_force = yes }
+		custom_effect_tooltip = LDA_law_camps_tt
+		add_timed_idea = { idea = LDA_ships_at_anchor days = 180 }
+		set_country_flag = LDA_arr_anchor
+		hidden_effect = { country_event = { id = ldarr.2 days = 60 } }
+	}
+
+	option = {
+		name = ldarr.1.e
+		ai_chance = { base = 15 }
+		add_stability = -0.04
+		custom_effect_tooltip = LD_life_panic_down_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		hidden_effect = { srp_law_srp_dp_closed_force = yes }
+		custom_effect_tooltip = LDA_law_closed_tt
+		hidden_effect = { EFH_party_sovereigntist_campaign_effect = yes }
+		custom_effect_tooltip = LDA_party_sovereigntist_tt
+		AFR = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_closed_ports
+			}
+		}
+		set_country_flag = LDA_arr_turned
+		hidden_effect = { country_event = { id = ldarr.2 days = 60 } }
+	}
+}
+
+country_event = {
+	id = ldarr.2
+	title = ldarr.2.t
+	desc = {
+		trigger = {
+			has_country_flag = LDA_arr_vetted
+		}
+		text = ldarr.2.d_vetted
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDA_arr_open
+		}
+		text = ldarr.2.d_open
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDA_arr_anchor
+		}
+		text = ldarr.2.d_anchor
+	}
+	desc = {
+		trigger = {
+			has_country_flag = LDA_arr_turned
+		}
+		text = ldarr.2.d_turned
+	}
+	picture = GFX_report_event_ow_quarantine
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.2.a
+		trigger = {
+			has_country_flag = LDA_arr_vetted
+		}
+		ai_chance = { base = 55 }
+		add_political_power = -75
+		add_manpower = 60000
+		hidden_effect = { country_event = { id = ldarr.3 days = 90 } }
+	}
+
+	option = {
+		name = ldarr.2.b
+		trigger = {
+			has_country_flag = LDA_arr_vetted
+		}
+		ai_chance = { base = 45 }
+		add_manpower = 120000
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		hidden_effect = { country_event = { id = ldarr.3 days = 90 } }
+	}
+
+	option = {
+		name = ldarr.2.c
+		trigger = {
+			has_country_flag = LDA_arr_open
+		}
+		ai_chance = { base = 55 }
+		add_timed_idea = { idea = LDA_closed_city days = 120 }
+		custom_effect_tooltip = LD_life_panic_down_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		hidden_effect = { country_event = { id = ldarr.3 days = 90 } }
+	}
+
+	option = {
+		name = ldarr.2.e
+		trigger = {
+			has_country_flag = LDA_arr_open
+		}
+		ai_chance = { base = 45 }
+		add_political_power = 25
+		custom_effect_tooltip = LD_life_panic_up_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		set_country_flag = LDA_city_stayed_open
+		hidden_effect = { country_event = { id = ldarr.3 days = 90 } }
+	}
+
+	option = {
+		name = ldarr.2.f
+		trigger = {
+			has_country_flag = LDA_arr_anchor
+		}
+		ai_chance = { base = 60 }
+		remove_ideas = LDA_ships_at_anchor
+		add_manpower = 60000
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		hidden_effect = { country_event = { id = ldarr.3 days = 90 } }
+	}
+
+	option = {
+		name = ldarr.2.g
+		trigger = {
+			has_country_flag = LDA_arr_anchor
+		}
+		ai_chance = { base = 40 }
+		add_stability = -0.04
+		add_political_power = -25
+		hidden_effect = { country_event = { id = ldarr.3 days = 90 } }
+	}
+
+	option = {
+		name = ldarr.2.h
+		trigger = {
+			has_country_flag = LDA_arr_turned
+		}
+		ai_chance = { base = 50 }
+		add_stability = 0.02
+		add_political_power = -100
+		add_manpower = 40000
+	}
+
+	option = {
+		name = ldarr.2.i
+		trigger = {
+			has_country_flag = LDA_arr_turned
+		}
+		ai_chance = { base = 50 }
+		add_war_support = -0.05
+		hidden_effect = { EFH_party_sovereigntist_campaign_effect = yes }
+		custom_effect_tooltip = LDA_party_sovereigntist_tt
+	}
+}
+
+country_event = {
+	id = ldarr.3
+	title = ldarr.3.t
+	desc = {
+		trigger = {
+			has_country_flag = LDA_city_stayed_open
+		}
+		text = ldarr.3.d_fever
+	}
+	desc = {
+		trigger = {
+			NOT = { has_country_flag = LDA_city_stayed_open }
+		}
+		text = ldarr.3.d
+	}
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.3.a
+		ai_chance = { base = 40 }
+		add_political_power = -75
+		add_stability = -0.02
+		EFH_bop_low_ef_effect = yes
+		set_country_flag = LDA_borders_open
+		hidden_effect = { country_event = { id = ldarr.4 days = 180 } }
+	}
+
+	option = {
+		name = ldarr.3.b
+		ai_chance = { base = 30 }
+		add_timed_idea = { idea = LDA_inner_borders days = 180 }
+		custom_effect_tooltip = LD_life_panic_down_20_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -20 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+		hidden_effect = { EFH_party_sovereigntist_campaign_effect = yes }
+		custom_effect_tooltip = LDA_party_sovereigntist_tt
+		hidden_effect = { country_event = { id = ldarr.4 days = 180 } }
+	}
+
+	option = {
+		name = ldarr.3.c
+		ai_chance = { base = 30 }
+		add_political_power = -125
+		add_stability = 0.02
+		set_country_flag = LDA_borders_open
+		hidden_effect = { country_event = { id = ldarr.4 days = 180 } }
+	}
+}
+
+country_event = {
+	id = ldarr.4
+	title = ldarr.4.t
+	desc = {
+		trigger = {
+			has_country_flag = LDA_borders_open
+		}
+		text = ldarr.4.d
+	}
+	desc = {
+		trigger = {
+			NOT = { has_country_flag = LDA_borders_open }
+		}
+		text = ldarr.4.d_gates
+	}
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.4.a
+		ai_chance = { base = 45 }
+		add_political_power = -50
+		add_stability = 0.04
+		hidden_effect = { EFH_party_social_green_campaign_effect = yes }
+		custom_effect_tooltip = LDA_party_social_green_tt
+	}
+
+	option = {
+		name = ldarr.4.b
+		ai_chance = { base = 30 }
+		add_timed_idea = { idea = LDA_night_shift days = 365 }
+	}
+
+	option = {
+		name = ldarr.4.c
+		ai_chance = { base = 25 }
+		add_manpower = 150000
+		add_stability = -0.02
+	}
+}
+
+country_event = {
+	id = ldarr.5
+	title = ldarr.5.t
+	desc = {
+		trigger = {
+			has_country_flag = LDA_arr_turned
+		}
+		text = ldarr.5.d_turned
+	}
+	desc = {
+		trigger = {
+			NOT = { has_country_flag = LDA_arr_turned }
+		}
+		text = ldarr.5.d
+	}
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.5.a
+		ai_chance = { base = 50 }
+		add_political_power = -50
+		add_manpower = 80000
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_took_java
+			}
+		}
+	}
+
+	option = {
+		name = ldarr.5.b
+		ai_chance = { base = 30 }
+		add_equipment_to_stockpile = { type = convoy_1 amount = -100 }
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_sent_ships
+			}
+		}
+	}
+
+	option = {
+		name = ldarr.5.c
+		ai_chance = { base = 20 }
+		add_political_power = 25
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_no_places
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ldarr.11
+	title = ldarr.11.t
+	desc = {
+		trigger = {
+			CHN = { has_country_flag = CHN_efh_aligned }
+		}
+		text = ldarr.11.d_partner
+	}
+	desc = {
+		trigger = {
+			NOT = { CHN = { has_country_flag = CHN_efh_aligned } }
+		}
+		text = ldarr.11.d
+	}
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.11.a
+		trigger = {
+			422 = { is_owned_by = ROOT is_controlled_by = ROOT }
+		}
+		ai_chance = { base = 40 }
+		add_political_power = -40
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_sent_ships
+			}
+		}
+		CHN = { add_manpower = 30000 }
+	}
+
+	option = {
+		name = ldarr.11.b
+		ai_chance = { base = 40 }
+		army_experience = 20
+		navy_experience = 10
+	}
+
+	option = {
+		name = ldarr.11.c
+		ai_chance = { base = 20 }
+		add_political_power = 15
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_condolences
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ldarr.21
+	title = ldarr.21.t
+	desc = {
+		trigger = {
+			CHN = { has_country_flag = CHN_usa_aligned }
+		}
+		text = ldarr.21.d_partner
+	}
+	desc = {
+		trigger = {
+			CHN = { has_country_flag = CHN_efh_aligned }
+		}
+		text = ldarr.21.d_pact
+	}
+	desc = {
+		trigger = {
+			CHN = {
+				NOT = { has_country_flag = CHN_usa_aligned }
+				NOT = { has_country_flag = CHN_efh_aligned }
+			}
+		}
+		text = ldarr.21.d
+	}
+	picture = GFX_report_event_ow_america
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.21.a
+		ai_chance = { base = 40 }
+		add_political_power = -40
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_sent_rifles
+			}
+		}
+		CHN = { add_war_support = 0.03 army_experience = 15 }
+	}
+
+	option = {
+		name = ldarr.21.b
+		ai_chance = { base = 40 }
+		navy_experience = 25
+		add_war_support = 0.02
+	}
+
+	option = {
+		name = ldarr.21.c
+		ai_chance = { base = 20 }
+		add_political_power = 40
+		add_stability = 0.02
+		CHN = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_no_places
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ldarr.22
+	title = ldarr.22.t
+	desc = ldarr.22.d
+	picture = GFX_report_event_ow_new_york
+	is_triggered_only = yes
+
+	option = {
+		name = ldarr.22.a
+		ai_chance = { base = 45 }
+		add_political_power = 50
+		add_stability = 0.02
+	}
+
+	option = {
+		name = ldarr.22.b
+		ai_chance = { base = 25 }
+		add_manpower = 100000
+		add_stability = -0.03
+		AFR = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_took_people
+			}
+		}
+	}
+
+	option = {
+		name = ldarr.22.c
+		ai_chance = { base = 30 }
+		add_war_support = 0.04
+		EFH = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = LDA_mocked_ports
+			}
+		}
+	}
+}

@@ -1,6 +1,6 @@
 IRS_hive = {
 	manifest_overlord_wake = {
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_decision_srp_h_signal
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_growth }
@@ -38,7 +38,7 @@ IRS_hive = {
 	}
 
 	manifest_dreadnaut_wake = {
-		icon = GFX_decision_generic_air
+		icon = GFX_decision_srp_h_drive
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_growth }

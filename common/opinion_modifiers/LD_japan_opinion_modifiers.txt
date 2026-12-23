@@ -1,0 +1,32 @@
+opinion_modifiers = {
+	LDJ_same_table = {
+		value = 10
+		decay = 1
+	}
+	LDJ_first_seat = {
+		value = 15
+		decay = 1
+	}
+	LDJ_second_seat = {
+		value = -15
+		decay = 1
+	}
+	LDJ_lent_docks = {
+		value = 30
+	}
+	LDJ_charged_for_docks = {
+		value = 5
+		decay = 1
+	}
+	LDJ_docks_full = {
+		value = -15
+		decay = 1
+	}
+	LDJ_took_families = {
+		value = 25
+	}
+	LDJ_closed_ferry = {
+		value = -20
+		decay = 1
+	}
+}

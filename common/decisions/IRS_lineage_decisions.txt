@@ -1,0 +1,158 @@
+IRS_hive = {
+
+	IRS_vitreous_give_way = {
+		icon = GFX_decision_srp_h_land
+
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+
+		target_root_trigger = {
+			tag = IRS
+			has_completed_focus = IRS_vitreous_auto_7
+			has_war = yes
+		}
+		target_trigger = {
+			FROM = {
+				controller = { has_war_with = ROOT }
+				any_neighbor_state = { is_controlled_by = ROOT }
+				NOT = { has_dynamic_modifier = { modifier = srp_hollow_ground } }
+			}
+		}
+		visible = { has_completed_focus = IRS_vitreous_auto_7 }
+		available = {
+			check_variable = { IRS_evolution_points > 59 }
+			NOT = { has_country_flag = IRS_vitreous_give_way_cooldown }
+		}
+		cancel_trigger = { FROM = { NOT = { controller = { has_war_with = ROOT } } } }
+
+		cost = 0
+		fire_only_once = no
+		days_remove = 7
+
+		complete_effect = {
+			custom_effect_tooltip = IRS_ep_cost_60_tt
+			add_to_variable = { IRS_evolution_points = -60 }
+			if = {
+				limit = { has_completed_focus = IRS_vitreous_auto_8 }
+				set_country_flag = { flag = IRS_vitreous_give_way_cooldown value = 1 days = 45 }
+			}
+			else = { set_country_flag = { flag = IRS_vitreous_give_way_cooldown value = 1 days = 90 } }
+		}
+		remove_effect = {
+			FROM = {
+				add_dynamic_modifier = { modifier = srp_hollow_ground days = 90 }
+				if = {
+					limit = { infrastructure > 0 }
+					damage_building = { type = infrastructure damage = 2 repair_speed_modifier = -0.5 }
+				}
+				add_to_variable = { var = iris_infestation_level value = 15 }
+				clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+				SRP_refresh_infestation_state = yes
+				if = {
+					limit = { controller = { is_ai = no } }
+					save_event_target_as = IRS_lineage_hit_state
+					controller = { country_event = { id = irs_lineage.21 } }
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 30
+				OR = {
+					AND = {
+						has_country_flag = IRS_phase_3_active
+						check_variable = { IRS_evolution_points > 199 }
+					}
+					check_variable = { IRS_evolution_points > 859 }
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = { any_neighbor_state = { is_controlled_by = ROOT beckon_cluster > 0 } }
+			}
+		}
+	}
+
+	IRS_tromos_take_apart = {
+		icon = GFX_decision_srp_h_broken
+
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+
+		target_root_trigger = {
+			tag = IRS
+			has_completed_focus = IRS_tromos_auto_7
+			has_war = yes
+		}
+		target_trigger = {
+			FROM = {
+				controller = { has_war_with = ROOT }
+				any_neighbor_state = { is_controlled_by = ROOT }
+			}
+		}
+		visible = { has_completed_focus = IRS_tromos_auto_7 }
+		available = {
+			check_variable = { IRS_evolution_points > 59 }
+			NOT = { has_country_flag = IRS_tromos_take_apart_cooldown }
+		}
+		cancel_trigger = { FROM = { NOT = { controller = { has_war_with = ROOT } } } }
+
+		cost = 0
+		fire_only_once = no
+		days_remove = 7
+
+		complete_effect = {
+			custom_effect_tooltip = IRS_ep_cost_60_tt
+			add_to_variable = { IRS_evolution_points = -60 }
+			if = {
+				limit = { has_completed_focus = IRS_tromos_auto_8 }
+				set_country_flag = { flag = IRS_tromos_take_apart_cooldown value = 1 days = 45 }
+			}
+			else = { set_country_flag = { flag = IRS_tromos_take_apart_cooldown value = 1 days = 90 } }
+		}
+		remove_effect = {
+			FROM = {
+				if = {
+					limit = { bunker > 0 }
+					damage_building = { type = bunker damage = 10 }
+				}
+				if = {
+					limit = { coastal_bunker > 0 }
+					damage_building = { type = coastal_bunker damage = 10 }
+				}
+				if = {
+					limit = { air_base > 0 }
+					damage_building = { type = air_base damage = 2 }
+				}
+				if = {
+					limit = { arms_factory > 0 }
+					damage_building = { type = arms_factory damage = 1 }
+				}
+				if = {
+					limit = { controller = { is_ai = no } }
+					save_event_target_as = IRS_lineage_hit_state
+					controller = { country_event = { id = irs_lineage.22 } }
+				}
+			}
+			add_timed_idea = { idea = IRS_tromos_open_ground days = 45 }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 30
+				OR = {
+					AND = {
+						has_country_flag = IRS_phase_3_active
+						check_variable = { IRS_evolution_points > 199 }
+					}
+					check_variable = { IRS_evolution_points > 859 }
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = { any_neighbor_state = { is_controlled_by = ROOT beckon_cluster > 0 } }
+			}
+		}
+	}
+}

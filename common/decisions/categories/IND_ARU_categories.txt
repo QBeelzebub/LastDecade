@@ -1,9 +1,11 @@
 IND_affairs = {
-	icon = generic_industry
+	icon = GFX_decision_category_srp_india
+	visible_when_empty = no
 	allowed = { original_tag = IND }
 }
 
 ARU_affairs = {
-	icon = generic_industry
+	icon = GFX_decision_category_srp_seats
+	visible_when_empty = no
 	allowed = { original_tag = ARU }
 }

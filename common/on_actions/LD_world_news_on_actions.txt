@@ -12,4 +12,44 @@ on_actions = {
 			LD_world_news_tick_effect = yes
 		}
 	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					is_full_parasite = yes
+					FROM = { NOT = { is_full_parasite = yes } }
+					FROM.FROM = { is_on_continent = europe }
+				}
+				if = {
+					limit = {
+						FROM.FROM = { state = 160 }
+						NOT = { has_global_flag = ldnews_venice }
+					}
+					set_global_flag = ldnews_venice
+					if = {
+						limit = { NOT = { has_global_flag = LD_european_city_lost } }
+						set_global_flag = ldnews_venice_first
+					}
+					log = "LDNEWS ldnews.21 fired from [This.GetTag], [GetDateText]"
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|venice" }
+					news_event = { id = ldnews.21 hours = 12 }
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = LD_european_city_lost }
+						FROM.FROM = {
+							OR = {
+								has_state_category = large_city
+								has_state_category = metropolis
+								has_state_category = megalopolis
+								has_state_category = srp_megaregion
+							}
+						}
+					}
+					set_global_flag = LD_european_city_lost
+				}
+			}
+		}
+	}
 }

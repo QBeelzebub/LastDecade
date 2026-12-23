@@ -3,11 +3,13 @@ SRP_western_alliance_template = {
 	name = SRP_western_alliance_name
 	manifest = SRP_manifest_western_alliance
 	can_leader_join_other_factions = no
-	icon = GFX_faction_logo_generic_17
+	icon = GFX_faction_logo_ld_alliance
 	visible = { always = no }
 
 	goals = {
 		SRP_goal_wa_hemisphere
+		faction_goal_unlock_research
+		faction_goal_unlock_military
 		SRP_goal_wa_arsenal
 		SRP_goal_wa_break_efh
 	}
@@ -21,11 +23,13 @@ SRP_european_pact_template = {
 	name = SRP_european_pact_name
 	manifest = SRP_manifest_european_pact
 	can_leader_join_other_factions = no
-	icon = GFX_faction_logo_generic_13
+	icon = GFX_faction_logo_ld_pact
 	visible = { always = no }
 
 	goals = {
 		SRP_goal_ep_anti_parasite_front
+		faction_goal_unlock_research
+		faction_goal_unlock_military
 		SRP_goal_ep_war_industry
 		SRP_goal_ep_outlast_america
 		SRP_goal_ep_exploit_parasites
@@ -40,7 +44,7 @@ SRP_parasite_hive_template = {
 	name = SRP_parasite_hive_name
 	manifest = SRP_manifest_parasite_hive
 	can_leader_join_other_factions = no
-	icon = GFX_faction_logo_generic_15
+	icon = GFX_faction_logo_ld_hive
 	visible = { always = no }
 
 	goals = {

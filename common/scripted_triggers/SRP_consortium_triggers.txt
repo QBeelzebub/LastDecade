@@ -1,0 +1,76 @@
+
+SRP_consortium_eligible = {
+	exists = yes
+	OR = {
+		NOT = { is_full_parasite = yes }
+		original_tag = KNX
+	}
+}
+
+SRP_consortium_iris_war = {
+	any_enemy_country = {
+		OR = {
+			original_tag = IRS
+			is_puppet_of = IRS
+		}
+	}
+}
+
+SRP_consortium_frontline = {
+	OR = {
+		SRP_consortium_iris_war = yes
+		AND = {
+			NOT = { is_full_parasite = yes }
+			any_controlled_state = { check_variable = { iris_infestation_level > 24 } }
+		}
+	}
+}
+
+SRP_consortium_knox_with_efh = {
+	OR = {
+		has_country_flag = KNX_efh_strategic_partner
+		is_in_faction_with = EFH
+	}
+}
+
+SRP_consortium_knox_with_usa = {
+	is_in_faction_with = USA
+}
+
+SRP_consortium_blocked = {
+	OR = {
+		any_enemy_country = { has_country_flag = SRP_consortium_member }
+		AND = {
+			original_tag = USA
+			any_country = {
+				original_tag = KNX
+				has_country_flag = SRP_consortium_member
+				SRP_consortium_knox_with_efh = yes
+			}
+		}
+		AND = {
+			original_tag = EFH
+			any_country = {
+				original_tag = KNX
+				has_country_flag = SRP_consortium_member
+				SRP_consortium_knox_with_usa = yes
+			}
+		}
+		AND = {
+			original_tag = KNX
+			SRP_consortium_knox_with_efh = yes
+			any_country = {
+				original_tag = USA
+				has_country_flag = SRP_consortium_member
+			}
+		}
+		AND = {
+			original_tag = KNX
+			SRP_consortium_knox_with_usa = yes
+			any_country = {
+				original_tag = EFH
+				has_country_flag = SRP_consortium_member
+			}
+		}
+	}
+}

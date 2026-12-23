@@ -1,0 +1,190 @@
+
+OCE_coast_monthly = {
+	every_owned_state = {
+		limit = {
+			has_state_flag = OCE_shore_growth
+			NOT = { beckon_cluster > 0 }
+		}
+		OCE_stop_growth = yes
+	}
+	if = {
+		limit = { OCE_southern_winter = yes }
+		every_owned_state = {
+			limit = { has_state_flag = OCE_shore_growth }
+			add_to_variable = { var = iris_infestation_level value = -8 }
+			clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+			SRP_refresh_infestation_state = yes
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = OCE_growth_found
+			any_owned_state = {
+				is_controlled_by = ROOT
+				OCE_is_growing_shore = yes
+				NOT = { has_state_flag = OCE_shore_growth }
+			}
+		}
+		set_temp_variable = { oce_chance = 35 }
+		if = {
+			limit = { has_country_flag = OCE_coast_watch }
+			add_to_temp_variable = { oce_chance = -10 }
+		}
+		if = {
+			limit = { has_country_flag = OCE_harbour_open }
+			add_to_temp_variable = { oce_chance = 10 }
+		}
+		if = {
+			limit = { has_country_flag = OCE_north_closed }
+			add_to_temp_variable = { oce_chance = -10 }
+		}
+		set_temp_variable_to_random = {
+			var = oce_roll
+			min = 0
+			max = 100
+			integer = yes
+		}
+		if = {
+			limit = { check_variable = { oce_roll < oce_chance } }
+			random_owned_state = {
+				limit = {
+					is_controlled_by = ROOT
+					OCE_is_growing_shore = yes
+					NOT = { has_state_flag = OCE_shore_growth }
+				}
+				OCE_start_growth = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IRS
+			any_owned_state = {
+				has_state_flag = OCE_shore_growth
+				check_variable = { iris_infestation_level > 99 }
+			}
+		}
+		random_owned_state = {
+			limit = {
+				has_state_flag = OCE_shore_growth
+				check_variable = { iris_infestation_level > 99 }
+			}
+			save_event_target_as = oce_shore_state
+			ROOT = { country_event = { id = oce.7 } }
+		}
+	}
+	if = {
+		limit = { is_debug = yes }
+		log = "LDLOG|[GetDate]|OCE|coast|lost=[?OCE_states_lost|0] roll=[?oce_roll|0] chance=[?oce_chance|0]"
+	}
+}
+
+OCE_start_growth = {
+	set_state_flag = OCE_shore_growth
+	if = {
+		limit = {
+			NOT = { beckon_cluster > 0 }
+			NOT = { free_building_slots = { building = beckon_cluster size > 0 include_locked = no } }
+		}
+		add_extra_state_shared_building_slots = 1
+	}
+	if = {
+		limit = { NOT = { beckon_cluster > 0 } }
+		add_building_construction = { type = beckon_cluster level = 1 instant_build = yes }
+	}
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = OCE_shore_growth_modifier } } }
+		add_dynamic_modifier = { modifier = OCE_shore_growth_modifier }
+	}
+	if = {
+		limit = { check_variable = { iris_infestation_level < 20 } }
+		set_variable = { var = iris_infestation_level value = 20 }
+	}
+	SRP_refresh_infestation_state = yes
+}
+
+OCE_stop_growth = {
+	clr_state_flag = OCE_shore_growth
+	if = {
+		limit = { has_dynamic_modifier = { modifier = OCE_shore_growth_modifier } }
+		remove_dynamic_modifier = { modifier = OCE_shore_growth_modifier }
+	}
+	SRP_refresh_infestation_state = yes
+}
+
+OCE_lose_shore = {
+	OCE_stop_growth = yes
+	transfer_state_to = IRS
+	add_core_of = IRS
+	set_variable = { var = iris_infestation_level value = 100 }
+	SRP_refresh_infestation_state = yes
+}
+
+OCE_events_monthly = {
+	if = {
+		limit = {
+			date > 2021.2.28
+			has_global_flag = parasites_emerged
+			NOT = { has_country_flag = OCE_sea_closed }
+		}
+		set_country_flag = OCE_sea_closed
+		country_event = { id = oce.2 days = 5 }
+	}
+	if = {
+		limit = {
+			country_exists = TET
+			NOT = { has_country_flag = OCE_java_known }
+		}
+		set_country_flag = OCE_java_known
+		country_event = { id = oce.4 days = 5 }
+	}
+	if = {
+		limit = {
+			country_exists = EFH
+			country_exists = USA
+			EFH = { has_war_with = USA }
+			NOT = { has_war_with = EFH }
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = OCE_ports_asked }
+		}
+		set_country_flag = OCE_ports_asked
+		country_event = { id = oce.5 days = 7 }
+	}
+	if = {
+		limit = {
+			date > 2022.1.31
+			has_global_flag = parasites_emerged
+			NOT = { has_country_flag = OCE_growth_found }
+		}
+		set_country_flag = OCE_growth_found
+		country_event = { id = oce.6 days = 5 }
+	}
+	if = {
+		limit = {
+			date > 2023.3.31
+			has_country_flag = OCE_growth_found
+			NOT = { has_country_flag = OCE_letter_answered }
+		}
+		set_country_flag = OCE_letter_answered
+		country_event = { id = oce.8 days = 5 }
+	}
+	if = {
+		limit = {
+			date > 2023.11.30
+			has_country_flag = OCE_growth_found
+			NOT = { has_country_flag = OCE_year_closed }
+		}
+		set_country_flag = OCE_year_closed
+		country_event = { id = oce.9 days = 5 }
+	}
+}
+
+OCE_test_coast = {
+	set_country_flag = OCE_growth_found
+	520 = { OCE_start_growth = yes }
+	522 = {
+		OCE_start_growth = yes
+		set_variable = { var = iris_infestation_level value = 97 }
+		SRP_refresh_infestation_state = yes
+	}
+}

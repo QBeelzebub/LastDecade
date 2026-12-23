@@ -1,18 +1,21 @@
 SRP_situation = {
 
     srp_emergency_broadcast = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_podium
 
         allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
         visible = {
             check_variable = { public_panic > 99 }
             NOT = { OR = { original_tag = EFH original_tag = USA original_tag = CHN } }
-            NOT = { has_country_flag = SRP_ui_hide_home }
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = srp_broadcast_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
@@ -36,24 +39,29 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = srp_broadcast_cd days = 30 }
+            set_country_flag = { flag = srp_broadcast_cd value = 1 days = 30 }
             add_to_variable = { var = public_panic value = -80 }
+            custom_effect_tooltip = srp_panic_floor_note_tt
             hidden_effect = { SRP_recalculate_public_panic_effect = yes }
         }
     }
 
     srp_civilian_resilience = {
-        icon = generic_political_actions
+        icon = GFX_decision_srp_trust
 
         allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
         visible = {
             check_variable = { public_panic > 99 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
+            NOT = { OR = { original_tag = EFH original_tag = USA original_tag = CHN } }
             NOT = { is_full_parasite = yes }
         }
 
         available = {
+            custom_trigger_tooltip = {
+                tooltip = srp_panic_tt_headroom
+                check_variable = { public_panic_headroom > 49 }
+            }
             NOT = { has_country_flag = srp_resilience_cd }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
@@ -77,138 +85,52 @@ SRP_situation = {
         }
 
         complete_effect = {
-            set_country_flag = { flag = srp_resilience_cd days = 45 }
+            set_country_flag = { flag = srp_resilience_cd value = 1 days = 45 }
             add_to_variable = { var = public_panic value = -120 }
+            custom_effect_tooltip = srp_panic_floor_note_tt
             hidden_effect = { SRP_recalculate_public_panic_effect = yes }
         }
     }
 
-    srp_military_readiness_display = {
-        icon = generic_army_support
+	srp_phone_alert = {
+		icon = GFX_decision_srp_horn
 
-        allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
 
-        visible = {
-            check_variable = { public_panic > 99 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
-            NOT = { is_full_parasite = yes }
-        }
+		visible = {
+			has_tech = srp_comms_1
+			check_variable = { public_panic > 49 }
+			NOT = { is_full_parasite = yes }
+		}
 
-        available = {
-            NOT = { has_country_flag = srp_military_display_cd }
-            custom_trigger_tooltip = {
-                tooltip = srp_panic_tt_150
-                check_variable = { public_panic > 150 }
-            }
-        }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = srp_panic_tt_headroom
+				check_variable = { public_panic_headroom > 49 }
+			}
+			custom_trigger_tooltip = {
+				tooltip = srp_phone_alert_ready_tt
+				NOT = { has_country_flag = srp_phone_alert_cd }
+			}
+		}
 
-        cost = 25
-        fire_only_once = no
+		cost = 25
+		fire_only_once = no
 
-        ai_will_do = {
-            base = 0
-            modifier = {
-                add = 15
-                check_variable = { public_panic > 150 }
-            }
-            modifier = {
-                add = 15
-                check_variable = { public_panic > 299 }
-            }
-        }
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				check_variable = { public_panic > 99 }
+			}
+		}
 
-        complete_effect = {
-            set_country_flag = { flag = srp_military_display_cd days = 60 }
-            add_to_variable = { var = public_panic value = -60 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
-        }
-    }
-
-    srp_civil_defense_act = {
-        icon = generic_political_actions
-
-        allowed = { NOT = { SRP_is_parasite_tag = yes } }
-
-        visible = {
-            check_variable = { public_panic > 199 }
-            NOT = { has_country_flag = SRP_ui_hide_home }
-            NOT = { is_full_parasite = yes }
-        }
-
-        available = {
-            NOT = { has_country_flag = srp_civil_defense_cd }
-            custom_trigger_tooltip = {
-                tooltip = srp_panic_tt_300
-                check_variable = { public_panic > 300 }
-            }
-            has_stability > 0.4
-        }
-
-        cost = 100
-        fire_only_once = no
-
-        ai_will_do = {
-            base = 0
-            modifier = {
-                add = 20
-                check_variable = { public_panic > 399 }
-            }
-            modifier = {
-                add = 15
-                check_variable = { public_panic > 599 }
-            }
-        }
-
-        complete_effect = {
-            set_country_flag = { flag = srp_civil_defense_cd days = 90 }
-            add_to_variable = { var = public_panic value = -150 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
-            add_timed_idea = { idea = srp_civil_defense_bonus days = 90 }
-        }
-    }
-
-    srp_impose_information_control = {
-        icon = generic_political_actions
-
-        allowed = { NOT = { SRP_is_parasite_tag = yes } }
-
-        visible = {
-            check_variable = { public_panic > 199 }
-            NOT = { original_tag = CHN }
-            NOT = { has_country_flag = SRP_ui_hide_home }
-            NOT = { is_full_parasite = yes }
-            NOT = { has_idea = srp_civil_society_intact }
-        }
-
-        available = {
-            NOT = { has_country_flag = srp_info_control_cd }
-            custom_trigger_tooltip = {
-                tooltip = srp_panic_tt_any
-                check_variable = { public_panic > 0 }
-            }
-            NOT = { has_idea = srp_civil_society_intact }
-        }
-
-        cost = 75
-        fire_only_once = no
-
-        ai_will_do = {
-            base = 0
-            modifier = {
-                add = 18
-                check_variable = { public_panic > 499 }
-            }
-            modifier = {
-                add = 12
-                check_variable = { public_panic > 699 }
-            }
-        }
-
-        complete_effect = {
-            set_country_flag = { flag = srp_info_control_cd days = 60 }
-            add_to_variable = { var = public_panic value = -200 }
-            hidden_effect = { SRP_recalculate_public_panic_effect = yes }
-            add_stability = -0.03
-        }
-    }
+		complete_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|[Root.GetTag]|decision|srp_phone_alert" }
+			set_country_flag = { flag = srp_phone_alert_cd value = 1 days = 60 }
+			add_to_variable = { var = public_panic value = -40 }
+			custom_effect_tooltip = srp_panic_floor_note_tt
+			hidden_effect = { SRP_recalculate_public_panic_effect = yes }
+		}
+	}
 }

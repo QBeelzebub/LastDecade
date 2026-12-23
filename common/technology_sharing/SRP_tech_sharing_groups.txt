@@ -1,0 +1,13 @@
+technology_sharing_group = {
+
+	id = SRP_consortium_research
+	name = SRP_consortium_research_name
+	desc = SRP_consortium_research_desc
+	picture = GFX_technology_sharing_default
+
+	research_sharing_per_country_bonus = 0.05
+
+	available = {
+		has_country_flag = SRP_consortium_member
+	}
+}

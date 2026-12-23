@@ -2,7 +2,7 @@ RSF_emergency_decrees = {
 
 
 	RSF_emergency_industrial_push = {
-		icon = generic_industry
+		icon = GFX_decision_srp_command
 		available = {
 			has_country_flag = RSF_emergency_decrees_unlocked
 		}
@@ -21,7 +21,7 @@ RSF_emergency_decrees = {
 	}
 
 	RSF_emergency_conscription_decree = {
-		icon = generic_manpower
+		icon = GFX_decision_srp_volunteer
 		available = {
 			has_country_flag = RSF_emergency_decrees_unlocked
 		}
@@ -45,7 +45,7 @@ RSF_military_ops = {
 
 
 	RSF_scorch_eastern_infrastructure = {
-		icon = generic_army_support
+		icon = GFX_decision_srp_fire
 		state_target = yes
 		on_map_mode = map_and_decisions_view
 

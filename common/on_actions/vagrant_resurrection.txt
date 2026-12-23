@@ -34,7 +34,7 @@ on_actions = {
 				EFH_vagrant_2 = { remove_unit_leader_role = yes }
 				clr_country_flag = EFH_vagrant_2_field_duty
 				set_country_flag = EFH_vagrant_2_fallen
-				set_country_flag = { flag = EFH_vagrant_2_recovering days = 62 }
+				set_country_flag = { flag = EFH_vagrant_2_recovering value = 1 days = 62 }
 				set_country_flag = EFH_vagrant_2_recruit_b
 				country_event = { id = vagrant.9 }
 				if = {
@@ -57,7 +57,7 @@ on_actions = {
 				EFH_vagrant_2_reborn = { remove_unit_leader_role = yes }
 				clr_country_flag = EFH_vagrant_2_field_duty
 				set_country_flag = EFH_vagrant_2_fallen
-				set_country_flag = { flag = EFH_vagrant_2_recovering days = 62 }
+				set_country_flag = { flag = EFH_vagrant_2_recovering value = 1 days = 62 }
 				set_country_flag = EFH_vagrant_2_recruit_a
 				country_event = { id = vagrant.9 }
 				if = {
@@ -81,7 +81,7 @@ on_actions = {
 				EFH_vagrant_3 = { remove_unit_leader_role = yes }
 				clr_country_flag = EFH_vagrant_3_field_duty
 				set_country_flag = EFH_vagrant_3_fallen
-				set_country_flag = { flag = EFH_vagrant_3_recovering days = 62 }
+				set_country_flag = { flag = EFH_vagrant_3_recovering value = 1 days = 62 }
 				set_country_flag = EFH_vagrant_3_recruit_b
 				country_event = { id = vagrant.9 }
 				if = {
@@ -104,7 +104,7 @@ on_actions = {
 				EFH_vagrant_3_reborn = { remove_unit_leader_role = yes }
 				clr_country_flag = EFH_vagrant_3_field_duty
 				set_country_flag = EFH_vagrant_3_fallen
-				set_country_flag = { flag = EFH_vagrant_3_recovering days = 62 }
+				set_country_flag = { flag = EFH_vagrant_3_recovering value = 1 days = 62 }
 				set_country_flag = EFH_vagrant_3_recruit_a
 				country_event = { id = vagrant.9 }
 				if = {
@@ -141,7 +141,7 @@ on_actions = {
 				IRS_vagrant_4 = { remove_unit_leader_role = yes }
 				clr_country_flag = IRS_vagrant_4_field_duty
 				set_country_flag = IRS_vagrant_4_fallen
-				set_country_flag = { flag = IRS_vagrant_4_recovering days = 32 }
+				set_country_flag = { flag = IRS_vagrant_4_recovering value = 1 days = 32 }
 				set_country_flag = IRS_vagrant_4_recruit_b
 				country_event = { id = vagrant.9 }
 				country_event = { id = vagrant.6 days = 30 }
@@ -157,7 +157,7 @@ on_actions = {
 				IRS_vagrant_4_reborn = { remove_unit_leader_role = yes }
 				clr_country_flag = IRS_vagrant_4_field_duty
 				set_country_flag = IRS_vagrant_4_fallen
-				set_country_flag = { flag = IRS_vagrant_4_recovering days = 32 }
+				set_country_flag = { flag = IRS_vagrant_4_recovering value = 1 days = 32 }
 				set_country_flag = IRS_vagrant_4_recruit_a
 				country_event = { id = vagrant.9 }
 				country_event = { id = vagrant.6 days = 30 }
@@ -178,7 +178,7 @@ on_actions = {
 				KNX_vagrant_one = { remove_unit_leader_role = yes }
 				clr_country_flag = KNX_vagrant_1_field_duty
 				set_country_flag = KNX_vagrant_1_fallen
-				set_country_flag = { flag = KNX_vagrant_1_recovering days = 47 }
+				set_country_flag = { flag = KNX_vagrant_1_recovering value = 1 days = 47 }
 				set_country_flag = KNX_vagrant_1_recruit_b
 				country_event = { id = vagrant.9 }
 				country_event = { id = vagrant.7 days = 45 }
@@ -194,7 +194,7 @@ on_actions = {
 				KNX_vagrant_one_reborn = { remove_unit_leader_role = yes }
 				clr_country_flag = KNX_vagrant_1_field_duty
 				set_country_flag = KNX_vagrant_1_fallen
-				set_country_flag = { flag = KNX_vagrant_1_recovering days = 47 }
+				set_country_flag = { flag = KNX_vagrant_1_recovering value = 1 days = 47 }
 				set_country_flag = KNX_vagrant_1_recruit_a
 				country_event = { id = vagrant.9 }
 				country_event = { id = vagrant.7 days = 45 }

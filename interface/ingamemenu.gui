@@ -2,7 +2,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "ingamemenu"
 		position = { x = 0 y = 0 }	
-		size = { width = 320 height = 475}
+		size = { width = 320 height = 515}
 		Orientation = center
 		Origo = center		
 		fade_time = 500
@@ -43,10 +43,11 @@ guiTypes = {
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
+
 		
 		buttonType = {
 			name = "menu_playthrough_stats_button"
-			position = { x = 16 y = 138}
+			position = { x = 16 y = 178}
 			quadTextureSprite ="GFX_srp_menu_button_amber"	
 			buttonText = "MENU_BAR_PLAYTHROUGH_STATS"
 			buttonFont = "hoi_24header"
@@ -56,7 +57,7 @@ guiTypes = {
 
 		iconType = {
 			name = "menu_playthrough_stats_button_star"
-			position = { x = -37 y = 155 }
+			position = { x = -37 y = 195 }
 			spriteType = "GFX_icon_best_in_career"
 			centerposition = yes
 			orientation = upper_right
@@ -65,12 +66,12 @@ guiTypes = {
 		
 		buttonType = {
 			name = "menu_wiki_button"
-			position = { x = -2000 y = 178}
+			position = { x = -2000 y = 218}
 			quadTextureSprite ="GFX_srp_blank"
 		}
 		buttonType = {
 			name = "srp_site_button"
-			position = { x = 16 y = 178}
+			position = { x = 16 y = 218}
 			quadTextureSprite ="GFX_srp_menu_button_teal"
 			buttonText = "SRP_MENU_OVERWINTER"
 			buttonFont = "hoi_24header"
@@ -81,7 +82,7 @@ guiTypes = {
 		
 		buttonType = {
 			name = "menu_resign_button"
-			position = { x = 16 y = 218}
+			position = { x = 16 y = 258}
 			quadTextureSprite ="GFX_srp_menu_button_red"	
 			buttonText = "MENU_BAR_GAME_RESIGN"
 			buttonFont = "hoi_24header"
@@ -91,7 +92,7 @@ guiTypes = {
 
 		buttonType = {
 			name = "menu_quit_button"
-			position = {  x = 16 y = 258 }
+			position = {  x = 16 y = 298 }
 			quadTextureSprite ="GFX_srp_menu_button_darkred"	
 			buttonText = "MENU_BAR_QUIT"
 			buttonFont = "hoi_24header"
@@ -101,7 +102,7 @@ guiTypes = {
 				
 		buttonType = {
 			name = "menu_close_button"
-			position = { x = 16 y = 340 }
+			position = { x = 16 y = 380 }
 			quadTextureSprite ="GFX_srp_menu_button_steel"	
 			buttonFont = "hoi_24header"
 			buttonText = "CLOSE"
@@ -112,7 +113,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "first_row"
-			position = { x=118 y=385 }
+			position = { x=118 y=425 }
 			ButtonType = {
 				name = "srp_overwinter_button"
 				position = { x=0 y=0 }

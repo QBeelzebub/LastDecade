@@ -1,0 +1,10 @@
+on_actions = {
+	on_monthly_IRS = {
+		effect = {
+			if = {
+				limit = { has_country_flag = IRS_daughters_awakening_done }
+				IRS_advance_daughters = yes
+			}
+		}
+	}
+}

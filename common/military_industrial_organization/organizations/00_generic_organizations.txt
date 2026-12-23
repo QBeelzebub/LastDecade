@@ -1,7 +1,7 @@
 
 
 generic_sentinel_arms = {
-	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	icon = GFX_idea_srp_logo_generic_sentinel_arms
 
 	allowed = {
 		NOT = {
@@ -26,7 +26,7 @@ generic_sentinel_arms = {
 	trait = {
 		token = generic_sentinel_root
 		name = generic_sentinel_root
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_gears
 
 		position = { x = 2 y = 0 }
 
@@ -43,7 +43,7 @@ generic_sentinel_arms = {
 	trait = {
 		token = generic_sentinel_t2a
 		name = generic_sentinel_t2a
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_arms
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_sentinel_root
@@ -59,7 +59,7 @@ generic_sentinel_arms = {
 	trait = {
 		token = generic_sentinel_t2b
 		name = generic_sentinel_t2b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_redoubt
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_sentinel_root
@@ -75,7 +75,7 @@ generic_sentinel_arms = {
 	trait = {
 		token = generic_sentinel_t3
 		name = generic_sentinel_t3
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_soldier
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_sentinel_t2a
@@ -96,7 +96,7 @@ generic_sentinel_arms = {
 	trait = {
 		token = generic_sentinel_t4a
 		name = generic_sentinel_t4a
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_round
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_sentinel_t3
@@ -111,7 +111,7 @@ generic_sentinel_arms = {
 	trait = {
 		token = generic_sentinel_t4b
 		name = generic_sentinel_t4b
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_crate
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_sentinel_t3
@@ -127,7 +127,7 @@ generic_sentinel_arms = {
 	trait = {
 		token = generic_sentinel_t5
 		name = generic_sentinel_t5
-		icon = GFX_generic_mio_department_icon_infantry_quality
+		icon = GFX_srp_trait_contract
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_sentinel_t4a
@@ -148,7 +148,7 @@ generic_sentinel_arms = {
 
 
 generic_rampart_heavy = {
-	icon = GFX_idea_generic_tank_manufacturer_2
+	icon = GFX_idea_srp_logo_generic_rampart_heavy
 
 	allowed = {
 		NOT = {
@@ -173,7 +173,7 @@ generic_rampart_heavy = {
 	trait = {
 		token = generic_rampart_root
 		name = generic_rampart_root
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_hybrid_drive
 
 		position = { x = 2 y = 0 }
 
@@ -190,7 +190,7 @@ generic_rampart_heavy = {
 	trait = {
 		token = generic_rampart_t2a
 		name = generic_rampart_t2a
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_srp_composite_armor
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_rampart_root
@@ -206,7 +206,7 @@ generic_rampart_heavy = {
 	trait = {
 		token = generic_rampart_t2b
 		name = generic_rampart_t2b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_srp_advanced_optics
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_rampart_root
@@ -222,7 +222,7 @@ generic_rampart_heavy = {
 	trait = {
 		token = generic_rampart_t3
 		name = generic_rampart_t3
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank
+		icon = GFX_srp_trait_armour
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_rampart_t2a
@@ -244,7 +244,7 @@ generic_rampart_heavy = {
 	trait = {
 		token = generic_rampart_t4a
 		name = generic_rampart_t4a
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_round
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_rampart_t3
@@ -259,7 +259,7 @@ generic_rampart_heavy = {
 	trait = {
 		token = generic_rampart_t4b
 		name = generic_rampart_t4b
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_factory
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_rampart_t3
@@ -275,7 +275,7 @@ generic_rampart_heavy = {
 	trait = {
 		token = generic_rampart_t5
 		name = generic_rampart_t5
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		icon = GFX_srp_trait_ready
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_rampart_t4a
@@ -296,7 +296,7 @@ generic_rampart_heavy = {
 
 
 generic_meridian_aerospace = {
-	icon = GFX_idea_generic_air_manufacturer_2
+	icon = GFX_idea_srp_logo_generic_meridian_aerospace
 
 	allowed = {
 		NOT = {
@@ -321,7 +321,7 @@ generic_meridian_aerospace = {
 	trait = {
 		token = generic_meridian_root
 		name = generic_meridian_root
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_w_delta
 
 		position = { x = 2 y = 0 }
 
@@ -338,7 +338,7 @@ generic_meridian_aerospace = {
 	trait = {
 		token = generic_meridian_t2a
 		name = generic_meridian_t2a
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_wing
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_meridian_root
@@ -354,7 +354,7 @@ generic_meridian_aerospace = {
 	trait = {
 		token = generic_meridian_t2b
 		name = generic_meridian_t2b
-		icon = GFX_generic_mio_department_icon_plane_cas_quality
+		icon = GFX_srp_trait_drop_tanks
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_meridian_root
@@ -370,7 +370,7 @@ generic_meridian_aerospace = {
 	trait = {
 		token = generic_meridian_t3
 		name = generic_meridian_t3
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_star
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_meridian_t2a
@@ -392,7 +392,7 @@ generic_meridian_aerospace = {
 	trait = {
 		token = generic_meridian_t4a
 		name = generic_meridian_t4a
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_srp_aesa_radar
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_meridian_t3
@@ -407,7 +407,7 @@ generic_meridian_aerospace = {
 	trait = {
 		token = generic_meridian_t4b
 		name = generic_meridian_t4b
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_factory
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_meridian_t3
@@ -423,7 +423,7 @@ generic_meridian_aerospace = {
 	trait = {
 		token = generic_meridian_t5
 		name = generic_meridian_t5
-		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		icon = GFX_srp_trait_aa
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_meridian_t4a
@@ -444,7 +444,7 @@ generic_meridian_aerospace = {
 
 
 generic_trident_naval = {
-	icon = GFX_idea_generic_naval_manufacturer_2
+	icon = GFX_idea_srp_logo_generic_trident_naval
 
 	allowed = {
 		NOT = {
@@ -469,7 +469,7 @@ generic_trident_naval = {
 	trait = {
 		token = generic_trident_root
 		name = generic_trident_root
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_sealed_crew_compartment
 
 		position = { x = 2 y = 0 }
 
@@ -486,7 +486,7 @@ generic_trident_naval = {
 	trait = {
 		token = generic_trident_t2a
 		name = generic_trident_t2a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_towed_sonar
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_trident_root
@@ -502,7 +502,7 @@ generic_trident_naval = {
 	trait = {
 		token = generic_trident_t2b
 		name = generic_trident_t2b
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_fuel
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_trident_root
@@ -518,7 +518,7 @@ generic_trident_naval = {
 	trait = {
 		token = generic_trident_t3
 		name = generic_trident_t3
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_carrier
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_trident_t2a
@@ -540,7 +540,7 @@ generic_trident_naval = {
 	trait = {
 		token = generic_trident_t4a
 		name = generic_trident_t4a
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_srp_helo_dipping_sonar
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_trident_t3
@@ -555,7 +555,7 @@ generic_trident_naval = {
 	trait = {
 		token = generic_trident_t4b
 		name = generic_trident_t4b
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_yard
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_trident_t3
@@ -571,7 +571,7 @@ generic_trident_naval = {
 	trait = {
 		token = generic_trident_t5
 		name = generic_trident_t5
-		icon = GFX_srp_mio_department_icon_ship_capital_ship
+		icon = GFX_srp_trait_fleet
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_trident_t4a
@@ -592,7 +592,7 @@ generic_trident_naval = {
 
 
 generic_ironwall_munitions = {
-	icon = GFX_idea_generic_electronics_concern_2
+	icon = GFX_idea_srp_logo_generic_ironwall_munitions
 
 	allowed = {
 		NOT = {
@@ -617,7 +617,7 @@ generic_ironwall_munitions = {
 	trait = {
 		token = generic_ironwall_root
 		name = generic_ironwall_root
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_gears
 
 		position = { x = 2 y = 0 }
 
@@ -634,7 +634,7 @@ generic_ironwall_munitions = {
 	trait = {
 		token = generic_ironwall_t2a
 		name = generic_ironwall_t2a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_guns
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_ironwall_root
@@ -650,7 +650,7 @@ generic_ironwall_munitions = {
 	trait = {
 		token = generic_ironwall_t2b
 		name = generic_ironwall_t2b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_armsworks
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_ironwall_root
@@ -666,7 +666,7 @@ generic_ironwall_munitions = {
 	trait = {
 		token = generic_ironwall_t3
 		name = generic_ironwall_t3
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_srp_naval_sam_lr
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_ironwall_t2a
@@ -687,7 +687,7 @@ generic_ironwall_munitions = {
 	trait = {
 		token = generic_ironwall_t4a
 		name = generic_ironwall_t4a
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_geophone
 
 		position = { x = -1 y = 1 }
 		relative_position_id = generic_ironwall_t3
@@ -702,7 +702,7 @@ generic_ironwall_munitions = {
 	trait = {
 		token = generic_ironwall_t4b
 		name = generic_ironwall_t4b
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_crate
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_ironwall_t3
@@ -718,7 +718,7 @@ generic_ironwall_munitions = {
 	trait = {
 		token = generic_ironwall_t5
 		name = generic_ironwall_t5
-		icon = GFX_generic_mio_department_icon_artillery
+		icon = GFX_srp_trait_warplan
 
 		position = { x = 1 y = 1 }
 		relative_position_id = generic_ironwall_t4a

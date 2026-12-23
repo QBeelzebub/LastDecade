@@ -1,0 +1,70 @@
+
+
+SRP_human_agency = {
+	allowed = { NOT = { OR = { original_tag = IRS original_tag = KNX original_tag = TET } } }
+	enable = {
+		has_intelligence_agency = yes
+		num_of_civilian_factories > 39
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = intelligence_agency_usable_factories  value = 8 }
+	ai_strategy = { type = intelligence_agency_branch_desire_factor  id = branch_operative  value = 1000 }
+	ai_strategy = { type = intelligence_agency_branch_desire_factor  id = branch_crypto     value = 1000 }
+}
+
+SRP_parasite_agency = {
+	allowed = { OR = { original_tag = IRS original_tag = KNX original_tag = TET } }
+	enable = {
+		has_intelligence_agency = yes
+		num_of_civilian_factories > 19
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = intelligence_agency_usable_factories  value = 5 }
+	ai_strategy = { type = intelligence_agency_branch_desire_factor  id = branch_operative  value = 1000 }
+	ai_strategy = { type = intelligence_agency_branch_desire_factor  id = branch_crypto     value = 1000 }
+}
+
+SRP_operative_missions = {
+	enable = { any_operative_leader = { always = yes } }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = operative_mission  mission = build_intel_network   value = 100 }
+	ai_strategy = { type = operative_mission  mission = counter_intelligence  value = 100 }
+	ai_strategy = { type = operative_mission  mission = quiet_network         value = 100 }
+	ai_strategy = { type = operative_mission  mission = root_out_resistance   value = 100 }
+	ai_strategy = { type = operative_mission  mission = control_trade         value = 100 }
+}
+
+SRP_spy_on_the_hive = {
+	allowed = { NOT = { OR = { original_tag = IRS original_tag = KNX original_tag = TET } } }
+	enable = {
+		any_operative_leader = { always = yes }
+		has_war_with = IRS
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = operative_mission    mission = build_intel_network              mission_target = IRS    value = 500 }
+	ai_strategy = { type = operative_operation  operation = operation_LD_hunt_sleeper_cells  operation_target = IRS  value = 300 }
+	ai_strategy = { type = operative_operation  operation = operation_LD_dispatcher_tap      operation_target = IRS  value = 400 }
+	ai_strategy = { type = operation_equipment_priority  value = 50 }
+}
+
+SRP_hive_sleepers_EFH = {
+	allowed = { original_tag = IRS }
+	enable = { any_operative_leader = { always = yes } has_war_with = EFH }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = operative_mission    mission = build_intel_network         mission_target = EFH    value = 400 }
+	ai_strategy = { type = operative_operation  operation = operation_LD_seed_sleeper  operation_target = EFH  value = 300 }
+}
+
+SRP_hive_sleepers_USA = {
+	allowed = { original_tag = IRS }
+	enable = { any_operative_leader = { always = yes } has_war_with = USA }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = operative_mission    mission = build_intel_network         mission_target = USA    value = 300 }
+	ai_strategy = { type = operative_operation  operation = operation_LD_seed_sleeper  operation_target = USA  value = 200 }
+}

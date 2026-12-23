@@ -1,0 +1,73 @@
+SRP_situation = {
+
+	OCE_refinery_clock = {
+		icon = GFX_decision_srp_clock
+		priority = 70
+
+		allowed = { original_tag = OCE }
+
+		activation = {
+			original_tag = OCE
+			date < 2018.3.1
+		}
+
+		available = {
+			OR = {
+				has_completed_focus = OCE_buy_the_refinery
+				has_completed_focus = OCE_lease_the_caverns
+			}
+		}
+
+		visible = { original_tag = OCE }
+
+		selectable_mission = no
+		fire_only_once = yes
+		days_mission_timeout = 364
+		is_good = no
+
+		complete_effect = {
+			add_political_power = 25
+		}
+
+		timeout_effect = {
+			set_country_flag = OCE_refinery_closed
+			country_event = { id = oce.1 }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	OCE_tanker_clock = {
+		icon = GFX_decision_srp_clock
+		priority = 70
+
+		allowed = { original_tag = OCE }
+
+		activation = {
+			original_tag = OCE
+			has_country_flag = OCE_tankers_counting
+		}
+
+		available = {
+			has_completed_focus = OCE_cane_and_coal
+			has_completed_focus = OCE_inland_rail
+		}
+
+		visible = { original_tag = OCE }
+
+		selectable_mission = no
+		fire_only_once = yes
+		days_mission_timeout = 300
+		is_good = no
+
+		complete_effect = {
+			add_stability = 0.05
+		}
+
+		timeout_effect = {
+			country_event = { id = oce.3 }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+}

@@ -17,13 +17,13 @@ characters = {
 			ai_will_do = { base = 0 }
 		}
 		advisor = {
-			slot = srp_hab_staff
+			slot = srp_hab_director
 			idea_token = EFH_ashley_woods_hab
 			allowed = { original_tag = EFH }
-			available = { has_country_flag = EFH_hyperbiology_founded }
+			available = { srp_cab_avail_EFH_ashley_woods_hab = yes }
 			traits = { EFH_ha_controversial_researcher }
 			cost = 100
-			ai_will_do = { base = 1 }
+			ai_will_do = { base = 0 }
 			on_add = { owner = { srp_cab_seated_EFH_ashley_woods_hab = yes } }
 			on_remove = { owner = { srp_cab_unseated_EFH_ashley_woods_hab = yes } }
 		}
@@ -43,17 +43,6 @@ characters = {
 			traits = { EFH_ha_institutional_shield }
 			cost = 150
 			ai_will_do = { base = 0 }
-		}
-		advisor = {
-			slot = srp_hab_director
-			idea_token = EFH_reinhard_voss_hab
-			allowed = { original_tag = EFH }
-			available = { has_country_flag = EFH_hyperbiology_founded }
-			traits = { EFH_ha_institutional_shield }
-			cost = 100
-			ai_will_do = { base = 1 }
-			on_add = { owner = { srp_cab_seated_EFH_reinhard_voss_hab = yes } }
-			on_remove = { owner = { srp_cab_unseated_EFH_reinhard_voss_hab = yes } }
 		}
 	}
 
@@ -512,8 +501,8 @@ characters = {
 		gender = female
 		portraits = {
 			army = {
-				large = GFX_Portrait_Europe_Generic_land_4
-				small = GFX_idea_europe_generic_land_4
+				large = GFX_portrait_generic_europe_female_06
+				small = GFX_portrait_generic_europe_female_06
 			}
 		}
 		scientist = {
@@ -528,8 +517,8 @@ characters = {
 		name = "Dr. Rolf Andersen"
 		portraits = {
 			army = {
-				large = GFX_Portrait_Europe_Generic_land_5
-				small = GFX_idea_europe_generic_land_5
+				large = GFX_portrait_generic_europe_male_11
+				small = GFX_portrait_generic_europe_male_11
 			}
 		}
 		scientist = {
@@ -545,8 +534,8 @@ characters = {
 		gender = female
 		portraits = {
 			army = {
-				large = GFX_Portrait_Europe_Generic_land_3
-				small = GFX_idea_europe_generic_land_3
+				large = GFX_portrait_generic_europe_female_01
+				small = GFX_portrait_generic_europe_female_01
 			}
 		}
 		scientist = {
@@ -711,10 +700,10 @@ characters = {
 			slot = srp_hab_staff
 			idea_token = EFH_matthias_kroger_hab
 			allowed = { original_tag = EFH }
-			available = { has_country_flag = EFH_hyperbiology_founded }
+			available = { srp_cab_avail_EFH_matthias_kroger_hab = yes }
 			traits = { EFH_ha_liaison }
 			cost = 100
-			ai_will_do = { base = 1 }
+			ai_will_do = { base = 0 }
 			on_add = { owner = { srp_cab_seated_EFH_matthias_kroger_hab = yes } }
 			on_remove = { owner = { srp_cab_unseated_EFH_matthias_kroger_hab = yes } }
 		}

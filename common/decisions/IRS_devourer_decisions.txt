@@ -1,7 +1,7 @@
 IRS_hive = {
 
 	IRS_seed_feeding_grounds = {
-		icon = GFX_decision_generic_political_actions
+		icon = GFX_decision_srp_h_biomass
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_sea }
@@ -30,7 +30,7 @@ IRS_hive = {
 
 
 	IRS_establish_colony_pacific = {
-		icon = GFX_decision_generic_political_actions
+		icon = GFX_decision_srp_h_sea
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_sea }
@@ -87,7 +87,7 @@ IRS_hive = {
 	}
 
 	IRS_establish_colony_indian_ocean = {
-		icon = GFX_decision_generic_political_actions
+		icon = GFX_decision_srp_h_sea
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_sea }
@@ -144,7 +144,7 @@ IRS_hive = {
 	}
 
 	IRS_establish_colony_mediterranean = {
-		icon = GFX_decision_generic_political_actions
+		icon = GFX_decision_srp_h_sea
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_sea }
@@ -200,7 +200,7 @@ IRS_hive = {
 	}
 
 	IRS_establish_colony_north_atlantic = {
-		icon = GFX_decision_generic_political_actions
+		icon = GFX_decision_srp_h_sea
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_sea }
@@ -257,7 +257,7 @@ IRS_hive = {
 
 
 	IRS_breach_south_american_coast = {
-		icon = GFX_decision_generic_operation
+		icon = GFX_decision_srp_h_drive
 
 		state_target = yes
 		on_map_mode = map_only

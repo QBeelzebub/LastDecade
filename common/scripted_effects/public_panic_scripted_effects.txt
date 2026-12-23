@@ -31,6 +31,19 @@ SRP_public_panic_own_floor_effect = {
         limit = { check_variable = { public_panic_peak_states < num_owned_controlled_states } }
         set_variable = { var = public_panic_peak_states value = num_owned_controlled_states }
     }
+    if = {
+        limit = {
+            has_country_flag = EFH_old_nations_released
+            NOT = { has_country_flag = srp_panic_breakup_counted }
+        }
+        set_country_flag = srp_panic_breakup_counted
+        set_temp_variable = { panic_new_peak = num_owned_controlled_states }
+        add_to_temp_variable = { panic_new_peak = 25 }
+        if = {
+            limit = { check_variable = { public_panic_peak_states > panic_new_peak } }
+            set_variable = { var = public_panic_peak_states value = panic_new_peak }
+        }
+    }
     set_variable = { var = public_panic_own_floor value = public_panic_peak_states }
     subtract_from_variable = { var = public_panic_own_floor value = num_owned_controlled_states }
     multiply_variable = { var = public_panic_own_floor value = 8 }
@@ -77,6 +90,18 @@ SRP_recalculate_public_panic_effect = {
             limit = { has_country_flag = EFH_attenborough_in_office }
             multiply_temp_variable = { panic_delta = 0.9 }
         }
+        if = {
+            limit = { has_country_flag = srp_panic_left_to_press }
+            multiply_temp_variable = { panic_delta = 1.25 }
+        }
+        if = {
+            limit = { has_country_flag = srp_panic_resilience }
+            multiply_temp_variable = { panic_delta = 0.85 }
+        }
+        if = {
+            limit = { has_country_flag = srp_panic_hold_order }
+            multiply_temp_variable = { panic_delta = 0.8 }
+        }
         add_to_variable = { var = public_panic value = panic_delta }
     }
 
@@ -85,6 +110,11 @@ SRP_recalculate_public_panic_effect = {
     if = {
         limit = { has_country_flag = EFH_lauterbach_in_office }
         add_to_variable = { var = public_panic_floor value = 50 }
+    }
+    if = {
+        limit = { check_variable = { LD_panic_relief > 0 } }
+        subtract_from_variable = { var = public_panic_floor value = LD_panic_relief }
+        clamp_variable = { var = public_panic_floor min = 0 max = 1000 }
     }
     if = {
         limit = { has_country_flag = EFH_armageddon_declared }
@@ -97,6 +127,17 @@ SRP_recalculate_public_panic_effect = {
 
     clamp_variable = { var = public_panic min = 0 max = 1000 }
     set_variable = { var = public_panic_last value = public_panic }
+    set_variable = { var = public_panic_headroom value = public_panic }
+    subtract_from_variable = { var = public_panic_headroom value = public_panic_floor }
+    if = {
+        limit = { tag = EFH }
+        set_variable = { var = EFH_panic_after_declaration value = public_panic }
+        subtract_from_variable = { var = EFH_panic_after_declaration value = 180 }
+        clamp_variable = { var = EFH_panic_after_declaration min = public_panic_floor }
+        set_variable = { var = EFH_panic_after_decree value = public_panic }
+        subtract_from_variable = { var = EFH_panic_after_decree value = 250 }
+        clamp_variable = { var = EFH_panic_after_decree min = public_panic_floor }
+    }
 
 
     set_variable = { var = public_panic_stab_factor value = 0 }
@@ -114,6 +155,8 @@ SRP_recalculate_public_panic_effect = {
     set_variable = { var = public_panic_above_threshold value = public_panic }
     add_to_variable = { var = public_panic_above_threshold value = -300 }
     clamp_variable = { var = public_panic_above_threshold min = 0 max = 700 }
+    multiply_variable = { var = public_panic_above_threshold value = public_panic_above_threshold }
+    divide_variable = { var = public_panic_above_threshold value = 700 }
 
     set_variable = { var = public_panic_research_factor value = 0 }
     add_to_variable = { var = public_panic_research_factor value = public_panic_above_threshold }
@@ -139,4 +182,9 @@ SRP_recalculate_public_panic_effect = {
         remove_dynamic_modifier = { modifier = public_panic_modifier }
     }
     add_dynamic_modifier = { modifier = public_panic_modifier }
+
+    if = {
+        limit = { NOT = { is_full_parasite = yes } }
+        LD_panic_check_band = yes
+    }
 }

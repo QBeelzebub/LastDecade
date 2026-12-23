@@ -4,7 +4,10 @@ on_actions = {
 	on_monthly_IRS = {
 		effect = {
 			srp_combat_hive_tier_flags_effect = yes
-			srp_combat_hive_reports_effect = yes
+			if = {
+				limit = { NOT = { has_country_flag = ow_set_combat_reports_off } }
+				srp_combat_hive_reports_effect = yes
+			}
 		}
 	}
 
@@ -15,6 +18,7 @@ on_actions = {
 					exists = yes
 					has_global_flag = parasites_emerged
 					NOT = { is_full_parasite = yes }
+					NOT = { has_country_flag = ow_set_combat_reports_off }
 				}
 				srp_combat_human_reports_effect = yes
 			}
@@ -30,6 +34,7 @@ on_actions = {
 						exists = yes
 						NOT = { is_full_parasite = yes }
 						NOT = { has_country_flag = srp_combat_25_fired }
+						NOT = { has_country_flag = ow_set_combat_reports_off }
 						has_war_with = ROOT
 					}
 					FROM.FROM = { is_core_of = FROM }

@@ -1,0 +1,73 @@
+scripted_gui = {
+
+	LD_yearbook_panel = {
+		context_type = player_context
+		window_name = "LD_yearbook_window"
+		ai_enabled = { always = no }
+
+		visible = { has_country_flag = LDY_open }
+
+		effects = {
+			ldy_close_x_click = { clr_country_flag = LDY_open }
+			ldy_close_btn_click = { clr_country_flag = LDY_open }
+			ldy_quiet_btn_click = {
+				if = {
+					limit = { has_country_flag = LDY_quiet }
+					clr_country_flag = LDY_quiet
+				}
+				else = { set_country_flag = LDY_quiet }
+			}
+		}
+
+		triggers = {
+			ldy_bar_0_visible = { check_variable = { LDY_f0 > 0 } }
+			ldy_val_0_visible = { check_variable = { LDY_f0 > 0 } }
+			ldy_yr_0_visible = { check_variable = { LDY_f0 > 0 } }
+			ldy_bar_1_visible = { check_variable = { LDY_f1 > 0 } }
+			ldy_val_1_visible = { check_variable = { LDY_f1 > 0 } }
+			ldy_yr_1_visible = { check_variable = { LDY_f1 > 0 } }
+			ldy_bar_2_visible = { check_variable = { LDY_f2 > 0 } }
+			ldy_val_2_visible = { check_variable = { LDY_f2 > 0 } }
+			ldy_yr_2_visible = { check_variable = { LDY_f2 > 0 } }
+			ldy_bar_3_visible = { check_variable = { LDY_f3 > 0 } }
+			ldy_val_3_visible = { check_variable = { LDY_f3 > 0 } }
+			ldy_yr_3_visible = { check_variable = { LDY_f3 > 0 } }
+			ldy_bar_4_visible = { check_variable = { LDY_f4 > 0 } }
+			ldy_val_4_visible = { check_variable = { LDY_f4 > 0 } }
+			ldy_yr_4_visible = { check_variable = { LDY_f4 > 0 } }
+			ldy_bar_5_visible = { check_variable = { LDY_f5 > 0 } }
+			ldy_val_5_visible = { check_variable = { LDY_f5 > 0 } }
+			ldy_yr_5_visible = { check_variable = { LDY_f5 > 0 } }
+			ldy_bar_6_visible = { check_variable = { LDY_f6 > 0 } }
+			ldy_val_6_visible = { check_variable = { LDY_f6 > 0 } }
+			ldy_yr_6_visible = { check_variable = { LDY_f6 > 0 } }
+			ldy_bar_7_visible = { check_variable = { LDY_f7 > 0 } }
+			ldy_val_7_visible = { check_variable = { LDY_f7 > 0 } }
+			ldy_yr_7_visible = { check_variable = { LDY_f7 > 0 } }
+			ldy_fell_0_visible = { check_variable = { global.LDY_fell^num > 0 } }
+			ldy_fell_1_visible = { check_variable = { global.LDY_fell^num > 1 } }
+			ldy_fell_2_visible = { check_variable = { global.LDY_fell^num > 2 } }
+			ldy_fell_3_visible = { check_variable = { global.LDY_fell^num > 3 } }
+			ldy_fell_none_visible = { check_variable = { global.LDY_fell^num < 1 } }
+			ldy_lost_0_visible = { check_variable = { global.LDY_lost^num > 0 } }
+			ldy_lost_1_visible = { check_variable = { global.LDY_lost^num > 1 } }
+			ldy_lost_2_visible = { check_variable = { global.LDY_lost^num > 2 } }
+			ldy_lost_3_visible = { check_variable = { global.LDY_lost^num > 3 } }
+			ldy_lost_4_visible = { check_variable = { global.LDY_lost^num > 4 } }
+			ldy_lost_none_visible = { check_variable = { global.LDY_lost^num < 1 } }
+			ldy_lost_more_visible = { check_variable = { global.LDY_more > 0 } }
+		}
+
+		properties = {
+			ldy_accent_rule = { frame = LD_briefing_accent_frame }
+			ldy_bar_0 = { frame = LDY_f0 }
+			ldy_bar_1 = { frame = LDY_f1 }
+			ldy_bar_2 = { frame = LDY_f2 }
+			ldy_bar_3 = { frame = LDY_f3 }
+			ldy_bar_4 = { frame = LDY_f4 }
+			ldy_bar_5 = { frame = LDY_f5 }
+			ldy_bar_6 = { frame = LDY_f6 }
+			ldy_bar_7 = { frame = LDY_f7 }
+		}
+	}
+}

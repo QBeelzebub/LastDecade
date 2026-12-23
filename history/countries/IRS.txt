@@ -13,7 +13,7 @@ capital = 703
 
 create_corps_commander = {
 	name = "Unit Designation 7-REND"
-	gfx = "GFX_Portrait_Europe_Generic_land_1"
+	gfx = "GFX_portrait_hive_rupter"
 	traits = { career_officer }
 	skill = 3
 	attack_skill = 4
@@ -23,7 +23,7 @@ create_corps_commander = {
 }
 create_corps_commander = {
 	name = "Unit Designation 12-SURGE"
-	gfx = "GFX_Portrait_Europe_Generic_land_2"
+	gfx = "GFX_portrait_hive_ada_longarms"
 	traits = { urban_assault_specialist }
 	skill = 3
 	attack_skill = 3
@@ -33,7 +33,7 @@ create_corps_commander = {
 }
 create_corps_commander = {
 	name = "Unit Designation OV-1"
-	gfx = "GFX_Portrait_Europe_Generic_land_1"
+	gfx = "GFX_portrait_hive_mangler"
 	traits = { career_officer }
 	skill = 4
 	attack_skill = 3
@@ -44,7 +44,7 @@ create_corps_commander = {
 
 create_field_marshal = {
 	name = "Unit Designation 1-DIRECT"
-	gfx = "GFX_Portrait_Europe_Generic_land_1"
+	gfx = "GFX_portrait_hive_vigilante"
 	traits = { career_officer organisational_leader }
 	skill = 4
 	attack_skill = 4
@@ -54,7 +54,7 @@ create_field_marshal = {
 }
 create_field_marshal = {
 	name = "Unit Designation 2-MARSHAL"
-	gfx = "GFX_Portrait_Europe_Generic_land_2"
+	gfx = "GFX_portrait_hive_monarch"
 	traits = { organisational_leader }
 	skill = 3
 	attack_skill = 3
@@ -63,46 +63,46 @@ create_field_marshal = {
 	logistics_skill = 3
 }
 
-create_corps_commander = { name = "Unit Designation 3-CLEAVE"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { career_officer }           skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 5-HARROW"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { infantry_officer }         skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 9-SUNDER"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { naval_invader }            skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 11-GRIND"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { career_officer }           skill = 2 attack_skill = 2 defense_skill = 4 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 14-FLENSE" gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 16-SCOUR"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 18-RUPTURE" gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { naval_invader }           skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 4 }
-create_corps_commander = { name = "Unit Designation 21-SHEAR"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { infantry_officer }         skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 23-GNAW"   gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 26-THRESH" gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 29-SEVER"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 31-WRACK"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 34-BREACH" gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { naval_invader }            skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 37-CHURN"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { infantry_officer }         skill = 2 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 39-GORE"   gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                          skill = 2 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 42-RASP"   gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 3 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 44-SPLIT"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 47-CRUSH"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 51-SWELL"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { infantry_officer }         skill = 2 attack_skill = 2 defense_skill = 4 planning_skill = 2 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 53-PIERCE" gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { naval_invader }            skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 56-HUSK"   gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 58-SCATHE" gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 4 }
-create_corps_commander = { name = "Unit Designation 61-COIL"   gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 63-LATHE"  gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { infantry_officer }         skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 66-DRIFT"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 4 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 69-CLENCH" gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 2 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 72-SPINE"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 74-KNIT"   gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 77-GRAFT"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { infantry_officer }         skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 2 logistics_skill = 4 }
-create_corps_commander = { name = "Unit Designation 81-TIDE"   gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { naval_invader }            skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 3-CLEAVE"  gfx = "GFX_portrait_hive_ada_reeker" traits = { career_officer }           skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 5-HARROW"  gfx = "GFX_portrait_hive_haunter" traits = { infantry_officer }         skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 9-SUNDER"  gfx = "GFX_portrait_hive_marauder" traits = { naval_invader }            skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 11-GRIND"  gfx = "GFX_portrait_hive_grunt" traits = { career_officer }           skill = 2 attack_skill = 2 defense_skill = 4 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 14-FLENSE" gfx = "GFX_portrait_hive_warden" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 16-SCOUR"  gfx = "GFX_portrait_hive_overseer" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 18-RUPTURE" gfx = "GFX_portrait_hive_ada_summoner" traits = { naval_invader }           skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 4 }
+create_corps_commander = { name = "Unit Designation 21-SHEAR"  gfx = "GFX_portrait_hive_anc_overlord" traits = { infantry_officer }         skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 23-GNAW"   gfx = "GFX_portrait_hive_ada_viscera" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 26-THRESH" gfx = "GFX_portrait_hive_thrall" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 29-SEVER"  gfx = "GFX_portrait_hive_fer_enderman" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 31-WRACK"  gfx = "GFX_portrait_hive_ada_vermin" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 34-BREACH" gfx = "GFX_portrait_hive_anc_dreadnaut" traits = { naval_invader }            skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 37-CHURN"  gfx = "GFX_portrait_hive_kirin" traits = { infantry_officer }         skill = 2 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 39-GORE"   gfx = "GFX_portrait_hive_hi_skeleton" traits = { }                          skill = 2 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 42-RASP"   gfx = "GFX_portrait_hive_rupter" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 3 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 44-SPLIT"  gfx = "GFX_portrait_hive_ada_longarms" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 47-CRUSH"  gfx = "GFX_portrait_hive_mangler" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 51-SWELL"  gfx = "GFX_portrait_hive_vigilante" traits = { infantry_officer }         skill = 2 attack_skill = 2 defense_skill = 4 planning_skill = 2 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 53-PIERCE" gfx = "GFX_portrait_hive_monarch" traits = { naval_invader }            skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 56-HUSK"   gfx = "GFX_portrait_hive_ada_reeker" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 58-SCATHE" gfx = "GFX_portrait_hive_haunter" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 4 }
+create_corps_commander = { name = "Unit Designation 61-COIL"   gfx = "GFX_portrait_hive_marauder" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 63-LATHE"  gfx = "GFX_portrait_hive_grunt" traits = { infantry_officer }         skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 66-DRIFT"  gfx = "GFX_portrait_hive_warden" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 4 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 69-CLENCH" gfx = "GFX_portrait_hive_overseer" traits = { career_officer }           skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 2 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 72-SPINE"  gfx = "GFX_portrait_hive_ada_summoner" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 74-KNIT"   gfx = "GFX_portrait_hive_anc_overlord" traits = { }                          skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 77-GRAFT"  gfx = "GFX_portrait_hive_ada_viscera" traits = { infantry_officer }         skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 2 logistics_skill = 4 }
+create_corps_commander = { name = "Unit Designation 81-TIDE"   gfx = "GFX_portrait_hive_thrall" traits = { naval_invader }            skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
 
-create_corps_commander = { name = "Unit Designation 84-FLAY"    gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 87-RIVE"    gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { naval_invader }            skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 4 logistics_skill = 4 }
-create_corps_commander = { name = "Unit Designation 89-SCORE"   gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Unit Designation 92-QUELL"   gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { career_officer }           skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 3 }
-create_corps_commander = { name = "Unit Designation 95-BRISTLE" gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { infantry_officer }         skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 84-FLAY"    gfx = "GFX_portrait_hive_fer_enderman" traits = { urban_assault_specialist } skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 87-RIVE"    gfx = "GFX_portrait_hive_ada_vermin" traits = { naval_invader }            skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 4 logistics_skill = 4 }
+create_corps_commander = { name = "Unit Designation 89-SCORE"   gfx = "GFX_portrait_hive_anc_dreadnaut" traits = { }                          skill = 2 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Unit Designation 92-QUELL"   gfx = "GFX_portrait_hive_kirin" traits = { career_officer }           skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 3 }
+create_corps_commander = { name = "Unit Designation 95-BRISTLE" gfx = "GFX_portrait_hive_hi_skeleton" traits = { infantry_officer }         skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 2 }
 
 create_navy_leader = {
 	name = "Unit Designation 3-TIDE"
-	gfx = "GFX_Portrait_Europe_Generic_navy_1"
+	gfx = "GFX_portrait_hive_ada_devourer"
 	traits = { navy_career_officer }
 	skill = 3
 	attack_skill = 3
@@ -137,7 +137,7 @@ oob = "IRS_ascension_army"
 }
 
 set_politics = {
-	ruling_party = neutrality
+	ruling_party = srp_hive
 	last_election = "1870.1.1"
 	election_frequency = 48
 	elections_allowed = no
@@ -147,7 +147,8 @@ set_popularities = {
 	democratic = 0
 	fascism = 0
 	communism = 0
-	neutrality = 100
+	neutrality = 0
+	srp_hive = 100
 }
 
 create_equipment_variant = {

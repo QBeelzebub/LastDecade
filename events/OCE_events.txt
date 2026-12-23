@@ -1,0 +1,218 @@
+add_namespace = oce
+
+
+country_event = {
+	id = oce.1
+	title = oce.1.t
+	desc = oce.1.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = oce.1.a
+		add_political_power = -75
+		add_stability = -0.03
+		custom_effect_tooltip = oce.1.a_tt
+	}
+}
+
+country_event = {
+	id = oce.2
+	title = oce.2.t
+	desc = oce.2.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = oce.2.a
+		add_ideas = OCE_closed_sea
+		set_country_flag = OCE_tankers_counting
+		custom_effect_tooltip = oce.2.a_tt
+	}
+}
+
+country_event = {
+	id = oce.3
+	title = oce.3.t
+	desc = oce.3.d
+	picture = GFX_report_event_ow_famine
+	is_triggered_only = yes
+
+	option = {
+		name = oce.3.a
+		add_ideas = OCE_dry_pumps
+	}
+}
+
+country_event = {
+	id = oce.4
+	title = oce.4.t
+	desc = oce.4.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = oce.4.a
+		add_war_support = 0.05
+		custom_effect_tooltip = oce.4.a_tt
+	}
+}
+
+country_event = {
+	id = oce.5
+	title = oce.5.t
+	desc = {
+		trigger = { has_country_flag = OCE_fuel_in_texas }
+		text = oce.5.d_texas
+	}
+	desc = {
+		trigger = { NOT = { has_country_flag = OCE_fuel_in_texas } }
+		text = oce.5.d
+	}
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { has_idea = OCE_texas_reserve }
+			remove_ideas = OCE_texas_reserve
+		}
+	}
+
+	option = {
+		name = oce.5.a
+		ai_chance = { base = 80 }
+		add_stability = 0.05
+		add_political_power = 25
+	}
+
+	option = {
+		name = oce.5.b
+		ai_chance = { base = 10 }
+		USA = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports } }
+		EFH = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports_to_the_other_side } }
+		add_equipment_to_stockpile = { type = infantry_equipment0 amount = 1500 producer = USA }
+	}
+
+	option = {
+		name = oce.5.c
+		ai_chance = { base = 10 }
+		EFH = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports } }
+		USA = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports_to_the_other_side } }
+		add_equipment_to_stockpile = { type = infantry_equipment0 amount = 1500 producer = EFH }
+	}
+}
+
+country_event = {
+	id = oce.6
+	title = oce.6.t
+	desc = oce.6.d
+	picture = GFX_report_event_ow_hive
+	is_triggered_only = yes
+
+	option = {
+		name = oce.6.a
+		custom_effect_tooltip = oce.6.a_tt
+		hidden_effect = { 520 = { if = { limit = { is_owned_by = ROOT } OCE_start_growth = yes } } }
+	}
+}
+
+country_event = {
+	id = oce.7
+	title = oce.7.t
+	desc = oce.7.d
+	picture = GFX_report_event_ow_hive_spread
+	is_triggered_only = yes
+
+	option = {
+		name = oce.7.a
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = oce.7.a_tt
+		add_manpower = 10000
+		add_stability = -0.03
+		hidden_effect = {
+			add_to_variable = { OCE_states_lost = 1 }
+			event_target:oce_shore_state = {
+				if = {
+					limit = {
+						is_owned_by = ROOT
+						country_exists = IRS
+					}
+					OCE_lose_shore = yes
+				}
+			}
+		}
+	}
+
+	option = {
+		name = oce.7.b
+		ai_chance = { base = 50 }
+		add_political_power = -100
+		custom_effect_tooltip = oce.7.b_tt
+		if = {
+			limit = { NOT = { has_country_flag = OCE_harbour_open } }
+			add_stability = -0.05
+		}
+		hidden_effect = {
+			event_target:oce_shore_state = {
+				set_variable = { var = iris_infestation_level value = 60 }
+				if = {
+					limit = { infrastructure > 0 }
+					remove_building = { type = infrastructure level = 1 }
+				}
+				SRP_refresh_infestation_state = yes
+			}
+		}
+	}
+}
+
+country_event = {
+	id = oce.8
+	title = oce.8.t
+	desc = oce.8.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = oce.8.a
+		ai_chance = { base = 60 }
+		add_political_power = 50
+		add_war_support = 0.03
+	}
+
+	option = {
+		name = oce.8.b
+		ai_chance = { base = 40 }
+		add_political_power = -25
+		add_tech_bonus = {
+			name = OCE_letter_bonus
+			bonus = 0.5
+			uses = 1
+			category = srp_parasite_tech
+		}
+	}
+}
+
+country_event = {
+	id = oce.9
+	title = oce.9.t
+	desc = {
+		trigger = { NOT = { check_variable = { OCE_states_lost > 0 } } }
+		text = oce.9.d_none
+	}
+	desc = {
+		trigger = { check_variable = { OCE_states_lost > 0 } check_variable = { OCE_states_lost < 3 } }
+		text = oce.9.d_some
+	}
+	desc = {
+		trigger = { check_variable = { OCE_states_lost > 2 } }
+		text = oce.9.d_many
+	}
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = oce.9.a
+		add_political_power = 50
+	}
+}

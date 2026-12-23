@@ -1,0 +1,46 @@
+
+ideas = {
+	country = {
+
+		LDA_ships_at_anchor = {
+			picture = srp_cordon
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = -0.1
+				stability_factor = -0.02
+			}
+		}
+
+		LDA_closed_city = {
+			picture = srp_cordon
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.02
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		LDA_inner_borders = {
+			picture = srp_severed
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.03
+				supply_consumption_factor = 0.05
+				stability_factor = 0.03
+			}
+		}
+
+		LDA_night_shift = {
+			picture = srp_company
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				stability_factor = -0.02
+			}
+		}
+	}
+}

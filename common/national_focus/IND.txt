@@ -14,7 +14,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_delhi_cabinet
-		icon = GFX_focus_IND_the_delhi_cabinet
+		icon = GFX_srp_focus_hall
 		x = 14
 		y = 0
 		cost = 5
@@ -28,7 +28,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_five_year_plan
-		icon = GFX_focus_IND_the_five_year_plan
+		icon = GFX_srp_focus_growth
 		prerequisite = { focus = IND_the_delhi_cabinet }
 		x = 4
 		y = 1
@@ -50,7 +50,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_bombay_and_calcutta
-		icon = GFX_focus_IND_bombay_and_calcutta
+		icon = GFX_srp_focus_port
 		prerequisite = { focus = IND_the_five_year_plan }
 		x = 2
 		y = 2
@@ -76,7 +76,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_grand_trunk_road
-		icon = GFX_focus_IND_the_grand_trunk_road
+		icon = GFX_srp_focus_rail
 		prerequisite = { focus = IND_the_five_year_plan }
 		x = 6
 		y = 2
@@ -96,7 +96,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_steel_belt
-		icon = GFX_focus_IND_the_steel_belt
+		icon = GFX_srp_focus_armsworks
 		prerequisite = { focus = IND_bombay_and_calcutta }
 		x = 2
 		y = 3
@@ -116,7 +116,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_power_for_the_plains
-		icon = GFX_focus_IND_power_for_the_plains
+		icon = GFX_srp_focus_power
 		prerequisite = { focus = IND_the_grand_trunk_road }
 		x = 6
 		y = 3
@@ -136,7 +136,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_union_works
-		icon = GFX_focus_IND_the_union_works
+		icon = GFX_srp_focus_gears
 		prerequisite = { focus = IND_the_steel_belt }
 		prerequisite = { focus = IND_power_for_the_plains }
 		x = 4
@@ -152,7 +152,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_karakoram_ledger
-		icon = GFX_focus_IND_the_karakoram_ledger
+		icon = GFX_srp_focus_anomaly
 		prerequisite = { focus = IND_the_delhi_cabinet }
 		x = 10
 		y = 1
@@ -172,7 +172,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_machine_tools_from_beijing
-		icon = GFX_focus_IND_machine_tools_from_beijing
+		icon = GFX_srp_focus_swap
 		prerequisite = { focus = IND_the_karakoram_ledger }
 		x = 10
 		y = 2
@@ -200,7 +200,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_no_bases_for_anyone
-		icon = GFX_focus_IND_no_bases_for_anyone
+		icon = GFX_srp_focus_severed
 		prerequisite = { focus = IND_machine_tools_from_beijing }
 		x = 10
 		y = 3
@@ -216,7 +216,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_northern_command
-		icon = GFX_focus_IND_the_northern_command
+		icon = GFX_srp_focus_redoubt
 		prerequisite = { focus = IND_the_delhi_cabinet }
 		x = 16
 		y = 1
@@ -235,7 +235,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_mountain_divisions
-		icon = GFX_focus_IND_mountain_divisions
+		icon = GFX_srp_focus_mountains
 		prerequisite = { focus = IND_the_northern_command }
 		x = 14
 		y = 2
@@ -255,7 +255,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_artillery_board
-		icon = GFX_focus_IND_the_artillery_board
+		icon = GFX_srp_focus_howitzer
 		prerequisite = { focus = IND_mountain_divisions }
 		x = 14
 		y = 3
@@ -273,7 +273,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_air_arm
-		icon = GFX_focus_IND_the_air_arm
+		icon = GFX_srp_focus_wing
 		prerequisite = { focus = IND_the_northern_command }
 		x = 18
 		y = 2
@@ -296,7 +296,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_western_fleet
-		icon = GFX_focus_IND_the_western_fleet
+		icon = GFX_srp_focus_fleet
 		prerequisite = { focus = IND_the_air_arm }
 		x = 18
 		y = 3
@@ -313,7 +313,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_reserve_lists
-		icon = GFX_focus_IND_reserve_lists
+		icon = GFX_srp_focus_volunteer
 		prerequisite = { focus = IND_the_artillery_board }
 		x = 14
 		y = 4
@@ -328,7 +328,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_africa_reports
-		icon = GFX_focus_IND_the_africa_reports
+		icon = GFX_srp_focus_intel
 		prerequisite = { focus = IND_the_delhi_cabinet }
 		x = 22
 		y = 1
@@ -343,7 +343,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_quarantine_the_ports
-		icon = GFX_focus_IND_quarantine_the_ports
+		icon = GFX_srp_focus_cordon
 		prerequisite = { focus = IND_the_africa_reports }
 		x = 22
 		y = 2
@@ -362,7 +362,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_java_watch
-		icon = GFX_focus_IND_the_java_watch
+		icon = GFX_srp_focus_intel
 		prerequisite = { focus = IND_quarantine_the_ports }
 		x = 22
 		y = 3
@@ -380,7 +380,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_bengal_coast
-		icon = GFX_focus_IND_the_bengal_coast
+		icon = GFX_srp_focus_fleet
 		prerequisite = { focus = IND_the_java_watch }
 		x = 22
 		y = 4
@@ -401,7 +401,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_letters_to_amsterdam
-		icon = GFX_focus_IND_letters_to_amsterdam
+		icon = GFX_srp_focus_outcry
 		prerequisite = { focus = IND_the_delhi_cabinet }
 		x = 26
 		y = 1
@@ -420,7 +420,7 @@ focus_tree = {
 
 	focus = {
 		id = IND_the_colombo_question
-		icon = GFX_focus_IND_the_colombo_question
+		icon = GFX_srp_focus_freight
 		prerequisite = { focus = IND_letters_to_amsterdam }
 		x = 26
 		y = 2
@@ -433,6 +433,200 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 50
 			add_stability = 0.02
+		}
+	}
+
+
+	focus = {
+		id = IND_an_army_for_the_gulf
+		icon = GFX_srp_focus_reach
+		prerequisite = { focus = IND_reserve_lists }
+		mutually_exclusive = { focus = IND_the_quetta_line }
+		x = 12
+		y = 5
+		cost = 5
+		ai_will_do = { base = 0 }
+		available = {
+			has_war_with = IRS
+			country_exists = ARU
+			ARU = {
+				has_war_with = IRS
+				has_capitulated = no
+			}
+		}
+		completion_reward = {
+			ARU = {
+				give_military_access = ROOT
+				diplomatic_relation = { country = ROOT relation = docking_rights active = yes }
+			}
+			add_ideas = IND_the_gulf_command
+			custom_effect_tooltip = IND_an_army_for_the_gulf_tt
+		}
+	}
+
+	focus = {
+		id = IND_the_basrah_depot
+		icon = GFX_srp_focus_freight
+		prerequisite = { focus = IND_an_army_for_the_gulf }
+		x = 12
+		y = 6
+		cost = 5
+		ai_will_do = { base = 0 }
+		available = {
+			country_exists = ARU
+			1011 = { is_controlled_by = ARU }
+		}
+		completion_reward = {
+			1011 = {
+				add_building_construction = { type = naval_base level = 3 province = 2089 instant_build = yes }
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = IND_the_quetta_line
+		icon = GFX_srp_focus_redoubt
+		prerequisite = { focus = IND_reserve_lists }
+		mutually_exclusive = { focus = IND_an_army_for_the_gulf }
+		x = 16
+		y = 5
+		cost = 5
+		ai_will_do = { base = 8 }
+		available = { has_war_with = IRS }
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					OR = { state = 444 state = 445 state = 988 state = 1012 state = 987 state = 442 }
+					is_controlled_by = ROOT
+				}
+				add_building_construction = { type = bunker level = 1 province = { all_provinces = yes limit_to_border = yes } instant_build = yes }
+			}
+			if = {
+				limit = { country_exists = ARU }
+				ARU = { add_opinion_modifier = { target = ROOT modifier = IND_ARU_no_divisions } }
+			}
+			custom_effect_tooltip = IND_the_quetta_line_tt
+		}
+	}
+
+	focus = {
+		id = IND_the_kalat_railhead
+		icon = GFX_srp_focus_rail
+		prerequisite = { focus = IND_the_quetta_line }
+		x = 16
+		y = 6
+		cost = 7
+		ai_will_do = { base = 0 }
+		completion_reward = {
+			if = {
+				limit = {
+					443 = { is_controlled_by = ROOT }
+					988 = { is_controlled_by = ROOT }
+					1012 = { is_owned_by = ROOT is_controlled_by = ROOT }
+				}
+				1012 = {
+					add_building_construction = { type = supply_node level = 1 province = 8098 instant_build = yes }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+				build_railway = { level = 2 path = { 10735 8098 5105 } }
+			}
+		}
+	}
+
+
+	focus = {
+		id = IND_the_uranium_in_bihar
+		icon = GFX_srp_focus_mining
+		prerequisite = { focus = IND_the_steel_belt }
+		x = 2
+		y = 4
+		cost = 7
+		ai_will_do = { base = 3 }
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					state = 435
+					is_controlled_by = ROOT
+				}
+				add_resource = { type = fissile_material amount = 3 }
+			}
+			every_owned_state = {
+				limit = {
+					state = 427
+					is_controlled_by = ROOT
+				}
+				add_resource = { type = fissile_material amount = 2 }
+			}
+		}
+	}
+
+	focus = {
+		id = IND_the_ore_stays_here
+		icon = GFX_srp_focus_round
+		prerequisite = { focus = IND_the_uranium_in_bihar }
+		mutually_exclusive = { focus = IND_sell_the_ore }
+		x = 0
+		y = 5
+		cost = 7
+		ai_will_do = { base = 4 }
+		available = { has_global_flag = parasites_emerged }
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					state = 435
+					is_controlled_by = ROOT
+				}
+				add_resource = { type = fissile_material amount = 3 }
+			}
+			add_tech_bonus = {
+				name = IND_the_ore_stays_here
+				bonus = 0.5
+				uses = 1
+				technology = srp_rtg_program
+			}
+			add_tech_bonus = {
+				name = IND_the_ore_stays_here
+				bonus = 0.5
+				uses = 1
+				technology = srp_rtg_rounds
+			}
+		}
+	}
+
+	focus = {
+		id = IND_sell_the_ore
+		icon = GFX_srp_focus_swap
+		prerequisite = { focus = IND_the_uranium_in_bihar }
+		mutually_exclusive = { focus = IND_the_ore_stays_here }
+		x = 2
+		y = 5
+		cost = 5
+		ai_will_do = { base = 0 }
+		available = {
+			country_exists = EFH
+			NOT = { has_war_with = EFH }
+		}
+		completion_reward = {
+			if = {
+				limit = { 435 = { is_owned_by = ROOT } }
+				give_resource_rights = { receiver = EFH state = 435 resources = { fissile_material } }
+			}
+			if = {
+				limit = { 427 = { is_owned_by = ROOT } }
+				give_resource_rights = { receiver = EFH state = 427 resources = { fissile_material } }
+			}
+			custom_effect_tooltip = IND_sell_the_ore_tt
+			every_owned_state = {
+				limit = {
+					OR = { state = 429 state = 431 }
+					is_controlled_by = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			EFH = { add_opinion_modifier = { target = ROOT modifier = IND_EFH_ore } }
 		}
 	}
 }

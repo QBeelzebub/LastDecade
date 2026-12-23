@@ -1,0 +1,17 @@
+scripted_gui = {
+	srp_super_event = {
+		context_type = player_context
+		window_name = "srp_super_event_window"
+		ai_enabled = { always = no }
+
+		visible = { has_country_flag = srp_super_event_open }
+
+		effects = {
+			super_close_click = { clr_country_flag = srp_super_event_open }
+		}
+
+		properties = {
+			super_picture = { image = "[ROOT.GetSrpSuperPicture]" }
+		}
+	}
+}

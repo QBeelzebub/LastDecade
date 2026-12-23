@@ -1,0 +1,34 @@
+scripted_gui = {
+	srp_pol_party_hive = {
+		context_type = player_context
+		parent_window_token = politics_tab
+		window_name = "srp_pol_party_hive"
+		ai_enabled = { always = no }
+		visible = {
+			has_government = srp_hive
+			NOT = { has_country_flag = ow_set_ui_neutral }
+			NOT = { original_tag = KNX }
+		}
+	}
+	srp_pol_party_knox = {
+		context_type = player_context
+		parent_window_token = politics_tab
+		window_name = "srp_pol_party_knox"
+		ai_enabled = { always = no }
+		visible = {
+			has_government = srp_hive
+			NOT = { has_country_flag = ow_set_ui_neutral }
+			original_tag = KNX
+		}
+	}
+	srp_pol_party_steel = {
+		context_type = player_context
+		parent_window_token = politics_tab
+		window_name = "srp_pol_party_steel"
+		ai_enabled = { always = no }
+		visible = {
+			has_government = srp_hive
+			has_country_flag = ow_set_ui_neutral
+		}
+	}
+}

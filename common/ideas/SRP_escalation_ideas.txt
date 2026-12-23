@@ -4,7 +4,7 @@ ideas = {
 
 
 		SRP_escalation_detente_idea = {
-			picture = idea_government_in_exile
+			picture = srp_summit
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -14,7 +14,7 @@ ideas = {
 		}
 
 		SRP_escalation_entente_idea = {
-			picture = idea_government_in_exile
+			picture = srp_treaty
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -26,7 +26,7 @@ ideas = {
 
 
 		SRP_escalation_standoff_idea = {
-			picture = idea_government_in_exile
+			picture = srp_summit
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -37,7 +37,7 @@ ideas = {
 
 
 		SRP_escalation_rivalry_idea = {
-			picture = idea_government_in_exile
+			picture = srp_standoff
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -47,7 +47,7 @@ ideas = {
 		}
 
 		SRP_escalation_coldwar_idea = {
-			picture = idea_government_in_exile
+			picture = srp_standoff
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -58,7 +58,7 @@ ideas = {
 		}
 
 		SRP_escalation_brink_idea = {
-			picture = idea_government_in_exile
+			picture = srp_deterrent
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {

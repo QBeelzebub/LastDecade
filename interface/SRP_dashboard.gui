@@ -3,7 +3,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "SRP_situation_ui_window"
 		position = { x = 0 y = 0 }
-		size = { width = 100% height = 232 }
+		size = { width = 100% height = 194 }
 
 		iconType = {
 			name = "SRP_situation_panel_bg"
@@ -15,263 +15,182 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "SRP_row_date_label"
 			position = { x = 16 y = 6 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = ""
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_date_value"
-			position = { x = 136 y = 6 }
-			font = "hoi_16mbs"
+			position = { x = 148 y = 6 }
+			font = "hoi_18mbs"
 			text = "SRP_row_date"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_phase_label"
 			position = { x = 16 y = 26 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_row_phase_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_phase_value"
-			position = { x = 136 y = 26 }
-			font = "hoi_16mbs"
+			position = { x = 148 y = 26 }
+			font = "hoi_18mbs"
 			text = "SRP_row_phase"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_panic_label"
 			position = { x = 16 y = 46 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_row_panic_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_panic_value"
-			position = { x = 136 y = 46 }
-			font = "hoi_16mbs"
+			position = { x = 148 y = 46 }
+			font = "hoi_18mbs"
 			text = "SRP_row_panic"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot3_label"
 			position = { x = 16 y = 66 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_slot_3_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot3_value"
-			position = { x = 136 y = 66 }
-			font = "hoi_16mbs"
+			position = { x = 148 y = 66 }
+			font = "hoi_18mbs"
 			text = "SRP_slot_3_value"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot4_label"
 			position = { x = 16 y = 86 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_slot_4_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot4_value"
-			position = { x = 136 y = 86 }
-			font = "hoi_16mbs"
+			position = { x = 148 y = 86 }
+			font = "hoi_18mbs"
 			text = "SRP_slot_4_value"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot5_label"
 			position = { x = 16 y = 106 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_slot_5_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot5_value"
-			position = { x = 136 y = 106 }
-			font = "hoi_16mbs"
+			position = { x = 148 y = 106 }
+			font = "hoi_18mbs"
 			text = "SRP_slot_5_value"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot6_label"
 			position = { x = 16 y = 126 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_slot_6_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot6_value"
-			position = { x = 136 y = 126 }
+			position = { x = 148 y = 126 }
 			font = "hoi_16mbs"
 			text = "SRP_slot_6_value"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot7_label"
 			position = { x = 16 y = 146 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_slot_7_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot7_value"
-			position = { x = 136 y = 146 }
+			position = { x = 148 y = 146 }
 			font = "hoi_16mbs"
 			text = "SRP_slot_7_value"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot8_label"
 			position = { x = 16 y = 166 }
-			font = "hoi_16mbs"
+			font = "hoi_18mbs"
 			text = "SRP_slot_8_label"
 			format = left
-			maxWidth = 118
-			maxHeight = 18
+			maxWidth = 130
+			maxHeight = 20
 			fixedsize = yes
 		}
 		instantTextBoxType = {
 			name = "SRP_row_slot8_value"
-			position = { x = 136 y = 166 }
+			position = { x = 148 y = 166 }
 			font = "hoi_16mbs"
 			text = "SRP_slot_8_value"
 			format = left
-			maxWidth = 330
-			maxHeight = 18
+			maxWidth = 320
+			maxHeight = 20
 			fixedsize = yes
-		}
-
-		buttonType = {
-			name = "SRP_fold_home_on"
-			position = { x = 6 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_home"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_hide_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		buttonType = {
-			name = "SRP_fold_home_off"
-			position = { x = 6 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_home_off"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_show_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		buttonType = {
-			name = "SRP_fold_standoff_on"
-			position = { x = 122 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_standoff"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_hide_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		buttonType = {
-			name = "SRP_fold_standoff_off"
-			position = { x = 122 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_standoff_off"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_show_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		buttonType = {
-			name = "SRP_fold_containment_on"
-			position = { x = 238 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_containment"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_hide_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		buttonType = {
-			name = "SRP_fold_containment_off"
-			position = { x = 238 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_containment_off"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_show_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		buttonType = {
-			name = "SRP_fold_abroad_on"
-			position = { x = 354 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_abroad"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_hide_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		buttonType = {
-			name = "SRP_fold_abroad_off"
-			position = { x = 354 y = 196 }
-			quadTextureSprite = "GFX_srp_fold_chip"
-			buttonText = "SRP_fold_abroad_off"
-			buttonFont = "hoi_16mbs"
-			pdx_tooltip = "SRP_fold_show_tt"
-			clicksound = click_default
-			oversound = ui_menu_over
 		}
 	}
 

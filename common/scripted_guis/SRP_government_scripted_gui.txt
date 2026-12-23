@@ -5,17 +5,22 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
-			NOT = { original_tag = EFH }
-			NOT = { original_tag = USA }
-			NOT = { original_tag = CHN }
-			NOT = { original_tag = ARU }
-			NOT = { original_tag = IND }
-			NOT = { original_tag = RSF }
-			NOT = { original_tag = SAC }
-			NOT = { original_tag = AFR }
-			NOT = { original_tag = ASI }
-			NOT = { original_tag = OCE }
-			NOT = { is_full_parasite = yes }
+			OR = {
+				has_country_flag = ow_set_ui_neutral
+				AND = {
+					NOT = { original_tag = EFH }
+					NOT = { original_tag = USA }
+					NOT = { original_tag = CHN }
+					NOT = { original_tag = ARU }
+					NOT = { original_tag = IND }
+					NOT = { original_tag = RSF }
+					NOT = { original_tag = SAC }
+					NOT = { original_tag = AFR }
+					NOT = { original_tag = ASI }
+					NOT = { original_tag = OCE }
+					NOT = { is_full_parasite = yes }
+				}
+			}
 		}
 	}
 	srp_pol_efh = {
@@ -24,6 +29,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = EFH
 			NOT = { is_full_parasite = yes }
 		}
@@ -34,6 +40,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = USA
 			NOT = { is_full_parasite = yes }
 		}
@@ -44,6 +51,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = CHN
 			NOT = { is_full_parasite = yes }
 		}
@@ -54,6 +62,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = ARU
 			NOT = { is_full_parasite = yes }
 		}
@@ -64,6 +73,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = IND
 			NOT = { is_full_parasite = yes }
 		}
@@ -74,6 +84,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = RSF
 			NOT = { is_full_parasite = yes }
 		}
@@ -84,6 +95,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = SAC
 			NOT = { is_full_parasite = yes }
 		}
@@ -94,6 +106,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = AFR
 			NOT = { is_full_parasite = yes }
 		}
@@ -104,6 +117,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = ASI
 			NOT = { is_full_parasite = yes }
 		}
@@ -114,6 +128,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = OCE
 			NOT = { is_full_parasite = yes }
 		}
@@ -124,6 +139,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			is_full_parasite = yes
 			NOT = { original_tag = KNX }
 		}
@@ -134,6 +150,7 @@ scripted_gui = {
 		parent_window_name = "srp_pol_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = KNX
 		}
 	}
@@ -143,17 +160,22 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
-			NOT = { original_tag = EFH }
-			NOT = { original_tag = USA }
-			NOT = { original_tag = CHN }
-			NOT = { original_tag = ARU }
-			NOT = { original_tag = IND }
-			NOT = { original_tag = RSF }
-			NOT = { original_tag = SAC }
-			NOT = { original_tag = AFR }
-			NOT = { original_tag = ASI }
-			NOT = { original_tag = OCE }
-			NOT = { is_full_parasite = yes }
+			OR = {
+				has_country_flag = ow_set_ui_neutral
+				AND = {
+					NOT = { original_tag = EFH }
+					NOT = { original_tag = USA }
+					NOT = { original_tag = CHN }
+					NOT = { original_tag = ARU }
+					NOT = { original_tag = IND }
+					NOT = { original_tag = RSF }
+					NOT = { original_tag = SAC }
+					NOT = { original_tag = AFR }
+					NOT = { original_tag = ASI }
+					NOT = { original_tag = OCE }
+					NOT = { is_full_parasite = yes }
+				}
+			}
 		}
 	}
 	srp_dec_efh = {
@@ -162,6 +184,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = EFH
 			NOT = { is_full_parasite = yes }
 		}
@@ -172,6 +195,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = USA
 			NOT = { is_full_parasite = yes }
 		}
@@ -182,6 +206,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = CHN
 			NOT = { is_full_parasite = yes }
 		}
@@ -192,6 +217,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = ARU
 			NOT = { is_full_parasite = yes }
 		}
@@ -202,6 +228,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = IND
 			NOT = { is_full_parasite = yes }
 		}
@@ -212,6 +239,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = RSF
 			NOT = { is_full_parasite = yes }
 		}
@@ -222,6 +250,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = SAC
 			NOT = { is_full_parasite = yes }
 		}
@@ -232,6 +261,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = AFR
 			NOT = { is_full_parasite = yes }
 		}
@@ -242,6 +272,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = ASI
 			NOT = { is_full_parasite = yes }
 		}
@@ -252,6 +283,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = OCE
 			NOT = { is_full_parasite = yes }
 		}
@@ -262,6 +294,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			is_full_parasite = yes
 			NOT = { original_tag = KNX }
 		}
@@ -272,6 +305,7 @@ scripted_gui = {
 		parent_window_name = "srp_dec_anchor"
 		ai_enabled = { always = no }
 		visible = {
+			NOT = { has_country_flag = ow_set_ui_neutral }
 			original_tag = KNX
 		}
 	}

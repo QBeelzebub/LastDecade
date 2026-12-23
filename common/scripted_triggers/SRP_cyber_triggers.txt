@@ -1,0 +1,20 @@
+SRP_cyber_target = {
+	NOT = { tag = FROM }
+	FROM = {
+		NOT = { is_full_parasite = yes }
+		NOT = { SRP_is_parasite_tag = yes }
+	}
+	NOT = { is_in_faction_with = FROM }
+	NOT = { is_subject_of = FROM }
+	NOT = { FROM = { is_subject_of = ROOT } }
+	OR = {
+		has_war_with = FROM
+		AND = { original_tag = USA FROM = { original_tag = EFH } }
+		AND = { original_tag = EFH FROM = { original_tag = USA } }
+		AND = {
+			NOT = { original_tag = SAC }
+			NOT = { FROM = { original_tag = SAC } }
+			has_opinion = { target = FROM value < -24 }
+		}
+	}
+}

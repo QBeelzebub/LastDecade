@@ -1,6 +1,6 @@
 KNX_county = {
 	KNX_passive_listening = {
-		icon = generic_research
+		icon = GFX_decision_srp_k_signal
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_signal }
@@ -31,7 +31,7 @@ KNX_county = {
 
 KNX_county = {
 	KNX_send_intelligence_summary_to_EFH = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_intel
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_signal }
@@ -68,7 +68,7 @@ KNX_county = {
 	}
 
 	KNX_propose_resource_exchange = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_swap
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_signal }
@@ -105,7 +105,7 @@ KNX_county = {
 	}
 
 	KNX_expanded_disclosure = {
-		icon = generic_research
+		icon = GFX_decision_srp_k_accord
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_signal }
@@ -142,7 +142,7 @@ KNX_county = {
 	}
 
 	KNX_formalize_hyperbiology_exchange = {
-		icon = generic_research
+		icon = GFX_decision_srp_k_accord
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_signal }
@@ -177,7 +177,7 @@ KNX_county = {
 	}
 
 	KNX_share_strain_research = {
-		icon = generic_research
+		icon = GFX_decision_srp_strain
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_signal }
@@ -213,7 +213,7 @@ KNX_county = {
 	}
 
 	KNX_request_materiel_support = {
-		icon = generic_political_actions
+		icon = GFX_decision_srp_crate
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_signal }

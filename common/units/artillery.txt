@@ -2,7 +2,7 @@ sub_units = {
 
 	artillery = {
 		abbreviation = "ART"
-		sprite = artillery
+		sprite = srp_howitzer
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
@@ -51,7 +51,7 @@ sub_units = {
 	
 	rocket_artillery = {
 		abbreviation = "RART"
-		sprite = "artillery"
+		sprite = srp_mlrs
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
@@ -102,7 +102,7 @@ sub_units = {
 
 	super_heavy_artillery = {
 		abbreviation = "SHART"
-		sprite = super_heavy_artillery
+		sprite = srp_howitzer
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
@@ -151,7 +151,7 @@ sub_units = {
 
 	self_propelled_super_heavy_artillery = {
 		abbreviation = "SPSHART"
-		sprite = self_propelled_super_heavy_artillery
+		sprite = srp_spg
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
