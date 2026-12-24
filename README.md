@@ -10,6 +10,32 @@ This is a **PUBLIC ALPHA** for the years 2018-2023 (roughly). 2023 is the cutoff
 This is not the development repo, this only serves to publicize versions. The actual development repo is a private one. If you want to contribute consistently please DM me.
 
 
+## Latest update: 0.16.0 "Flesh and Steel"
+
+The biggest update so far. For HOI4 1.20.
+
+### Visual
+
+- Every hive division, swimmer and flier is a creature on the map, and Beckons grow in the states they hold
+- Modern tanks, artillery, helicopters, aircraft and ships instead of WW2 ones.
+- Nearly the whole interface in dark steel, a darker map with city lights that never go out, and an icon for every focus, tech, law and decision
+- Real photographs and renders in events and news
+
+### Content
+
+- Focus trees for the African Union and Oceania
+- Nine turning points with a window of their own
+- Dozens of new events.
+- A country briefing on day one and a Year in Review every January
+- The Iris lands in Europe, strips captured cities and grows walls along its borders
+- AI countries run spies, scientists and special projects, hire generals and keep their armies supplied
+
+### Sound
+
+- 26 more songs, and the Overwinter radio plays from the first start
+- Menu sounds, parsite sounds etc.
+
+
 ## What The Mod Is Trying To Be
 
 - Somewhat of a storytelling device for the last decade story (although HOI4 isn't the best engine for that so it's pretty separate from the story. And shouldn't be considered canon)
