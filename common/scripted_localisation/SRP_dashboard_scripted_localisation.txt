@@ -244,6 +244,19 @@ defined_text = {
 		}
 		localization_key = SRP_next_election
 	}
+	text = {
+		trigger = {
+			OR = {
+				has_active_mission = LD24_last_sailing
+				has_active_mission = AFR_katanga_clock
+				has_active_mission = AFR_bread_clock
+				has_active_mission = AFR_stand_clock
+				has_active_mission = OCE_refinery_clock
+				has_active_mission = OCE_tanker_clock
+			}
+		}
+		localization_key = SRP_next_mission
+	}
 	text = { localization_key = SRP_next_none }
 }
 

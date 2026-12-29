@@ -25,7 +25,7 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_spg_mesh"
-		file = "gfx/models/srp/spg.mesh"
+		file = "gfx/models/srp/spg2.mesh"
 		animation = { id = "idle"	type = "srp_spg_idle_animation" }
 		animation = { id = "move"	type = "srp_spg_move_animation" }
 		animation = { id = "attack"	type = "srp_spg_attack_animation" }
@@ -33,7 +33,7 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_armoured_car_mesh"
-		file = "gfx/models/srp/armoured_car.mesh"
+		file = "gfx/models/srp/armoured_car2.mesh"
 		animation = { id = "idle"	type = "srp_armoured_car_idle_animation" }
 		animation = { id = "move"	type = "srp_armoured_car_move_animation" }
 		animation = { id = "attack"	type = "srp_armoured_car_attack_animation" }
@@ -41,7 +41,7 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_mlrs_mesh"
-		file = "gfx/models/srp/mlrs.mesh"
+		file = "gfx/models/srp/mlrs2.mesh"
 		animation = { id = "idle"	type = "srp_mlrs_idle_animation" }
 		animation = { id = "move"	type = "srp_mlrs_move_animation" }
 		animation = { id = "attack"	type = "srp_mlrs_attack_animation" }
@@ -49,7 +49,7 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_air_defence_mesh"
-		file = "gfx/models/srp/air_defence.mesh"
+		file = "gfx/models/srp/air_defence2.mesh"
 		animation = { id = "idle"	type = "srp_air_defence_idle_animation" }
 		animation = { id = "move"	type = "srp_air_defence_move_animation" }
 		animation = { id = "attack"	type = "srp_air_defence_attack_animation" }
@@ -57,7 +57,7 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_howitzer_mesh"
-		file = "gfx/models/srp/howitzer.mesh"
+		file = "gfx/models/srp/howitzer2.mesh"
 		animation = { id = "idle"	type = "srp_howitzer_idle_animation" }
 		animation = { id = "attack"	type = "srp_howitzer_attack_animation" }
 	}
@@ -90,21 +90,21 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_double_mesh"
-		file = "gfx/models/srp/double.mesh"
+		file = "gfx/models/srp/double2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
 	}
 
 	pdxmesh = {
 		name = "srp_darkbird_mesh"
-		file = "gfx/models/srp/darkbird.mesh"
+		file = "gfx/models/srp/darkbird2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
 	}
 
 	pdxmesh = {
 		name = "srp_hurricane_mesh"
-		file = "gfx/models/srp/hurricane.mesh"
+		file = "gfx/models/srp/hurricane2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
 	}
@@ -117,31 +117,31 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_utility_mesh"
-		file = "gfx/models/srp/utility.mesh"
+		file = "gfx/models/srp/utility2.mesh"
 		animation = { id = "idle"	type = "srp_utility_idle_animation" }
 	}
 
 	pdxmesh = {
 		name = "srp_bomber_mesh"
-		file = "gfx/models/srp/bomber.mesh"
+		file = "gfx/models/srp/bomber2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 	}
 
 	pdxmesh = {
 		name = "srp_ucav_mesh"
-		file = "gfx/models/srp/ucav.mesh"
+		file = "gfx/models/srp/ucav2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 	}
 
 	pdxmesh = {
 		name = "srp_airlifter_mesh"
-		file = "gfx/models/srp/airlifter.mesh"
+		file = "gfx/models/srp/airlifter2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 	}
 
 	pdxmesh = {
 		name = "srp_crane_mesh"
-		file = "gfx/models/srp/crane.mesh"
+		file = "gfx/models/srp/crane2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
 	}
@@ -155,14 +155,14 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_eagle_mesh"
-		file = "gfx/models/srp/eagle.mesh"
+		file = "gfx/models/srp/eagle2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
 	}
 
 	pdxmesh = {
 		name = "srp_long_mesh"
-		file = "gfx/models/srp/long.mesh"
+		file = "gfx/models/srp/long2.mesh"
 		animation = { id = "idle"	type = "fighter_default_idle_animation" }
 		animation = { id = "aileron_roll"	type = "aileron_roll_animation" }
 	}
@@ -191,7 +191,7 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "srp_attack_sub_mesh"
-		file = "gfx/models/srp/attack_sub.mesh"
+		file = "gfx/models/srp/attack_sub2.mesh"
 		animation = { id = "idle"	type = "ship_hull_cruiser_submarine_idle_animation" }
 		animation = { id = "attack"	type = "ship_hull_cruiser_submarine_attack_animation" }
 		animation = { id = "defend"	type = "ship_hull_cruiser_submarine_defend_animation" }

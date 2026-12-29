@@ -34,3 +34,16 @@ state_is_iris_bloc_controlled = {
 		controller = { is_puppet_of = IRS }
 	}
 }
+
+RSF_state_near_the_hive = {
+	OR = {
+		check_variable = { iris_infestation_level > 0 }
+		any_neighbor_state = {
+			OR = {
+				state_is_iris_bloc_controlled = yes
+				check_variable = { iris_infestation_level > 0 }
+				any_neighbor_state = { state_is_iris_bloc_controlled = yes }
+			}
+		}
+	}
+}

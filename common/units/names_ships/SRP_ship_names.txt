@@ -1,0 +1,551 @@
+
+EFH_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { EFH }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "EFS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Provence" "Languedoc" "Auvergne" "Bretagne" "Alsace" "Lorraine" "Surcouf" "La Fayette"
+		"Courbet" "Aconit" "Guepratte" "Carlo Bergamini" "Virginio Fasan" "Carlo Margottini" "Carabiniere" "Alpino"
+		"Luigi Rizzo" "Federico Martinengo" "Antonio Marceglia" "Andrea Doria" "Caio Duilio" "Alvaro de Bazan" "Juan de Borbon" "Blas de Lezo"
+		"Mendez Nunez" "Cristobal Colon" "Sachsen" "Hamburg" "Hessen" "Brandenburg" "Schleswig-Holstein" "Bayern"
+		"Mecklenburg" "De Zeven Provincien" "Tromp" "De Ruyter" "Evertsen" "Van Speijk" "Leopold I" "Louise-Marie"
+		"Absalon" "Esbern Snare" "Iver Huitfeldt" "Peter Willemoes" "Niels Juel" "Vasco da Gama" "Alvares Cabral" "Corte-Real"
+		"Hydra" "Spetsai" "Psara" "Salamis" "Slazak" "Pulaski" "Oder" "Vistula"
+		"Seine" "Loire" "Rhone" "Garonne" "Ebro" "Tagus" "Douro" "Po"
+		"Tiber" "Arno" "Meuse" "Scheldt" "Main" "Neckar" "Moselle" "Vltava"
+		"Morava" "Drava" "Sava" "Tisza" "Daugava" "Nemunas" "Shannon" "Gota"
+	}
+}
+
+EFH_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { EFH }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "EFS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Duguay-Trouin" "De Grasse" "Rubis" "Casabianca" "Perle" "Amethyste" "Saphir" "Emeraude"
+		"Le Triomphant" "Le Temeraire" "Le Vigilant" "Le Terrible" "Redoutable" "Salvatore Todaro" "Scire" "Pietro Venuti"
+		"Romeo Romei" "Isaac Peral" "Narciso Monturiol" "Cosme Garcia" "Walrus" "Zeeleeuw" "Dolfijn" "Bruinvis"
+		"Tridente" "Arpao" "Papanikolis" "Pipinos" "Matrozos" "Katsonis" "Gotland" "Uppland"
+		"Halland" "Adriatic" "Aegean" "Baltic" "Ligurian" "Tyrrhenian" "Ionian" "Biscay"
+	}
+}
+
+EFH_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { EFH }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "EFS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Cavour" "Giuseppe Garibaldi" "Trieste" "Juan Carlos I" "Clemenceau" "Foch" "Richelieu" "Jean Bart"
+		"Arromanches" "Principe de Asturias" "Karel Doorman" "Europa" "Robert Schuman" "Jean Monnet" "Konrad Adenauer" "Alcide De Gasperi"
+		"Simone Veil" "Altiero Spinelli"
+	}
+}
+
+USA_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { USA }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "USS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Barry" "Curtis Wilbur" "Stout" "John S. McCain" "Mitscher" "Russell" "Paul Hamilton" "Ramage"
+		"Fitzgerald" "Carney" "Gonzalez" "The Sullivans" "Milius" "Hopper" "Ross" "Mahan"
+		"Decatur" "McFaul" "Donald Cook" "Higgins" "O'Kane" "Porter" "Oscar Austin" "Roosevelt"
+		"Winston S. Churchill" "Lassen" "Howard" "Bulkeley" "McCampbell" "Shoup" "Mason" "Preble"
+		"Mustin" "Pinckney" "Momsen" "Chung-Hoon" "Nitze" "James E. Williams" "Bainbridge" "Halsey"
+		"Forrest Sherman" "Kidd" "Gridley" "Sampson" "Truxtun" "Sterett" "Dewey" "Stockdale"
+		"Gravely" "Wayne E. Meyer" "Jason Dunham" "William P. Lawrence" "Spruance" "Michael Murphy" "John Finn" "Ralph Johnson"
+		"Rafael Peralta" "Thomas Hudner" "Paul Ignatius" "Daniel Inouye" "Delbert D. Black" "Frank E. Petersen" "Jack H. Lucas" "Lenah Sutcliffe Higbee"
+		"Zumwalt" "Michael Monsoor" "Lyndon B. Johnson"
+	}
+}
+
+USA_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { USA }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "USS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Texas" "Hawaii" "North Carolina" "New Hampshire" "New Mexico" "Missouri" "California" "Mississippi"
+		"Minnesota" "North Dakota" "John Warner" "Illinois" "Washington" "Colorado" "Indiana" "South Dakota"
+		"Delaware" "Vermont" "Oregon" "Montana" "Idaho" "New Jersey" "Iowa" "Massachusetts"
+		"Seawolf" "Jimmy Carter" "Michigan" "Florida" "Georgia" "Henry M. Jackson" "Alabama" "Alaska"
+		"Nevada" "Tennessee" "Pennsylvania" "West Virginia" "Kentucky" "Maryland" "Nebraska" "Rhode Island"
+		"Maine" "Wyoming" "Louisiana" "Los Angeles" "Key West" "Greeneville" "Cheyenne" "Charlotte"
+		"Columbia"
+	}
+}
+
+USA_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { USA }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "USS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Nimitz" "Dwight D. Eisenhower" "Carl Vinson" "Theodore Roosevelt" "Abraham Lincoln" "George Washington" "John C. Stennis" "Harry S. Truman"
+		"George H.W. Bush" "John F. Kennedy" "Enterprise" "Doris Miller" "Kitty Hawk" "Constellation" "Ranger" "Saratoga"
+		"Midway" "Coral Sea" "Hornet" "Yorktown" "Lexington" "Wasp" "Essex" "Intrepid"
+		"America" "Tripoli" "Bougainville"
+	}
+}
+
+CHN_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { CHN }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "CNS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Lanzhou" "Haikou" "Changchun" "Jinan" "Xi'an" "Zhengzhou" "Hefei" "Yinchuan"
+		"Xining" "Urumqi" "Guiyang" "Chengdu" "Taiyuan" "Nanning" "Zibo" "Dalian"
+		"Anshan" "Wuxi" "Yan'an" "Zunyi" "Xianyang" "Hangzhou" "Fuzhou" "Taizhou"
+		"Ningbo" "Qiqihar" "Tangshan" "Kaifeng" "Suzhou" "Huainan" "Baotou" "Shaoxing"
+		"Lishui" "Guilin" "Zhanjiang" "Zhoushan" "Xuzhou" "Huangshan" "Hengyang" "Yulin"
+		"Yuncheng" "Weifang" "Linyi" "Liuzhou" "Sanya" "Yueyang" "Yangzhou" "Handan"
+		"Binzhou" "Wuhu" "Daqing" "Rizhao" "Anyang"
+	}
+}
+
+CHN_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { CHN }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "CNS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Changzheng 1" "Changzheng 2" "Changzheng 3" "Changzheng 4" "Changzheng 5" "Changzheng 6" "Changzheng 7" "Changzheng 8"
+		"Changzheng 9" "Changzheng 11" "Changzheng 12" "Changzheng 13" "Changzheng 14" "Changzheng 15" "Changzheng 16" "Changzheng 17"
+		"Changzheng 19" "Changzheng 20" "Changzheng 21" "Changzheng 22" "Changzheng 23" "Changzheng 24" "Changzheng 25" "Changzheng 26"
+		"Changzheng 27" "Changzheng 28" "Changzheng 29" "Changzheng 30" "Changzheng 31" "Changzheng 32" "Changzheng 33" "Changzheng 34"
+		"Changzheng 35" "Changzheng 36" "Changzheng 37" "Changzheng 38" "Changzheng 39" "Changzheng 40"
+	}
+}
+
+CHN_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { CHN }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "CNS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Fujian" "Sichuan" "Hainan" "Guangxi" "Anhui" "Hubei" "Zhejiang" "Guangdong"
+		"Jiangsu" "Hunan" "Hebei" "Henan"
+	}
+}
+
+JAP_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { JAP }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "JS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Suzutsuki" "Fuyuzuki" "Asahi" "Shiranui" "Maya" "Haguro" "Kongo" "Kirishima"
+		"Myoko" "Chokai" "Takanami" "Onami" "Makinami" "Sazanami" "Suzunami" "Murasame"
+		"Harusame" "Yudachi" "Kirisame" "Inazuma" "Samidare" "Ikazuchi" "Akebono" "Ariake"
+		"Asagiri" "Yamagiri" "Yugiri" "Amagiri" "Hamagiri" "Setogiri" "Sawagiri" "Umigiri"
+		"Mogami" "Kumano" "Noshiro" "Mikuma" "Yahagi" "Agano" "Niyodo" "Yubetsu"
+		"Natori" "Nagara"
+	}
+}
+
+JAP_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { JAP }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "JS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Hakuryu" "Kenryu" "Zuiryu" "Kokuryu" "Jinryu" "Sekiryu" "Seiryu" "Shoryu"
+		"Oryu" "Toryu" "Taigei" "Hakugei" "Jingei" "Raigei" "Chogei" "Oyashio"
+		"Michishio" "Uzushio" "Makishio" "Isoshio" "Narushio" "Kuroshio" "Takashio" "Yaeshio"
+		"Setoshio" "Mochishio"
+	}
+}
+
+JAP_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { JAP }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "JS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Hyuga" "Ise" "Akagi" "Hiryu" "Shokaku" "Zuikaku" "Hosho" "Taiho"
+		"Shinano" "Katsuragi" "Amagi" "Zuiho"
+	}
+}
+
+IND_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { IND }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "INS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Visakhapatnam" "Mormugao" "Imphal" "Surat" "Delhi" "Mysore" "Mumbai" "Rajput"
+		"Rana" "Ranvir" "Ranvijay" "Talwar" "Trishul" "Tabar" "Teg" "Tarkash"
+		"Trikand" "Shivalik" "Satpura" "Sahyadri" "Nilgiri" "Himgiri" "Taragiri" "Udaygiri"
+		"Dunagiri" "Vindhyagiri" "Brahmaputra" "Betwa" "Beas" "Kamorta" "Kadmatt" "Kiltan"
+		"Kavaratti"
+	}
+}
+
+IND_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { IND }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "INS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Karanj" "Vela" "Vagir" "Vagsheer" "Arihant" "Arighat" "Aridhaman" "Sindhughosh"
+		"Sindhudhvaj" "Sindhuraj" "Sindhuvir" "Sindhuratna" "Sindhukesari" "Sindhukirti" "Sindhuvijay" "Sindhurashtra"
+		"Shishumar" "Shankush" "Shalki" "Shankul"
+	}
+}
+
+IND_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { IND }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "INS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Vikramaditya" "Vikrant" "Vishal" "Viraat"
+	}
+}
+
+OCE_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { OCE }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "HMAS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Sydney" "Anzac" "Arunta" "Warramunga" "Stuart" "Parramatta" "Ballarat" "Toowoomba"
+		"Perth" "Melbourne" "Newcastle" "Darwin" "Hunter" "Flinders" "Tasman" "Te Kaha"
+		"Te Mana" "Vampire" "Vendetta" "Voyager" "Waterhen" "Stalwart" "Derwent" "Swan"
+		"Torrens"
+	}
+}
+
+OCE_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { OCE }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "HMAS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Collins" "Farncomb" "Waller" "Dechaineux" "Sheean" "Oxley" "Otway" "Ovens"
+		"Onslow" "Orion" "Otama"
+	}
+}
+
+OCE_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { OCE }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "HMAS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Canberra" "Adelaide" "Albatross" "Vengeance"
+	}
+}
+
+AFR_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { AFR }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "AFS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Alexandria" "El Fateh" "Al Moez" "Memphis" "Kush" "Meroe" "Aksum" "Nubia"
+		"Zanzibar" "Kilwa" "Mombasa" "Timbuktu" "Gao" "Djenne" "Benin" "Ife"
+		"Kumasi" "Great Zimbabwe" "Mapungubwe" "Amatola" "Isandlwana" "Spioenkop" "Mendi" "Aradu"
+		"Thunder" "Okpabana" "Lagos" "Dakar" "Cairo" "Luanda" "Maputo" "Abidjan"
+		"Accra" "Tunis" "Algiers"
+	}
+}
+
+AFR_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { AFR }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "AFS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Manthatisi" "Charlotte Maxeke" "Queen Modjadji" "Nile" "Niger" "Congo" "Zambezi" "Limpopo"
+		"Volta" "Senegal" "Orange" "Okavango" "Rufiji" "Blue Nile" "White Nile"
+	}
+}
+
+AFR_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { AFR }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "AFS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Anwar El Sadat" "Kwame Nkrumah" "Julius Nyerere" "Nelson Mandela" "Patrice Lumumba" "Thomas Sankara" "Jomo Kenyatta" "Leopold Senghor"
+	}
+}
+
+ARU_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { ARU }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "ARS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Al Riyadh" "Makkah" "Al Dammam" "Al Jubail" "Hail" "Jazan" "Baynunah" "Al Hesen"
+		"Al Dhafra" "Mezyad" "Al Shamikh" "Al Rasikh" "Al Rahmani" "Al Zubarah" "Al Khor" "Damsah"
+		"Sabha" "Aden" "Muscat" "Sohar" "Basra" "Baghdad" "Mosul" "Damascus"
+		"Aleppo" "Latakia" "Beirut" "Amman" "Aqaba" "Manama" "Doha" "Kuwait"
+		"Jeddah" "Medina" "Sanaa"
+	}
+}
+
+ARU_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { ARU }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "ARS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Hadhramaut" "Dhofar" "Najran" "Asir" "Hejaz" "Najd" "Tigris" "Euphrates"
+		"Petra" "Palmyra" "Socotra" "Musandam"
+	}
+}
+
+ARU_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { ARU }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "ARS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Salah ad-Din" "Harun al-Rashid" "Ibn Majid" "Ibn Battuta"
+	}
+}
+
+RSF_DD_NAMES = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { RSF }
+	type = ship
+	ship_types = { srp_destroyer_hull destroyer }
+	prefix = "RFS "
+	fallback_name = "Destroyer %d"
+	unique = {
+		"Admiral Kasatonov" "Admiral Golovko" "Admiral Isakov" "Admiral Grigorovich" "Admiral Essen" "Admiral Makarov" "Admiral Butakov" "Vice-Admiral Kulakov"
+		"Severomorsk" "Admiral Levchenko" "Admiral Chabanenko" "Marshal Shaposhnikov" "Admiral Tributs" "Admiral Panteleyev" "Admiral Vinogradov" "Bystry"
+		"Burny" "Bespokoyny" "Nastoychivy" "Admiral Ushakov" "Neustrashimy" "Yaroslav Mudry" "Steregushchy" "Boiky"
+		"Soobrazitelny" "Stoiky" "Sovershenny" "Gromky"
+	}
+}
+
+RSF_SS_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { RSF }
+	type = ship
+	ship_types = { srp_submarine_hull submarine }
+	prefix = "RFS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Severodvinsk" "Kazan" "Novosibirsk" "Krasnoyarsk" "Yury Dolgoruky" "Alexander Nevsky" "Vladimir Monomakh" "Knyaz Vladimir"
+		"Knyaz Oleg" "Pantera" "Tigr" "Volk" "Leopard" "Bars" "Kuzbass" "Samara"
+		"Bratsk" "Magadan" "Novorossiysk" "Rostov-on-Don" "Stary Oskol" "Krasnodar" "Veliky Novgorod" "Kolpino"
+	}
+}
+
+RSF_CV_NAMES = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { RSF }
+	type = ship
+	ship_types = { srp_carrier_hull carrier }
+	prefix = "RFS "
+	fallback_name = "Carrier %d"
+	unique = {
+		"Admiral Kuznetsov" "Ulyanovsk" "Varyag" "Minsk"
+	}
+}
+
+EFH_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { EFH }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "EFS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Paris" "Berlin" "Warsaw" "Madrid" "Athens" "Lisbon" "Vienna" "Brussels"
+		"Strasbourg" "Dunkerque" "Vittorio Veneto" "Roma"
+	}
+}
+
+USA_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { USA }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "USS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Arizona" "Utah" "New York" "Arkansas" "Wisconsin" "Oklahoma" "South Carolina" "Kansas"
+	}
+}
+
+CHN_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { CHN }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "CNS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Beijing" "Shanghai" "Tianjin" "Chongqing" "Wuhan" "Shenyang" "Dingyuan" "Zhenyuan"
+	}
+}
+
+JAP_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { JAP }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "JS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Yamato" "Musashi" "Nagato" "Mutsu" "Fuso" "Yamashiro" "Hiei" "Haruna"
+	}
+}
+
+IND_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { IND }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "INS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Ashoka" "Akbar" "Shivaji" "Samudragupta" "Arjuna" "Bhishma"
+	}
+}
+
+RSF_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { RSF }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "RFS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Pyotr Veliky" "Admiral Nakhimov" "Admiral Lazarev" "Moskva" "Sevastopol" "Poltava"
+	}
+}
+
+OCE_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { OCE }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "HMAS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Australia" "New Zealand" "Auckland" "Wellington"
+	}
+}
+
+AFR_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { AFR }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "AFS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Shaka" "Sundiata" "Mansa Musa" "Askia" "Menelik" "Hannibal"
+	}
+}
+
+ARU_BB_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { ARU }
+	type = ship
+	ship_types = { srp_battleship_hull battleship }
+	prefix = "ARS "
+	fallback_name = "Battleship %d"
+	unique = {
+		"Al-Mutanabbi" "Al-Khwarizmi" "Zenobia" "Al-Idrisi"
+	}
+}
+
+IRS_devourer_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { IRS TET KNX }
+	type = ship
+	ship_types = { IRS_devourer_hull devourer_submarine }
+	prefix = ""
+	fallback_name = "Devourer %d"
+	unique = {
+		"Devourer 27-BACKWASH" "Devourer 30-NEAP" "Devourer 33-SURGE" "Devourer 36-SLACK" "Devourer 39-SCOUR" "Devourer 42-BRACKISH" "Devourer 45-SPINDRIFT" "Devourer 48-KELP"
+		"Devourer 51-LEEWARD" "Devourer 54-FATHOM" "Devourer 57-SOUNDING" "Devourer 60-SARGASSO" "Devourer 63-DRIFT" "Devourer 66-SWASH" "Devourer 69-EDDY" "Devourer 72-MAELSTROM"
+		"Devourer 75-OVERFALL" "Devourer 78-BILGE" "Devourer 81-SEICHE" "Devourer 84-SALTPAN" "Devourer 87-GROYNE" "Devourer 90-LIMPET" "Devourer 93-BARNACLE" "Devourer 96-FLOTSAM"
+		"Devourer 99-JETSAM" "Devourer 102-LAGAN" "Devourer 105-DERELICT" "Devourer 108-WHALEFALL" "Devourer 111-MARROW" "Devourer 114-TRAWL" "Devourer 117-LONGLINE" "Devourer 120-GILLNET"
+		"Devourer 123-KEEL" "Devourer 126-HAWSER" "Devourer 129-SCUPPER" "Devourer 132-GUNWALE" "Devourer 135-STERN" "Devourer 138-BOWLINE" "Devourer 141-HALYARD" "Devourer 144-CAPSTAN"
+	}
+}
+
+IRS_abyssant_NAMES = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { IRS TET KNX }
+	type = ship
+	ship_types = { IRS_abyssant_hull abyssant_submarine }
+	prefix = ""
+	fallback_name = "Abyssant %d"
+	unique = {
+		"Abyssant 1-HADAL" "Abyssant 2-TRENCH" "Abyssant 3-ANOXIC" "Abyssant 4-SEEP" "Abyssant 5-SILENCE" "Abyssant 6-PRESSURE" "Abyssant 7-LIGHTLESS" "Abyssant 8-OOZE"
+		"Abyssant 9-SMOKER" "Abyssant 10-ABYSS" "Abyssant 11-SUBDUCT" "Abyssant 12-BENTHOS"
+	}
+}
+
+IRS_colossant_NAMES = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { IRS TET KNX }
+	type = ship
+	ship_types = { IRS_colossant_hull colossant_capital }
+	prefix = ""
+	fallback_name = "Colossant %d"
+	unique = {
+		"Colossant 3-ENGULF" "Colossant 4-FOUNDER" "Colossant 5-SUBMERGE" "Colossant 6-FLOOD" "Colossant 7-BREACH" "Colossant 8-INUNDATE" "Colossant 9-SINK" "Colossant 10-DELUGE"
+	}
+}

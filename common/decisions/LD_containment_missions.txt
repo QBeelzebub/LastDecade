@@ -17,6 +17,10 @@ SRP_situation = {
 
 		visible = {
 			NOT = { is_full_parasite = yes }
+			OR = {
+				has_active_mission = LD_containment_failure
+				check_variable = { LD_contested_states > 1 }
+			}
 		}
 
 		selectable_mission = no

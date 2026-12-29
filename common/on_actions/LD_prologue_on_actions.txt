@@ -8,32 +8,32 @@ on_actions = {
 				EFH = {
 					set_country_flag = EFH_legacy_2020_baseline
 
-					complete_national_focus = EFH_end_of_long_peace
-					complete_national_focus = EFH_atlantic_rivalry_doctrine
-					complete_national_focus = EFH_the_standoff
-					complete_national_focus = EFH_conventional_primacy
-					complete_national_focus = EFH_brinkmanship_posture
-					complete_national_focus = EFH_war_readiness_directive
+					complete_national_focus = { focus = EFH_end_of_long_peace use_side_message = yes }
+					complete_national_focus = { focus = EFH_atlantic_rivalry_doctrine use_side_message = yes }
+					complete_national_focus = { focus = EFH_the_standoff use_side_message = yes }
+					complete_national_focus = { focus = EFH_conventional_primacy use_side_message = yes }
+					complete_national_focus = { focus = EFH_brinkmanship_posture use_side_message = yes }
+					complete_national_focus = { focus = EFH_war_readiness_directive use_side_message = yes }
 
-					complete_national_focus = EFH_federal_state_of_the_union
-					complete_national_focus = EFH_consolidate_federal_authority
-					complete_national_focus = EFH_the_federal_question
-					complete_national_focus = EFH_federalist_coalition
-					complete_national_focus = EFH_govern_the_federation
-					complete_national_focus = EFH_member_state_accord
-					complete_national_focus = EFH_federation_on_the_eve
+					complete_national_focus = { focus = EFH_federal_state_of_the_union use_side_message = yes }
+					complete_national_focus = { focus = EFH_consolidate_federal_authority use_side_message = yes }
+					complete_national_focus = { focus = EFH_the_federal_question use_side_message = yes }
+					complete_national_focus = { focus = EFH_federalist_coalition use_side_message = yes }
+					complete_national_focus = { focus = EFH_govern_the_federation use_side_message = yes }
+					complete_national_focus = { focus = EFH_member_state_accord use_side_message = yes }
+					complete_national_focus = { focus = EFH_federation_on_the_eve use_side_message = yes }
 
-					complete_national_focus = EFH_continental_defense_review
-					complete_national_focus = EFH_standing_force_reform
-					complete_national_focus = EFH_force_structure_debate
-					complete_national_focus = EFH_professional_army
-					complete_national_focus = EFH_modern_federal_army
-					complete_national_focus = EFH_combined_arms_command
+					complete_national_focus = { focus = EFH_continental_defense_review use_side_message = yes }
+					complete_national_focus = { focus = EFH_standing_force_reform use_side_message = yes }
+					complete_national_focus = { focus = EFH_force_structure_debate use_side_message = yes }
+					complete_national_focus = { focus = EFH_professional_army use_side_message = yes }
+					complete_national_focus = { focus = EFH_modern_federal_army use_side_message = yes }
+					complete_national_focus = { focus = EFH_combined_arms_command use_side_message = yes }
 
 
 					set_country_flag = EFH_prologue_closed
 
-					complete_national_focus = EFH_kaltkrieg_opening_posture
+					complete_national_focus = { focus = EFH_kaltkrieg_opening_posture use_side_message = yes }
 				}
 
 				EFH = {

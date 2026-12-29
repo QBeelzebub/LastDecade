@@ -17,7 +17,7 @@ create_corps_commander = {
 }
 create_corps_commander = {
 	name = "Amara Diallo"
-	gfx = "GFX_Portrait_Africa_Generic_land_2"
+	gfx = "GFX_portrait_generic_africa_female_04"
 	traits = { engineer_officer }
 	skill = 2
 	attack_skill = 2
@@ -28,7 +28,7 @@ create_corps_commander = {
 
 create_navy_leader = {
 	name = "Fatou Sow"
-	gfx = "GFX_Portrait_Europe_Generic_navy_1"
+	gfx = "GFX_portrait_generic_africa_female_01"
 	traits = { navy_career_officer }
 	skill = 2
 	attack_skill = 2
@@ -109,6 +109,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "MEKO A-200 Class"
+    name_group = AFR_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -124,6 +125,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Type 209 Class"
+    name_group = AFR_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {
@@ -136,6 +138,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Nasser Class"
+    name_group = AFR_CV_NAMES
     type = srp_carrier_hull_1
     parent_version = 0
     modules = {
@@ -151,6 +154,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Tahya Misr Class"
+    name_group = AFR_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -166,6 +170,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Carthage Class"
+    name_group = AFR_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -181,6 +186,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Suez Class"
+    name_group = AFR_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {

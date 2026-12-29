@@ -7,7 +7,7 @@ recruit_character = JAP_Leader
 
 create_corps_commander = {
 	name = "Takashi Yamamoto"
-	gfx = "GFX_Portrait_Asia_Generic_land_1"
+	gfx = "GFX_Portrait_Asia_Generic_land_4"
 	traits = { career_officer }
 	skill = 3
 	attack_skill = 3
@@ -17,7 +17,7 @@ create_corps_commander = {
 }
 create_corps_commander = {
 	name = "Keiko Tanaka"
-	gfx = "GFX_Portrait_Asia_Generic_land_2"
+	gfx = "GFX_portrait_generic_asia_female_02"
 	traits = { urban_assault_specialist }
 	skill = 2
 	attack_skill = 3
@@ -28,7 +28,7 @@ create_corps_commander = {
 
 create_navy_leader = {
 	name = "Hiroshi Nakamura"
-	gfx = "GFX_Portrait_Asia_Generic_navy_1"
+	gfx = "GFX_Portrait_Asia_Generic_navy_3"
 	traits = { navy_career_officer }
 	skill = 3
 	attack_skill = 2
@@ -129,6 +129,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Izumo Class"
+    name_group = JAP_CV_NAMES
     type = srp_carrier_hull_1
     parent_version = 0
     modules = {
@@ -144,6 +145,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Maya Class"
+    name_group = JAP_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -159,6 +161,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Taigei Class"
+    name_group = JAP_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {
@@ -171,6 +174,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Atago Class"
+    name_group = JAP_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -186,6 +190,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Akizuki Class"
+    name_group = JAP_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -201,6 +206,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Soryu Class"
+    name_group = JAP_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {

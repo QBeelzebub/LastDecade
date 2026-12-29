@@ -12,6 +12,7 @@ equipments = {
 			fighter
 			interceptor
 			cas
+			naval_bomber
 		}
 		allow_mission_type = training
 		group_by = archetype
@@ -827,7 +828,7 @@ equipments = {
 		abbreviation = "stb1"
 		derived_variant_name = strategic_bomber_equipment_1
 		year = 2018
-		sprite = strat_bomber_intercontinental
+		sprite = srp_stealth_bomber
 		archetype = srp_strategic_bomber_airframe
 		group_by = archetype
 		interface_category = interface_category_air

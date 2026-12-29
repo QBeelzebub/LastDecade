@@ -29,7 +29,7 @@ create_corps_commander = {
 }
 create_corps_commander = {
 	name = "Yekaterina Sokolova"
-	gfx = "GFX_Portrait_Europe_Generic_land_3"
+	gfx = "GFX_portrait_generic_europe_female_06"
 	traits = { engineer_officer }
 	skill = 2
 	attack_skill = 2
@@ -142,6 +142,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Admiral Kuznetsov Class"
+    name_group = RSF_CV_NAMES
     type = srp_carrier_hull_1
     parent_version = 0
     modules = {
@@ -157,6 +158,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Admiral Gorshkov Class"
+    name_group = RSF_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -172,6 +174,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Yasen-M Class"
+    name_group = RSF_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {
@@ -184,6 +187,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Sovremenny Class"
+    name_group = RSF_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -199,6 +203,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Udaloy Class"
+    name_group = RSF_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -214,6 +219,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Akula Class"
+    name_group = RSF_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {

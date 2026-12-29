@@ -1,6 +1,30 @@
 
 
 
+SRP_human_army_xp = {
+	allowed = {
+		OR = {
+			original_tag = AFR
+			original_tag = ASI
+			original_tag = IND
+			original_tag = ARU
+			original_tag = CHN
+			original_tag = EFH
+			original_tag = JAP
+			original_tag = OCE
+			original_tag = RSF
+			original_tag = SAC
+			original_tag = SWR
+			original_tag = USA
+		}
+	}
+	enable = { always = yes }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = land_xp_spend_priority id = upgrade_xp_cutoff value = 1000 }
+}
+
+
 SRP_human_airforce_peacetime = {
 	allowed = {
 		OR = {
@@ -479,6 +503,25 @@ SWR_personality = {
 	ai_strategy = { type = build_army id = infantry  value = 40 }
 	ai_strategy = { type = build_army id = garrison  value = 15 }
 	ai_strategy = { type = avoid_starting_wars value = 300 }
+}
+
+SRP_human_trains_small = {
+	allowed = {
+		OR = {
+			original_tag = AFR
+			original_tag = IND
+			original_tag = ARU
+			original_tag = OCE
+		}
+	}
+	enable = {
+		num_of_military_factories > 4
+		num_of_military_factories < 21
+		has_equipment = { train_equipment < 60 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = equipment_production_min_factories_archetype id = train_equipment value = 1 }
 }
 
 SRP_human_trains = {

@@ -17,7 +17,7 @@ create_corps_commander = {
 }
 create_corps_commander = {
 	name = "Claire Whitfield"
-	gfx = "GFX_Portrait_Europe_Generic_land_2"
+	gfx = "GFX_portrait_generic_europe_female_13"
 	traits = { urban_assault_specialist }
 	skill = 2
 	attack_skill = 3
@@ -109,6 +109,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Anzac Class"
+    name_group = OCE_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -124,6 +125,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Collins Class"
+    name_group = OCE_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {
@@ -136,6 +138,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Hobart Class"
+    name_group = OCE_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {

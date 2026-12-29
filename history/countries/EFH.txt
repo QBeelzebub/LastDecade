@@ -90,7 +90,7 @@ recruit_character = EFH_gunther_fehlinger_jahn
 
 create_field_marshal = {
 	name = "Henrik Brauner"
-	gfx = "GFX_Portrait_Europe_Generic_land_1"
+	gfx = "GFX_Portrait_Europe_Generic_land_2"
 	traits = { career_officer organisational_leader }
 	skill = 4
 	attack_skill = 3
@@ -101,7 +101,7 @@ create_field_marshal = {
 
 create_corps_commander = {
 	name = "Laurent Dupont"
-	gfx = "GFX_Portrait_Europe_Generic_land_2"
+	gfx = "GFX_Portrait_Europe_Generic_land_1"
 	traits = { urban_assault_specialist }
 	skill = 3
 	attack_skill = 3
@@ -121,7 +121,7 @@ create_corps_commander = {
 }
 create_corps_commander = {
 	name = "Anna Kowalska"
-	gfx = "GFX_Portrait_Europe_Generic_land_4"
+	gfx = "GFX_portrait_generic_europe_female_05"
 	traits = { engineer_officer }
 	skill = 2
 	attack_skill = 2
@@ -130,15 +130,15 @@ create_corps_commander = {
 	logistics_skill = 2
 }
 
-create_field_marshal = { name = "Sofia Lindqvist"    gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { organisational_leader }      skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
-create_corps_commander = { name = "Tomas Novak"      gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { career_officer }            skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
-create_corps_commander = { name = "Ines Almeida"     gfx = "GFX_Portrait_Europe_Generic_land_3" traits = { naval_invader }             skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 4 logistics_skill = 3 }
-create_corps_commander = { name = "Bjorn Halvorsen"  gfx = "GFX_Portrait_Europe_Generic_land_4" traits = { infantry_officer }          skill = 2 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
-create_corps_commander = { name = "Katarina Horvat"  gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { urban_assault_specialist }  skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
-create_corps_commander = { name = "Emile Rousseau"   gfx = "GFX_Portrait_Europe_Generic_land_2" traits = { naval_invader }             skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 4 }
-create_corps_commander = { name = "Rafael Moreno"    gfx = "GFX_Portrait_Europe_Generic_land_3" traits = { armor_officer }             skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 3 }
-create_corps_commander = { name = "Greta Vogel"      gfx = "GFX_Portrait_Europe_Generic_land_4" traits = { career_officer }            skill = 2 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 2 }
-create_corps_commander = { name = "Lukas Meier"      gfx = "GFX_Portrait_Europe_Generic_land_1" traits = { }                           skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+create_field_marshal = { name = "Sofia Lindqvist"    gfx = "GFX_portrait_generic_europe_female_09" traits = { organisational_leader }      skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
+create_corps_commander = { name = "Tomas Novak"      gfx = "GFX_portrait_europe_generic_land_13" traits = { career_officer }            skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+create_corps_commander = { name = "Ines Almeida"     gfx = "GFX_portrait_generic_europe_female_12" traits = { naval_invader }             skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 4 logistics_skill = 3 }
+create_corps_commander = { name = "Bjorn Halvorsen"  gfx = "GFX_Portrait_Europe_Generic_land_5" traits = { infantry_officer }          skill = 2 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+create_corps_commander = { name = "Katarina Horvat"  gfx = "GFX_portrait_generic_europe_female_08" traits = { urban_assault_specialist }  skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Emile Rousseau"   gfx = "GFX_Portrait_Europe_Generic_land_4" traits = { naval_invader }             skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 4 }
+create_corps_commander = { name = "Rafael Moreno"    gfx = "GFX_Portrait_Britain_Generic_land_3" traits = { armor_officer }             skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 3 }
+create_corps_commander = { name = "Greta Vogel"      gfx = "GFX_portrait_generic_europe_female_16" traits = { career_officer }            skill = 2 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 2 }
+create_corps_commander = { name = "Lukas Meier"      gfx = "GFX_Portrait_Britain_Generic_land_6" traits = { }                           skill = 2 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
 
 create_navy_leader = {
 	name = "Pieter van den Berg"
@@ -152,7 +152,7 @@ create_navy_leader = {
 }
 create_navy_leader = {
 	name = "Sophia Eriksen"
-	gfx = "GFX_Portrait_Europe_Generic_navy_2"
+	gfx = "GFX_portrait_generic_europe_female_11"
 	traits = { blockade_runner }
 	skill = 2
 	attack_skill = 2
@@ -290,6 +290,7 @@ create_equipment_variant = {
 
 create_equipment_variant = {
     name = "Charles de Gaulle Class"
+    name_group = EFH_CV_NAMES
     type = srp_carrier_hull_1
     parent_version = 0
     modules = {
@@ -305,6 +306,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Horizon Class"
+    name_group = EFH_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -320,6 +322,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Aquitaine Class"
+    name_group = EFH_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -335,6 +338,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Baden-Wurttemberg Class"
+    name_group = EFH_DD_NAMES
     type = srp_destroyer_hull_1
     parent_version = 0
     modules = {
@@ -350,6 +354,7 @@ create_equipment_variant = {
 }
 create_equipment_variant = {
     name = "Suffren Class"
+    name_group = EFH_SS_NAMES
     type = srp_submarine_hull_1
     parent_version = 0
     modules = {

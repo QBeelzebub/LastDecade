@@ -52,11 +52,15 @@ RSF_military_ops = {
 		highlight_states = {
 			highlight_states_trigger = {
 				is_controlled_by = ROOT
+				RSF_state_near_the_hive = yes
 			}
 		}
 
 		target_trigger = {
-			FROM = { is_controlled_by = ROOT }
+			FROM = {
+				is_controlled_by = ROOT
+				RSF_state_near_the_hive = yes
+			}
 		}
 
 		available = {

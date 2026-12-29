@@ -55,6 +55,8 @@ SRP_orbital_update_total_effect = {
 }
 
 SRP_orbital_recalculate_armed_warheads_effect = {
+	if = { limit = { NOT = { has_variable = SRP_orbital_regular_warheads } } set_variable = { var = SRP_orbital_regular_warheads value = 0 } }
+	if = { limit = { NOT = { has_variable = SRP_orbital_thermo_warheads } } set_variable = { var = SRP_orbital_thermo_warheads value = 0 } }
 	clamp_variable = { var = SRP_orbital_regular_warheads min = 0 max = 999 }
 	clamp_variable = { var = SRP_orbital_thermo_warheads min = 0 max = 999 }
 	set_variable = { var = SRP_orbital_armed_warheads value = 0 }

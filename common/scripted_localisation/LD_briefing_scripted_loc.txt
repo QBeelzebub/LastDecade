@@ -1,8 +1,15 @@
 
 defined_text = {
+	name = GetLDStartYear
+	text = { trigger = { has_global_flag = LD_start_2020 } localization_key = LD_START_YEAR_2020 }
+	text = { localization_key = LD_START_YEAR_2018 }
+}
+
+defined_text = {
 	name = GetLDBriefingSubtitle
 	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_SUB_EFH }
 	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_SUB_USA }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS } localization_key = LD_BRIEF_SUB_IRS_2020 }
 	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_SUB_IRS }
 	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_SUB_RSF }
 	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_SUB_CHN }
@@ -25,6 +32,7 @@ defined_text = {
 	name = GetLDBriefingCloseText
 	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_CLOSE_EFH }
 	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_CLOSE_USA }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS } localization_key = LD_BRIEF_CLOSE_IRS_2020 }
 	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_CLOSE_IRS }
 	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_CLOSE_RSF }
 	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CLOSE_CHN }
@@ -42,6 +50,7 @@ defined_text = {
 	text = { trigger = { check_variable = { LD_briefing_tab = 3 } } localization_key = LD_BRIEF_A1_T }
 	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_EFH_1_T }
 	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_USA_1_T }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS } localization_key = LD_BRIEF_IRS_1_T_2020 }
 	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_IRS_1_T }
 	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_RSF_1_T }
 	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CHN_1_T }
@@ -93,6 +102,7 @@ defined_text = {
 	text = { trigger = { check_variable = { LD_briefing_tab = 3 } } localization_key = LD_BRIEF_A4_T }
 	text = { trigger = { original_tag = EFH } localization_key = LD_BRIEF_EFH_4_T }
 	text = { trigger = { original_tag = USA } localization_key = LD_BRIEF_USA_4_T }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS } localization_key = LD_BRIEF_IRS_4_T_2020 }
 	text = { trigger = { original_tag = IRS } localization_key = LD_BRIEF_IRS_4_T }
 	text = { trigger = { original_tag = RSF } localization_key = LD_BRIEF_RSF_4_T }
 	text = { trigger = { original_tag = CHN } localization_key = LD_BRIEF_CHN_4_T }
@@ -126,9 +136,11 @@ defined_text = {
 	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_USA_3_T }
 	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_USA_4_T }
 
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IRS_1_T_2020 }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IRS_1_T }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_IRS_2_T }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_IRS_3_T }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IRS_4_T_2020 }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IRS_4_T }
 
 	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_RSF_1_T }
@@ -184,19 +196,24 @@ defined_text = {
 	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_A3_D }
 	text = { trigger = { check_variable = { LD_briefing_tab = 3 } check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_A4_D }
 
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = EFH check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_EFH_1_D_2020 }
 	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_EFH_1_D }
 	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_EFH_2_D }
 	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_EFH_3_D }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = EFH check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_EFH_4_D_2020 }
 	text = { trigger = { original_tag = EFH check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_EFH_4_D }
 
 	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_USA_1_D }
 	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_USA_2_D }
 	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_USA_3_D }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = USA check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_USA_4_D_2020 }
 	text = { trigger = { original_tag = USA check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_USA_4_D }
 
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IRS_1_D_2020 }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_IRS_1_D }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_IRS_2_D }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_IRS_3_D }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = IRS check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IRS_4_D_2020 }
 	text = { trigger = { original_tag = IRS check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_IRS_4_D }
 
 	text = { trigger = { original_tag = RSF check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_RSF_1_D }
@@ -207,6 +224,7 @@ defined_text = {
 	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_CHN_1_D }
 	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 2 } } localization_key = LD_BRIEF_CHN_2_D }
 	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 3 } } localization_key = LD_BRIEF_CHN_3_D }
+	text = { trigger = { has_global_flag = LD_start_2020 original_tag = CHN check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_CHN_4_D_2020 }
 	text = { trigger = { original_tag = CHN check_variable = { LD_briefing_entry = 4 } } localization_key = LD_BRIEF_CHN_4_D }
 
 	text = { trigger = { original_tag = JAP check_variable = { LD_briefing_entry = 1 } } localization_key = LD_BRIEF_JAP_1_D }
