@@ -10,8 +10,12 @@ USA_lockheed_mio = {
 	initial_trait = {
 		name = USA_lockheed_initial
 		equipment_bonus = {
-			build_cost_ic = -0.03
-			reliability = 0.03
+			air_superiority = 0.15
+			air_agility = 0.1
+			reliability = -0.05
+		}
+		production_bonus = {
+			production_cost_factor = 0.35
 		}
 	}
 
@@ -215,8 +219,11 @@ USA_boeing_mio = {
 	initial_trait = {
 		name = USA_boeing_initial
 		equipment_bonus = {
-			build_cost_ic = -0.03
-			reliability = 0.03
+			air_bombing = 0.05
+			reliability = -0.18
+		}
+		production_bonus = {
+			production_cost_factor = -0.22
 		}
 	}
 
@@ -399,8 +406,11 @@ USA_northrop_mio = {
 	initial_trait = {
 		name = USA_northrop_initial
 		equipment_bonus = {
-			air_bombing = 0.03
-			build_cost_ic = -0.03
+			air_bombing = 0.15
+			air_defence = 0.15
+		}
+		production_bonus = {
+			production_cost_factor = 0.45
 		}
 	}
 
@@ -588,8 +598,13 @@ USA_raytheon_mio = {
 
 	initial_trait = {
 		name = USA_raytheon_initial
+		equipment_bonus = {
+			air_attack = 0.18
+			ap_attack = 0.12
+			reliability = 0.05
+		}
 		production_bonus = {
-			production_cost_factor = -0.03
+			production_cost_factor = 0.3
 		}
 	}
 
@@ -778,8 +793,13 @@ USA_general_dynamics_mio = {
 
 	initial_trait = {
 		name = USA_general_dynamics_initial
+		equipment_bonus = {
+			armor_value = 0.15
+			defense = 0.1
+			maximum_speed = -0.08
+		}
 		production_bonus = {
-			production_cost_factor = -0.03
+			production_cost_factor = 0.12
 		}
 	}
 
@@ -966,7 +986,12 @@ USA_hii_mio = {
 	initial_trait = {
 		name = USA_hii_initial
 		equipment_bonus = {
-			reliability = 0.03
+			max_strength = 0.15
+			naval_speed = -0.06
+			anti_air_attack = 0.05
+		}
+		production_bonus = {
+			production_cost_factor = 0.08
 		}
 	}
 

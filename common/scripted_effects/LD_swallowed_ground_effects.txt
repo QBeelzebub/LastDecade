@@ -1,0 +1,72 @@
+
+LD_swallowed_ground_update = {
+	every_core_state = {
+		limit = {
+			LD_hive_owns_and_holds = yes
+			NOT = { is_in_array = { array = PREV.LD_swallowed_states value = THIS } }
+		}
+		add_to_array = { array = PREV.LD_swallowed_states value = THIS }
+	}
+	set_variable = { LD_swallowed_count = 0 }
+	for_each_scope_loop = {
+		array = LD_swallowed_states
+		if = {
+			limit = { LD_hive_owns_and_holds = yes }
+			PREV = { add_to_variable = { LD_swallowed_count = 1 } }
+		}
+	}
+	set_variable = { LD_swallowed_surrender = 0 }
+	if = {
+		limit = { check_variable = { num_owned_states > 0 } }
+		set_variable = { LD_swallowed_surrender = LD_swallowed_count }
+		divide_variable = { LD_swallowed_surrender = num_owned_states }
+		multiply_variable = { LD_swallowed_surrender = -0.2 }
+	}
+	clamp_variable = { var = LD_swallowed_surrender min = -0.55 max = 0 }
+	if = {
+		limit = { has_country_flag = EFH_old_nations_released }
+		clamp_variable = { var = LD_swallowed_surrender min = -0.2 max = 0 }
+	}
+	set_variable = { LD_swallowed_share = LD_swallowed_count }
+	add_to_variable = { LD_swallowed_share = num_owned_states }
+	if = {
+		limit = { check_variable = { LD_swallowed_share > 0 } }
+		set_temp_variable = { swallowed_all = LD_swallowed_share }
+		set_variable = { LD_swallowed_share = LD_swallowed_count }
+		divide_variable = { LD_swallowed_share = swallowed_all }
+	}
+	if = { limit = { is_ai = yes } multiply_variable = { LD_swallowed_share = 0.5 } }
+	set_variable = { LD_swallowed_stability = LD_swallowed_share }
+	multiply_variable = { LD_swallowed_stability = -0.6 }
+	set_variable = { LD_swallowed_war_support = LD_swallowed_share }
+	multiply_variable = { LD_swallowed_war_support = -1 }
+	set_variable = { LD_swallowed_goods = LD_swallowed_share }
+	multiply_variable = { LD_swallowed_goods = 0.2 }
+	clamp_variable = { var = LD_swallowed_stability min = -0.3 max = 0 }
+	clamp_variable = { var = LD_swallowed_war_support min = -0.4 max = 0 }
+	clamp_variable = { var = LD_swallowed_goods min = 0 max = 0.1 }
+
+	if = {
+		limit = { check_variable = { LD_swallowed_count > 0 } }
+		if = {
+			limit = { NOT = { has_dynamic_modifier = { modifier = LD_swallowed_ground } } }
+			add_dynamic_modifier = { modifier = LD_swallowed_ground }
+		}
+		force_update_dynamic_modifier = yes
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = LD_swallowed_ground } }
+		remove_dynamic_modifier = { modifier = LD_swallowed_ground }
+	}
+}
+
+LD_swallowed_ground_remember = {
+	every_country = {
+		limit = {
+			NOT = { is_full_parasite = yes }
+			PREV = { is_core_of = PREV }
+			NOT = { is_in_array = { array = LD_swallowed_states value = PREV } }
+		}
+		add_to_array = { array = LD_swallowed_states value = PREV }
+	}
+}

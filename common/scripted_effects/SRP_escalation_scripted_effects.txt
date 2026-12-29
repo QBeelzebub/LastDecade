@@ -21,6 +21,8 @@ SRP_recalc_escalation_idea = {
 	if = { limit = { check_variable = { EFH_USA_escalation > 64 } check_variable = { EFH_USA_escalation < 80 } } add_ideas = SRP_escalation_coldwar_idea }
 	if = { limit = { check_variable = { EFH_USA_escalation > 79 } } add_ideas = SRP_escalation_brink_idea }
 
+	LD_atlantic_trade_influence = yes
+
 	if = {
 		limit = {
 			has_global_flag = parasites_emerged
@@ -52,28 +54,91 @@ SRP_recalc_escalation_idea = {
 	}
 }
 
+LD_atlantic_trade_influence = {
+	if = {
+		limit = { tag = EFH country_exists = USA }
+		remove_opinion_modifier = { target = USA modifier = LD_atlantic_trade_entente }
+		remove_opinion_modifier = { target = USA modifier = LD_atlantic_trade_detente }
+		remove_opinion_modifier = { target = USA modifier = LD_atlantic_trade_standoff }
+		remove_opinion_modifier = { target = USA modifier = LD_atlantic_trade_rivalry }
+		remove_opinion_modifier = { target = USA modifier = LD_atlantic_trade_coldwar }
+		remove_opinion_modifier = { target = USA modifier = LD_atlantic_trade_brink }
+		if = { limit = { has_idea = SRP_escalation_entente_idea } add_opinion_modifier = { target = USA modifier = LD_atlantic_trade_entente } }
+		if = { limit = { has_idea = SRP_escalation_detente_idea } add_opinion_modifier = { target = USA modifier = LD_atlantic_trade_detente } }
+		if = { limit = { has_idea = SRP_escalation_standoff_idea } add_opinion_modifier = { target = USA modifier = LD_atlantic_trade_standoff } }
+		if = { limit = { has_idea = SRP_escalation_rivalry_idea } add_opinion_modifier = { target = USA modifier = LD_atlantic_trade_rivalry } }
+		if = { limit = { has_idea = SRP_escalation_coldwar_idea } add_opinion_modifier = { target = USA modifier = LD_atlantic_trade_coldwar } }
+		if = { limit = { has_idea = SRP_escalation_brink_idea } add_opinion_modifier = { target = USA modifier = LD_atlantic_trade_brink } }
+	}
+	if = {
+		limit = { tag = USA country_exists = EFH }
+		remove_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_entente }
+		remove_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_detente }
+		remove_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_standoff }
+		remove_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_rivalry }
+		remove_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_coldwar }
+		remove_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_brink }
+		if = { limit = { has_idea = SRP_escalation_entente_idea } add_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_entente } }
+		if = { limit = { has_idea = SRP_escalation_detente_idea } add_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_detente } }
+		if = { limit = { has_idea = SRP_escalation_standoff_idea } add_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_standoff } }
+		if = { limit = { has_idea = SRP_escalation_rivalry_idea } add_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_rivalry } }
+		if = { limit = { has_idea = SRP_escalation_coldwar_idea } add_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_coldwar } }
+		if = { limit = { has_idea = SRP_escalation_brink_idea } add_opinion_modifier = { target = EFH modifier = LD_atlantic_trade_brink } }
+	}
+}
+
 
 SRP_escalate_low_effect = {
 	if = {
+		limit = { EFH = { has_war_with = USA } }
+		if = {
+			limit = { OR = { original_tag = EFH original_tag = USA } }
+			army_experience = 5
+		}
+	}
+	else_if = {
 		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
-		EFH = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
-		USA = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
+		custom_effect_tooltip = SRP_standoff_up_6_tt
+		hidden_effect = {
+			EFH = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
+			USA = { add_to_variable = { EFH_USA_escalation = 6 } SRP_recalc_escalation_idea = yes }
+		}
 	}
 }
 
 SRP_escalate_medium_effect = {
 	if = {
+		limit = { EFH = { has_war_with = USA } }
+		if = {
+			limit = { OR = { original_tag = EFH original_tag = USA } }
+			army_experience = 10
+		}
+	}
+	else_if = {
 		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
-		EFH = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
-		USA = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
+		custom_effect_tooltip = SRP_standoff_up_12_tt
+		hidden_effect = {
+			EFH = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
+			USA = { add_to_variable = { EFH_USA_escalation = 12 } SRP_recalc_escalation_idea = yes }
+		}
 	}
 }
 
 SRP_escalate_high_effect = {
 	if = {
+		limit = { EFH = { has_war_with = USA } }
+		if = {
+			limit = { OR = { original_tag = EFH original_tag = USA } }
+			army_experience = 15
+		}
+	}
+	else_if = {
 		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
-		EFH = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
-		USA = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
+		custom_effect_tooltip = SRP_standoff_up_20_tt
+		hidden_effect = {
+			EFH = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
+			USA = { add_to_variable = { EFH_USA_escalation = 20 } SRP_recalc_escalation_idea = yes }
+		}
 	}
 }
 
@@ -81,32 +146,46 @@ SRP_escalate_summit_ratchet_effect = {
 	set_temp_variable = { SRP_ratchet = EFH_summit_holds }
 	multiply_temp_variable = { SRP_ratchet = 4 }
 	add_to_temp_variable = { SRP_ratchet = 4 }
-	EFH = { add_to_variable = { EFH_USA_escalation = SRP_ratchet } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = SRP_ratchet } SRP_recalc_escalation_idea = yes }
+	hidden_effect = {
+		EFH = { add_to_variable = { EFH_USA_escalation = SRP_ratchet } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = SRP_ratchet } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 SRP_escalate_drift_effect = {
 	if = {
 		limit = { NOT = { EFH = { has_country_flag = LD_six_weeks } } }
-		EFH = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
-		USA = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
+		custom_effect_tooltip = SRP_standoff_up_3_tt
+		hidden_effect = {
+			EFH = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
+			USA = { add_to_variable = { EFH_USA_escalation = 3 } SRP_recalc_escalation_idea = yes }
+		}
 	}
 }
 
 
 SRP_deescalate_low_effect = {
-	EFH = { add_to_variable = { EFH_USA_escalation = -6 } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = -6 } SRP_recalc_escalation_idea = yes }
+	custom_effect_tooltip = SRP_standoff_down_6_tt
+	hidden_effect = {
+		EFH = { add_to_variable = { EFH_USA_escalation = -6 } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = -6 } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 SRP_deescalate_medium_effect = {
-	EFH = { add_to_variable = { EFH_USA_escalation = -12 } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = -12 } SRP_recalc_escalation_idea = yes }
+	custom_effect_tooltip = SRP_standoff_down_12_tt
+	hidden_effect = {
+		EFH = { add_to_variable = { EFH_USA_escalation = -12 } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = -12 } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 SRP_deescalate_high_effect = {
-	EFH = { add_to_variable = { EFH_USA_escalation = -20 } SRP_recalc_escalation_idea = yes }
-	USA = { add_to_variable = { EFH_USA_escalation = -20 } SRP_recalc_escalation_idea = yes }
+	custom_effect_tooltip = SRP_standoff_down_20_tt
+	hidden_effect = {
+		EFH = { add_to_variable = { EFH_USA_escalation = -20 } SRP_recalc_escalation_idea = yes }
+		USA = { add_to_variable = { EFH_USA_escalation = -20 } SRP_recalc_escalation_idea = yes }
+	}
 }
 
 LD_summit_war_preparations_effect = {

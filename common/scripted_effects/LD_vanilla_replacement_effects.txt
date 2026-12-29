@@ -1,26 +1,92 @@
 
 
 bathe_in_hellfire_nuclear = {
-	damage_building = { type = industrial_complex damage = 2 }
-	damage_building = { type = arms_factory damage = 2 }
-	damage_building = { type = infrastructure damage = 2 }
-	damage_building = { type = air_base damage = 3 }
+	if = {
+		limit = { state = 703 has_event_target = nuclear_gandhi_actor_country }
+		hidden_effect = { event_target:nuclear_gandhi_actor_country = { LDE_wrong_planet = yes } }
+	}
+	if = { limit = { industrial_complex > 0 } damage_building = { type = industrial_complex damage = 2 } }
+	if = { limit = { arms_factory > 0 } damage_building = { type = arms_factory damage = 2 } }
+	if = { limit = { infrastructure > 0 } damage_building = { type = infrastructure damage = 2 } }
+	if = { limit = { air_base > 0 } damage_building = { type = air_base damage = 3 } }
+	if = {
+		limit = { OR = { check_variable = { iris_infestation_level > 0 } LD_hive_controls = yes } }
+		custom_effect_tooltip = LD_nuke_burns_tt
+		hidden_effect = {
+			if = { limit = { beckon_cluster > 0 } damage_building = { type = beckon_cluster damage = 3 } }
+			add_to_variable = { iris_infestation_level = -50 }
+			set_state_flag = { flag = LD_burned_out value = 1 days = 60 }
+			SRP_recompute_infestation_derived = yes
+		}
+	}
 }
 
 bathe_in_hellfire_thermonuclear = {
-	damage_building = { type = industrial_complex damage = 5 }
-	damage_building = { type = arms_factory damage = 5 }
-	damage_building = { type = infrastructure damage = 4 }
-	damage_building = { type = air_base damage = 6 }
-	damage_building = { type = dockyard damage = 5 }
+	if = {
+		limit = { state = 703 has_event_target = nuclear_gandhi_actor_country }
+		hidden_effect = { event_target:nuclear_gandhi_actor_country = { LDE_wrong_planet = yes } }
+	}
+	if = { limit = { industrial_complex > 0 } damage_building = { type = industrial_complex damage = 5 } }
+	if = { limit = { arms_factory > 0 } damage_building = { type = arms_factory damage = 5 } }
+	if = { limit = { infrastructure > 0 } damage_building = { type = infrastructure damage = 4 } }
+	if = { limit = { air_base > 0 } damage_building = { type = air_base damage = 6 } }
+	if = { limit = { dockyard > 0 } damage_building = { type = dockyard damage = 5 } }
+	if = {
+		limit = { OR = { check_variable = { iris_infestation_level > 0 } LD_hive_controls = yes } }
+		custom_effect_tooltip = LD_nuke_burns_big_tt
+		hidden_effect = {
+			if = { limit = { beckon_cluster > 0 } damage_building = { type = beckon_cluster damage = 10 } }
+			add_to_variable = { iris_infestation_level = -90 }
+			set_state_flag = { flag = LD_burned_out value = 1 days = 180 }
+			SRP_recompute_infestation_derived = yes
+		}
+	}
 }
 
-replace_civ_with_arms_factories = {
-	LD_convert_one_civ_to_arms_factory = yes
-	LD_convert_one_civ_to_arms_factory = yes
-	LD_convert_one_civ_to_arms_factory = yes
-	LD_convert_one_civ_to_arms_factory = yes
-	LD_convert_one_civ_to_arms_factory = yes
+LD_retool_factories = {
+	for_loop_effect = {
+		end = LD_retool_count
+		value = retool_i
+		if = {
+			limit = {
+				any_owned_state = {
+					is_controlled_by = ROOT
+					is_core_of = ROOT
+					industrial_complex > 0
+					NOT = { check_variable = { iris_infestation_level > 24 } }
+					free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					industrial_complex > 0
+					NOT = { check_variable = { iris_infestation_level > 24 } }
+					free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+				}
+				remove_building = { type = industrial_complex level = 1 }
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+		else_if = {
+			limit = {
+				any_owned_state = {
+					is_controlled_by = ROOT
+					industrial_complex > 0
+					free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+				}
+			}
+			LD_convert_one_civ_to_arms_factory = yes
+		}
+		else = {
+			random_owned_controlled_state = {
+				limit = { industrial_complex > 0 }
+				remove_building = { type = industrial_complex level = 1 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
 }
 
 LD_convert_one_civ_to_arms_factory = {

@@ -34,7 +34,7 @@ SAC_basin_category = {
 		available = {
 			FROM = {
 				is_controlled_by = ROOT
-				check_variable = { iris_infestation_level > 4 }
+				custom_trigger_tooltip = { tooltip = LD_tt_infest_5 check_variable = { iris_infestation_level > 4 } }
 			}
 		}
 

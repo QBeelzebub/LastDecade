@@ -1,0 +1,636 @@
+
+add_namespace = ldquiet
+
+country_event = {
+	id = ldquiet.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.1" }
+	title = ldquiet.1.t
+	desc = ldquiet.1.d
+	picture = GFX_report_event_ow_spy
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.1.a
+		add_political_power = -20
+		army_experience = 5
+	}
+
+	option = {
+		name = ldquiet.1.b
+		add_political_power = -35
+		add_timed_idea = { idea = LD_quiet_running_club days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.2" }
+	title = ldquiet.2.t
+	desc = ldquiet.2.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.2.a
+		add_political_power = -40
+		add_timed_idea = { idea = LD_small_goodwill days = 365 }
+	}
+
+	option = {
+		name = ldquiet.2.b
+		add_political_power = 75
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.3" }
+	title = ldquiet.3.t
+	desc = ldquiet.3.d
+	picture = GFX_report_event_generic_lend_lease
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.3.a
+		add_political_power = -40
+		34 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+	}
+
+	option = {
+		name = ldquiet.3.b
+		army_experience = 10
+		add_war_support = -0.01
+	}
+}
+
+country_event = {
+	id = ldquiet.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.4" }
+	title = ldquiet.4.t
+	desc = ldquiet.4.d
+	picture = GFX_report_event_ow_reactor
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.4.a
+		add_timed_idea = { idea = LD_quiet_cheap_power days = 365 }
+	}
+
+	option = {
+		name = ldquiet.4.b
+		add_political_power = 25
+		add_timed_idea = { idea = LD_quiet_minimum_price days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.5" }
+	title = ldquiet.5.t
+	desc = ldquiet.5.d
+	picture = GFX_report_event_ow_nuclear
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.5.a
+		add_war_support = 0.05
+		SRP_escalate_low_effect = yes
+	}
+
+	option = {
+		name = ldquiet.5.b
+		add_political_power = -15
+		SRP_deescalate_low_effect = yes
+	}
+}
+
+
+country_event = {
+	id = ldquiet.11
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.11" }
+	title = ldquiet.11.t
+	desc = ldquiet.11.d
+	picture = GFX_report_event_ow_spy
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.11.a
+		add_political_power = -25
+		army_experience = 10
+	}
+
+	option = {
+		name = ldquiet.11.b
+		army_experience = 15
+		EFH = { army_experience = 5 }
+	}
+}
+
+country_event = {
+	id = ldquiet.12
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.12" }
+	title = ldquiet.12.t
+	desc = ldquiet.12.d
+	picture = GFX_report_event_ow_tractor
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.12.a
+		add_political_power = -40
+		add_timed_idea = { idea = LD_small_shelves days = 365 }
+	}
+
+	option = {
+		name = ldquiet.12.b
+		add_political_power = -50
+		373 = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		}
+	}
+}
+
+country_event = {
+	id = ldquiet.13
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.13" }
+	title = ldquiet.13.t
+	desc = ldquiet.13.d
+	picture = GFX_report_event_ow_america
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.13.a
+		add_political_power = -50
+		navy_experience = 10
+	}
+
+	option = {
+		name = ldquiet.13.b
+		add_timed_idea = { idea = LD_quiet_new_pipes days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.14
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.14" }
+	title = ldquiet.14.t
+	desc = ldquiet.14.d
+	picture = GFX_report_event_ow_nuclear
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.14.a
+		add_political_power = -75
+		custom_effect_tooltip = LD_fissile_warhead_plus_1_tt
+		hidden_effect = { add_to_variable = { SRP_nuclear_warheads = 1 } }
+	}
+
+	option = {
+		name = ldquiet.14.b
+		add_fuel = -10000
+		custom_effect_tooltip = LD_fissile_warhead_plus_1_tt
+		hidden_effect = { add_to_variable = { SRP_nuclear_warheads = 1 } }
+	}
+}
+
+country_event = {
+	id = ldquiet.15
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.15" }
+	title = ldquiet.15.t
+	desc = ldquiet.15.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.15.a
+		add_war_support = 0.05
+		SRP_escalate_low_effect = yes
+	}
+
+	option = {
+		name = ldquiet.15.b
+		add_political_power = -10
+		SRP_deescalate_low_effect = yes
+	}
+}
+
+country_event = {
+	id = ldquiet.21
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.21" }
+	title = ldquiet.21.t
+	desc = ldquiet.21.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.21.a
+		add_political_power = 60
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+
+	option = {
+		name = ldquiet.21.b
+		add_political_power = -30
+		add_timed_idea = { idea = LD_quiet_can_type days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.22
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.22" }
+	title = ldquiet.22.t
+	desc = ldquiet.22.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.22.a
+		add_political_power = -50
+		add_timed_idea = { idea = LD_quiet_no_fax days = 365 }
+	}
+
+	option = {
+		name = ldquiet.22.b
+		add_political_power = -15
+		add_timed_idea = { idea = LD_small_goodwill days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.23
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.23" }
+	title = ldquiet.23.t
+	desc = ldquiet.23.d
+	picture = GFX_report_event_ow_european_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.23.a
+		add_political_power = -40
+		navy_experience = 20
+	}
+
+	option = {
+		name = ldquiet.23.b
+		add_political_power = 30
+		add_war_support = -0.02
+	}
+}
+
+country_event = {
+	id = ldquiet.24
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.24" }
+	title = ldquiet.24.t
+	desc = ldquiet.24.d
+	picture = GFX_report_event_ow_tractor
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.24.a
+		add_political_power = -20
+		add_war_support = 0.03
+	}
+
+	option = {
+		name = ldquiet.24.b
+		add_political_power = 75
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.25
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.25" }
+	title = ldquiet.25.t
+	desc = ldquiet.25.d
+	picture = GFX_report_event_ow_container_train
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.25.a
+		add_political_power = -20
+		add_timed_idea = { idea = LD_quiet_lion_dung days = 365 }
+	}
+
+	option = {
+		name = ldquiet.25.b
+		add_political_power = -40
+		add_timed_idea = { idea = LD_small_workshop days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.31
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.31" }
+	title = ldquiet.31.t
+	desc = ldquiet.31.d
+	picture = GFX_report_event_ow_helicopter
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.31.a
+		add_political_power = -30
+		add_timed_idea = { idea = LD_small_thought days = 365 }
+	}
+
+	option = {
+		name = ldquiet.31.b
+		add_political_power = -15
+		army_experience = 15
+	}
+}
+
+country_event = {
+	id = ldquiet.32
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.32" }
+	title = ldquiet.32.t
+	desc = ldquiet.32.d
+	picture = GFX_report_event_ow_tractor
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.32.a
+		add_political_power = -30
+		add_timed_idea = { idea = LD_small_workshop days = 365 }
+	}
+
+	option = {
+		name = ldquiet.32.b
+		add_political_power = 40
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.33
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.33" }
+	title = ldquiet.33.t
+	desc = ldquiet.33.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.33.a
+		add_political_power = -50
+		add_timed_idea = { idea = LD_quiet_honest_numbers days = 365 }
+	}
+
+	option = {
+		name = ldquiet.33.b
+		add_political_power = 60
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.34
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.34" }
+	title = ldquiet.34.t
+	desc = ldquiet.34.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.34.a
+		add_political_power = -60
+		add_timed_idea = { idea = LD_quiet_quartz days = 365 }
+	}
+
+	option = {
+		name = ldquiet.34.b
+		add_political_power = -40
+		add_tech_bonus = { name = LD_quiet_quartz_bonus bonus = 0.75 uses = 1 category = srp_industry_tech }
+	}
+}
+
+country_event = {
+	id = ldquiet.35
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.35" }
+	title = ldquiet.35.t
+	desc = ldquiet.35.d
+	picture = GFX_report_event_ow_container_train
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.35.a
+		add_political_power = -20
+		add_timed_idea = { idea = LD_quiet_bicycle_steel days = 365 }
+	}
+
+	option = {
+		name = ldquiet.35.b
+		add_political_power = -20
+		add_timed_idea = { idea = LD_quiet_bicycle_army days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.6" }
+	title = ldquiet.6.t
+	desc = ldquiet.6.d
+	picture = GFX_report_event_generic_lend_lease
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.6.a
+		army_experience = 15
+		add_political_power = -10
+	}
+
+	option = {
+		name = ldquiet.6.b
+		add_political_power = 15
+		army_experience = -10
+	}
+}
+
+country_event = {
+	id = ldquiet.41
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.41" }
+	title = ldquiet.41.t
+	desc = ldquiet.41.d
+	picture = GFX_report_event_ow_nuclear
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.41.a
+		add_political_power = -40
+		army_experience = 10
+	}
+
+	option = {
+		name = ldquiet.41.b
+		add_political_power = 20
+		army_experience = -5
+	}
+}
+
+country_event = {
+	id = ldquiet.42
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.42" }
+	title = ldquiet.42.t
+	desc = ldquiet.42.d
+	picture = GFX_report_event_ow_container_train
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.42.a
+		add_political_power = 50
+		add_fuel = -5000
+	}
+
+	option = {
+		name = ldquiet.42.b
+		add_political_power = 90
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.51
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.51" }
+	title = ldquiet.51.t
+	desc = ldquiet.51.d
+	picture = GFX_report_event_ow_tractor
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.51.a
+		add_political_power = -40
+		army_experience = 10
+	}
+
+	option = {
+		name = ldquiet.51.b
+		add_timed_idea = { idea = LD_small_goodwill days = 365 }
+		add_political_power = -10
+	}
+}
+
+country_event = {
+	id = ldquiet.52
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.52" }
+	title = ldquiet.52.t
+	desc = ldquiet.52.d
+	picture = GFX_report_event_ow_european_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.52.a
+		navy_experience = 20
+		add_political_power = -30
+	}
+
+	option = {
+		name = ldquiet.52.b
+		add_political_power = 30
+		navy_experience = -5
+	}
+}
+
+country_event = {
+	id = ldquiet.61
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.61" }
+	title = ldquiet.61.t
+	desc = ldquiet.61.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.61.a
+		add_political_power = 25
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+
+	option = {
+		name = ldquiet.61.b
+		add_political_power = -15
+		add_timed_idea = { idea = LD_small_goodwill days = 365 }
+	}
+}
+
+country_event = {
+	id = ldquiet.62
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.62" }
+	title = ldquiet.62.t
+	desc = ldquiet.62.d
+	picture = GFX_report_event_ow_africa_day
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.62.a
+		add_political_power = -20
+		add_timed_idea = { idea = LD_small_goodwill days = 365 }
+	}
+
+	option = {
+		name = ldquiet.62.b
+		add_political_power = 20
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.71
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.71" }
+	title = ldquiet.71.t
+	desc = ldquiet.71.d
+	picture = GFX_report_event_ow_india
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.71.a
+		add_political_power = -25
+		add_manpower = 3000
+	}
+
+	option = {
+		name = ldquiet.71.b
+		add_political_power = 30
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.72
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.72" }
+	title = ldquiet.72.t
+	desc = ldquiet.72.d
+	picture = GFX_report_event_ow_india
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.72.a
+		add_political_power = -15
+		add_timed_idea = { idea = LD_small_goodwill days = 365 }
+	}
+
+	option = {
+		name = ldquiet.72.b
+		add_political_power = 25
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldquiet.7
+	immediate = { log = "EVT|[THIS.GetTag]|ldquiet.7" }
+	title = ldquiet.7.t
+	desc = ldquiet.7.d
+	picture = GFX_report_event_ow_federation
+	is_triggered_only = yes
+
+	option = {
+		name = ldquiet.7.a
+		add_political_power = 15
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+
+	option = {
+		name = ldquiet.7.b
+		add_political_power = -5
+		army_experience = 5
+	}
+}

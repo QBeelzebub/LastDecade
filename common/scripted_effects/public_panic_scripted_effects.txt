@@ -46,14 +46,61 @@ SRP_public_panic_own_floor_effect = {
     }
     set_variable = { var = public_panic_own_floor value = public_panic_peak_states }
     subtract_from_variable = { var = public_panic_own_floor value = num_owned_controlled_states }
-    multiply_variable = { var = public_panic_own_floor value = 8 }
+    clr_country_flag = LD_panic_home_hit
+    if = {
+        limit = { is_ai = no }
+        set_variable = { LD_panic_home_lost = 0 }
+        every_state = {
+            limit = {
+                is_core_of = PREV
+                NOT = { is_controlled_by = PREV }
+                is_on_same_continent_as = PREV
+            }
+            PREV = { add_to_variable = { LD_panic_home_lost = 1 } }
+        }
+        if = {
+            limit = { check_variable = { LD_panic_home_lost > public_panic_own_floor } }
+            set_variable = { LD_panic_home_lost = public_panic_own_floor }
+        }
+        if = {
+            limit = { check_variable = { LD_panic_home_lost > 0 } }
+            set_country_flag = LD_panic_home_hit
+        }
+        multiply_variable = { var = public_panic_own_floor value = 3 }
+        multiply_variable = { var = LD_panic_home_lost value = 5 }
+        add_to_variable = { var = public_panic_own_floor value = LD_panic_home_lost }
+    }
+    else = {
+        multiply_variable = { var = public_panic_own_floor value = 8 }
+    }
 
     set_variable = { public_panic_infested_states = 0 }
     every_controlled_state = {
-        limit = { check_variable = { iris_infestation_level > 49 } }
+        limit = {
+            is_core_of = PREV
+            check_variable = { iris_infestation_level > 49 }
+        }
         PREV = { add_to_variable = { public_panic_infested_states = 1 } }
     }
+    set_variable = { LD_panic_islands = 0 }
+    if = {
+        limit = { is_ai = no }
+        every_controlled_state = {
+            limit = {
+                is_core_of = PREV
+                check_variable = { iris_infestation_level > 49 }
+                NOT = { any_neighbor_state = { always = yes } }
+            }
+            PREV = { add_to_variable = { LD_panic_islands = 1 } }
+        }
+        subtract_from_variable = { public_panic_infested_states = LD_panic_islands }
+    }
+    if = {
+        limit = { check_variable = { public_panic_infested_states > 0 } }
+        set_country_flag = LD_panic_home_hit
+    }
     multiply_variable = { var = public_panic_infested_states value = 5 }
+    add_to_variable = { public_panic_infested_states = LD_panic_islands }
     add_to_variable = { var = public_panic_own_floor value = public_panic_infested_states }
 
     if = {
@@ -61,8 +108,27 @@ SRP_public_panic_own_floor_effect = {
             any_enemy_country = { is_full_parasite = yes }
         }
         add_to_variable = { var = public_panic_own_floor value = 50 }
+        if = {
+            limit = { is_ai = no NOT = { has_country_flag = LD_panic_home_hit } }
+            add_to_variable = { var = public_panic_own_floor value = -25 }
+        }
+        if = {
+            limit = { is_ai = no check_variable = { LD_panic_home_lost > 0 } }
+            add_to_variable = { var = public_panic_own_floor value = 100 }
+        }
     }
     clamp_variable = { var = public_panic_own_floor min = 0 max = 400 }
+}
+
+LD_panic_floor_step = {
+    if = {
+        limit = { is_ai = no has_country_flag = LD_panic_floor_slow }
+        add_to_variable = { LD_panic_floor_cap = 1 }
+        if = {
+            limit = { has_country_flag = LD_panic_home_hit }
+            add_to_variable = { LD_panic_floor_cap = 2 }
+        }
+    }
 }
 
 
@@ -106,10 +172,28 @@ SRP_recalculate_public_panic_effect = {
     }
 
     SRP_public_panic_tension_floor_effect = yes
+    if = {
+        limit = { is_ai = no NOT = { has_country_flag = LD_panic_home_hit } }
+        multiply_variable = { var = public_panic_floor value = 0.5 }
+    }
     add_to_variable = { var = public_panic_floor value = public_panic_own_floor }
     if = {
         limit = { has_country_flag = EFH_lauterbach_in_office }
         add_to_variable = { var = public_panic_floor value = 50 }
+    }
+    if = {
+        limit = { is_ai = no }
+        if = {
+            limit = {
+                has_country_flag = LD_panic_floor_slow
+                check_variable = { public_panic_floor > LD_panic_floor_cap }
+            }
+            set_variable = { public_panic_floor = LD_panic_floor_cap }
+        }
+        else = {
+            set_variable = { LD_panic_floor_cap = public_panic_floor }
+            set_country_flag = LD_panic_floor_slow
+        }
     }
     if = {
         limit = { check_variable = { LD_panic_relief > 0 } }
@@ -118,7 +202,7 @@ SRP_recalculate_public_panic_effect = {
     }
     if = {
         limit = { has_country_flag = EFH_armageddon_declared }
-        set_variable = { var = public_panic_floor value = 900 }
+        set_variable = { var = public_panic_floor value = 1000 }
     }
     if = {
         limit = { check_variable = { public_panic < public_panic_floor } }

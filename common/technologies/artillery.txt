@@ -16,7 +16,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_artillery_2
+			leads_to_tech = srp_counter_battery
 			research_cost_coeff = 1
 		}
 		path = {
@@ -59,13 +59,13 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 0 y = 2 }
+			position = { x = 0 y = 8 }
 		}
 
 		enable_equipments = { artillery_equipment_srp_incendiary }
 
 		path = {
-			leads_to_tech = srp_artillery_3
+			leads_to_tech = srp_longer_barrels
 			research_cost_coeff = 1
 		}
 
@@ -96,7 +96,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = artillery_folder
-			position = { x = 0 y = 4 }
+			position = { x = 0 y = 12 }
 		}
 
 		enable_equipments = { artillery_equipment_3 }
@@ -149,7 +149,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 0 y = 14 }
+			position = { x = 0 y = 26 }
 		}
 
 		categories = {
@@ -183,7 +183,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_aa_2
+			leads_to_tech = srp_drone_jammers
 			research_cost_coeff = 1
 		}
 
@@ -213,7 +213,7 @@ technologies = {
 		start_year = 2022
 		folder = {
 			name = artillery_folder
-			position = { x = -4 y = 4 }
+			position = { x = -4 y = 10 }
 		}
 
 		static_anti_air_damage_factor = 0.15
@@ -254,7 +254,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_rocket_2
+			leads_to_tech = srp_rocket_pods
 			research_cost_coeff = 1
 		}
 
@@ -283,7 +283,7 @@ technologies = {
 		start_year = 2022
 		folder = {
 			name = artillery_folder
-			position = { x = 3 y = 4 }
+			position = { x = 3 y = 10 }
 		}
 
 		categories = {
@@ -311,7 +311,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -4 y = 6 }
+			position = { x = -4 y = 12 }
 		}
 
 		categories = {
@@ -343,7 +343,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 3 y = 6 }
+			position = { x = 3 y = 12 }
 		}
 
 		categories = {
@@ -389,7 +389,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_atgm_2
+			leads_to_tech = srp_top_attack
 			research_cost_coeff = 1
 		}
 
@@ -417,7 +417,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 2 }
+			position = { x = 7 y = 12 }
 		}
 
 		categories = {
@@ -445,7 +445,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 8 }
+			position = { x = 7 y = 22 }
 		}
 
 		categories = {
@@ -477,7 +477,7 @@ technologies = {
 		start_year = 2027
 		folder = {
 			name = artillery_folder
-			position = { x = 0 y = 8 }
+			position = { x = 0 y = 20 }
 		}
 
 		enable_equipments = { artillery_equipment_4 }
@@ -520,7 +520,7 @@ technologies = {
 		start_year = 2032
 		folder = {
 			name = artillery_folder
-			position = { x = 0 y = 12 }
+			position = { x = 0 y = 24 }
 		}
 
 		enable_equipments = { artillery_equipment_5 }
@@ -549,7 +549,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -4 y = 8 }
+			position = { x = -4 y = 22 }
 		}
 
 		categories = {
@@ -583,7 +583,7 @@ technologies = {
 		start_year = 2028
 		folder = {
 			name = artillery_folder
-			position = { x = 3 y = 8 }
+			position = { x = 3 y = 22 }
 		}
 
 		categories = {

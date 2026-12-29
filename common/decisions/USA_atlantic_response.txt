@@ -216,7 +216,7 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = USA_counterintel_sweep_cd }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_counterintel_sweep_cd } }
 			country_exists = EFH
 		}
 

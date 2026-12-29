@@ -1,0 +1,5 @@
+LDL_no_coffee = {
+	OR = { NOT = { country_exists = SAC } SAC = { has_capitulated = yes } }
+	OR = { NOT = { country_exists = AFR } AFR = { has_capitulated = yes } }
+	OR = { NOT = { country_exists = IND } IND = { has_capitulated = yes } }
+}

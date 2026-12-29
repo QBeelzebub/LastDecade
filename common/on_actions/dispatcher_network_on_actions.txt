@@ -10,6 +10,10 @@ on_actions = {
 				}
 				SRP_refresh_dispatcher_network = yes
 			}
+			if = {
+				limit = { is_ai = yes has_war = yes difficulty > 0 }
+				LD_hive_answers_a_player = yes
+			}
 		}
 	}
 }

@@ -37,7 +37,17 @@ ideas = {
 			removal_cost = -1
 			available = {
 				srp_law_economy_unlocked = yes
-				has_war_support > 0.10
+				OR = {
+					srp_law_crisis = yes
+					AND = {
+						OR = { tag = EFH tag = USA }
+						check_variable = { EFH_USA_escalation > 64 }
+					}
+				}
+				OR = {
+					has_war_support > 0.25
+					AND = { is_ai = yes has_war_support > 0.10 }
+				}
 			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
@@ -66,7 +76,24 @@ ideas = {
 			removal_cost = -1
 			available = {
 				srp_law_economy_unlocked = yes
-				has_war_support > 0.25
+				OR = {
+					AND = {
+						is_ai = yes
+						OR = {
+							has_war = yes
+							has_global_flag = parasites_emerged
+						}
+						has_war_support > 0.25
+					}
+					AND = {
+						OR = {
+							has_war = yes
+							AND = { has_global_flag = parasites_emerged LD_hive_is_our_problem = yes }
+						}
+						OR = { has_idea = srp_crisis_mobilization has_idea = srp_wartime_direction has_idea = srp_total_war_production has_idea = srp_emergency_command_economy }
+						has_war_support > 0.40
+					}
+				}
 			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
@@ -95,7 +122,22 @@ ideas = {
 			removal_cost = -1
 			available = {
 				srp_law_economy_unlocked = yes
-				has_war_support > 0.50
+				OR = {
+					AND = {
+						is_ai = yes
+						has_war = yes
+						has_war_support > 0.50
+					}
+					AND = {
+						has_war = yes
+						OR = {
+							any_enemy_country = { is_major = yes }
+							surrender_progress > 0.05
+						}
+						OR = { has_idea = srp_wartime_direction has_idea = srp_total_war_production has_idea = srp_emergency_command_economy }
+						has_war_support > 0.60
+					}
+				}
 			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
@@ -157,7 +199,23 @@ ideas = {
 			removal_cost = -1
 			available = {
 				srp_law_economy_unlocked = yes
-				has_war_support > 0.70
+				OR = {
+					AND = {
+						is_ai = yes
+						has_war = yes
+						OR = {
+							any_enemy_country = { is_full_parasite = yes }
+							surrender_progress > 0.10
+						}
+						has_war_support > 0.70
+					}
+					AND = {
+						has_war = yes
+						surrender_progress > 0.10
+						OR = { has_idea = srp_total_war_production has_idea = srp_emergency_command_economy }
+						has_war_support > 0.80
+					}
+				}
 			}
 			allowed = {
 				NOT = { is_full_parasite = yes }
@@ -198,11 +256,6 @@ ideas = {
 				production_speed_beckon_cluster_factor = 0.1
 				production_speed_biomass_pool_factor = 0.1
 				production_speed_nexus_hive_factor = 0.1
-			}
-			equipment_bonus = {
-				basic_parasite_equipment = {
-					build_cost_ic = 0.10 instant = yes
-				}
 			}
 			on_add = {
 				log = "LAWLOG|[GetDate]|[Root.GetTag]|IRS_passive_accumulation"
@@ -259,11 +312,11 @@ ideas = {
 				production_speed_beckon_cluster_factor = -0.1
 			}
 			equipment_bonus = {
-				basic_parasite_equipment = {
-					build_cost_ic = -0.10 instant = yes
+				rupter_equipment = {
+					build_cost_ic = -0.05 instant = yes
 				}
-				pure_parasite_equipment = {
-					build_cost_ic = -0.08 instant = yes
+				vigilante_battery_equipment = {
+					build_cost_ic = -0.05 instant = yes
 				}
 			}
 			on_add = {
@@ -295,14 +348,14 @@ ideas = {
 				production_speed_biomass_pool_factor = -0.15
 			}
 			equipment_bonus = {
-				basic_parasite_equipment = {
-					build_cost_ic = -0.20 instant = yes
-				}
-				pure_parasite_equipment = {
-					build_cost_ic = -0.15 instant = yes
-				}
-				preeminent_parasite_equipment = {
+				rupter_equipment = {
 					build_cost_ic = -0.10 instant = yes
+				}
+				vigilante_battery_equipment = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				haunter_titan_equipment = {
+					build_cost_ic = -0.05 instant = yes
 				}
 			}
 			on_add = {

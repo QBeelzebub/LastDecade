@@ -7,6 +7,7 @@ add_namespace = efh_hna
 
 country_event = {
 	id = efh.1
+	immediate = { log = "EVT|[THIS.GetTag]|efh.1" }
 	title = efh.1.t
 	desc = efh.1.d
 	picture = GFX_report_event_ow_space
@@ -47,21 +48,10 @@ country_event = {
 }
 
 
-news_event = {
-	id = efh.2
-	title = efh.2.t
-	desc = efh.2.d
-	picture = GFX_news_event_airplane_factory
-	is_triggered_only = yes
-
-	option = {
-		name = efh.2.a
-	}
-}
-
 
 news_event = {
 	id = efh.3
+	immediate = { log = "EVT|[THIS.GetTag]|efh.3" }
 	title = efh.3.t
 	desc = efh.3.d
 	picture = GFX_news_event_ow_first_flight
@@ -82,6 +72,7 @@ news_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.11"
 		if = {
 			limit = { original_tag = EFH }
 			set_country_flag = EFH_summit_collapsed
@@ -96,21 +87,46 @@ news_event = {
 
 news_event = {
 	id = efh.10
-	major = yes
-	title = efh.10.t
-	desc = efh.10.d
-	picture = GFX_news_event_generic_usa_treaty
+	hidden = yes
 	is_triggered_only = yes
 
 	immediate = {
-		if = {
-			limit = { original_tag = EFH }
-			news_event = { id = efh.11 days = 30 }
+		hidden_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				news_event = { id = efh.11 days = 30 }
+			}
 		}
 	}
+}
+
+
+news_event = {
+	id = efh.29
+	immediate = { log = "EVT|[THIS.GetTag]|efh.29" }
+	major = yes
+	title = efh.29.t
+	desc = {
+		text = efh.29.d
+		trigger = { NOT = { has_global_flag = LD_summit_by_tension } NOT = { has_global_flag = LD_summit_now } }
+	}
+	desc = {
+		text = efh.29.d_now
+		trigger = { NOT = { has_global_flag = LD_summit_by_tension } has_global_flag = LD_summit_now }
+	}
+	desc = {
+		text = efh.29.d_tension
+		trigger = { has_global_flag = LD_summit_by_tension NOT = { has_global_flag = LD_summit_now } }
+	}
+	desc = {
+		text = efh.29.d_tension_now
+		trigger = { has_global_flag = LD_summit_by_tension has_global_flag = LD_summit_now }
+	}
+	picture = GFX_news_event_generic_usa_treaty
+	is_triggered_only = yes
 
 	option = {
-		name = efh.10.a
+		name = efh.29.a
 	}
 }
 
@@ -124,49 +140,52 @@ news_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit" }
-		set_global_flag = LD_second_summit_convened
-		if = {
-			limit = { original_tag = EFH }
+		log = "EVT|[THIS.GetTag]|efh.4"
+		hidden_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit" }
+			set_global_flag = LD_second_summit_convened
 			if = {
-				limit = {
-					OR = {
-						check_variable = { EFH_USA_escalation > 79 }
-						AND = {
-							has_country_flag = EFH_northern_war_authorized
-							check_variable = { EFH_USA_escalation > 64 }
+				limit = { original_tag = EFH }
+				if = {
+					limit = {
+						OR = {
+							check_variable = { EFH_USA_escalation > 79 }
+							AND = {
+								has_country_flag = EFH_northern_war_authorized
+								check_variable = { EFH_USA_escalation > 64 }
+							}
 						}
 					}
+					country_event = { id = efh.20 days = 1 }
 				}
-				country_event = { id = efh.20 days = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = { EFH_USA_escalation > 64 }
-					check_variable = { EFH_USA_escalation < 80 }
-					NOT = { has_country_flag = EFH_northern_war_authorized }
+				if = {
+					limit = {
+						check_variable = { EFH_USA_escalation > 64 }
+						check_variable = { EFH_USA_escalation < 80 }
+						NOT = { has_country_flag = EFH_northern_war_authorized }
+					}
+					country_event = { id = efh.25 days = 1 }
 				}
-				country_event = { id = efh.25 days = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = { EFH_USA_escalation > 49 }
-					check_variable = { EFH_USA_escalation < 65 }
-					check_variable = { EFH_summit_holds > 2 }
+				if = {
+					limit = {
+						check_variable = { EFH_USA_escalation > 49 }
+						check_variable = { EFH_USA_escalation < 65 }
+						check_variable = { EFH_summit_holds > 2 }
+					}
+					country_event = { id = efh.25 days = 1 }
 				}
-				country_event = { id = efh.25 days = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = { EFH_USA_escalation > 49 }
-					check_variable = { EFH_USA_escalation < 65 }
-					NOT = { check_variable = { EFH_summit_holds > 2 } }
+				if = {
+					limit = {
+						check_variable = { EFH_USA_escalation > 49 }
+						check_variable = { EFH_USA_escalation < 65 }
+						NOT = { check_variable = { EFH_summit_holds > 2 } }
+					}
+					country_event = { id = efh.22 days = 1 }
 				}
-				country_event = { id = efh.22 days = 1 }
-			}
-			if = {
-				limit = { check_variable = { EFH_USA_escalation < 50 } }
-				news_event = { id = efh.27 days = 1 }
+				if = {
+					limit = { check_variable = { EFH_USA_escalation < 50 } }
+					news_event = { id = efh.27 days = 1 }
+				}
 			}
 		}
 	}
@@ -184,12 +203,15 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit_no_agreement" }
-		add_to_variable = { EFH_summit_holds = 1 }
-		SRP_escalate_summit_ratchet_effect = yes
-		if = { limit = { check_variable = { EFH_summit_holds = 1 } } set_global_flag = LD_summit_3_booked }
-		if = { limit = { check_variable = { EFH_summit_holds = 2 } } set_global_flag = LD_summit_4_booked }
-		if = { limit = { check_variable = { EFH_summit_holds = 3 } } set_global_flag = LD_summit_5_booked }
+		log = "EVT|[THIS.GetTag]|efh.22"
+		hidden_effect = {
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit_no_agreement" }
+			add_to_variable = { EFH_summit_holds = 1 }
+			SRP_escalate_summit_ratchet_effect = yes
+			if = { limit = { check_variable = { EFH_summit_holds = 1 } } set_global_flag = LD_summit_3_booked }
+			if = { limit = { check_variable = { EFH_summit_holds = 2 } } set_global_flag = LD_summit_4_booked }
+			if = { limit = { check_variable = { EFH_summit_holds = 3 } } set_global_flag = LD_summit_5_booked }
+		}
 	}
 
 	option = {
@@ -210,6 +232,7 @@ country_event = {
 
 country_event = {
 	id = efh.23
+	immediate = { log = "EVT|[THIS.GetTag]|efh.23" }
 	title = efh.23.t
 	desc = efh.23.d
 	picture = GFX_report_event_ow_eurofighter
@@ -257,47 +280,30 @@ news_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		685 = {
-			remove_core_of = USA
-			set_state_owner_to = EFH
-			set_state_controller_to = EFH
-			add_core_of = EFH
+		log = "EVT|[THIS.GetTag]|efh.40"
+		hidden_effect = {
+			685 = {
+				remove_core_of = USA
+				set_state_owner_to = EFH
+				set_state_controller_to = EFH
+				add_core_of = EFH
+			}
+			set_country_flag = EFH_panama_liberated
+			clr_country_flag = EFH_panama_resistance_active
+			SRP_escalate_medium_effect = yes
 		}
-		set_country_flag = EFH_panama_liberated
-		clr_country_flag = EFH_panama_resistance_active
-		SRP_escalate_medium_effect = yes
 	}
 
 	option = {
 		name = efh.40.a
-	}
-}
-
-
-country_event = {
-	id = efh.5
-	title = efh.5.t
-	desc = efh.5.d
-	picture = GFX_report_event_ow_european_fleet
-	is_triggered_only = yes
-
-	option = {
-		name = efh.5.a
-		add_ideas = EFH_panama_access
-	}
-}
-
-
-country_event = {
-	id = efh.6
-	title = efh.6.t
-	desc = efh.6.d
-	picture = GFX_report_event_generic_army
-	is_triggered_only = yes
-
-	option = {
-		name = efh.6.a
-		custom_effect_tooltip = EFH_canada_clearance_chain_tt
+		effect_tooltip = {
+			685 = {
+				remove_core_of = USA
+				set_state_owner_to = EFH
+				add_core_of = EFH
+			}
+			SRP_escalate_medium_effect = yes
+		}
 	}
 }
 
@@ -320,6 +326,7 @@ country_event = {
 		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 	}
 	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.20"
 		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|atlantic_war_nuclear" }
 		set_global_flag = LD_atlantic_nuclear_opened
 	}
@@ -342,7 +349,7 @@ country_event = {
 		}
 		if = {
 			limit = { NOT = { has_country_flag = LD_prep_evacuation_done } }
-			add_timed_idea = { idea = EFH_nuclear_war_blowback days = 730 }
+			add_ideas = EFH_nuclear_war_blowback
 		}
 		LD_summit_war_preparations_effect = yes
 		USA = { add_ideas = USA_nuclear_war_shock }
@@ -367,6 +374,7 @@ country_event = {
 		NOT = { has_global_flag = LD_atlantic_conventional_opened }
 	}
 	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.25"
 		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|atlantic_war_conventional" }
 		set_global_flag = LD_atlantic_conventional_opened
 	}
@@ -393,6 +401,7 @@ country_event = {
 
 news_event = {
 	id = efh.26
+	immediate = { log = "EVT|[THIS.GetTag]|efh.26" }
 	major = yes
 	title = efh.26.t
 	desc = efh.26.d
@@ -413,21 +422,35 @@ news_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		if = {
-			limit = { original_tag = EFH }
-			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit_holds" }
-			set_global_flag = LD_summit_settled
-			add_political_power = 50
-			SRP_deescalate_low_effect = yes
+		log = "EVT|[THIS.GetTag]|efh.27"
+		hidden_effect = {
 			if = {
-				limit = { country_exists = USA }
-				USA = { add_political_power = 50 }
+				limit = { original_tag = EFH }
+				if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|summit_holds" }
+				set_global_flag = LD_summit_settled
+				add_political_power = 50
+				SRP_deescalate_low_effect = yes
+				if = {
+					limit = { country_exists = USA }
+					USA = { add_political_power = 50 }
+				}
 			}
 		}
 	}
 
 	option = {
 		name = efh.27.a
+		if = {
+			limit = { original_tag = EFH }
+			effect_tooltip = {
+				add_political_power = 50
+				SRP_deescalate_low_effect = yes
+			}
+		}
+		if = {
+			limit = { original_tag = USA }
+			effect_tooltip = { add_political_power = 50 }
+		}
 	}
 }
 
@@ -439,7 +462,8 @@ news_event = {
 	picture = GFX_news_event_generic_sign_treaty1
 	is_triggered_only = yes
 
-	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|six_weeks_end" } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.28" if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|six_weeks_end" } }
 
 	option = {
 		name = efh.28.a
@@ -465,7 +489,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		has_completed_focus = EFH_HNA_independence
+		has_completed_focus = EFH_HA_hyperbiology_founded
 		has_country_flag = EFH_HNA_independence_granted
 		NOT = { has_completed_focus = EFH_HNA_autonomous_placeholder }
 		NOT = { has_country_flag = EFH_HNA_autonomous_placeholder_in_progress_flag }
@@ -488,7 +512,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		has_completed_focus = EFH_HNA_independence
+		has_completed_focus = EFH_HA_hyperbiology_founded
 		has_country_flag = EFH_HNA_independence_granted
 		has_country_flag = EFH_HNA_autonomous_placeholder_in_progress_flag
 		NOT = { has_completed_focus = EFH_HNA_autonomous_placeholder }
@@ -510,27 +534,23 @@ country_event = {
 }
 
 
-news_event = {
-	id = efh.31
-	title = efh.31.t
-	desc = efh.31.d
-	picture = GFX_news_event_ow_company
-	is_triggered_only = yes
-
-	option = {
-		name = efh.31.a
-	}
-}
-
 
 country_event = {
 	id = efh.30
 	title = efh.30.t
-	desc = efh.30.d
+	desc = {
+		trigger = { has_war_with = USA }
+		text = efh.30.d
+	}
+	desc = {
+		trigger = { NOT = { has_war_with = USA } }
+		text = efh.30.d_one_war
+	}
 	picture = GFX_report_event_generic_sign_treaty1
 	is_triggered_only = yes
 
-	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|integration_agreement" } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.30" if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|integration_agreement" } }
 
 	option = {
 		name = efh.30.a
@@ -551,6 +571,7 @@ country_event = {
 
 country_event = {
 	id = efh.32
+	immediate = { log = "EVT|[THIS.GetTag]|efh.32" }
 	title = efh.32.t
 	desc = efh.32.d
 	picture = GFX_report_event_ow_hive_dispatcher
@@ -570,82 +591,11 @@ country_event = {
 }
 
 
-news_event = {
-	id = efh.33
-	title = efh.33.t
-	desc = efh.33.d
-	picture = GFX_news_event_ow_hive
-	is_triggered_only = yes
 
-	option = {
-		name = efh.33.a
-	}
-}
-
-
-news_event = {
-	id = efh.60
-	title = efh.60.t
-	desc = efh.60.d
-	picture = GFX_news_event_military_planning
-	is_triggered_only = yes
-
-	option = {
-		name = efh.60.a
-	}
-}
-
-
-news_event = {
-	id = efh.61
-	title = efh.61.t
-	desc = efh.61.d
-	picture = GFX_news_event_generic_handshake
-	is_triggered_only = yes
-
-	option = {
-		name = efh.61.a
-	}
-}
-
-news_event = {
-	id = efh.62
-	title = efh.62.t
-	desc = efh.62.d
-	picture = GFX_news_event_generic_research_lab
-	is_triggered_only = yes
-
-	option = {
-		name = efh.62.a
-	}
-}
-
-news_event = {
-	id = efh.63
-	title = efh.63.t
-	desc = efh.63.d
-	picture = GFX_news_event_ow_leopard
-	is_triggered_only = yes
-
-	option = {
-		name = efh.63.a
-	}
-}
-
-news_event = {
-	id = efh.64
-	title = efh.64.t
-	desc = efh.64.d
-	picture = GFX_news_event_generic_sign_treaty3
-	is_triggered_only = yes
-
-	option = {
-		name = efh.64.a
-	}
-}
 
 country_event = {
 	id = efh.65
+	immediate = { log = "EVT|[THIS.GetTag]|efh.65" }
 	title = efh.65.t
 	desc = efh.65.d
 	picture = GFX_report_event_ow_company
@@ -663,36 +613,15 @@ country_event = {
 }
 
 
-news_event = {
-	id = efh.66
-	title = efh.66.t
-	desc = efh.66.d
-	picture = GFX_news_event_ow_america
-	is_triggered_only = yes
-
-	option = {
-		name = efh.66.a
-	}
-}
-
-news_event = {
-	id = efh.67
-	title = efh.67.t
-	desc = efh.67.d
-	picture = GFX_news_event_generic_army
-	is_triggered_only = yes
-
-	option = {
-		name = efh.67.a
-	}
-}
-
 country_event = {
 	id = efh.68
 	title = efh.68.t
 	desc = efh.68.d
 	picture = GFX_report_event_generic_army
 	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.68" LD_important_event = yes }
 
 	option = {
 		name = efh.68.a
@@ -707,354 +636,91 @@ country_event = {
 }
 
 
-news_event = {
-	id = efh.69
-	title = efh.69.t
-	desc = efh.69.d
-	picture = GFX_news_event_generic_sign_treaty3
-	is_triggered_only = yes
-
-	option = {
-		name = efh.69.a
-	}
-}
-
-news_event = {
-	id = efh.70
-	title = efh.70.t
-	desc = efh.70.d
-	picture = GFX_news_event_generic_handshake
-	is_triggered_only = yes
-
-	option = {
-		name = efh.70.a
-	}
-}
-
-news_event = {
-	id = efh.71
-	title = efh.71.t
-	desc = efh.71.d
-	picture = GFX_news_event_generic_sign_treaty1
-	is_triggered_only = yes
-
-	option = {
-		name = efh.71.a
-	}
-}
 
 
-news_event = {
-	id = efh.72
-	title = efh.72.t
-	desc = efh.72.d
-	picture = GFX_news_event_military_planning
-	is_triggered_only = yes
-
-	option = {
-		name = efh.72.a
-	}
-}
-
-news_event = {
-	id = efh.73
-	title = efh.73.t
-	desc = efh.73.d
-	picture = GFX_news_event_soldiers_marching
-	is_triggered_only = yes
-
-	option = {
-		name = efh.73.a
-	}
-}
 
 
-news_event = {
-	id = efh.74
-	title = efh.74.t
-	desc = efh.74.d
-	picture = GFX_news_event_ow_launch_pad
-	is_triggered_only = yes
-
-	option = {
-		name = efh.74.a
-	}
-}
-
-news_event = {
-	id = efh.75
-	title = efh.75.t
-	desc = efh.75.d
-	picture = GFX_news_event_ow_dish
-	is_triggered_only = yes
-
-	option = {
-		name = efh.75.a
-	}
-}
-
-news_event = {
-	id = efh.76
-	title = efh.76.t
-	desc = efh.76.d
-	picture = GFX_news_event_ow_rocket
-	is_triggered_only = yes
-
-	option = {
-		name = efh.76.a
-	}
-}
 
 
-news_event = {
-	id = efh.77
-	title = efh.77.t
-	desc = efh.77.d
-	picture = GFX_news_event_generic_parliament
-	is_triggered_only = yes
-
-	option = {
-		name = efh.77.a
-	}
-}
-
-news_event = {
-	id = efh.78
-	title = efh.78.t
-	desc = efh.78.d
-	picture = GFX_news_event_ow_europe
-	is_triggered_only = yes
-
-	option = {
-		name = efh.78.a
-	}
-}
-
-
-news_event = {
-	id = efh.79
-	title = efh.79.t
-	desc = efh.79.d
-	picture = GFX_news_event_military_planning
-	is_triggered_only = yes
-
-	option = {
-		name = efh.79.a
-	}
-}
-
-news_event = {
-	id = efh.80
-	title = efh.80.t
-	desc = efh.80.d
-	picture = GFX_news_event_ow_spy
-	is_triggered_only = yes
-
-	option = {
-		name = efh.80.a
-	}
-}
-
-news_event = {
-	id = efh.81
-	title = efh.81.t
-	desc = efh.81.d
-	picture = GFX_news_event_generic_handshake
-	is_triggered_only = yes
-
-	option = {
-		name = efh.81.a
-	}
-}
-
-
-news_event = {
-	id = efh.82
-	title = efh.82.t
-	desc = efh.82.d
-	picture = GFX_news_event_ow_spy
-	is_triggered_only = yes
-
-	option = {
-		name = efh.82.a
-	}
-}
-
-news_event = {
-	id = efh.83
-	title = efh.83.t
-	desc = efh.83.d
-	picture = GFX_news_event_ow_spy
-	is_triggered_only = yes
-
-	option = {
-		name = efh.83.a
-	}
-}
-
-news_event = {
-	id = efh.84
-	major = yes
-	title = efh.84.t
-	desc = efh.84.d
-	picture = GFX_news_event_ow_america
-	is_triggered_only = yes
-
-	option = {
-		name = efh.84.a
-	}
-}
-
-
-news_event = {
-	id = efh.85
-	title = efh.85.t
-	desc = efh.85.d
-	picture = GFX_news_event_generic_sign_treaty2
-	is_triggered_only = yes
-
-	option = {
-		name = efh.85.a
-	}
-}
-
-news_event = {
-	id = efh.86
-	title = efh.86.t
-	desc = efh.86.d
-	picture = GFX_news_event_generic_strike
-	is_triggered_only = yes
-
-	option = {
-		name = efh.86.a
-	}
-}
-
-
-news_event = {
-	id = efh.87
-	title = efh.87.t
-	desc = efh.87.d
-	picture = GFX_news_event_generic_handshake
-	is_triggered_only = yes
-
-	option = {
-		name = efh.87.a
-	}
-}
-
-news_event = {
-	id = efh.88
-	title = efh.88.t
-	desc = efh.88.d
-	picture = GFX_news_event_generic_sign_treaty3
-	is_triggered_only = yes
-
-	option = {
-		name = efh.88.a
-	}
-}
 
 
 news_event = {
 	id = efh.89
+	immediate = { log = "EVT|[THIS.GetTag]|efh.89" }
 	title = efh.89.t
-	desc = efh.89.d
+	desc = { text = efh.89.d trigger = { controls_state = 685 } }
+	desc = { text = efh.89.d_claim trigger = { NOT = { controls_state = 685 } } }
 	picture = GFX_news_event_ow_european_fleet
 	is_triggered_only = yes
 
 	option = {
 		name = efh.89.a
+		trigger = { controls_state = 685 }
+	}
+	option = {
+		name = efh.89.b
+		trigger = { NOT = { controls_state = 685 } }
 	}
 }
 
 country_event = {
 	id = efh.90
-	title = efh.90.t
-	desc = efh.90.d
+	title = { text = efh.90.t trigger = { controls_state = 685 } }
+	title = { text = efh.90.t_unrest trigger = { NOT = { controls_state = 685 } } }
+	desc = { text = efh.90.d trigger = { controls_state = 685 } }
+	desc = { text = efh.90.d_unrest trigger = { NOT = { controls_state = 685 } } }
 	picture = GFX_report_event_generic_riot
 	is_triggered_only = yes
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.90" LD_important_event = yes }
+
 	option = {
 		name = efh.90.a
+		trigger = { controls_state = 685 }
 		add_war_support = 0.03
+		army_experience = 10
 		add_stability = -0.02
 	}
 
 	option = {
 		name = efh.90.b
-		add_political_power = 25
+		trigger = { controls_state = 685 }
+		add_political_power = -30
+		add_stability = 0.02
+	}
+
+	option = {
+		name = efh.90.c
+		trigger = { NOT = { controls_state = 685 } }
+		add_war_support = 0.03
+		army_experience = 10
+		add_stability = -0.02
+	}
+
+	option = {
+		name = efh.90.e
+		trigger = { NOT = { controls_state = 685 } }
+		add_political_power = -30
 		add_stability = 0.02
 	}
 }
 
 
-news_event = {
-	id = efh.91
-	title = efh.91.t
-	desc = efh.91.d
-	picture = GFX_news_event_ow_quarantine
-	is_triggered_only = yes
-
-	option = {
-		name = efh.91.a
-	}
-}
-
-news_event = {
-	id = efh.92
-	title = efh.92.t
-	desc = efh.92.d
-	picture = GFX_news_event_generic_research_lab
-	is_triggered_only = yes
-
-	option = {
-		name = efh.92.a
-	}
-}
-
-news_event = {
-	id = efh.93
-	title = efh.93.t
-	desc = efh.93.d
-	picture = GFX_news_event_military_planning
-	is_triggered_only = yes
-
-	option = {
-		name = efh.93.a
-	}
-}
-
-
-news_event = {
-	id = efh.94
-	title = efh.94.t
-	desc = efh.94.d
-	picture = GFX_news_event_ow_european_fleet
-	is_triggered_only = yes
-
-	option = {
-		name = efh.94.a
-	}
-}
-
-news_event = {
-	id = efh.95
-	title = efh.95.t
-	desc = efh.95.d
-	picture = GFX_news_event_ow_eurofighter
-	is_triggered_only = yes
-
-	option = {
-		name = efh.95.a
-	}
-}
 
 
 news_event = {
 	id = efh.96
+	immediate = { log = "EVT|[THIS.GetTag]|efh.96" }
 	title = efh.96.t
-	desc = efh.96.d
+	desc = {
+		text = efh.96.d
+		trigger = { check_variable = { global.LD_hive_states < 9 } }
+	}
+	desc = {
+		text = efh.96.d_late
+		trigger = { check_variable = { global.LD_hive_states > 8 } }
+	}
 	picture = GFX_news_event_ow_hive_spread
 	is_triggered_only = yes
 
@@ -1065,30 +731,32 @@ news_event = {
 
 news_event = {
 	id = efh.97
+	immediate = { log = "EVT|[THIS.GetTag]|efh.97" }
 	title = efh.97.t
-	desc = efh.97.d
+	desc = {
+		trigger = { any_state = { is_core_of = ROOT check_variable = { iris_infestation_level > 0 } } }
+		text = efh.97.d
+	}
+	desc = {
+		trigger = { NOT = { any_state = { is_core_of = ROOT check_variable = { iris_infestation_level > 0 } } } }
+		text = efh.97.d_abroad
+	}
 	picture = GFX_news_event_journalists_speech
 	is_triggered_only = yes
 
 	option = {
 		name = efh.97.a
+		trigger = { any_state = { is_core_of = ROOT check_variable = { iris_infestation_level > 0 } } }
 	}
-}
-
-news_event = {
-	id = efh.98
-	title = efh.98.t
-	desc = efh.98.d
-	picture = GFX_news_event_generic_army
-	is_triggered_only = yes
-
 	option = {
-		name = efh.98.a
+		name = efh.97.b
+		trigger = { NOT = { any_state = { is_core_of = ROOT check_variable = { iris_infestation_level > 0 } } } }
 	}
 }
 
 news_event = {
 	id = efh.99
+	immediate = { log = "EVT|[THIS.GetTag]|efh.99" }
 	title = efh.99.t
 	desc = efh.99.d
 	picture = GFX_news_event_generic_parliament
@@ -1100,72 +768,15 @@ news_event = {
 }
 
 
-news_event = {
-	id = efh.100
-	title = efh.100.t
-	desc = efh.100.d
-	picture = GFX_news_event_generic_research_lab
-	is_triggered_only = yes
-
-	option = {
-		name = efh.100.a
-	}
-}
-
-news_event = {
-	id = efh.101
-	title = efh.101.t
-	desc = efh.101.d
-	picture = GFX_news_event_soldiers_marching
-	is_triggered_only = yes
-
-	option = {
-		name = efh.101.a
-	}
-}
-
-news_event = {
-	id = efh.50
-	title = efh.50.t
-	desc = efh.50.d
-	picture = GFX_news_event_election_vote
-	is_triggered_only = yes
-
-	option = {
-		name = efh.50.a
-	}
-}
-
-news_event = {
-	id = efh.51
-	title = efh.51.t
-	desc = efh.51.d
-	picture = GFX_news_event_ow_federation
-	is_triggered_only = yes
-
-	option = {
-		name = efh.51.a
-	}
-}
-
-news_event = {
-	id = efh.52
-	title = efh.52.t
-	desc = efh.52.d
-	picture = GFX_news_event_generic_rally
-	is_triggered_only = yes
-
-	option = {
-		name = efh.52.a
-	}
-}
-
 country_event = {
 	id = efh.53
 	title = efh.53.t
 	desc = efh.53.d
 	picture = GFX_report_event_SOV_atomic_program_caught
 	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh.53" LD_important_event = yes }
 
 	option = {
 		name = efh.53.a
@@ -1178,69 +789,10 @@ country_event = {
 	}
 }
 
-news_event = {
-	id = efh.54
-	title = efh.54.t
-	desc = efh.54.d
-	picture = GFX_news_event_generic_sign_treaty1
-	is_triggered_only = yes
-
-	option = {
-		name = efh.54.a
-	}
-}
-
-
-news_event = {
-	id = efh.55
-	title = efh.55.t
-	desc = efh.55.d
-	picture = GFX_news_event_journalists_speech
-	is_triggered_only = yes
-
-	option = {
-		name = efh.55.a
-	}
-}
-
-news_event = {
-	id = efh.56
-	title = efh.56.t
-	desc = efh.56.d
-	picture = GFX_news_event_ow_federation
-	is_triggered_only = yes
-
-	option = {
-		name = efh.56.a
-	}
-}
-
-news_event = {
-	id = efh.57
-	title = efh.57.t
-	desc = efh.57.d
-	picture = GFX_news_event_generic_rally
-	is_triggered_only = yes
-
-	option = {
-		name = efh.57.a
-	}
-}
-
-news_event = {
-	id = efh.58
-	title = efh.58.t
-	desc = efh.58.d
-	picture = GFX_news_event_generic_factory
-	is_triggered_only = yes
-
-	option = {
-		name = efh.58.a
-	}
-}
 
 country_event = {
 	id = efh.59
+	immediate = { log = "EVT|[THIS.GetTag]|efh.59" }
 	title = efh.59.t
 	desc = efh.59.d
 	picture = GFX_report_event_ow_europe
@@ -1257,82 +809,11 @@ country_event = {
 	}
 }
 
-news_event = {
-	id = efh.102
-	title = efh.102.t
-	desc = efh.102.d
-	picture = GFX_news_event_generic_rally2
-	is_triggered_only = yes
-	option = { name = efh.102.a }
-}
 
-news_event = {
-	id = efh.103
-	title = efh.103.t
-	desc = efh.103.d
-	picture = GFX_news_event_generic_sign_treaty2
-	is_triggered_only = yes
-	option = { name = efh.103.a }
-}
-
-
-news_event = {
-	id = efh.104
-	title = efh.104.t
-	desc = efh.104.d
-	picture = GFX_news_event_generic_research_lab
-	is_triggered_only = yes
-	option = { name = efh.104.a }
-}
-
-news_event = {
-	id = efh.105
-	title = efh.105.t
-	desc = efh.105.d
-	picture = GFX_news_event_generic_research_lab
-	is_triggered_only = yes
-	option = { name = efh.105.a }
-}
-
-news_event = {
-	id = efh.106
-	title = efh.106.t
-	desc = efh.106.d
-	picture = GFX_news_event_generic_army
-	is_triggered_only = yes
-	option = { name = efh.106.a }
-}
-
-news_event = {
-	id = efh.107
-	title = efh.107.t
-	desc = efh.107.d
-	picture = GFX_news_event_generic_research_lab
-	is_triggered_only = yes
-	option = { name = efh.107.a }
-}
-
-
-news_event = {
-	id = efh.108
-	title = efh.108.t
-	desc = efh.108.d
-	picture = GFX_news_event_ow_quarantine
-	is_triggered_only = yes
-	option = { name = efh.108.a }
-}
-
-news_event = {
-	id = efh.109
-	title = efh.109.t
-	desc = efh.109.d
-	picture = GFX_news_event_soldiers_marching
-	is_triggered_only = yes
-	option = { name = efh.109.a }
-}
 
 country_event = {
 	id = efh.110
+	immediate = { log = "EVT|[THIS.GetTag]|efh.110" }
 	title = efh.110.t
 	desc = efh.110.d
 	picture = GFX_report_event_ow_quarantine
@@ -1350,6 +831,7 @@ country_event = {
 
 country_event = {
 	id = efh.111
+	immediate = { log = "EVT|[THIS.GetTag]|efh.111" }
 	title = efh.111.t
 	desc = efh.111.d
 	picture = GFX_report_event_journalists_speech
@@ -1376,6 +858,7 @@ country_event = {
 
 country_event = {
 	id = efh.112
+	immediate = { log = "EVT|[THIS.GetTag]|efh.112" }
 	title = efh.112.t
 	desc = efh.112.d
 	picture = GFX_report_event_generic_research_lab
@@ -1394,6 +877,7 @@ country_event = {
 
 country_event = {
 	id = efh.113
+	immediate = { log = "EVT|[THIS.GetTag]|efh.113" }
 	title = efh.113.t
 	desc = efh.113.d
 	picture = GFX_report_event_ow_quarantine

@@ -41,8 +41,8 @@ SRP_space = {
 				}
 				original_tag = USA
 			}
-			NOT = { has_country_flag = SRP_moon_base_active }
-			NOT = { has_country_flag = SRP_moon_base_complete }
+			hidden_trigger = { NOT = { has_country_flag = SRP_moon_base_active } }
+			hidden_trigger = { NOT = { has_country_flag = SRP_moon_base_complete } }
 		}
 
 		fire_only_once = yes
@@ -89,8 +89,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 0 }
-			num_of_available_civilian_factories > 2
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 0 } }
+			num_of_civilian_factories_available_for_projects > 2
 		}
 
 		fire_only_once = yes
@@ -120,8 +120,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 1 }
-			num_of_available_civilian_factories > 3
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 1 } }
+			num_of_civilian_factories_available_for_projects > 3
 		}
 
 		fire_only_once = yes
@@ -151,8 +151,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 2 }
-			num_of_available_civilian_factories > 4
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 2 } }
+			num_of_civilian_factories_available_for_projects > 4
 		}
 
 		fire_only_once = yes
@@ -183,8 +183,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 3 }
-			num_of_available_civilian_factories > 5
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 3 } }
+			num_of_civilian_factories_available_for_projects > 5
 		}
 
 		fire_only_once = yes
@@ -214,8 +214,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 4 }
-			num_of_available_civilian_factories > 6
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 4 } }
+			num_of_civilian_factories_available_for_projects > 6
 		}
 
 		fire_only_once = yes
@@ -245,8 +245,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 5 }
-			num_of_available_civilian_factories > 7
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 5 } }
+			num_of_civilian_factories_available_for_projects > 7
 		}
 
 		fire_only_once = yes
@@ -281,8 +281,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 6 }
-			num_of_available_civilian_factories > 7
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 6 } }
+			num_of_civilian_factories_available_for_projects > 7
 		}
 
 		fire_only_once = yes
@@ -312,8 +312,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 7 }
-			num_of_available_civilian_factories > 7
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 7 } }
+			num_of_civilian_factories_available_for_projects > 7
 		}
 
 		fire_only_once = yes
@@ -343,8 +343,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 8 }
-			num_of_available_civilian_factories > 7
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 8 } }
+			num_of_civilian_factories_available_for_projects > 7
 		}
 
 		fire_only_once = yes
@@ -374,8 +374,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 9 }
-			num_of_available_civilian_factories > 8
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 9 } }
+			num_of_civilian_factories_available_for_projects > 8
 		}
 
 		fire_only_once = yes
@@ -405,8 +405,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 10 }
-			num_of_available_civilian_factories > 9
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 10 } }
+			num_of_civilian_factories_available_for_projects > 9
 		}
 
 		fire_only_once = yes
@@ -440,8 +440,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 11 }
-			num_of_available_civilian_factories > 9
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 11 } }
+			num_of_civilian_factories_available_for_projects > 9
 		}
 
 		fire_only_once = yes
@@ -472,8 +472,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 12 }
-			num_of_available_civilian_factories > 9
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 12 } }
+			num_of_civilian_factories_available_for_projects > 9
 		}
 
 		fire_only_once = yes
@@ -505,8 +505,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 13 }
-			num_of_available_civilian_factories > 5
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 13 } }
+			num_of_civilian_factories_available_for_projects > 5
 		}
 
 		fire_only_once = yes
@@ -541,8 +541,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { SRP_moon_base_modules = 14 }
-			num_of_available_civilian_factories > 5
+			hidden_trigger = { check_variable = { SRP_moon_base_modules = 14 } }
+			num_of_civilian_factories_available_for_projects > 5
 		}
 
 		fire_only_once = yes
@@ -599,7 +599,7 @@ SRP_space = {
 		}
 
 		available = {
-			has_country_flag = SRP_moon_base_active
+			hidden_trigger = { has_country_flag = SRP_moon_base_active }
 		}
 
 		fire_only_once = no
@@ -624,8 +624,8 @@ SRP_space = {
 		}
 
 		available = {
-			has_country_flag = SRP_moon_base_active
-			NOT = { check_variable = { SRP_moon_base_progress > 74 } }
+			hidden_trigger = { has_country_flag = SRP_moon_base_active }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_moon_75 NOT = { check_variable = { SRP_moon_base_progress > 74 } } }
 		}
 
 		fire_only_once = no
@@ -655,12 +655,12 @@ SRP_space = {
 		}
 
 		available = {
-			has_country_flag = SRP_moon_base_active
+			hidden_trigger = { has_country_flag = SRP_moon_base_active }
 			OR = {
 				AND = { original_tag = EFH USA = { has_country_flag = SRP_moon_base_active } }
 				AND = { original_tag = USA EFH = { has_country_flag = SRP_moon_base_active } }
 			}
-			NOT = { has_country_flag = SRP_moon_base_rival_supply_chain_mapped }
+			hidden_trigger = { NOT = { has_country_flag = SRP_moon_base_rival_supply_chain_mapped } }
 		}
 
 		fire_only_once = yes
@@ -688,8 +688,8 @@ SRP_space = {
 		}
 
 		available = {
-			has_country_flag = SRP_moon_base_active
-			has_country_flag = SRP_moon_base_rival_supply_chain_mapped
+			hidden_trigger = { has_country_flag = SRP_moon_base_active }
+			hidden_trigger = { has_country_flag = SRP_moon_base_rival_supply_chain_mapped }
 			OR = {
 				AND = { original_tag = EFH USA = { has_country_flag = SRP_moon_base_active } }
 				AND = { original_tag = USA EFH = { has_country_flag = SRP_moon_base_active } }
@@ -751,7 +751,7 @@ SRP_space = {
 		}
 
 		available = {
-			has_country_flag = SRP_moon_base_active
+			hidden_trigger = { has_country_flag = SRP_moon_base_active }
 			OR = {
 				AND = { original_tag = EFH USA = { has_country_flag = SRP_moon_base_active } }
 				AND = { original_tag = USA EFH = { has_country_flag = SRP_moon_base_active } }
@@ -821,15 +821,15 @@ SRP_space = {
 		}
 
 		available = {
-			has_country_flag = SRP_moon_base_active
+			hidden_trigger = { has_country_flag = SRP_moon_base_active }
 			OR = {
 				AND = {
 					original_tag = EFH
-					USA = { check_variable = { SRP_moon_base_procurement_heat > 2 } }
+					custom_trigger_tooltip = { tooltip = LD_tt_moon_heat_3 USA = { check_variable = { SRP_moon_base_procurement_heat > 2 } } }
 				}
 				AND = {
 					original_tag = USA
-					EFH = { check_variable = { SRP_moon_base_procurement_heat > 2 } }
+					custom_trigger_tooltip = { tooltip = LD_tt_moon_heat_3 EFH = { check_variable = { SRP_moon_base_procurement_heat > 2 } } }
 				}
 			}
 		}

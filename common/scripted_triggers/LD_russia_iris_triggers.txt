@@ -1,0 +1,7 @@
+IRS_russian_war_target = {
+	original_tag = RSF
+	NOT = { has_war_with = IRS }
+	NOT = { is_subject_of = IRS }
+	NOT = { is_in_faction_with = IRS }
+	has_capitulated = no
+}

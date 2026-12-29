@@ -268,8 +268,9 @@ focus_tree = {
 		x = -2  y = 1
 		cost = 7.5
 		prerequisite = { focus = RSF_peoples_council focus = RSF_federal_suppression }
+		allow_branch = { always = no }
 		available = {
-			date > 2022.12.31
+			always = no
 		}
 		completion_reward = {
 			country_event = { id = rsf.1 days = 1 }

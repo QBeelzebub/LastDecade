@@ -20,8 +20,8 @@ IRS_hive = {
 		}
 		visible = { has_completed_focus = IRS_vitreous_auto_7 }
 		available = {
-			check_variable = { IRS_evolution_points > 59 }
-			NOT = { has_country_flag = IRS_vitreous_give_way_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_60 check_variable = { IRS_evolution_points > 59 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_vitreous_give_way_cooldown } }
 		}
 		cancel_trigger = { FROM = { NOT = { controller = { has_war_with = ROOT } } } }
 
@@ -93,8 +93,8 @@ IRS_hive = {
 		}
 		visible = { has_completed_focus = IRS_tromos_auto_7 }
 		available = {
-			check_variable = { IRS_evolution_points > 59 }
-			NOT = { has_country_flag = IRS_tromos_take_apart_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_60 check_variable = { IRS_evolution_points > 59 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_tromos_take_apart_cooldown } }
 		}
 		cancel_trigger = { FROM = { NOT = { controller = { has_war_with = ROOT } } } }
 

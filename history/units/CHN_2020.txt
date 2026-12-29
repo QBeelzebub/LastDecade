@@ -1,4 +1,15 @@
 division_template = {
+	name = "Garrison Battalion"
+	force_allow_recruiting = yes
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	priority = 0
+}
+
+division_template = {
 	name = "Infantry Division"
 	force_allow_recruiting = yes
 	regiments = {
@@ -38,17 +49,6 @@ division_template = {
 		maintenance_company = { x = 0 y = 0 }
 		engineer = { x = 0 y = 1 }
 	}
-}
-
-division_template = {
-	name = "Garrison Battalion"
-	force_allow_recruiting = yes
-	regiments = {
-		infantry = { x = 0 y = 0 }
-		infantry = { x = 0 y = 1 }
-		infantry = { x = 0 y = 2 }
-	}
-	priority = 0
 }
 
 division_template = {
@@ -108,34 +108,16 @@ instant_effect = {
 			type = infantry_equipment0
 			creator = "CHN"
 		}
-		requested_factories = 2
+		requested_factories = 14
 		progress = 0.40
 		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
-			type = srp_truck_equipment_1
-			creator = "CHN"
-		}
-		requested_factories = 1
-		progress = 0.40
-		efficiency = 50
-	}
-	add_equipment_production = {
-		equipment = {
-			type = srp_mbt_chassis1
-			creator = "CHN"
-		}
-		requested_factories = 1
-		progress = 0.30
-		efficiency = 50
 	}
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
 			creator = "CHN"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.40
 		efficiency = 50
 	}
@@ -144,14 +126,18 @@ instant_effect = {
 			type = artillery_equipment_2
 			creator = "CHN"
 		}
-		requested_factories = 1
+		requested_factories = 2
 		progress = 0.40
 		efficiency = 50
 	}
-	add_equipment_to_stockpile = {
-		type = srp_fighter_gen4_airframe
-		amount = 50
-		producer = CHN
+	add_equipment_production = {
+		equipment = {
+			type = srp_mbt_chassis1
+			creator = "CHN"
+		}
+		requested_factories = 3
+		progress = 0.30
+		efficiency = 50
 	}
 	add_equipment_production = {
 		equipment = {
@@ -173,12 +159,35 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
+			type = srp_truck_equipment_1
+			creator = "CHN"
+		}
+		requested_factories = 3
+		progress = 0.40
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = convoy_1
+			creator = "CHN"
+		}
+		requested_factories = 2
+		progress = 0.40
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
 			type = srp_submarine_hull_1
 			creator = "CHN"
 		}
 		requested_factories = 1
 		progress = 0.20
 		efficiency = 45
+	}
+	add_equipment_to_stockpile = {
+		type = srp_fighter_gen4_airframe
+		amount = 50
+		producer = CHN
 	}
 }
 

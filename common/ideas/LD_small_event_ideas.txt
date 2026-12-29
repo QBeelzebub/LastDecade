@@ -1,0 +1,50 @@
+ideas = {
+
+	country = {
+
+		LD_small_goodwill = {
+			picture = srp_council
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.03
+			}
+		}
+
+		LD_small_letters = {
+			picture = srp_unrest
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.03
+			}
+		}
+
+		LD_small_workshop = {
+			picture = srp_company
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.03
+			}
+		}
+
+		LD_small_shelves = {
+			picture = srp_ration
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.01
+			}
+		}
+
+		LD_small_thought = {
+			picture = srp_growth
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.02
+			}
+		}
+	}
+}

@@ -16,7 +16,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = srp_broadcast_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = srp_broadcast_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
                 check_variable = { public_panic > 0 }
@@ -62,7 +62,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = srp_resilience_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = srp_resilience_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
                 check_variable = { public_panic > 0 }

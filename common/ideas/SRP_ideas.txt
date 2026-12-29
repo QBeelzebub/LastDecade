@@ -3,6 +3,7 @@ ideas = {
         EFH_fusion_economy = {
             picture = srp_fusion
             modifier = {
+                factory_energy_consumption = -0.60
                 industrial_capacity_factory = 0.10
                 production_speed_buildings_factor = 0.05
             }
@@ -13,9 +14,23 @@ ideas = {
             allowed = { always = no }
             removal_cost = -1
             modifier = {
+                naval_damage_factor = 0.10
+                naval_defense_factor = 0.10
                 production_speed_beckon_cluster_factor = 1.0
                 production_speed_naval_base_factor = 0.5
+                production_speed_coastal_beckon_factor = 1.0
                 production_speed_buildings_factor = 0.25
+                industrial_capacity_dockyard = 0.75
+                industrial_capacity_factory = 0.75
+                weekly_manpower = 5000
+                army_core_defence_factor = 0.40
+                army_core_attack_factor = 0.15
+            }
+            targeted_modifier = {
+                tag = CHN
+                attack_bonus_against = 0.30
+                breakthrough_bonus_against = 0.30
+                defense_bonus_against = 0.20
             }
         }
         SRP_lunar_race_pressure = {

@@ -1,0 +1,19 @@
+on_actions = {
+	on_monthly_KNX = {
+		effect = {
+			if = {
+				limit = { 369 = { is_controlled_by = KNX } }
+				LD_knox_rises = yes
+			}
+		}
+	}
+
+	on_weekly_IRS = {
+		effect = {
+			if = {
+				limit = { is_ai = yes has_war = yes difficulty > 0 }
+				LD_hive_presses_america = yes
+			}
+		}
+	}
+}

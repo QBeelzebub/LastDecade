@@ -1,0 +1,14 @@
+on_actions = {
+	on_monthly_EFH = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = EFH_HA_hyperbiology_founded
+					NOT = { has_country_flag = EFH_HNA_independence_granted }
+				}
+				set_country_flag = EFH_HNA_independence_granted
+				country_event = { id = efh_hna.1 days = 7 }
+			}
+		}
+	}
+}

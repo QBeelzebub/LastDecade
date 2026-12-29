@@ -2,6 +2,7 @@ add_namespace = srp_laws
 
 country_event = {
 	id = srp_laws.1
+	immediate = { log = "EVT|[THIS.GetTag]|srp_laws.1" }
 	title = srp_laws.1.t
 	desc = srp_laws.1.d
 	picture = GFX_report_event_journalists_speech

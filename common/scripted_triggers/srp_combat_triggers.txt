@@ -5,10 +5,7 @@ srp_combat_in_parasite_war = {
 
 srp_combat_reads_hive_reports = {
 	NOT = { is_full_parasite = yes }
-	OR = {
-		srp_combat_in_parasite_war = yes
-		is_major = yes
-	}
+	srp_combat_in_parasite_war = yes
 }
 
 srp_combat_parasite_casualties_1k = {
@@ -32,5 +29,68 @@ srp_combat_parasite_casualties_50k = {
 		AND = { country_exists = IRS casualties_inflicted_by = { opponent = IRS thousands > 50 } }
 		AND = { country_exists = KNX casualties_inflicted_by = { opponent = KNX thousands > 50 } }
 		AND = { country_exists = TET casualties_inflicted_by = { opponent = TET thousands > 50 } }
+	}
+}
+
+LD_congo_holds = {
+	country_exists = AFR
+	AFR = {
+		OR = {
+			controls_state = 295
+			controls_state = 718
+		}
+	}
+}
+
+LD_hive_near_home = {
+	OR = {
+		any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
+		any_neighbor_country = { is_full_parasite = yes }
+		srp_combat_in_parasite_war = yes
+	}
+}
+
+LD_has_fought_the_hive = {
+	OR = {
+		srp_combat_in_parasite_war = yes
+		has_country_flag = LD_fought_the_hive
+	}
+}
+
+LD_hive_is_our_problem = {
+	OR = {
+		is_ai = yes
+		LD_has_fought_the_hive = yes
+		LD_hive_near_home = yes
+	}
+}
+
+LD_hive_state_on_a_players_front = {
+	check_variable = { iris_infestation_level > 9 }
+	any_neighbor_state = {
+		OR = {
+			AND = { is_controlled_by = EFH EFH = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = USA USA = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = CHN CHN = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = JAP JAP = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = RSF RSF = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = IND IND = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = ARU ARU = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = SAC SAC = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = AFR AFR = { is_ai = no has_war_with = ROOT } }
+			AND = { is_controlled_by = OCE OCE = { is_ai = no has_war_with = ROOT } }
+		}
+	}
+}
+
+LD_hive_state_on_americas_line = {
+	check_variable = { iris_infestation_level > 9 }
+	any_neighbor_state = { is_controlled_by = USA }
+}
+
+LD_sweep_worth_a_row = {
+	OR = {
+		controller = { is_ai = yes }
+		any_neighbor_state = { always = yes }
 	}
 }

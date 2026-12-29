@@ -14,15 +14,42 @@ LD_panic_check_band = {
 	if = {
 		limit = { check_variable = { panic_band > LD_panic_band_fired } }
 		set_variable = { LD_panic_band_fired = panic_band }
-		set_variable = { LD_panic_window_band = panic_band }
 		if = {
 			limit = { is_ai = yes }
+			set_variable = { LD_panic_window_band = panic_band }
 			LD_panic_ai_choose = yes
 		}
-		else = {
+		else_if = {
+			limit = {
+				check_variable = { public_panic > LD_panic_seen }
+				OR = {
+					AND = { check_variable = { panic_band = 1 } NOT = { has_country_flag = LD_panic_said_1 } }
+					AND = { check_variable = { panic_band = 2 } NOT = { has_country_flag = LD_panic_said_2 } }
+					AND = { check_variable = { panic_band = 3 } NOT = { has_country_flag = LD_panic_said_3 } }
+					AND = { check_variable = { panic_band = 4 } NOT = { has_country_flag = LD_panic_said_4 } }
+				}
+			}
+			set_variable = { LD_panic_window_band = panic_band }
+			set_country_flag = LD_panic_said_1
+			if = { limit = { check_variable = { panic_band > 1 } } set_country_flag = LD_panic_said_2 }
+			if = { limit = { check_variable = { panic_band > 2 } } set_country_flag = LD_panic_said_3 }
+			if = { limit = { check_variable = { panic_band > 3 } } set_country_flag = LD_panic_said_4 }
 			set_country_flag = LD_panic_open
 		}
 	}
+	if = {
+		limit = {
+			has_country_flag = LD_panic_open
+			OR = {
+				AND = { check_variable = { LD_panic_window_band = 1 } check_variable = { public_panic < 200 } }
+				AND = { check_variable = { LD_panic_window_band = 2 } check_variable = { public_panic < 400 } }
+				AND = { check_variable = { LD_panic_window_band = 3 } check_variable = { public_panic < 600 } }
+				AND = { check_variable = { LD_panic_window_band = 4 } check_variable = { public_panic < 800 } }
+			}
+		}
+		clr_country_flag = LD_panic_open
+	}
+	set_variable = { LD_panic_seen = public_panic }
 	if = {
 		limit = { has_country_flag = LD_panic_open }
 		LD_panic_window_numbers = yes
@@ -145,7 +172,7 @@ LD_panic_choose_1 = {
 	}
 	LD_panic_floor_gives = yes
 	clamp_variable = { var = public_panic min = public_panic_floor max = 1000 }
-	country_event = { id = ldpanic.1 }
+	hidden_effect = { country_event = { id = ldpanic.1 } }
 }
 
 LD_panic_choose_2 = {
@@ -174,7 +201,7 @@ LD_panic_choose_2 = {
 	}
 	LD_panic_floor_gives = yes
 	clamp_variable = { var = public_panic min = public_panic_floor max = 1000 }
-	country_event = { id = ldpanic.1 }
+	hidden_effect = { country_event = { id = ldpanic.1 } }
 }
 
 LD_panic_choose_3 = {
@@ -212,7 +239,7 @@ LD_panic_choose_3 = {
 	}
 	LD_panic_floor_gives = yes
 	clamp_variable = { var = public_panic min = public_panic_floor max = 1000 }
-	country_event = { id = ldpanic.1 }
+	hidden_effect = { country_event = { id = ldpanic.1 } }
 }
 
 LD_panic_ai_choose = {

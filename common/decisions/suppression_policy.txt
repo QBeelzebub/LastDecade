@@ -5,7 +5,7 @@ SRP_situation = {
 		icon = GFX_decision_srp_fire
 
 		visible = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			is_ai = yes
 		}
 
@@ -34,14 +34,14 @@ SRP_situation = {
 		icon = GFX_decision_srp_chemical
 
 		visible = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			is_ai = yes
 			has_tech = srp_chemical_suppression
 		}
 
 		available = {
 			NOT = { has_idea = chemical_suppression_doctrine }
-			check_variable = { public_panic > 199 }
+			custom_trigger_tooltip = { tooltip = LD_tt_panic_200 check_variable = { public_panic > 199 } }
 			srp_law_srp_suppression_unlocked = yes
 		}
 
@@ -70,14 +70,14 @@ SRP_situation = {
 		icon = GFX_decision_srp_dirty
 
 		visible = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			is_ai = yes
 			has_tech = srp_rtg_program
 		}
 
 		available = {
 			NOT = { has_idea = dirty_bomb_doctrine }
-			check_variable = { public_panic > 399 }
+			custom_trigger_tooltip = { tooltip = LD_tt_panic_400 check_variable = { public_panic > 399 } }
 			srp_law_srp_suppression_unlocked = yes
 		}
 

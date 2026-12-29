@@ -1,0 +1,50 @@
+
+on_actions = {
+
+	on_monthly_EFH = {
+		effect = {
+			if = {
+				limit = {
+					date > 2025.2.1
+					NOT = { has_global_flag = LDH_started }
+					has_global_flag = parasites_emerged
+					has_capitulated = no
+					check_variable = { global.srp_crisis_enabled > 0 }
+				}
+				set_global_flag = LDH_started
+				log = "LDIRON|hiroshima_found|[Root.GetTag]|[GetDateText]"
+				country_event = { id = ldhiro.1 days = 2 }
+			}
+			if = {
+				limit = {
+					date > 2025.12.1
+					NOT = { has_global_flag = LDI_started }
+					has_global_flag = parasites_emerged
+					has_capitulated = no
+					NOT = { has_country_flag = LDI_wait }
+					OR = {
+						has_global_flag = LDH_done
+						NOT = { check_variable = { global.srp_crisis_enabled > 0 } }
+					}
+				}
+				set_global_flag = LDI_started
+				LDI_count_rail = yes
+				log = "LDIRON|offered|lost=[?LDI_rail_lost]|[GetDateText]"
+				country_event = { id = ldiron.1 days = 2 }
+			}
+		}
+	}
+
+	on_weekly_EFH = {
+		effect = {
+			if = {
+				limit = { has_global_flag = LDH_digging }
+				LDH_week = yes
+			}
+			if = {
+				limit = { OR = { has_country_flag = LDI_clearing has_country_flag = LDI_on_the_way } }
+				LDI_count_rail = yes
+			}
+		}
+	}
+}

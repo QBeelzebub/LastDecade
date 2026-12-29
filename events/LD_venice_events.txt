@@ -1,0 +1,47 @@
+add_namespace = ldven
+
+country_event = {
+	id = ldven.1
+	title = ldven.1.t
+	desc = ldven.1.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldven.1" LD_important_event = yes }
+
+	option = {
+		name = ldven.1.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = ldven.1.lost_tt
+		add_political_power = -75
+		custom_effect_tooltip = ldven.1.a_tt
+		custom_effect_tooltip = LD_life_panic_up_40_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 40 }
+			SRP_recalculate_public_panic_effect = yes
+			160 = {
+				create_unit = {
+					division = "division_template = \"Woken Brood\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = IRS
+					prioritize_location = 11584
+					allow_spawning_on_enemy_provs = yes
+					count = 2
+				}
+			}
+		}
+	}
+
+	option = {
+		name = ldven.1.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = ldven.1.lost_tt
+		add_manpower = -60000
+		add_equipment_to_stockpile = { type = infantry_equipment amount = -4000 }
+		custom_effect_tooltip = LD_life_panic_up_80_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 80 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}

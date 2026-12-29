@@ -1,0 +1,91 @@
+
+LDR_state_siberia = {
+	OR = {
+		state = 40
+		state = 329
+		state = 330
+		state = 516
+		state = 563
+		state = 564
+		state = 565
+		state = 566
+		state = 567
+		state = 568
+		state = 569
+		state = 570
+		state = 575
+		state = 576
+		state = 577
+		state = 578
+		state = 654
+		state = 817
+		state = 818
+		state = 819
+		state = 820
+		state = 878
+	}
+}
+
+LDR_state_far_east = {
+	OR = {
+		state = 408
+		state = 409
+		state = 537
+		state = 560
+		state = 561
+		state = 562
+		state = 574
+		state = 637
+		state = 644
+		state = 655
+		state = 657
+		state = 822
+		state = 874
+		state = 875
+		state = 876
+		state = 877
+	}
+}
+
+LDR_state_central_asia = {
+	OR = {
+		state = 402
+		state = 404
+		state = 405
+		state = 406
+		state = 407
+		state = 583
+		state = 584
+		state = 585
+		state = 586
+		state = 587
+		state = 588
+		state = 589
+		state = 590
+		state = 732
+		state = 742
+		state = 823
+		state = 830
+		state = 831
+		state = 832
+		state = 881
+		state = 882
+	}
+}
+
+LDR_can_break_up = {
+	NOT = { has_global_flag = LDR_russia_broke_up }
+	OR = {
+		653 = { is_controlled_by = RSF }
+		572 = { is_controlled_by = RSF }
+		398 = { is_controlled_by = RSF }
+	}
+	any_owned_state = {
+		is_controlled_by = RSF
+		OR = {
+			LDR_state_siberia = yes
+			LDR_state_far_east = yes
+			LDR_state_central_asia = yes
+		}
+	}
+}

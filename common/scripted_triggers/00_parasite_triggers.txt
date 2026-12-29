@@ -21,17 +21,22 @@ is_full_parasite = {
 	NOT = { has_country_flag = is_hybrid_nation }
 }
 
+LD_dyadic_ready = {
+	has_country_flag = EFH_vagrants_contacted
+	date > 2025.12.31
+}
+
 state_is_iris_bloc_owned = {
 	OR = {
 		is_owned_by = IRS
-		owner = { is_puppet_of = IRS }
+		AND = { is_owned_by = TET TET = { is_puppet_of = IRS } }
 	}
 }
 
 state_is_iris_bloc_controlled = {
 	OR = {
 		is_controlled_by = IRS
-		controller = { is_puppet_of = IRS }
+		AND = { is_controlled_by = TET TET = { is_puppet_of = IRS } }
 	}
 }
 

@@ -30,7 +30,7 @@
  basic_parasites: "Inborn parasites"
  basic_parasites_desc: "These inborn parasites are the first to spread the infection. Limited combat capability, weak to even a kitchen knife. They will get stronger."
  beckon: "Beckon"
- beckon_desc: "A rooted parasite structure, a physical appendage of the Source sent from underground. Infests the surrounding territory with biomass, spawning Iris forces and making occupation deeply hostile to any non-Iris presence. Fire remains its primary weakness."
+ beckon_desc: "A Beckon grows out of infested ground. It turns light and soil into biomass, grows new parasites and spreads the infestation around it. Sustained fire destroys it."
 
  dispatcher_parasite_network: "Dispatcher Network"
  dispatcher_parasite_network_desc: "A Dispatcher holds this state. Its body stores the hive's organisms and moves them underground, so supply reaches further and the swarm moves faster here."
@@ -51,7 +51,7 @@
  world.1.b: "This is not our war."
 
  irs.1.t: "An Opportunity"
- irs.1.d: "The dominant powers of this world have turned on one another. Attention is divided. Defences are fractured. The infestation can spread further while they bleed."
+ irs.1.d: "The two strongest powers of this world are fighting each other. They have stopped looking at us, and their borders are open."
  irs.1.a: "Expand."
 
  EFH_put_boomers_into_fissile_plants: "Put Boomers into white slavery"
@@ -59,13 +59,16 @@
  EFH_boomer_fissile_plant_shift: "White boomer slavery"
  EFH_boomer_fissile_plant_shift_desc: "Submarine nuclear specialists are being rotated through fissile plant operations to force higher yields."
 
+ srp_cost_ie_500_mp_2000: "£infantry_equipment_text_icon  §Y500§! £manpower_texticon  §Y2000§!"
+ srp_cost_ie_500_mp_2000_blocked: "£infantry_equipment_text_icon  §R500§! £manpower_texticon  §R2000§!"
+ srp_cost_ie_500_mp_2000_tooltip: "It costs £infantry_equipment_text_icon  §Y500§! £manpower_texticon  §Y2000§! to take the decision"
  uproot_beckon_cluster: "Uproot [FROM.GetName] Beckon Clusters ([FROM.GetBeckonStageLabel])"
  uproot_beckon_cluster_desc: "§YInfestation in [FROM.GetName]:§! [FROM.GetBeckonStageLabel], [?FROM.iris_infestation_level|0] / 100\nContested at 25, at which point the state begins seeding its neighbours.\n\nDeploy engineering teams and specialist infestation-removal units to physically destroy Beckon root structures in [FROM.GetName]. Short of aerial bombardment, nothing else rolls infestation back reliably.\n\nRemoving a cluster takes this state down by 10."
 
  BECKON_INFESTATION_TITLE: "Iris Infestation"
 
  BECKON_INFESTATION_DYNAMIC: "Beckon Infestation"
- BECKON_INFESTATION_TT: "§YIris infestation:§! [?iris_infestation_level|0] / 100, [GetBeckonStageLabel]\nContested at 25: from there the state seeds its neighbours.\n\n[GetBeckonActiveSide]\n\n§GFor the hive here:§!\nSupply: [?iris_infestation_supply|+%0]\nSupply factor: [?iris_infestation_supply_factor|+%0]\nEnemy supply: [?iris_infestation_enemy_supply|+%0]\nEnemy attrition: [?iris_infestation_bonus|+%1]\nBiomass: [?iris_infestation_biomass|+1]\nResistance: [?iris_infestation_suppression|+%0]\n\n§RFor humans here:§!\nLocal supplies: [?iris_infestation_penalty|+%1]\nAttrition and manpower: [?iris_infestation_attrition|+%1]"
+ BECKON_INFESTATION_TT: "§YIris infestation:§! [?iris_infestation_level|0] / 100, [GetBeckonStageLabel]\nContested at 25: from there the state seeds its neighbours.\n\n[GetBeckonActiveSide]\n\n§GFor the hive here:§!\nSupply: [?iris_infestation_supply|+%0]\nSupply factor: [?iris_infestation_supply_factor|+%0]\nEnemy supply: [?iris_infestation_enemy_supply|+%0]\nEnemy attrition: [?iris_infestation_bonus|+%1]\nEnemy speed: [?iris_infestation_slow|+%0]\nAttack and defence of the Iris everywhere: [?IRS.LD_rooted|+%0]\nBiomass: [?iris_infestation_biomass|+1]\nResistance: [?iris_infestation_suppression|+%0]\n\n§RFor humans here:§!\nLocal supplies: [?iris_infestation_penalty|+%1]\nAttrition and manpower: [?iris_infestation_attrition|+%1]"
  BECKON_SIDE_HIVE: "Working §Gfor the hive§!: the hive holds this ground."
  BECKON_SIDE_HUMAN: "Working §Ragainst the owner§!: humans hold this ground."
  BECKON_SIDE_NONE: "Not doing anything yet."
@@ -149,7 +152,7 @@
  nexus_flesh_refinement: "Nexus Flesh Refinement"
  nexus_flesh_refinement_desc: "More advanced nexus tissue processing enables the creation of rare, stable elite war biomass."
  early_preeminent_parasites: "Early Preeminent Parasites"
- early_preeminent_parasites_desc: "The first Preeminent parasites. Rare, expensive, and worth the cost only where they can be concentrated."
+ early_preeminent_parasites_desc: "The first Preeminent parasites. There are too few of them for divisions of their own, so they lead the others."
  advanced_preeminent_parasites: "Advanced Preeminent Parasites"
  advanced_preeminent_parasites_desc: "Fully developed elite warforms with the strength to crack defended fronts by force."
  late_preeminent_parasites: "Phase Five Emergence"
@@ -224,7 +227,7 @@
 
  IRS_daughters_awakening: "The Daughters Stir"
  IRS_daughters_awakening_desc: "Something vast moves beyond the atmosphere. The Iris reaches further than this world and further than this sun. Two of its daughters have been here far longer than us, each shaped by worlds they have already finished."
- IRS_daughters_ep_gate_tt: "The Iris must have achieved basic proliferation before its will can extend to the daughters. Requires 1 Evolution Point (current: [?IRS_evolution_points|0])"
+ IRS_daughters_ep_gate_tt: "Needs 1 Evolution Point. We have [?IRS_evolution_points|0]."
  IRS_daughters_awakening_tt: "Both Vitreous and Tromos are now reachable. Their autonomous focuses may be initiated."
 
  IRS_vitreous_contact: "Breathless"
@@ -397,6 +400,7 @@
 
  IRS_phase_0_arrival: "Phase 0: Arrival"
  IRS_phase_0_arrival_desc: "At long last, the first parasites are on earth. In a matter of weeks West Africa became infested. It's only a matter of time before that's true for the rest of this planet."
+ IRS_arrival_tt: "§GWe land.§! The hive takes seven states in West Africa from Accra to Lagos, with its first divisions and one more research slot. The dormancy focuses decide which lineage it becomes and what else it lands with."
 
 
 
@@ -508,8 +512,8 @@
  IRS_rupter_drive_idea: "Rupter Drive"
  IRS_rupter_drive_idea_desc: "Rupters attack alone now."
 
- IRS_spore_dispersal_idea: "Spore Dispersal"
- IRS_spore_dispersal_idea_desc: "The spore network lays structural groundwork ahead of the front."
+ IRS_spore_dispersal_idea: "Buglins Ahead of the Front"
+ IRS_spore_dispersal_idea_desc: "Buglins run ahead of the front, and the ground is already infested when the rest arrives."
 
  IRS_hive_resonance_idea: "Hive Resonance"
  IRS_hive_resonance_idea_desc: "Clearer Iris signals translate to faster research across all fields."
@@ -546,15 +550,15 @@
 
 
  proto_supreme.1.t: "A Proto-Supreme Has Matured"
- proto_supreme.1.d: "Beckon growth in a contested region has crossed every known threshold. The Iris has raised a Proto-Supreme Beckon: a growth structure built around an Assecula Bulbus, large enough to threaten the whole region. It will not fall to bombing. While it stands, the sky itself turns against us. A direct strike to destroy the bulb is the only answer."
+ proto_supreme.1.d: "The Iris has grown something much bigger than a normal Beckon. We call it a Proto-Supreme. It's built around a huge bulb called Assecula Bulbus, and it's making the sky dark for hundreds of kilometres.\n\nNormal bombing doesn't do anything to it. We have to hit the bulb."
  proto_supreme.1.a: "It has to come down."
 
  proto_supreme.3.t: "The Bulb Endures"
- proto_supreme.3.d: "The strike went in: the detonation, the bombers, the fighter screen. When the particulate cleared, the bulb was still drawing light. The structure held. The assets committed to the assault are gone. The next strike will face a weaker target, but it will have to be mounted again."
+ proto_supreme.3.d: "We hit it with everything we had, and when the dust was gone the bulb was still glowing. It's damaged. The planes we sent aren't coming back."
  proto_supreme.3.a: "Regroup and prepare another strike."
 
  proto_supreme.4.t: "The Bulb Is Destroyed"
- proto_supreme.4.d: "The strike broke through. The bulb was exposed and destroyed, and the Proto-Supreme Beckon collapsed in on itself. The region is ruined and the cost was immense, but the Iris's investment there has been annihilated, and the sky begins to clear."
+ proto_supreme.4.d: "The bulb is destroyed, and the Proto-Supreme fell in on itself. Everything around it is ruined and we lost a lot of people."
  proto_supreme.4.a: "Record the losses. Hold the line."
 
  proto_supreme.5.a: "Continue operations."
@@ -612,17 +616,26 @@
  IRS_emergence_world_shock_tt: "The object is undeniable. Public Panic rises in every human nation, and the world learns what came down in West Africa."
 
  irs_transit.1.t: "The Noise"
- irs_transit.1.d: "Long before the third planet resolves into coastlines and weather, its noise arrives. Radio, radar, television, a hundred thousand carrier waves layered over one another without pattern or silence. The Iris has crossed the dark between stars more times than any record of it survives. It has never approached a world that would not stop talking."
- irs_transit.1.a: "Listen."
+ irs_transit.1.d: "We can hear the third planet long before we can see it. Radio, radar, television, all of it at once and none of it ever stops. We have crossed between the stars many times, and we've never found a world this loud."
+ irs_transit.1.a: "Listen to the armies."
+ irs_transit.1.b: "Listen to the ships."
+ irs_transit.1.c: "Listen to the planes."
  irs_transit.2.t: "A Taxonomy of Prey"
- irs_transit.2.d: "The noise sorts itself, given time. There are borders in it. There are languages, and frequencies that carry orders, and frequencies that carry lies. The species is singular but does not act as one organism. It divides itself, and guards the divisions jealously. This is worth remembering. Prey that divides itself has already begun the work."
+ irs_transit.2.d: "We're beginning to understand the noise. There are borders in it. There are many languages, orders, and lies.\n\nThey're one species and they don't act like it. They guard themselves against each other. That will help us."
  irs_transit.2.a: "Remember it."
  irs_transit.3.t: "Chosen Ground"
- irs_transit.3.d: "Warm coast, deep soil, a wide continent behind it and an ocean road to two more. The noise is thinner there than anywhere else its size. The Iris does not choose the way its prey chooses, weighing and doubting. It settles, the way weight settles. West Africa. The decision is already older than the species that will contest it."
- irs_transit.3.a: "It is settled."
+ irs_transit.3.d: "A warm coast, deep soil, and a whole continent behind it. Two more are just across the ocean. It's quieter there than anywhere else on the planet.\n\nThey call it West Africa."
+ irs_transit.3.a: "Root on the coast."
+ irs_transit.3.a_tt: "When we land, [274.GetName] starts with §G1§! more Beckon Cluster."
+ irs_transit.3.b: "Root along the rivers inland."
+ irs_transit.3.b_tt: "When we land, [900.GetName], [901.GetName] and [902.GetName] start with §G20§! more infestation."
  irs_transit.4.t: "Final Approach"
- irs_transit.4.d: "The planet fills the forward dark now. Oceans, cloud, the small hard glitter of cities on the night side. Seed broods condense along the descent axis and wait, patient in a way nothing alive down there is patient. Less than a year remains of the world below. Nothing on it knows."
+ irs_transit.4.d: "The planet is in front of us. We can see the oceans, the clouds, and the lights of their cities on the dark side.\n\nThe first broods are ready. We land in January, and nobody down there knows it."
  irs_transit.4.a: "Begin."
+ irs_transit.5.t: "Ready for a Month"
+ irs_transit.5.d: "The broods on the island have been ready for a month. The coast is still quiet, and nobody is watching it."
+ irs_transit.5.a: "Land."
+ irs_transit.5.b: "Not yet."
 
 
  IRS_phase0_infestation_surge: "Infestation Surge: [FROM.GetName] ([FROM.GetBeckonStageLabel])"
@@ -684,7 +697,7 @@
  IRS_sac_foothold_idea_desc: "The Iris has established a presence in South America. New emergence points multiply the angles of attack available to the swarm."
 
  IRS_evolution_3: "Evolution State: Global Reach"
- IRS_evolution_3_desc: "The Iris is no longer a continental presence. Its roots reach across ocean floors. Its spores drift above new continents. The war spans hemispheres now."
+ IRS_evolution_3_desc: "The Iris holds ground on more than one continent, and its Devourers hunt in the water in between."
 
  IRS_phase0_beckon_expansion: "Beckon Expansion"
  IRS_phase0_beckon_expansion_desc: "Beckon clusters take root and deepen."
@@ -713,7 +726,7 @@
  IRS_phase_3_expansion_desc: "The continents of the eastern hemisphere are consumed or contested. The Iris turns toward the west. The ocean is a corridor."
 
  IRS_south_american_vectors: "South American Vectors"
- IRS_south_american_vectors_desc: "The Iris maps the routes and prepares the crossing. Dormant spores seed the ocean currents ahead of the invasion."
+ IRS_south_american_vectors_desc: "The Iris maps the routes and prepares the crossing. Devourers go ahead along the currents."
 
  IRS_transoceanic_breach: "Transoceanic Breach"
  IRS_transoceanic_breach_desc: "The crossing is complete. The South American Confederation wakes to war on its own soil. Root networks are already growing beneath its cities."
@@ -763,8 +776,8 @@
  IRS_dorm_bud_edge: "Bud Along the Edge"
  IRS_dorm_bud_edge_desc: "New growth is placed at the outer margin as fast as the mat reaches it. Nothing behind the edge is ever finished."
 
- IRS_dorm_overwinter: "Overwinter Below the Frost"
- IRS_dorm_overwinter_desc: "Cold inhibits luxsynthesis, so the mass goes below the frost line and waits it out. Winter costs nothing and takes a season."
+ IRS_dorm_overwinter: "Overwinter"
+ IRS_dorm_overwinter_desc: "The Beckons store SF6 through the summer and live on it through the winter. They keep working when there is little light, and grow more slowly."
 
  IRS_dorm_learn_the_radio: "Learn the Radio"
  IRS_dorm_learn_the_radio_desc: "Signal traffic is collected and the languages in it are worked out. Encryption is treated as an indication of value."
@@ -799,8 +812,8 @@
  IRS_dorm_take_the_coast: "Take the Coast"
  IRS_dorm_take_the_coast_desc: "The ocean margin is accepted in place of better inland ground. Poor soil, and every direction stays open."
 
- IRS_dorm_die_back_regrow: "Die Back and Regrow"
- IRS_dorm_die_back_regrow_desc: "The winter surface is surrendered entirely and rebuilt from below in spring. The season is lost. The surge that follows is not."
+ IRS_dorm_die_back_regrow: "Upspring"
+ IRS_dorm_die_back_regrow_desc: "After the winter the Beckons refill their gas cells with SF6 and growth picks up again. Most of the new growth goes above ground."
 
  IRS_dorm_cross_the_water: "Cross the Water"
  IRS_dorm_cross_the_water_desc: "Part of the arrival is committed to a single ocean crossing. Most crossings fail."
@@ -825,7 +838,7 @@
  IRS_breach_south_american_coast_desc: "Send the Devourers across. A single coastal state will be taken from within, before any war is declared. The foothold will be there before the continent understands what arrived. Target a coastal state held by the South American Confederation."
 
  irs.2.t: "Foothold on the Southern Coast"
- irs.2.d: "The crossing succeeded. A coastal state has been taken quietly, without a war to announce it. The ground is infested and held. From here the system has somewhere to grow on the western landmass. The Confederation has not yet decided what to call what happened."
+ irs.2.d: "We have crossed the ocean and taken a piece of the coast in South America. The humans there still think it's a disease. There's a whole continent behind it."
  irs.2.a: "The ground is ours."
 
 
@@ -845,8 +858,8 @@
  IRS_phase1_rupter_aggression: "Industrial Aggression"
  IRS_phase1_rupter_aggression_desc: "The beckon clusters are pushed to their production limits. A surge of military material floods the swarm's front lines. The capital hive expands to accommodate the demand."
 
- IRS_phase1_spore_dispersal: "Spore Dispersal Programme"
- IRS_phase1_spore_dispersal_desc: "Spore release rates are doubled. The biological footprint of the hive accelerates outward. Beckon clusters rise faster than any engineering corps could manage."
+ IRS_phase1_spore_dispersal: "Release the Buglins"
+ IRS_phase1_spore_dispersal_desc: "The Beckons release twice as many Buglins. Where they die, they rot into the soil and infest it, and new Beckons come up there. The ones that live grow into Rupters."
 
  IRS_phase1_hive_resonance: "Hive Resonance"
  IRS_phase1_hive_resonance_desc: "The distributed will of the hive aligns into a coherent signal. Research processes accelerate as the swarm shares knowledge collectively. For the first time the hive agrees with itself."
@@ -881,10 +894,10 @@
  IRS_tethysic_tide_modifier_desc: "Infestation is reaching this coast from the sea. Cleanup on land does nothing against it, and it keeps rising until the coast is lost."
 
  irs_tethys.1.t: "Contamination on the Java Coast"
- irs_tethys.1.d: "Monitoring stations in West Java report infestation along the shoreline, rising week on week. There is no overland source. Every positive sample comes from tidal flats, harbors and river mouths. Containment teams went in, and the inland burns have not slowed what keeps arriving with the water."
+ irs_tethys.1.d: "The west coast of Java is getting more infested every week. Nothing is coming overland, it's all on beaches, in harbours and at river mouths. We burn it, and the sea brings more."
  irs_tethys.1.a: "Keep the stations reporting."
  irs_tethys.2.t: "Landfall on Java"
- irs_tethys.2.d: "Infestation along the West Java coast has reached saturation. Last night Devourers went through the harbors while Reekers came ashore at a dozen points along the beaches, and the coastal garrisons stopped answering. The army can pull back to the interior and leave the coast to it. The alternative is to burn the coast down to bare ground and hold what is left, at a price the province will carry for years."
+ irs_tethys.2.d: "Devourers broke into the harbours of West Java last night, and Reekers came up the beaches in a dozen places. The garrisons on the coast don't answer.\n\nWe can pull back inland, or burn the whole coast and hold what's left. Nobody will be able to live there for years."
  irs_tethys.2.a: "Pull back to the interior."
  irs_tethys.2.a_tt: "§YWest Java§! is abandoned. What came ashore holds it, and it is at war with us."
  irs_tethys.2.b: "Burn the coast and hold."
@@ -894,7 +907,7 @@
  IRS_scorched_coast: "Scorched Coast"
  IRS_scorched_coast_desc: "The coast was burnt down to bare ground to hold the tide back. Little is left to work or live on."
  irs_tethys.3.t: "Ashore on Java"
- irs_tethys.3.d: "The coast of Java is ours, and the Tethysic Brood holds it. It is at war with the humans who lived there. It will take the islands around it the way water takes low ground. From here the sea reaches China."
+ irs_tethys.3.d: "The Tethysic Brood has taken the coast of Java and is at war with the humans who lived there. The islands around it are next. From there it's only water until China."
  irs_tethys.3.a: "Let it spread."
 
 
@@ -915,7 +928,7 @@
  IRS_phase3_predation_doctrine_desc: "Restraint is removed from the directive. Organisms are conditioned to engage rather than withdraw, and biomass recovery from cleared ground is prioritised over caution."
 
  IRS_phase3_dispatcher_surge: "Relay Expansion"
- IRS_phase3_dispatcher_surge_desc: "A second Dispatcher is grown in the capital. Coverage of the relay network widens, and the signal humanity has learned to listen for grows harder to isolate."
+ IRS_phase3_dispatcher_surge_desc: "A second Dispatcher is grown in the capital. The network covers more ground, and its signals are harder to isolate."
 
  IRS_phase3_manifestation_primer: "Manifestation Groundwork"
  IRS_phase3_manifestation_primer_desc: "Early research is directed toward the deep structures that precede a manifestation. Nothing wakes yet, but the pathways are being mapped."
@@ -947,8 +960,8 @@
  IRS_wartime_surge: "Wartime Production Surge"
  IRS_wartime_surge_desc: "The beckon clusters push military production to unsustainable limits. The surge cannot last, but while it does, the swarm floods the front with equipment."
 
- IRS_spore_drive_idea: "Spore Drive"
- IRS_spore_drive_idea_desc: "Spore release rates rise across all hive territories. Beckon clusters rise faster. The infestation signature spreads ahead of the army."
+ IRS_spore_drive_idea: "Buglin Swarms"
+ IRS_spore_drive_idea_desc: "More Buglins are released in every state we hold. New Beckon clusters come up faster."
 
  IRS_consumption_pace_idea: "Consumption Pace"
  IRS_consumption_pace_idea_desc: "The hive digests its gains quickly."
@@ -963,7 +976,6 @@
  IRS_full_assimilation_idea_desc: "The parasite has achieved global coherence. Every biological node resonates with the same directive."
 
 
- IRS_last_decade_genome_tt: "A new genome begins its long process of refinement. Its traits are not yet stable enough to express."
 
  IRS_ep_gain_30_tt: "+30 Evolution Points"
 
@@ -974,7 +986,7 @@
  parasite_supply_swarm_1_desc: "Coordinated broods of small organisms that collectively haul biomass and material across the hive network. Slower than vehicles but entirely biological, requiring no fuel."
 
  parasite_bio_rail: "Rail Swarm"
- parasite_bio_rail_desc: "Larger swarms that move in synchronised columns along established rail lines, providing rail-based supply capacity. They follow the infrastructure humanity built. The purpose has simply changed."
+ parasite_bio_rail_desc: "Larger swarms that move in columns along existing rail lines and carry supplies."
  parasite_bio_rail_1: "Rail Swarm"
- parasite_bio_rail_1_desc: "Larger swarms that move in synchronised columns along established rail lines, providing rail-based supply capacity. They follow the infrastructure humanity built. The purpose has simply changed."
+ parasite_bio_rail_1_desc: "Larger swarms that move in columns along existing rail lines and carry supplies."
 

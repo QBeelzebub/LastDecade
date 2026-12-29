@@ -1,0 +1,58 @@
+
+on_actions = {
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					is_full_parasite = yes
+					country_exists = USA
+					has_war_with = USA
+					NOT = { has_global_flag = LDS_home_fired }
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = LDS_line_fired }
+						FROM.FROM = {
+							OR = {
+								state = 304
+								state = 685
+								state = 311
+								state = 312
+								state = 313
+								state = 314
+								state = 316
+								state = 317
+							}
+						}
+						USA = {
+							controls_state = 475
+							controls_state = 476
+						}
+					}
+					set_global_flag = LDS_line_fired
+					log = "LDSOUTH|foothold|[Root.GetTag]|[GetDateText]"
+					USA = { country_event = { id = ldsouth.1 days = 2 } }
+				}
+				else_if = {
+					limit = {
+						FROM = { tag = USA }
+						FROM.FROM = {
+							OR = {
+								state = 371
+								state = 375
+								state = 376
+								state = 377
+								state = 378
+							}
+						}
+					}
+					set_global_flag = LDS_home_fired
+					log = "LDSOUTH|home_soil|[Root.GetTag]|[GetDateText]"
+					FROM.FROM = { save_global_event_target_as = LDS_state }
+					USA = { country_event = { id = ldsouth.2 days = 1 } }
+				}
+			}
+		}
+	}
+}

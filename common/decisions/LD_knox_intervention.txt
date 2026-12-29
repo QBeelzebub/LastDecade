@@ -88,4 +88,59 @@ SRP_situation = {
 			}
 		}
 	}
+
+	LD_ask_knox_for_a_front = {
+		icon = GFX_decision_srp_k_county
+		priority = 62
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			is_ai = no
+			country_exists = KNX
+			country_exists = USA
+			has_war_with = USA
+			NOT = { has_war_with = KNX }
+			KNX = {
+				is_ai = yes
+				NOT = { has_war_with = USA }
+			}
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_knox_channel_open_tt
+				KNX = { has_completed_focus = KNX_unacknowledged_efh_channel }
+			}
+		}
+
+		cost = 100
+		fire_only_once = yes
+
+		complete_effect = {
+			custom_effect_tooltip = LD_knox_opens_front_tt
+			custom_effect_tooltip = LD_life_panic_up_40_tt
+			hidden_effect = {
+				add_to_variable = { var = public_panic value = 40 }
+				SRP_recalculate_public_panic_effect = yes
+				if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|knox_front_asked" }
+				if = {
+					limit = { NOT = { has_idea = LD_joint_offensive } }
+					add_ideas = LD_joint_offensive
+				}
+				KNX = {
+					declare_war_on = {
+						target = USA
+						type = annex_everything
+					}
+					if = {
+						limit = { NOT = { has_idea = LD_joint_offensive } }
+						add_ideas = LD_joint_offensive
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
 }

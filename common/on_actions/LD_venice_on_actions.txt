@@ -1,0 +1,28 @@
+on_actions = {
+	on_monthly_IRS = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = yes
+					date > 2023.3.31
+					NOT = { date > 2024.1.31 }
+					NOT = { has_global_flag = LD_venice_struck }
+					NOT = { has_global_flag = ldnews_venice }
+					has_war_with = EFH
+					has_navy_size = { size > 9 }
+					160 = { is_controlled_by = EFH }
+				}
+				if = {
+					limit = { date > 2023.11.30 }
+					LD_venice_strike = yes
+				}
+				else = {
+					random = {
+						chance = 25
+						LD_venice_strike = yes
+					}
+				}
+			}
+		}
+	}
+}

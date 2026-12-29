@@ -3,6 +3,7 @@ add_namespace = irs_transit
 
 country_event = {
 	id = irs_transit.1
+	immediate = { log = "EVT|[THIS.GetTag]|irs_transit.1" }
 	title = irs_transit.1.t
 	desc = irs_transit.1.d
 	picture = GFX_report_event_ow_dish
@@ -10,11 +11,25 @@ country_event = {
 
 	option = {
 		name = irs_transit.1.a
+		army_experience = 10
+	}
+
+	option = {
+		name = irs_transit.1.b
+		navy_experience = 10
+		ai_chance = { base = 0 }
+	}
+
+	option = {
+		name = irs_transit.1.c
+		air_experience = 10
+		ai_chance = { base = 0 }
 	}
 }
 
 country_event = {
 	id = irs_transit.2
+	immediate = { log = "EVT|[THIS.GetTag]|irs_transit.2" }
 	title = irs_transit.2.t
 	desc = irs_transit.2.d
 	picture = GFX_report_event_ow_europe
@@ -29,6 +44,7 @@ country_event = {
 
 country_event = {
 	id = irs_transit.3
+	immediate = { log = "EVT|[THIS.GetTag]|irs_transit.3" }
 	title = irs_transit.3.t
 	desc = irs_transit.3.d
 	picture = GFX_report_event_ow_africa_day
@@ -36,19 +52,52 @@ country_event = {
 
 	option = {
 		name = irs_transit.3.a
+		custom_effect_tooltip = irs_transit.3.a_tt
+		set_country_flag = IRS_ground_coast
+	}
+
+	option = {
+		name = irs_transit.3.b
+		custom_effect_tooltip = irs_transit.3.b_tt
+		set_country_flag = IRS_ground_inland
+		ai_chance = { base = 0 }
 	}
 }
 
 country_event = {
 	id = irs_transit.4
+	immediate = { log = "EVT|[THIS.GetTag]|irs_transit.4" }
 	title = irs_transit.4.t
 	desc = irs_transit.4.d
-	picture = GFX_report_event_ow_space
+	picture = GFX_report_event_ow_dark_africa
 	is_triggered_only = yes
 
 	option = {
 		name = irs_transit.4.a
 		custom_effect_tooltip = IRS_ep_gain_5_tt
 		add_to_variable = { IRS_evolution_points = 5 }
+	}
+}
+
+country_event = {
+	id = irs_transit.5
+	immediate = { log = "EVT|[THIS.GetTag]|irs_transit.5" }
+	title = irs_transit.5.t
+	desc = irs_transit.5.d
+	picture = GFX_report_event_ow_hive_bulb
+	is_triggered_only = yes
+	trigger = {
+		is_ai = no
+		NOT = { has_country_flag = IRS_emerged }
+		NOT = { focus_progress = { focus = IRS_phase_0_arrival progress > 0 } }
+	}
+
+	option = {
+		name = irs_transit.5.a
+		complete_national_focus = IRS_phase_0_arrival
+	}
+	option = {
+		name = irs_transit.5.b
+		hidden_effect = { country_event = { id = irs_transit.5 days = 60 } }
 	}
 }

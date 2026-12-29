@@ -9,7 +9,9 @@ LD_update_beckon_globe = {
 		every_state = {
 			limit = {
 				OR = {
-					controller = { is_full_parasite = yes }
+					is_controlled_by = IRS
+					is_controlled_by = KNX
+					is_controlled_by = TET
 					check_variable = { iris_infestation_level > 49 }
 				}
 			}
@@ -27,4 +29,21 @@ LD_update_beckon_globe = {
 	if = { limit = { check_variable = { global.LD_hive_states > 1011 } } set_variable = { global.LD_beckon_globe_frame = 8 } }
 	if = { limit = { check_variable = { global.LD_hive_states > 1015 } } set_variable = { global.LD_beckon_globe_frame = 9 } }
 	if = { limit = { check_variable = { global.LD_hive_states > 1041 } } set_variable = { global.LD_beckon_globe_frame = 10 } }
+}
+
+LD_hive_ground_tension = {
+	if = { limit = { check_variable = { global.LD_hive_states > 54 } NOT = { has_global_flag = LD_tension_ground_1 } } set_global_flag = LD_tension_ground_1 add_named_threat = { threat = 5 name = SRP_threat_ground_1 } }
+	if = { limit = { check_variable = { global.LD_hive_states > 108 } NOT = { has_global_flag = LD_tension_ground_2 } } set_global_flag = LD_tension_ground_2 add_named_threat = { threat = 8 name = SRP_threat_ground_2 } }
+	if = { limit = { check_variable = { global.LD_hive_states > 216 } NOT = { has_global_flag = LD_tension_ground_3 } } set_global_flag = LD_tension_ground_3 add_named_threat = { threat = 10 name = SRP_threat_ground_3 } }
+	if = { limit = { check_variable = { global.LD_hive_states > 360 } NOT = { has_global_flag = LD_tension_ground_4 } } set_global_flag = LD_tension_ground_4 add_named_threat = { threat = 12 name = SRP_threat_ground_4 } }
+	if = { limit = { check_variable = { global.LD_hive_states > 540 } NOT = { has_global_flag = LD_tension_ground_5 } } set_global_flag = LD_tension_ground_5 add_named_threat = { threat = 15 name = SRP_threat_ground_5 } }
+	if = {
+		limit = {
+			has_global_flag = LD_second_atlantic_war_open
+			EFH = { has_war_with = USA }
+			NOT = { has_global_flag = LD_tension_second_war }
+		}
+		set_global_flag = LD_tension_second_war
+		add_named_threat = { threat = 10 name = SRP_threat_second_war }
+	}
 }

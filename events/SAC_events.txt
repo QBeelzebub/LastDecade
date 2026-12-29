@@ -3,6 +3,7 @@ add_namespace = sac
 
 country_event = {
 	id = sac.1
+	immediate = { log = "EVT|[THIS.GetTag]|sac.1" }
 	title = sac.1.t
 	desc = sac.1.d
 	picture = GFX_report_event_generic_research_lab
@@ -30,6 +31,7 @@ country_event = {
 
 country_event = {
 	id = sac.2
+	immediate = { log = "EVT|[THIS.GetTag]|sac.2" }
 	title = sac.2.t
 	desc = sac.2.d
 	picture = GFX_report_event_ow_hive
@@ -42,6 +44,7 @@ country_event = {
 
 country_event = {
 	id = sac.3
+	immediate = { log = "EVT|[THIS.GetTag]|sac.3" }
 	title = sac.3.t
 	desc = sac.3.d
 	picture = GFX_report_event_ow_economy
@@ -61,6 +64,7 @@ country_event = {
 
 country_event = {
 	id = sac.4
+	immediate = { log = "EVT|[THIS.GetTag]|sac.4" }
 	title = sac.4.t
 	desc = sac.4.d
 	picture = GFX_news_event_generic_rally
@@ -83,6 +87,7 @@ country_event = {
 
 country_event = {
 	id = sac.5
+	immediate = { log = "EVT|[THIS.GetTag]|sac.5" }
 	title = sac.5.t
 	desc = sac.5.d
 	picture = GFX_report_event_ow_hive_spread
@@ -96,6 +101,7 @@ country_event = {
 
 country_event = {
 	id = sac.6
+	immediate = { log = "EVT|[THIS.GetTag]|sac.6" }
 	title = sac.6.t
 	desc = sac.6.d
 	picture = GFX_report_event_ow_famine
@@ -121,6 +127,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|sac.7"
 		every_owned_state = {
 			limit = {
 				OR = {
@@ -160,6 +167,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|sac.8"
 		310 = {
 			if = {
 				limit = { NOT = { has_dynamic_modifier = { modifier = SAC_abandoned_modifier } } }
@@ -181,6 +189,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|sac.9"
 		every_state = {
 			limit = {
 				SAC_basin_wave_1 = yes
@@ -213,6 +222,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|sac.10"
 		every_state = {
 			limit = {
 				SAC_basin_wave_2 = yes
@@ -231,6 +241,7 @@ country_event = {
 
 country_event = {
 	id = sac.11
+	immediate = { log = "EVT|[THIS.GetTag]|sac.11" }
 	title = sac.11.t
 	desc = sac.11.d
 	picture = GFX_report_event_generic_ruins
@@ -311,6 +322,7 @@ country_event = {
 
 news_event = {
 	id = sac.12
+	immediate = { log = "EVT|[THIS.GetTag]|sac.12" }
 	title = sac.12.t
 	desc = sac.12.d
 	picture = GFX_news_event_generic_ruins
@@ -335,6 +347,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|sac.13"
 		501 = {
 			add_to_variable = { var = iris_infestation_level value = 20 }
 			SRP_refresh_infestation_state = yes

@@ -1,3 +1,3 @@
-SRP_five_cities_50_infested = {
-    IRS = { check_variable = { IRS_milestone_50_count > 4 } }
+LD_half_the_great_cities_lost = {
+	check_variable = { global.LD_cities_lost > 11 }
 }

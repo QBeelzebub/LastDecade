@@ -26,6 +26,9 @@ country_event = {
 		}
 	}
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.1" LD_important_event = yes }
+
 	option = {
 		name = ldwar.1.a
 		ai_chance = { base = 70 }
@@ -68,6 +71,9 @@ country_event = {
 		}
 	}
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.2" LD_important_event = yes }
+
 	option = {
 		name = ldwar.2.a
 		ai_chance = { base = 65 }
@@ -84,8 +90,8 @@ country_event = {
 	option = {
 		name = ldwar.2.b
 		ai_chance = { base = 35 }
-		add_stability = 0.03
-		add_political_power = 25
+		add_stability = 0.02
+		add_war_support = -0.03
 	}
 }
 
@@ -97,13 +103,12 @@ country_event = {
 	picture = GFX_report_event_generic_army
 	is_triggered_only = yes
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.10" LD_important_event = yes }
+
 	option = {
 		name = ldwar.10.a
-		ai_chance = {
-			base = 45
-			modifier = { factor = 2 has_completed_focus = RSF_autarky }
-			modifier = { factor = 0.4 has_completed_focus = RSF_pivot_east }
-		}
+		ai_chance = { base = 100 }
 		declare_war_on = {
 			target = EFH
 			type = annex_everything
@@ -116,7 +121,7 @@ country_event = {
 
 	option = {
 		name = ldwar.10.b
-		ai_chance = { base = 55 }
+		ai_chance = { base = 0 }
 		add_political_power = 60
 		add_stability = 0.05
 	}
@@ -124,6 +129,7 @@ country_event = {
 
 country_event = {
 	id = ldwar.11
+	immediate = { log = "EVT|[THIS.GetTag]|ldwar.11" }
 	title = ldwar.11.t
 	desc = ldwar.11.d
 	picture = GFX_report_event_ow_war
@@ -144,6 +150,9 @@ country_event = {
 	picture = GFX_report_event_ow_hive_spread
 	is_triggered_only = yes
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.20" LD_important_event = yes }
+
 	option = {
 		name = ldwar.20.a
 		ai_chance = {
@@ -156,14 +165,18 @@ country_event = {
 	}
 
 	option = {
+		name = ldwar.20.c
+		trigger = { 685 = { is_owned_by = USA } }
+		ai_chance = { base = 0 }
+		USA = { country_event = { id = ldwar.24 days = 3 } }
+		custom_effect_tooltip = LD_truce_canal_offered_tt
+	}
+
+	option = {
 		name = ldwar.20.b
-		ai_chance = {
-			base = 20
-			modifier = { factor = 0 has_war_with = IRS }
-		}
+		ai_chance = { base = 0 }
 		set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
-		add_war_support = 0.05
-		add_ideas = LD_war_before_the_ground
+		LD_war_first_begin = yes
 	}
 }
 
@@ -174,6 +187,9 @@ country_event = {
 	picture = GFX_report_event_ow_europe
 	is_triggered_only = yes
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.21" LD_important_event = yes }
+
 	option = {
 		name = ldwar.21.a
 		ai_chance = {
@@ -181,21 +197,7 @@ country_event = {
 			modifier = { factor = 2 check_variable = { public_panic > 400 } }
 			modifier = { factor = 100 has_country_flag = LD_usa_offered_truce }
 		}
-		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|suspension" }
-		white_peace = EFH
-		set_global_flag = LD_first_atlantic_war_ended
-		add_named_threat = { threat = -8 name = SRP_threat_armed_truce }
-		add_ideas = LD_armed_truce
-		EFH = {
-			add_ideas = LD_armed_truce
-			clr_country_flag = LD_atlantic_war_1_active
-			country_event = { id = efh.6 days = 5 }
-			if = {
-				limit = { has_country_flag = EFH_panama_resistance_active }
-				country_event = { id = efh.5 days = 8 }
-			}
-		}
-		news_event = { id = ldwar.22 days = 1 }
+		LD_atlantic_truce = yes
 	}
 
 	option = {
@@ -203,6 +205,7 @@ country_event = {
 		ai_chance = {
 			base = 20
 			modifier = { factor = 0 EFH = { has_war_with = IRS } }
+			modifier = { factor = 0 EFH = { has_country_flag = LD_war_first_running } }
 			modifier = { factor = 0 has_country_flag = LD_usa_offered_truce }
 		}
 		add_war_support = 0.05
@@ -214,21 +217,121 @@ country_event = {
 	}
 }
 
+country_event = {
+	id = ldwar.24
+	title = ldwar.24.t
+	desc = ldwar.24.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.24" LD_important_event = yes }
+
+	option = {
+		name = ldwar.24.a
+		ai_chance = {
+			base = 30
+			modifier = { factor = 3 685 = { NOT = { is_controlled_by = USA } } }
+			modifier = { factor = 2 surrender_progress > 0.1 }
+			modifier = { factor = 2 check_variable = { public_panic > 400 } }
+			modifier = { factor = 0.3 EFH = { surrender_progress > 0.05 } }
+		}
+		set_global_flag = LD_truce_canal_ceded
+		685 = {
+			remove_core_of = USA
+			set_state_owner_to = EFH
+			set_state_controller_to = EFH
+			add_core_of = EFH
+		}
+		EFH = {
+			set_country_flag = EFH_panama_liberated
+			clr_country_flag = EFH_panama_resistance_active
+		}
+		LD_atlantic_truce = yes
+		SRP_escalate_high_effect = yes
+	}
+
+	option = {
+		name = ldwar.24.b
+		ai_chance = { base = 50 }
+		add_war_support = 0.05
+		set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
+		EFH = {
+			set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
+			hidden_effect = { LD_war_first_begin = yes }
+			country_event = { id = ldwar.23 days = 2 }
+		}
+	}
+}
+
+country_event = {
+	id = ldwar.26
+	title = ldwar.21.t
+	desc = ldwar.21.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.26" LD_important_event = yes }
+
+	option = {
+		name = ldwar.21.a
+		ai_chance = {
+			base = 60
+			modifier = { factor = 2 check_variable = { public_panic > 400 } }
+			modifier = { factor = 2 has_war_with = IRS }
+			modifier = { factor = 0.4 EFH = { surrender_progress > 0.3 } }
+		}
+		LD_second_atlantic_truce = yes
+	}
+
+	option = {
+		name = ldwar.21.b
+		ai_chance = { base = 30 }
+		add_war_support = 0.05
+		EFH = { country_event = { id = ldwar.23 days = 2 } }
+	}
+}
+
+country_event = {
+	id = ldwar.27
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { has_country_flag = LD_war_first_running has_war_with = USA }
+			LD_war_first_step = yes
+			country_event = { id = ldwar.27 days = 30 }
+		}
+		else = { LD_war_first_end = yes }
+	}
+}
+
 news_event = {
 	id = ldwar.22
+	immediate = { log = "EVT|[THIS.GetTag]|ldwar.22" }
 	title = ldwar.22.t
-	desc = ldwar.22.d
+	desc = { text = ldwar.22.d.canal trigger = { has_global_flag = LD_truce_canal_ceded } }
+	desc = { text = ldwar.22.d trigger = { NOT = { has_global_flag = LD_truce_canal_ceded } } }
 	picture = GFX_news_event_generic_usa_treaty
 	is_triggered_only = yes
 	major = yes
 
 	option = {
 		name = ldwar.22.a
+		if = {
+			limit = { original_tag = EFH NOT = { has_country_flag = LD_first_peace_told } }
+			custom_effect_tooltip = EFH_canada_clearance_chain_tt
+			if = { limit = { has_idea = EFH_panama_access } effect_tooltip = { add_ideas = EFH_panama_access } }
+			hidden_effect = { set_country_flag = LD_first_peace_told }
+		}
 	}
 }
 
 country_event = {
 	id = ldwar.23
+	immediate = { log = "EVT|[THIS.GetTag]|ldwar.23" }
 	title = ldwar.23.t
 	desc = ldwar.23.d
 	picture = GFX_report_event_ow_america
@@ -247,6 +350,9 @@ country_event = {
 	desc = ldwar.30.d
 	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.30" LD_important_event = yes }
 
 	option = {
 		name = ldwar.30.a
@@ -298,6 +404,9 @@ country_event = {
 	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.31" LD_important_event = yes }
+
 	option = {
 		name = ldwar.31.a
 		ai_chance = {
@@ -326,6 +435,7 @@ country_event = {
 
 country_event = {
 	id = ldwar.32
+	immediate = { log = "EVT|[THIS.GetTag]|ldwar.32" }
 	title = ldwar.32.t
 	desc = ldwar.32.d
 	picture = GFX_report_event_ow_knox
@@ -355,6 +465,7 @@ country_event = {
 		set_temp_variable = { srp_super_id = 4 }
 		SRP_super_event = yes
 		add_war_support = 0.08
+		remove_ideas = LD_first_war_mobilisation
 		add_ideas = LD_second_war_mobilisation
 		hidden_effect = {
 			if = {
@@ -395,6 +506,9 @@ country_event = {
 			NOT = { has_war_with = USA }
 		}
 	}
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.40" LD_important_event = yes }
 
 	option = {
 		name = ldwar.40.a
@@ -469,6 +583,9 @@ country_event = {
 			NOT = { has_country_flag = CHN_usa_aligned }
 		}
 	}
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldwar.41" LD_important_event = yes }
 
 	option = {
 		name = ldwar.41.a

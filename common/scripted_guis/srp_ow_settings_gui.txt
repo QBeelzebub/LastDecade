@@ -72,8 +72,13 @@ scripted_gui = {
 					limit = { has_country_flag = ow_set_combat_reports_off }
 					clr_country_flag = ow_set_combat_reports_off
 				}
-				else = {
+				else_if = {
+					limit = { has_country_flag = ow_set_all_news }
+					clr_country_flag = ow_set_all_news
 					set_country_flag = ow_set_combat_reports_off
+				}
+				else = {
+					set_country_flag = ow_set_all_news
 				}
 			}
 
@@ -133,6 +138,45 @@ scripted_gui = {
 				else = {
 					set_country_flag = ow_set_ring_hidden
 				}
+			}
+
+			ow_btn_auto_research_click = {
+				if = {
+					limit = { NOT = { has_country_flag = ow_set_auto_research } }
+					set_country_flag = ow_set_auto_research
+				}
+				else_if = {
+					limit = { has_country_flag = ow_set_auto_research_war }
+					clr_country_flag = ow_set_auto_research_war
+					set_country_flag = ow_set_auto_research_home
+				}
+				else_if = {
+					limit = { has_country_flag = ow_set_auto_research_home }
+					clr_country_flag = ow_set_auto_research_home
+					clr_country_flag = ow_set_auto_research
+				}
+				else = { set_country_flag = ow_set_auto_research_war }
+			}
+
+			ow_btn_research_popups_click = {
+				if = {
+					limit = { has_country_flag = ow_set_research_popups_off }
+					clr_country_flag = ow_set_research_popups_off
+				}
+				else = { set_country_flag = ow_set_research_popups_off }
+			}
+
+			ow_btn_auto_focus_click = {
+				if = {
+					limit = { NOT = { has_country_flag = ow_set_auto_focus } }
+					set_country_flag = ow_set_auto_focus
+				}
+				else_if = {
+					limit = { has_country_flag = ow_set_auto_focus_all }
+					clr_country_flag = ow_set_auto_focus_all
+					clr_country_flag = ow_set_auto_focus
+				}
+				else = { set_country_flag = ow_set_auto_focus_all }
 			}
 
 			ow_btn_close_click = {

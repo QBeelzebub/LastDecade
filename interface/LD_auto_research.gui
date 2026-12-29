@@ -1,0 +1,16 @@
+guiTypes = {
+	containerWindowType = {
+		name = "ld_auto_research_window"
+		position = { x = 440 y = 5 }
+		size = { width = 36 height = 36 }
+
+		buttonType = {
+			name = "ldar_icon"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_srp_ow_auto_research"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "LDAR_ICON_TT"
+		}
+	}
+}

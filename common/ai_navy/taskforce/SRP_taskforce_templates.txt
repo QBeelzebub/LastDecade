@@ -167,7 +167,7 @@ SRP_human_strike_force = {
 
 IRS_devourer_raiding_pack = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -187,7 +187,7 @@ IRS_devourer_raiding_pack = {
 
 IRS_devourer_patrol_pack = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -208,7 +208,7 @@ IRS_devourer_patrol_pack = {
 
 IRS_colossant_patrol = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -228,7 +228,7 @@ IRS_colossant_patrol = {
 
 IRS_colossant_strike = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -248,7 +248,7 @@ IRS_colossant_strike = {
 
 IRS_devourer_strike_pack = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -268,7 +268,7 @@ IRS_devourer_strike_pack = {
 
 IRS_colossant_raiders = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -288,7 +288,7 @@ IRS_colossant_raiders = {
 
 IRS_convoy_escort_pack = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -308,7 +308,7 @@ IRS_convoy_escort_pack = {
 
 IRS_colossant_line = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {
@@ -328,7 +328,7 @@ IRS_colossant_line = {
 
 IRS_devourer_invasion_escort = {
 	allowed = {
-		original_tag = IRS
+		OR = { original_tag = IRS original_tag = TET }
 	}
 
 	ai_will_do = {

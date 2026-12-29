@@ -1,0 +1,6 @@
+
+SRP_panel_before_landing = {
+	NOT = { has_global_flag = parasites_emerged }
+	NOT = { is_full_parasite = yes }
+	casualties_k < 1
+}

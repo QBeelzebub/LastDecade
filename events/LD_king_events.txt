@@ -1,0 +1,77 @@
+
+add_namespace = ldking
+
+country_event = {
+	id = ldking.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldking.1" }
+	title = ldking.1.t
+	desc = ldking.1.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	trigger = {
+		original_tag = EFH
+		has_country_flag = EFH_party_system_initialized
+	}
+
+	option = {
+		name = ldking.1.a
+		custom_effect_tooltip = ldking.1.a_tt
+		hidden_effect = {
+			set_country_flag = EFH_anmon_registered
+			set_variable = { EFH_anmon_stage = 0 }
+		}
+	}
+
+	option = {
+		name = ldking.1.b
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = ldking.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldking.2" }
+	title = ldking.2.t
+	desc = { text = ldking.2.d trigger = { has_country_flag = LD_brenner_2 EFH_brenner_in_office = yes } }
+	desc = { text = ldking.2.d_plain trigger = { NOT = { AND = { has_country_flag = LD_brenner_2 EFH_brenner_in_office = yes } } } }
+	picture = GFX_report_event_ow_federation
+	is_triggered_only = yes
+
+	option = {
+		name = ldking.2.a
+		add_stability = 0.05
+	}
+
+	option = {
+		name = ldking.2.b
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = ldking.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldking.3" }
+	title = ldking.3.t
+	desc = ldking.3.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+
+	option = {
+		name = ldking.3.a
+		set_country_flag = LD_rome_proclaimed
+		set_cosmetic_tag = EFH_ROME
+		add_ideas = LD_rome
+		458 = { add_core_of = EFH }
+		448 = { add_core_of = EFH }
+		447 = { add_core_of = EFH }
+		454 = { add_core_of = EFH }
+		554 = { add_core_of = EFH }
+		291 = { add_core_of = EFH }
+	}
+
+	option = {
+		name = ldking.3.b
+		set_country_flag = LD_rome_refused
+		add_political_power = 200
+	}
+}

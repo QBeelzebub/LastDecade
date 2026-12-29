@@ -3,6 +3,7 @@ add_namespace = ld24
 
 country_event = {
 	id = ld24.1
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.1" }
 	title = ld24.1.t
 	desc = {
 		trigger = {
@@ -23,7 +24,7 @@ country_event = {
 		name = ld24.1.a
 		ai_chance = { base = 75 }
 		add_political_power = 50
-		add_stability = -0.04
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 		custom_effect_tooltip = LD_life_panic_down_15_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = -15 }
@@ -66,6 +67,7 @@ country_event = {
 
 country_event = {
 	id = ld24.2
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.2" }
 	title = ld24.2.t
 	desc = ld24.2.d
 	picture = GFX_report_event_ow_economy
@@ -92,6 +94,7 @@ country_event = {
 
 country_event = {
 	id = ld24.3
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.3" }
 	title = ld24.3.t
 	desc = ld24.3.d
 	picture = GFX_report_event_ow_evacuation
@@ -99,7 +102,6 @@ country_event = {
 
 	option = {
 		name = ld24.3.a
-		add_stability = 0.04
 		add_manpower = 40000
 		remove_ideas = LD24_descent_ships
 	}
@@ -107,6 +109,7 @@ country_event = {
 
 country_event = {
 	id = ld24.4
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.4" }
 	title = ld24.4.t
 	desc = ld24.4.d
 	picture = GFX_report_event_ow_europe
@@ -116,7 +119,12 @@ country_event = {
 		name = ld24.4.a
 		ai_chance = { base = 60 }
 		add_political_power = -40
-		add_stability = 0.02
+		custom_effect_tooltip = LD_life_panic_down_10_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -10 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
 		EFH_bop_very_low_ef_effect = yes
 	}
 
@@ -124,12 +132,13 @@ country_event = {
 		name = ld24.4.b
 		ai_chance = { base = 40 }
 		add_manpower = 8000
-		add_stability = -0.02
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 	}
 }
 
 country_event = {
 	id = ld24.5
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.5" }
 	title = ld24.5.t
 	desc = ld24.5.d
 	picture = GFX_report_event_ow_famine
@@ -139,7 +148,6 @@ country_event = {
 		name = ld24.5.a
 		ai_chance = { base = 40 }
 		add_political_power = -25
-		add_stability = -0.02
 		add_timed_idea = {
 			idea = LD24_ration_audit
 			days = 180
@@ -161,7 +169,6 @@ country_event = {
 	option = {
 		name = ld24.5.c
 		ai_chance = { base = 30 }
-		add_stability = 0.02
 		custom_effect_tooltip = LD_life_panic_down_10_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = -10 }
@@ -192,6 +199,9 @@ country_event = {
 	}
 	picture = GFX_report_event_ow_spy
 	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ld24.6" LD_important_event = yes }
 
 	option = {
 		name = ld24.6.a
@@ -243,6 +253,7 @@ country_event = {
 
 country_event = {
 	id = ld24.7
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.7" }
 	title = ld24.7.t
 	desc = ld24.7.d
 	picture = GFX_report_event_ow_knox
@@ -270,6 +281,7 @@ country_event = {
 
 country_event = {
 	id = ld24.8
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.8" }
 	title = ld24.8.t
 	desc = ld24.8.d
 	picture = GFX_report_event_ow_europe
@@ -292,7 +304,6 @@ country_event = {
 		name = ld24.8.b
 		ai_chance = { base = 15 }
 		add_political_power = 50
-		add_stability = 0.02
 	}
 
 	option = {
@@ -305,6 +316,7 @@ country_event = {
 
 country_event = {
 	id = ld24.9
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.9" }
 	title = ld24.9.t
 	desc = ld24.9.d
 	picture = GFX_report_event_ow_america
@@ -327,6 +339,7 @@ country_event = {
 
 country_event = {
 	id = ld24.10
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.10" }
 	title = {
 		trigger = { OR = { original_tag = SAC original_tag = OCE } }
 		text = ld24.10.t_south
@@ -361,7 +374,6 @@ country_event = {
 	option = {
 		name = ld24.10.a
 		ai_chance = { base = 40 }
-		add_stability = 0.03
 		add_timed_idea = {
 			idea = LD24_farm_leave
 			days = 90
@@ -371,7 +383,6 @@ country_event = {
 	option = {
 		name = ld24.10.b
 		ai_chance = { base = 40 }
-		add_stability = -0.03
 		add_timed_idea = {
 			idea = LD24_no_farm_leave
 			days = 90
@@ -393,6 +404,7 @@ country_event = {
 
 country_event = {
 	id = ld24.11
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.11" }
 	title = ld24.11.t
 	desc = ld24.11.d
 	picture = GFX_report_event_ow_economy
@@ -409,7 +421,7 @@ country_event = {
 	option = {
 		name = ld24.11.b
 		ai_chance = { base = 55 }
-		add_stability = 0.03
+		add_political_power = 40
 		set_country_flag = LD24_funds_in
 		custom_effect_tooltip = LD24_price_later_tt
 	}
@@ -428,6 +440,7 @@ country_event = {
 
 news_event = {
 	id = ld24.12
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.12" }
 	title = ld24.12.t
 	desc = ld24.12.d
 	picture = GFX_news_event_ow_company
@@ -459,6 +472,7 @@ news_event = {
 
 country_event = {
 	id = ld24.13
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.13" }
 	title = ld24.13.t
 	desc = {
 		trigger = {
@@ -497,7 +511,6 @@ country_event = {
 		name = ld24.13.b
 		ai_chance = { base = 60 }
 		LD24_pension_bill = yes
-		add_stability = -0.02
 		add_timed_idea = {
 			idea = LD24_directorate_terms
 			days = 365
@@ -508,6 +521,7 @@ country_event = {
 
 country_event = {
 	id = ld24.14
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.14" }
 	title = ld24.14.t
 	desc = ld24.14.d
 	picture = GFX_report_event_ow_war
@@ -542,6 +556,7 @@ country_event = {
 
 country_event = {
 	id = ld24.15
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.15" }
 	title = ld24.15.t
 	desc = ld24.15.d
 	picture = GFX_report_event_ow_hive
@@ -575,6 +590,7 @@ country_event = {
 
 country_event = {
 	id = ld24.16
+	immediate = { log = "EVT|[THIS.GetTag]|ld24.16" }
 	title = ld24.16.t
 	desc = {
 		trigger = {
@@ -656,6 +672,9 @@ country_event = {
 	}
 	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ld24.17" LD_important_event = yes }
 
 	option = {
 		name = ld24.17.a

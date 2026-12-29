@@ -9,7 +9,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.1" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.1.a
@@ -40,7 +41,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.2" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.2.a
@@ -71,7 +73,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.3" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.3.a
@@ -102,7 +105,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.4" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.4.a
@@ -139,7 +143,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.5" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.5.a
@@ -170,7 +175,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.6" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.6.a
@@ -201,7 +207,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.7" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.7.a
@@ -232,7 +239,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.11" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.11.a
@@ -263,7 +271,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.12" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.12.a
@@ -294,7 +303,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.13" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.13.a
@@ -325,7 +335,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.14" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.14.a
@@ -356,7 +367,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.15" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.15.a
@@ -387,7 +399,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.16" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.16.a
@@ -418,7 +431,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldfall.17" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldfall.17.a
@@ -443,6 +457,7 @@ news_event = {
 
 country_event = {
 	id = ldfall.21
+	immediate = { log = "EVT|[THIS.GetTag]|ldfall.21" }
 	title = ldfall.21.t
 	desc = ldfall.21.d
 	picture = GFX_report_event_ow_evacuation
@@ -453,7 +468,6 @@ country_event = {
 		ai_chance = { base = 35 }
 		add_political_power = -100
 		add_manpower = 40000
-		add_stability = -0.03
 		add_timed_idea = { idea = LDF_open_road days = 270 }
 	}
 
@@ -462,7 +476,6 @@ country_event = {
 		ai_chance = { base = 40 }
 		add_political_power = -50
 		add_manpower = 15000
-		add_stability = 0.01
 	}
 
 	option = {
@@ -481,6 +494,7 @@ country_event = {
 
 country_event = {
 	id = ldfall.22
+	immediate = { log = "EVT|[THIS.GetTag]|ldfall.22" }
 	title = ldfall.22.t
 	desc = ldfall.22.d
 	picture = GFX_report_event_ow_india
@@ -491,14 +505,12 @@ country_event = {
 		ai_chance = { base = 45 }
 		add_political_power = -60
 		add_manpower = 25000
-		add_stability = 0.02
 	}
 
 	option = {
 		name = ldfall.22.b
 		ai_chance = { base = 35 }
 		add_timed_idea = { idea = LDF_high_passes days = 365 }
-		add_stability = -0.01
 	}
 
 	option = {
@@ -517,6 +529,7 @@ country_event = {
 
 country_event = {
 	id = ldfall.23
+	immediate = { log = "EVT|[THIS.GetTag]|ldfall.23" }
 	title = ldfall.23.t
 	desc = ldfall.23.d
 	picture = GFX_report_event_ow_hive_sea
@@ -527,7 +540,6 @@ country_event = {
 		ai_chance = { base = 50 }
 		add_political_power = -75
 		add_manpower = 30000
-		add_stability = -0.02
 	}
 
 	option = {
@@ -553,6 +565,7 @@ country_event = {
 
 country_event = {
 	id = ldfall.24
+	immediate = { log = "EVT|[THIS.GetTag]|ldfall.24" }
 	title = ldfall.24.t
 	desc = ldfall.24.d
 	picture = GFX_report_event_ow_economy
@@ -568,13 +581,18 @@ country_event = {
 		name = ldfall.24.b
 		ai_chance = { base = 35 }
 		add_political_power = -50
-		add_stability = 0.02
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
 	}
 
 	option = {
 		name = ldfall.24.c
 		ai_chance = { base = 20 }
 		add_political_power = 50
-		add_stability = -0.02
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 	}
 }

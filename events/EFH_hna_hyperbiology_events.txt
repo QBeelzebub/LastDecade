@@ -164,7 +164,47 @@ country_event = {
 
 
 country_event = {
+	id = efh_hna.9
+	title = efh_hna.9.t
+	desc = efh_hna.9.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh_hna.9"
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = srp_cab_EFH_ashley_woods_hab_seated } }
+				activate_advisor = EFH_ashley_woods_hab
+				srp_cab_seated_EFH_ashley_woods_hab = yes
+			}
+		}
+	}
+
+	option = {
+		name = efh_hna.9.a
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = efh_hna.9_tt
+	}
+
+	option = {
+		name = efh_hna.9.b
+		ai_chance = { base = 70 }
+		custom_effect_tooltip = efh_hna.9_tt
+		add_political_power = -25
+		add_tech_bonus = {
+			name = EFH_second_microscope
+			bonus = 0.5
+			uses = 1
+			category = srp_parasite_tech
+		}
+	}
+}
+
+
+country_event = {
 	id = efh_hna.8
+	immediate = { log = "EVT|[THIS.GetTag]|efh_hna.8" }
 	title = efh_hna.8.t
 	desc = efh_hna.8.d
 	picture = GFX_report_event_ow_hive
@@ -183,6 +223,16 @@ country_event = {
 	desc = efh_hna.7.d
 	picture = GFX_report_event_ow_hive
 	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh_hna.7"
+		hidden_effect = {
+			if = {
+				limit = { is_ai = no }
+				country_event = { id = ldbren.5 days = 25 }
+			}
+		}
+	}
 
 	option = {
 		name = efh_hna.7.a
@@ -220,6 +270,7 @@ country_event = {
 
 country_event = {
 	id = efh_hna.6
+	immediate = { log = "EVT|[THIS.GetTag]|efh_hna.6" }
 	title = efh_hna.6.t
 	desc = efh_hna.6.d
 	picture = GFX_report_event_ow_company
@@ -245,6 +296,7 @@ country_event = {
 
 country_event = {
 	id = efh_hna.5
+	immediate = { log = "EVT|[THIS.GetTag]|efh_hna.5" }
 	title = efh_hna.5.t
 	desc = efh_hna.5.d
 	picture = GFX_report_event_generic_research_lab
@@ -272,6 +324,7 @@ country_event = {
 
 news_event = {
 	id = efh_hna.4
+	immediate = { log = "EVT|[THIS.GetTag]|efh_hna.4" }
 	title = efh_hna.4.t
 	desc = efh_hna.4.d
 	picture = GFX_news_event_ow_company
@@ -294,7 +347,10 @@ news_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		country_event = { id = efh_hna.20 days = 3 }
+		log = "EVT|[THIS.GetTag]|efh_hna.3"
+		hidden_effect = {
+			country_event = { id = efh_hna.20 days = 3 }
+		}
 	}
 
 	option = {

@@ -26,7 +26,7 @@ technologies = {
 		army_org_factor = 0.02
 
 		path = {
-			leads_to_tech = srp_incendiary1
+			leads_to_tech = srp_modular_rifles
 			research_cost_coeff = 1
 		}
 
@@ -42,7 +42,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 0 y = 3 }
+			position = { x = 0 y = 9 }
 		}
 
 		categories = { 
@@ -77,7 +77,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 0 y = 6 }
+			position = { x = 0 y = 12 }
 		}
 
 		categories = {
@@ -110,13 +110,15 @@ technologies = {
 
 
 	srp_containment = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+		}
 		research_cost = 1.0
 		start_year = 2021
 
 		folder = {
 			name = infantry_folder
-			position = { x = 4 y = 3 }
+			position = { x = 4 y = 9 }
 		}
 
 		categories = {
@@ -149,13 +151,16 @@ technologies = {
 
 
 	srp_bio_analysis = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = { tooltip = LD_tt_a_use_for_it has_global_flag = parasites_emerged }
+		}
 		research_cost = 1.0
 		start_year = 2021
 
 		folder = {
 			name = infantry_folder
-			position = { x = 8 y = 3 }
+			position = { x = 8 y = 9 }
 		}
 
 		categories = {
@@ -184,12 +189,15 @@ technologies = {
 
 
 	srp_chemical_suppression = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive LD_has_fought_the_hive = yes }
+		}
 		research_cost = 2.0
 		start_year = 2022
 		folder = {
 			name = infantry_folder
-			position = { x = 10 y = 6 }
+			position = { x = 10 y = 12 }
 		}
 
 		categories = {
@@ -216,7 +224,7 @@ technologies = {
 		start_year = 2022
 		folder = {
 			name = infantry_folder
-			position = { x = 12 y = 6 }
+			position = { x = 12 y = 12 }
 		}
 
 		categories = { srp_land_tech srp_electronics_tech }
@@ -240,7 +248,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 12 y = 12 }
+			position = { x = 12 y = 18 }
 		}
 
 		categories = { srp_land_tech srp_electronics_tech }
@@ -269,7 +277,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = infantry_folder
-			position = { x = 12 y = 15 }
+			position = { x = 12 y = 21 }
 		}
 
 		categories = { srp_land_tech srp_electronics_tech }
@@ -303,7 +311,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 12 y = 21 }
+			position = { x = 12 y = 36 }
 		}
 
 		categories = { srp_land_tech srp_electronics_tech }
@@ -316,13 +324,16 @@ technologies = {
 
 
 	srp_rtg_program = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive LD_has_fought_the_hive = yes }
+		}
 		research_cost = 1.5
 		start_year = 2022
 
 		folder = {
 			name = infantry_folder
-			position = { x = 2 y = 6 }
+			position = { x = 2 y = 12 }
 		}
 
 		categories = {
@@ -342,13 +353,16 @@ technologies = {
 		ai_will_do = { base = 2 }
 	}
 	srp_rtg_rounds = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive LD_has_fought_the_hive = yes }
+		}
 		research_cost = 1.5
 		start_year = 2023
 
 		folder = {
 			name = infantry_folder
-			position = { x = 2 y = 9 }
+			position = { x = 2 y = 15 }
 		}
 
 		categories = {
@@ -365,7 +379,7 @@ technologies = {
 		}
 
 		on_research_complete_limit = {
-			NOT = { is_parasite_nation = yes }
+			NOT = { is_full_parasite = yes }
 		}
 		on_research_complete = {
 			add_ideas = srp_rtg_doctrine_idea
@@ -392,7 +406,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 0 y = 18 }
+			position = { x = 0 y = 24 }
 		}
 
 		categories = { srp_incendiary infantry_weapons }
@@ -410,13 +424,16 @@ technologies = {
 	}
 
 	srp_rtg_contact_kit = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive LD_has_fought_the_hive = yes }
+		}
 		research_cost = 2.0
 		start_year = 2024
 
 		folder = {
 			name = infantry_folder
-			position = { x = 2 y = 18 }
+			position = { x = 2 y = 24 }
 		}
 
 		categories = { infantry_weapons }
@@ -440,7 +457,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 0 y = 21 }
+			position = { x = 0 y = 36 }
 		}
 
 		categories = { srp_incendiary infantry_weapons }
@@ -464,7 +481,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 0 y = 24 }
+			position = { x = 0 y = 39 }
 		}
 
 		categories = { srp_incendiary infantry_weapons }
@@ -477,13 +494,16 @@ technologies = {
 	}
 
 	srp_rtg_sealed_rounds = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive LD_has_fought_the_hive = yes }
+		}
 		research_cost = 2.5
 		start_year = 2028
 
 		folder = {
 			name = infantry_folder
-			position = { x = 2 y = 21 }
+			position = { x = 2 y = 36 }
 		}
 
 		categories = { infantry_weapons }
@@ -501,7 +521,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 4 y = 6 }
+			position = { x = 4 y = 12 }
 		}
 
 		categories = { srp_parasite_tech cat_fortification }
@@ -526,7 +546,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 4 y = 9 }
+			position = { x = 4 y = 15 }
 		}
 
 		categories = { srp_parasite_tech cat_fortification }
@@ -537,6 +557,10 @@ technologies = {
 		land_bunker_effectiveness_factor = 0.15
 		production_speed_buildings_factor = 0.03
 
+		path = {
+			leads_to_tech = srp_rest_rotation
+			research_cost_coeff = 1
+		}
 		ai_will_do = { base = 2 }
 	}
 
@@ -547,7 +571,7 @@ technologies = {
 
 		folder = {
 			name = infantry_folder
-			position = { x = 6 y = 6 }
+			position = { x = 6 y = 12 }
 		}
 
 		categories = { srp_parasite_tech marine_tech }

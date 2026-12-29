@@ -462,7 +462,7 @@ guiTypes = {
 			position = { x = 470 y = 274 }
 			font = "hoi_18mbs"
 			text = "[ROOT.GetLDYFellHeader]"
-			maxWidth = 150
+			maxWidth = 184
 			maxHeight = 22
 			format = left
 			fixedsize = yes
@@ -473,7 +473,7 @@ guiTypes = {
 			position = { x = 470 y = 306 }
 			font = "hoi_16mbs"
 			text = "LDY_NONE"
-			maxWidth = 150
+			maxWidth = 184
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -483,8 +483,8 @@ guiTypes = {
 			name = "ldy_fell_0"
 			position = { x = 470 y = 306 }
 			font = "hoi_16mbs"
-			text = "[?global.LDY_fell^0.GetNameDefCap]"
-			maxWidth = 150
+			text = "[?global.LDY_fell^0.GetName]"
+			maxWidth = 184
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -494,8 +494,8 @@ guiTypes = {
 			name = "ldy_fell_1"
 			position = { x = 470 y = 326 }
 			font = "hoi_16mbs"
-			text = "[?global.LDY_fell^1.GetNameDefCap]"
-			maxWidth = 150
+			text = "[?global.LDY_fell^1.GetName]"
+			maxWidth = 184
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -505,8 +505,8 @@ guiTypes = {
 			name = "ldy_fell_2"
 			position = { x = 470 y = 346 }
 			font = "hoi_16mbs"
-			text = "[?global.LDY_fell^2.GetNameDefCap]"
-			maxWidth = 150
+			text = "[?global.LDY_fell^2.GetName]"
+			maxWidth = 184
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -516,8 +516,8 @@ guiTypes = {
 			name = "ldy_fell_3"
 			position = { x = 470 y = 366 }
 			font = "hoi_16mbs"
-			text = "[?global.LDY_fell^3.GetNameDefCap]"
-			maxWidth = 150
+			text = "[?global.LDY_fell^3.GetName]"
+			maxWidth = 184
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -525,10 +525,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_hdr"
-			position = { x = 630 y = 274 }
+			position = { x = 662 y = 274 }
 			font = "hoi_18mbs"
 			text = "[ROOT.GetLDYLostHeader]"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 22
 			format = left
 			fixedsize = yes
@@ -536,10 +536,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_none"
-			position = { x = 630 y = 306 }
+			position = { x = 662 y = 306 }
 			font = "hoi_16mbs"
 			text = "LDY_NONE"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -547,10 +547,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_0"
-			position = { x = 630 y = 306 }
+			position = { x = 662 y = 306 }
 			font = "hoi_16mbs"
 			text = "[?global.LDY_lost^0.GetName]"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -558,10 +558,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_1"
-			position = { x = 630 y = 326 }
+			position = { x = 662 y = 326 }
 			font = "hoi_16mbs"
 			text = "[?global.LDY_lost^1.GetName]"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -569,10 +569,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_2"
-			position = { x = 630 y = 346 }
+			position = { x = 662 y = 346 }
 			font = "hoi_16mbs"
 			text = "[?global.LDY_lost^2.GetName]"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -580,10 +580,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_3"
-			position = { x = 630 y = 366 }
+			position = { x = 662 y = 366 }
 			font = "hoi_16mbs"
 			text = "[?global.LDY_lost^3.GetName]"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -591,10 +591,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_4"
-			position = { x = 630 y = 386 }
+			position = { x = 662 y = 386 }
 			font = "hoi_16mbs"
 			text = "[?global.LDY_lost^4.GetName]"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 20
 			format = left
 			fixedsize = yes
@@ -602,10 +602,10 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ldy_lost_more"
-			position = { x = 630 y = 406 }
+			position = { x = 662 y = 406 }
 			font = "hoi_16mbs"
 			text = "LDY_MORE"
-			maxWidth = 196
+			maxWidth = 164
 			maxHeight = 20
 			format = left
 			fixedsize = yes

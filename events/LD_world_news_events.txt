@@ -3,6 +3,7 @@ add_namespace = ldnews
 
 news_event = {
 	id = ldnews.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.1" }
 	title = ldnews.1.t
 	desc = ldnews.1.d
 	picture = GFX_news_event_ow_malmo
@@ -28,6 +29,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.2" }
 	title = ldnews.2.t
 	desc = ldnews.2.d
 	picture = GFX_news_event_ow_rocket
@@ -53,6 +55,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.3" }
 	title = ldnews.3.t
 	desc = ldnews.3.d
 	picture = GFX_news_event_ow_tricolour
@@ -78,6 +81,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.4" }
 	title = ldnews.4.t
 	desc = ldnews.4.d
 	picture = GFX_news_event_ow_dish
@@ -103,6 +107,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.5" }
 	title = ldnews.5.t
 	desc = ldnews.5.d
 	picture = GFX_news_event_ow_stadium
@@ -110,9 +115,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option = {
+		name = ldnews.5.a_jap
+		trigger = { tag = JAP }
+	}
+	option = {
 		name = ldnews.5.a
 		trigger = {
 			NOT = { tag = USA }
+			NOT = { tag = JAP }
 			NOT = { is_full_parasite = yes }
 		}
 	}
@@ -128,6 +138,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.6" }
 	title = ldnews.6.t
 	desc = ldnews.6.d
 	picture = GFX_news_event_journalists_speech
@@ -153,6 +164,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.7
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.7" }
 	title = ldnews.7.t
 	desc = ldnews.7.d
 	picture = GFX_news_event_ow_paris_games
@@ -178,6 +190,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.8
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.8" }
 	title = ldnews.8.t
 	desc = ldnews.8.d
 	picture = GFX_news_event_journalists_speech
@@ -203,6 +216,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.10
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.10" }
 	title = ldnews.10.t
 	desc = ldnews.10.d
 	picture = GFX_news_event_ow_eurovision
@@ -228,6 +242,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.11
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.11" }
 	title = ldnews.11.t
 	desc = ldnews.11.d
 	picture = GFX_news_event_ow_eurovision
@@ -253,6 +268,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.12
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.12" }
 	title = ldnews.12.t
 	desc = ldnews.12.d
 	picture = GFX_news_event_ow_eurovision
@@ -278,6 +294,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.13
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.13" }
 	title = ldnews.13.t
 	desc = ldnews.13.d
 	picture = GFX_news_event_ow_eurovision
@@ -303,6 +320,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.14
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.14" }
 	title = ldnews.14.t
 	desc = ldnews.14.d
 	picture = GFX_news_event_ow_eurovision
@@ -328,6 +346,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.15
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.15" }
 	title = ldnews.15.t
 	desc = ldnews.15.d
 	picture = GFX_news_event_journalists_speech
@@ -353,6 +372,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.16
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.16" }
 	title = ldnews.16.t
 	desc = ldnews.16.d
 	picture = GFX_news_event_ow_eurovision
@@ -378,8 +398,23 @@ news_event = {
 
 news_event = {
 	id = ldnews.17
-	title = ldnews.17.t
-	desc = ldnews.17.d
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.17" }
+	title = {
+		text = ldnews.17.t
+		trigger = { EFH = { LD_hive_near_home = yes } }
+	}
+	title = {
+		text = ldnews.17.t_quiet
+		trigger = { EFH = { NOT = { LD_hive_near_home = yes } } }
+	}
+	desc = {
+		text = ldnews.17.d
+		trigger = { EFH = { LD_hive_near_home = yes } }
+	}
+	desc = {
+		text = ldnews.17.d_quiet
+		trigger = { EFH = { NOT = { LD_hive_near_home = yes } } }
+	}
 	picture = GFX_news_event_ow_eurovision
 	major = yes
 	is_triggered_only = yes
@@ -403,6 +438,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.18
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.18" }
 	title = ldnews.18.t
 	desc = ldnews.18.d
 	picture = GFX_news_event_journalists_speech
@@ -428,8 +464,16 @@ news_event = {
 
 news_event = {
 	id = ldnews.19
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.19" }
 	title = ldnews.19.t
-	desc = ldnews.19.d
+	desc = {
+		text = ldnews.19.d
+		trigger = { EFH = { LD_hive_near_home = yes } }
+	}
+	desc = {
+		text = ldnews.19.d_quiet
+		trigger = { EFH = { NOT = { LD_hive_near_home = yes } } }
+	}
 	picture = GFX_news_event_ow_eurovision
 	major = yes
 	is_triggered_only = yes
@@ -453,6 +497,7 @@ news_event = {
 
 news_event = {
 	id = ldnews.20
+	immediate = { log = "EVT|[THIS.GetTag]|ldnews.20" }
 	title = ldnews.20.t
 	desc = ldnews.20.d
 	picture = GFX_news_event_journalists_speech
@@ -491,7 +536,8 @@ news_event = {
 	major = yes
 	is_triggered_only = yes
 
-	immediate = { hidden_effect = { sound_effect = srp_far_beckon } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldnews.21" hidden_effect = { sound_effect = srp_far_beckon } }
 
 	option = {
 		name = ldnews.21.a

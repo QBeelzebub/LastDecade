@@ -2,6 +2,8 @@ on_actions = {
     on_daily_IRS = {
         effect = {
 
+            LD_count_lost_cities = yes
+
             if = {
                 limit = {
                     16 = { check_variable = { iris_infestation_level > 24 } }

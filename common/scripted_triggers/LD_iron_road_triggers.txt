@@ -1,0 +1,14 @@
+
+LDI_japan_waits = {
+	country_exists = JAP
+	JAP = {
+		has_capitulated = no
+		NOT = { has_war_with = EFH }
+	}
+	282 = { controller = { NOT = { is_full_parasite = yes } } }
+}
+
+LDH_city_is_held = {
+	529 = { controller = { NOT = { is_full_parasite = yes } NOT = { has_war_with = EFH } } }
+	divisions_in_state = { state = 529 size > 7 }
+}

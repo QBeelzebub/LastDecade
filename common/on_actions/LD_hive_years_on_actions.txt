@@ -1,0 +1,25 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					OR = { original_tag = IRS original_tag = TET }
+					date > 2024.6.30
+				}
+				if = { limit = { date > 2024.6.30 } set_variable = { LD_hive_years_count = 1 } }
+				if = { limit = { date > 2025.6.30 } set_variable = { LD_hive_years_count = 2 } }
+				if = { limit = { date > 2026.6.30 } set_variable = { LD_hive_years_count = 3 } }
+				if = { limit = { date > 2027.6.30 } set_variable = { LD_hive_years_count = 4 } }
+				set_variable = { LD_hive_years_army = LD_hive_years_count }
+				multiply_variable = { LD_hive_years_army = 0.05 }
+				set_variable = { LD_hive_years_growth = LD_hive_years_count }
+				multiply_variable = { LD_hive_years_growth = 0.08 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = LD_hive_years } } }
+					add_dynamic_modifier = { modifier = LD_hive_years }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+}

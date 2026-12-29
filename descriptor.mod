@@ -1,8 +1,13 @@
 name="Overwinter: The Last Decade"
 tags={
-	"Total Conversion"
+    "Total Conversion"
+    "Alternative History"
+    "Map"
+    "National Focuses"
+    "Events"
+    "Gameplay"
 }
-version="0.16.1"
+version="0.16.6"
 replace_path="common/military_industrial_organization"
 replace_path="common/military_industrial_organization/policies"
 replace_path="common/military_industrial_organization/organizations"

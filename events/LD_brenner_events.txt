@@ -1,0 +1,123 @@
+
+add_namespace = ldbren
+
+country_event = {
+	id = ldbren.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldbren.1" }
+	title = ldbren.1.t
+	desc = ldbren.1.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+	trigger = { EFH_brenner_in_office = yes }
+
+	option = {
+		name = ldbren.1.a
+		add_political_power = -20
+		set_country_flag = LD_brenner_table_stays
+		add_timed_idea = { idea = LD_brenner_map_table days = 730 }
+	}
+
+	option = {
+		name = ldbren.1.b
+		add_political_power = 40
+	}
+}
+
+country_event = {
+	id = ldbren.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldbren.2" }
+	title = ldbren.2.t
+	desc = ldbren.2.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	trigger = { EFH_brenner_in_office = yes }
+
+	option = {
+		name = ldbren.2.a
+		add_political_power = -30
+		army_experience = 30
+	}
+
+	option = {
+		name = ldbren.2.b
+		army_experience = 15
+	}
+}
+
+country_event = {
+	id = ldbren.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldbren.3" }
+	title = ldbren.3.t
+	desc = ldbren.3.d
+	picture = GFX_report_event_ow_ai
+	is_triggered_only = yes
+	trigger = { EFH_brenner_in_office = yes }
+
+	option = {
+		name = ldbren.3.a
+		add_political_power = -30
+		navy_experience = 15
+		if = {
+			limit = { 100 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+			100 = {
+				add_building_construction = { type = radar_station level = 2 instant_build = yes }
+				add_building_construction = { type = anti_air_building level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	option = {
+		name = ldbren.3.b
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = ldbren.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldbren.5" }
+	title = ldbren.5.t
+	desc = ldbren.5.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+	trigger = { EFH_brenner_in_office = yes }
+
+	option = {
+		name = ldbren.5.a
+		army_experience = 15
+		add_tech_bonus = {
+			name = LD_brenner_repainted
+			bonus = 0.75
+			uses = 1
+			category = srp_parasite_tech
+		}
+	}
+
+	option = {
+		name = ldbren.5.b
+		add_political_power = 50
+		add_war_support = 0.03
+	}
+}
+
+country_event = {
+	id = ldbren.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldbren.6" }
+	title = ldbren.6.t
+	desc = ldbren.6.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+	trigger = { EFH_brenner_in_office = yes }
+
+	option = {
+		name = ldbren.6.a
+		add_political_power = -50
+		add_manpower = 60000
+	}
+
+	option = {
+		name = ldbren.6.b
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+		add_equipment_to_stockpile = { type = motorized_equipment amount = 1500 producer = EFH }
+		add_fuel = 20000
+	}
+}

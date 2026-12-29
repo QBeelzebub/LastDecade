@@ -10,10 +10,56 @@ units = {
 			ship = { name = "EFS Charles de Gaulle" definition = carrier start_experience_factor = 0.3 equipment = { srp_carrier_hull_1 = { amount = 1 owner = EFH version_name = "Charles de Gaulle Class" } } }
 			ship = { name = "EFS Forbin" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
 			ship = { name = "EFS Chevalier Paul" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Daring" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Dauntless" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
 			ship = { name = "EFS Aquitaine" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
 			ship = { name = "EFS Normandie" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Guepratte" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+		}
+		task_force = {
+			name = "EF Western Approaches Task Force"
+			location = 9498
+			ship = { name = "EFS Queen Elizabeth" definition = carrier start_experience_factor = 0.3 equipment = { srp_carrier_hull_1 = { amount = 1 owner = EFH version_name = "Charles de Gaulle Class" } } }
+			ship = { name = "EFS Diamond" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Dragon" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Defender" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Duncan" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Bretagne" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Languedoc" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Auvergne" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+		}
+		task_force = {
+			name = "EF Iberian Task Force"
+			location = 9498
+			ship = { name = "EFS Principe de Asturias" definition = carrier start_experience_factor = 0.3 equipment = { srp_carrier_hull_1 = { amount = 1 owner = EFH version_name = "Charles de Gaulle Class" } } }
+			ship = { name = "EFS Alvaro de Bazan" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Blas de Lezo" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Mendez Nunez" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Cristobal Colon" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Alsace" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Lorraine" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+		}
+		task_force = {
+			name = "EF Atlantic Submarine Flotilla"
+			location = 9498
 			ship = { name = "EFS Suffren" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
 			ship = { name = "EFS Tourville" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Astute" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Ambush" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Artful" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Trafalgar" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Triumph" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Saphir" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+		}
+		task_force = {
+			name = "EF Iceland Gap Flotilla"
+			location = 9498
+			ship = { name = "EFS Rubis" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Casabianca" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Emeraude" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Amethyste" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Perle" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Talent" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
 		}
 	}
 	fleet = {
@@ -22,10 +68,66 @@ units = {
 		task_force = {
 			name = "EF North Sea Task Force"
 			location = 9498
+			ship = { name = "EFS Prince of Wales" definition = carrier start_experience_factor = 0.3 equipment = { srp_carrier_hull_1 = { amount = 1 owner = EFH version_name = "Charles de Gaulle Class" } } }
 			ship = { name = "EFS Rhine" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
 			ship = { name = "EFS Elbe" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
 			ship = { name = "EFS Weser" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Hamburg" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Hessen" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Sachsen" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Brandenburg" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Bayern" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+		}
+		task_force = {
+			name = "EF Low Countries Task Force"
+			location = 9498
+			ship = { name = "EFS De Zeven Provincien" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Tromp" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS De Ruyter" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Evertsen" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Iver Huitfeldt" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Niels Juel" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+			ship = { name = "EFS Peter Willemoes" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Baden-Wurttemberg Class" } } }
+		}
+		task_force = {
+			name = "EF Baltic Submarine Flotilla"
+			location = 9498
 			ship = { name = "EFS Danube" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Gotland" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Uppland" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Walrus" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Zeeleeuw" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Ula" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Utsira" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+		}
+	}
+	fleet = {
+		name = "EF Mediterranean Fleet"
+		naval_base = 9498
+		task_force = {
+			name = "EF Mediterranean Task Force"
+			location = 9498
+			ship = { name = "EFS Giuseppe Garibaldi" definition = carrier start_experience_factor = 0.3 equipment = { srp_carrier_hull_1 = { amount = 1 owner = EFH version_name = "Charles de Gaulle Class" } } }
+			ship = { name = "EFS Andrea Doria" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Caio Duilio" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Horizon Class" } } }
+			ship = { name = "EFS Carlo Bergamini" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Virginio Fasan" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Carlo Margottini" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Carabiniere" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Alpino" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Hydra" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Spetsai" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Psara" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+			ship = { name = "EFS Salamis" definition = destroyer start_experience_factor = 0.3 equipment = { srp_destroyer_hull_1 = { amount = 1 owner = EFH version_name = "Aquitaine Class" } } }
+		}
+		task_force = {
+			name = "EF Mediterranean Submarine Flotilla"
+			location = 9498
+			ship = { name = "EFS Todaro" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Scire" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Venuti" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Romei" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
+			ship = { name = "EFS Papanikolis" definition = submarine start_experience_factor = 0.3 equipment = { srp_submarine_hull_1 = { amount = 1 owner = EFH version_name = "Suffren Class" } } }
 		}
 	}
 }

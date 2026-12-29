@@ -13,11 +13,11 @@ ideas = {
 			}
 			targeted_modifier = {
 				tag = IRS
-				attack_bonus_against = 0.10
+				attack_bonus_against = 0.25
 			}
 			targeted_modifier = {
 				tag = KNX
-				attack_bonus_against = 0.10
+				attack_bonus_against = 0.25
 			}
 		}
 
@@ -52,11 +52,11 @@ ideas = {
 			}
 			targeted_modifier = {
 				tag = IRS
-				attack_bonus_against = 0.06
+				attack_bonus_against = 0.15
 			}
 			targeted_modifier = {
 				tag = KNX
-				attack_bonus_against = 0.06
+				attack_bonus_against = 0.15
 			}
 		}
 
@@ -104,24 +104,41 @@ ideas = {
 		}
 
 		LD_life_state_underwriting = {
-			picture = srp_convoy
+			picture = srp_uninsured
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
-				consumer_goods_factor = 0.03
+				consumer_goods_factor = 0.06
+				production_factory_max_efficiency_factor = -0.05
+				fuel_gain_factor = -0.10
+				trade_opinion_factor = -0.10
+				political_power_gain = -0.15
 				convoy_escort_efficiency = 0.10
-				stability_factor = 0.02
 			}
 		}
 
 		LD_life_private_convoys = {
+			picture = srp_uninsured
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.04
+				production_factory_max_efficiency_factor = -0.12
+				fuel_gain_factor = -0.25
+				trade_opinion_factor = -0.25
+				stability_factor = -0.06
+			}
+		}
+
+		LD_life_escorted_shipping = {
 			picture = srp_convoy
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
-				industrial_capacity_factory = 0.05
-				trade_opinion_factor = -0.05
-				stability_factor = -0.02
+				consumer_goods_factor = 0.02
+				production_factory_max_efficiency_factor = -0.03
+				fuel_gain_factor = -0.05
+				convoy_escort_efficiency = 0.10
 			}
 		}
 

@@ -1,0 +1,18 @@
+
+defined_text = {
+	name = GetEfhRtgT
+	text = {
+		trigger = { OR = { has_country_flag = EFH_rtg_rounds_in_use AND = { NOT = { has_completed_focus = EFH_rtg_penetrator_program } has_tech = srp_rtg_rounds } } }
+		localization_key = EFH_rtg_penetrator_program_more
+	}
+	text = { localization_key = EFH_rtg_penetrator_program_first }
+}
+
+defined_text = {
+	name = GetEfhRtgD
+	text = {
+		trigger = { OR = { has_country_flag = EFH_rtg_rounds_in_use AND = { NOT = { has_completed_focus = EFH_rtg_penetrator_program } has_tech = srp_rtg_rounds } } }
+		localization_key = EFH_rtg_penetrator_program_more_desc
+	}
+	text = { localization_key = EFH_rtg_penetrator_program_first_desc }
+}

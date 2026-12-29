@@ -20,6 +20,7 @@ country_event = {
 
 country_event = {
 	id = proto_supreme.4
+	immediate = { log = "EVT|[THIS.GetTag]|proto_supreme.4" }
 	title = proto_supreme.4.t
 	desc = proto_supreme.4.d
 	picture = GFX_report_event_ow_nuclear
@@ -35,6 +36,7 @@ country_event = {
 
 country_event = {
 	id = proto_supreme.3
+	immediate = { log = "EVT|[THIS.GetTag]|proto_supreme.3" }
 	title = proto_supreme.3.t
 	desc = proto_supreme.3.d
 	picture = GFX_report_event_ow_hive
@@ -47,6 +49,7 @@ country_event = {
 
 country_event = {
 	id = proto_supreme.1
+	immediate = { log = "EVT|[THIS.GetTag]|proto_supreme.1" }
 	title = proto_supreme.1.t
 	desc = proto_supreme.1.d
 	picture = GFX_report_event_ow_hive

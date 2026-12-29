@@ -50,7 +50,7 @@ focus_tree = {
 		prerequisite = { focus = OCE_the_fuel_question }
 		mutually_exclusive = { focus = OCE_lease_the_caverns }
 		available = {
-			NOT = { has_country_flag = OCE_refinery_closed }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_OCE_refinery_closed NOT = { has_country_flag = OCE_refinery_closed } }
 		}
 		ai_will_do = { base = 30 }
 		completion_reward = {
@@ -75,7 +75,7 @@ focus_tree = {
 		prerequisite = { focus = OCE_the_fuel_question }
 		mutually_exclusive = { focus = OCE_buy_the_refinery }
 		available = {
-			NOT = { has_country_flag = OCE_refinery_closed }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_OCE_refinery_closed NOT = { has_country_flag = OCE_refinery_closed } }
 		}
 		ai_will_do = { base = 10 }
 		completion_reward = {

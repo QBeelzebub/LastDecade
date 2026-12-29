@@ -34,6 +34,19 @@ ideas = {
 			}
 		}
 
+		LD_first_war_mobilisation = {
+			picture = srp_armour
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				conscription_factor = 0.10
+				industrial_capacity_factory = 0.15
+				army_core_defence_factor = 0.30
+				army_core_attack_factor = 0.15
+			}
+		}
+
 		LD_armed_truce = {
 			picture = srp_standoff
 			allowed = { always = no }
@@ -45,6 +58,18 @@ ideas = {
 				experience_gain_air = 0.10
 				consumer_goods_factor = 0.05
 				war_support_factor = -0.05
+			}
+		}
+
+		LD_knox_hunts = {
+			picture = srp_k_county
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.35
+				breakthrough_factor = 0.30
+				army_speed_factor = 0.10
+				attrition = -0.10
 			}
 		}
 
@@ -84,6 +109,9 @@ ideas = {
 				war_support_factor = 0.08
 				conscription_factor = 0.10
 				production_speed_arms_factory_factor = 0.10
+				industrial_capacity_factory = 0.15
+				army_core_defence_factor = 0.30
+				army_core_attack_factor = 0.15
 			}
 		}
 

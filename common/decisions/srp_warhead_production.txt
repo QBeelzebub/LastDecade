@@ -10,7 +10,7 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { var = SRP_nuclear_warheads value = 0 compare = greater_than }
+			custom_trigger_tooltip = { tooltip = LD_tt_warhead check_variable = { var = SRP_nuclear_warheads value = 0 compare = greater_than } }
 		}
 
 		fire_only_once = no

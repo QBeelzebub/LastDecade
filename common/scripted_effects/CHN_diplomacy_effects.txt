@@ -150,6 +150,20 @@ CHN_request_efh_trade_effect = {
 	}
 }
 
+CHN_efh_supply_contracts_effect = {
+	if = {
+		limit = { NOT = { has_idea = CHN_efh_supply_contracts_idea } country_exists = EFH }
+		add_ideas = CHN_efh_supply_contracts_idea
+		EFH = { add_ideas = CHN_efh_supply_contracts_idea }
+		add_opinion_modifier = { target = EFH modifier = CHN_align_EFH }
+		reverse_add_opinion_modifier = { target = EFH modifier = CHN_align_EFH }
+		if = {
+			limit = { country_exists = USA NOT = { EFH = { has_war_with = USA } } }
+			SRP_escalate_medium_effect = yes
+		}
+	}
+}
+
 CHN_accept_efh_trade_effect = {
 	log = "CHNDIPL trade accept entered, scope=[This.GetTag]"
 	if = {
@@ -175,6 +189,7 @@ CHN_accept_efh_trade_effect = {
 			limit = { country_exists = USA }
 			USA = { set_country_flag = EFH_china_trade_detected }
 		}
+		CHN_efh_supply_contracts_effect = yes
 		log = "CHNDIPL CHN_efh_trade_accepted is SET"
 	}
 	else = {

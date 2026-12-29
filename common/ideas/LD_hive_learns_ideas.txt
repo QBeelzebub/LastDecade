@@ -1,0 +1,145 @@
+ideas = {
+	country = {
+		LD_hive_attention = {
+			picture = srp_h_sea
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				navy_org_factor = 0.10
+				industrial_capacity_dockyard = 0.20
+				industrial_capacity_factory = 0.25
+				army_org_factor = 0.05
+			}
+		}
+
+		LD_hive_learns_EFH = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = EFH
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_USA = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_CHN = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = CHN
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_JAP = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_RSF = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = RSF
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_IND = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = IND
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_ARU = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ARU
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_SAC = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = SAC
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_AFR = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = AFR
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+
+		LD_hive_learns_OCE = {
+			name = LD_hive_learns
+			picture = srp_h_night
+			allowed = { always = no }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = OCE
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+				breakthrough_bonus_against = 0.35
+			}
+		}
+	}
+}

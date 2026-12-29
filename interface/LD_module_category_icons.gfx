@@ -1,0 +1,374 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_EMI_IRS_abyssant_carapace"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_abyssant_light_carapace.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_IRS_abyssant_maw"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_crushing_maw.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_IRS_abyssant_propulsion"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_abyssant_jet_locomotion.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_IRS_abyssant_sensory"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_abyssant_vibration_array.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_IRS_devourer_defense"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_exoskeletal_carapace.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_IRS_devourer_feeding_apparatus"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_acid_mantle.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_IRS_devourer_locomotion"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_fin_cluster.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_IRS_devourer_pheromone"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_IRS_schooling_pheromone.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_big_ship_deck_space"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/big_ship_deck_space.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_carrier_ship_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/engine_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_carrier_ship_nuclear_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_nuclear_engine.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_cruiser_ship_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/engine_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_dp_light_battery"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/dp_light_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_heavy_ship_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/engine_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_heavy_ship_nuclear_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_nuclear_engine.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_kamikaze_bomber_weapon"
+		texturefile = "gfx/interface/equipmentdesigner/planes/modules/airplane_fixed_explosive_charge_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_lc_additional_armament"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/lc_medium_cannon_turret.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_lc_main_armament"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/lc_heavy_naval_guns.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_lc_secondary_armament"
+		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/lc_medium_naval_guns.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_light_ship_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/engine_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_plane_special_module_air_air_radar"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_air_air_radar_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_plane_special_module_air_ground_radar"
+		texturefile = "gfx/interface/equipmentdesigner/planes/modules/airplane_air_ground_radar_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_plane_special_module_bomb_sights"
+		texturefile = "gfx/interface/equipmentdesigner/planes/modules/airplane_bomb_sights_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_plane_special_module_defense_turret_x2"
+		texturefile = "gfx/interface/equipmentdesigner/planes/modules/airplane_lmg_turret_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_plane_special_module_radio_navigation"
+		texturefile = "gfx/interface/equipmentdesigner/planes/modules/airplane_radio_navigation_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_airplane_launcher"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/airplane_launcher_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_anti_air"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/anti_air_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_carrier_armor"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/armor_thin_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_cruiser_armor"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/armor_thin_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_deck_space"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/deck_space_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_depth_charge"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/depth_charge_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_dp_secondaries"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/dp_secondary_battery_icn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_escort_deck_space"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/deck_space_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_extra_fuel_tank"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/fuel_tank_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_fire_control_system"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/fire_control_system_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_heavy_armor"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/armor_thick_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_heavy_battery"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/heavy_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_ice_carrier_armor"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/armor_thin_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_light_battery"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_light_battery_sub"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_light_medium_battery"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/medium_light_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_medium_battery"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/medium_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_mine_layer"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/minelaying_rails_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_mine_layer_sub"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/minelaying_tubes_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_mine_warfare"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/mine_warfare_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_nuclear_rocket"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_slbm_launcher.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_radar"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/radar_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_rocket"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_missile_launcher.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_seaplane_tender"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/seaplane_tender_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_secondaries"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/secondary_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_sonar"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sonar_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_sub_coating"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/submarine_anechoic_tile_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_sub_snorkel"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/submarine_snorkel_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_submarine_deck_space"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/deck_space_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_super_heavy_battery"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/heavy_battery_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_torpedo"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_torpedo_launcher_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_ship_torpedo_sub"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_torpedo_launcher_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_adapted_locomotion"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_adapted_limb_cluster_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_apex_locomotion"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_apex_locomotion_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_bolster_signal_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_bolster_signal_node_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_bolster_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_bolster_resonance_membrane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_bolster_strike_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_bolster_crushing_limbs.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_burrower_locomotion"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_burrower_tunneling_claws_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_burrower_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_burrower_shell_regrowth.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_burrower_strike_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_burrower_mandible_strike.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_colony_carrier_spawner_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_colony_spawner_node_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_colony_carrier_strike_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_colony_carrier_mandible_claws.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_draconite_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_draconite_saliva_jet.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_dreadnaut_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_dreadnaut_night_glands.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_dreadnaut_strike_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_dreadnaut_impact_organ.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_helicopter_engine"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_turboshaft_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_helo_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_helo_longbow_radar.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_helo_transport"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_helo_troop_bay.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_overlord_command_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_overlord_command_node_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_overlord_strike_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_overlord_crushing_organ.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_parasite_bomb_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_spore_bomb_sacs.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_parasite_brood_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_brood_bomb_sacs.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_parasite_carapace"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_carapace_plating_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_parasite_interceptor_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_wraith_nade_gland.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_parasite_support_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_parasite_support_node_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_pure_locomotion"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_pure_propulsion_mass_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_rotor_configuration"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_rotor_single.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_summoner_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_summoner_brood_satchel_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_summoner_strike_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_summoner_call_organ.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_warden_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_warden_siege_glands.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_warden_strike_organ"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_warden_impact_spike.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_wraith_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_wraith_phase_membrane.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_yelloweye_propulsion"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_yelloweye_propulsion_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_yelloweye_special"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_bogle_shimmer_hide.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_srp_yelloweye_wing"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_yelloweye_wing_membrane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_sub_ship_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/engine_icn.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_sub_ship_nuclear_engine"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_nuclear_engine.dds"
+	}
+	spriteType = {
+		name = "GFX_EMI_tank_stbn_main_armament"
+		texturefile = "gfx/interface/equipmentdesigner/srp/srp_mod_srp_tank_stbn_cannon.dds"
+	}
+}

@@ -1,0 +1,16 @@
+ideas = {
+
+	country = {
+
+		LD_cables_cut = {
+			picture = srp_severed
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.10
+				research_speed_factor = -0.04
+				consumer_goods_factor = 0.02
+			}
+		}
+	}
+}

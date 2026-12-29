@@ -26,6 +26,7 @@ LD_2024_tick = {
 					date < 2024.4.1
 					NOT = { has_country_flag = LD24_1_fired }
 					country_exists = SAC
+					SAC = { controls_state = 501 }
 				}
 				set_country_flag = LD24_1_fired
 				log = "LD24|ld24.1|[This.GetTag]|[GetDateText]"
@@ -89,6 +90,7 @@ LD_2024_tick = {
 					date > 2024.7.31
 					date < 2024.9.15
 					NOT = { has_country_flag = LD24_17_fired }
+					controls_state = 276
 					NOT = { has_war_with = KNX }
 				}
 				set_country_flag = LD24_17_fired
@@ -149,7 +151,7 @@ LD_2024_tick = {
 				date < 2024.5.1
 				NOT = { has_country_flag = LD24_5_fired }
 				is_ai = no
-				check_variable = { global.LD_hive_states > 0 }
+				LD_hive_near_home = yes
 				NOT = { is_full_parasite = yes }
 				NOT = { original_tag = KNX }
 			}
@@ -209,6 +211,13 @@ LD24_descent_sailings_month = {
 	if = {
 		limit = { has_country_flag = EFH_descent_carried }
 		if = {
+			limit = { NOT = { SAC = { controls_state = 501 } } }
+			clr_country_flag = EFH_descent_carried
+			set_country_flag = EFH_descent_frozen
+			if = { limit = { has_idea = LD24_descent_ships } remove_ideas = LD24_descent_ships }
+			log = "LD24|santos_fell|[GetDateText]"
+		}
+		else_if = {
 			limit = { check_variable = { num_equipment@convoy > 999 } }
 			add_equipment_to_stockpile = { type = convoy_1 amount = -350 }
 			add_manpower = 12000

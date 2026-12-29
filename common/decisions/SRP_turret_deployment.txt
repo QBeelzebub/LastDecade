@@ -1,4 +1,4 @@
-SRP_situation = {
+SRP_ground_containment = {
 	SRP_deploy_laser_turret = {
 		icon = GFX_decision_srp_turret
 
@@ -9,6 +9,10 @@ SRP_situation = {
 			highlight_states_trigger = {
 				is_controlled_by = ROOT
 				srp_laser_turret < 1
+				OR = {
+					check_variable = { iris_infestation_level > 0 }
+					any_neighbor_state = { LD_hive_controls = yes }
+				}
 			}
 		}
 
@@ -24,6 +28,10 @@ SRP_situation = {
 			FROM = {
 				is_controlled_by = ROOT
 				srp_laser_turret < 1
+				OR = {
+					check_variable = { iris_infestation_level > 0 }
+					any_neighbor_state = { LD_hive_controls = yes }
+				}
 			}
 		}
 

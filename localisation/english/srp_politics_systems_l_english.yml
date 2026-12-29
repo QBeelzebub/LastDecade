@@ -203,6 +203,12 @@
  SRP_threat_tokyo_lost: "Tokyo Lost"
  SRP_threat_newyork_lost: "New York Lost"
  SRP_threat_beijing_lost: "Beijing Lost"
+ SRP_threat_ground_1: "A Twentieth of the World Taken"
+ SRP_threat_ground_2: "A Tenth of the World Taken"
+ SRP_threat_ground_3: "A Fifth of the World Taken"
+ SRP_threat_ground_4: "A Third of the World Taken"
+ SRP_threat_ground_5: "Half of the World Taken"
+ SRP_threat_second_war: "The Second Atlantic War"
 
  srp_panic_tt_any: "Public Panic: [?ROOT.public_panic] / 1000"
  srp_panic_tt_100: "Public Panic: [?ROOT.public_panic] / 1000 (requires 100+)"
@@ -216,6 +222,10 @@
  srp_panic_uproot_tt: "Public Panic falls by 30, no lower than its floor of [?ROOT.public_panic_floor|0]."
  srp_panic_containment_tt: "Public Panic falls by 50, no lower than its floor of [?ROOT.public_panic_floor|0]."
 
+ LD_hive_years: "Years in the Dark"
+ LD_hive_years_desc: "Every winter the ones that were slow are eaten. What walks out in spring has been shot at before."
+ LD_swallowed_ground: "Swallowed Ground"
+ LD_swallowed_ground_desc: "The hive owns [?LD_swallowed_count|0] of our regions. The people who lived there sleep in school gyms, eat from the same stores as everybody else and ask when they can go home. Every region it keeps brings the day the government gives up closer."
  public_panic_modifier: "Public Panic"
  public_panic_modifier_desc: "A measure of how the civilian population is responding to the parasite crisis. Elevated panic reduces stability, political power generation, and war support as the scale of the threat becomes harder to suppress."
 
@@ -263,12 +273,15 @@
 
 
  EFH_declare_armageddon: "Declare Armageddon"
- EFH_declare_armageddon_desc: "The European Federation designates the parasite crisis an existential threat to humanity and declares a permanent state of emergency. Every federal institution answers to the war effort.\n\nRequires: public panic at 800 or above. At least 5 major world cities at 50% infestation or beyond."
+ EFH_declare_armageddon_desc: "The European Federation designates the parasite crisis an existential threat to humanity and declares a permanent state of emergency. Every federal institution answers to the war effort."
 
  EFH_armageddon_state: "Armageddon Declaration"
  EFH_armageddon_state_desc: "The European Federation has declared Armageddon. Every civilian and institutional priority comes second to the parasite response. The mobilisation bonuses are real, and running a permanent emergency state costs political power and stability every day."
 
- EFH_armageddon_cities_tt: "At least 5 major world cities are infested"
+ EFH_armageddon_cities_tt: "At least §Y12§! of these 24 cities are lost to the parasites (now: §Y[?global.LD_cities_lost|0]§!)\n[907.GetLDCityShade]Cairo§!, [558.GetLDCityShade]Lagos§!, [295.GetLDCityShade]Kinshasa§!, [547.GetLDCityShade]Nairobi§!, [461.GetLDCityShade]Casablanca§!, [291.GetLDCityShade]Baghdad§!, [266.GetLDCityShade]Tehran§!, [443.GetLDCityShade]Karachi§!, [439.GetLDCityShade]Delhi§!, [429.GetLDCityShade]Mumbai§!, [501.GetLDCityShade]São Paulo§!, [278.GetLDCityShade]Buenos Aires§!, [797.GetLDCityShade]Istanbul§!, [2.GetLDCityShade]Rome§!, [16.GetLDCityShade]Paris§!, [126.GetLDCityShade]London§!, [64.GetLDCityShade]Berlin§!, [219.GetLDCityShade]Moscow§!, [608.GetLDCityShade]Beijing§!, [613.GetLDCityShade]Shanghai§!, [282.GetLDCityShade]Tokyo§!, [285.GetLDCityShade]Sydney§!, [358.GetLDCityShade]New York§!, [277.GetLDCityShade]Mexico City§!"
+ EFH_armageddon_others_tt: "Every other country's public panic rises by §R75§!. The Iris hears about it too."
+ LD_city_shade_lost: "§R"
+ LD_city_shade_held: "§W"
  EFH_armageddon_irreversible_tt: "This declaration is §RPERMANENT§! and cannot be reversed. The European Federation will be locked into a permanent emergency state. Public panic will be §Rlocked at 1000§!.\n§9This will have dire consequences later on.§!"
 
 
@@ -300,124 +313,124 @@
 
 
 
- world.2.t: "Unusual Reports from Ile-de-France"
- world.2.d: "Metro infrastructure in multiple arrondissements has gone dark. Municipal maintenance teams sent to investigate have not returned. H&A Containment is reviewing satellite imagery. The readings are not consistent with known outbreak signatures."
- world.2.a: "Flag it. Send a team."
- world.2.b: "Growth proceeds."
+ world.2.t: "Metro Crews Missing in Paris"
+ world.2.d: "Parts of the Paris metro have lost power. The maintenance crews that went down to check haven't come back.\n\nH&A Containment is looking at satellite pictures. It doesn't look like any outbreak they've seen before."
+ world.2.a: "Send a team."
+ world.2.b: "We are growing."
 
- world.3.t: "Paris Containment Declared"
- world.3.d: "The French military has established a cordon at the city periphery. Civilian evacuation of central arrondissements is underway. H&A Containment reports that the growth is coherent and structured, anchored around a fixed source."
+ world.3.t: "The Army Closes Off Paris"
+ world.3.d: "The French army has closed the roads around Paris and is evacuating the centre.\n\nH&A Containment says everything growing in the city comes from one place under it."
  world.3.a: "Hold the perimeter."
- world.3.b: "The city is learning a new function."
+ world.3.b: "The city is almost ours."
 
- world.4.t: "Paris: No Response"
- world.4.d: "The last organised transmission from central Paris came from a field hospital in the 12th arrondissement. Aerial observation since then has recorded only canopy spread across the riverbanks and the upper floors of Haussmann buildings. The perimeter is still held. What it is containing is no longer a city."
- world.4.a: "The loss is recorded."
- world.4.b: "A deep site. It will hold long after the stone wears."
-
-
- world.5.t: "Anomalous Readings Along the Thames"
- world.5.d: "Environmental monitoring stations on the Thames embankment have returned unexplained biological readings for the third consecutive week. Underground infrastructure surveys in several districts have been suspended pending investigation. The reports have not yet reached public channels."
- world.5.a: "Send the containment unit."
- world.5.b: "The river is already working for us."
-
- world.6.t: "London Underground Sealed"
- world.6.d: "Transport for London has suspended service across eleven lines following the discovery of root growth in tunnel infrastructure. A military cordon is operational around central districts. H&A Containment reports the growth is following the Underground network outward from the centre."
- world.6.a: "The surface is still ours. Hold it."
- world.6.b: "Infrastructure follows the root. Efficient."
-
- world.7.t: "London: Signal Lost"
- world.7.d: "The BBC emergency broadcast relay ceased transmission at 03:22. A transmission from Westminster was received fourteen minutes later and has not been repeated. Signals Corps confirms that what remains of the city's communication network is routing somewhere."
- world.7.a: "Document everything received."
- world.7.b: "A relay node now. More efficient than the original."
+ world.4.t: "Paris Has Fallen"
+ world.4.d: "The last message from the centre of Paris came from a field hospital in the 12th arrondissement. Pictures from the air show both banks of the Seine overgrown up to the rooftops.\n\nThe army is still holding the roads around the city."
+ world.4.a: "We lost Paris."
+ world.4.b: "Paris is ours."
 
 
- world.8.t: "Seismic Anomaly Below Brandenburg"
- world.8.d: "The Federal Institute for Geosciences has flagged subsurface anomalies beneath the Tiergarten district and the Spree riverbed. The readings do not match geological records. Field assessment teams are being assembled. H&A Structural Division has been informed."
- world.8.a: "Get eyes underground."
- world.8.b: "Old foundations hold the spores well."
+ world.5.t: "Strange Readings Along the Thames"
+ world.5.d: "For three weeks, monitoring stations on the Thames have been picking up something alive under the embankment. Work in several tunnels has been stopped.\n\nThe public hasn't been told yet."
+ world.5.a: "Send a containment unit."
+ world.5.b: "The river carries us."
 
- world.9.t: "Berlin: Contamination Zone Established"
- world.9.d: "The German government has declared a biological contamination zone across central Berlin. The Reichstag is operating from an emergency facility. H&A Containment estimates the growth rate in Berlin's urban substrate is faster than any previously recorded European site."
- world.9.a: "The government must not collapse."
- world.9.b: "Industrial substrate gives much."
+ world.6.t: "The London Underground Is Closed"
+ world.6.d: "All eleven lines of the Underground are closed after roots were found in the tunnels. The army has blocked off the centre.\n\nH&A Containment says the parasites are using the tunnels to get out to the suburbs."
+ world.6.a: "Hold them underground."
+ world.6.b: "They dug the tunnels for us."
 
- world.10.t: "Berlin Designated Lost, Reichstag Relocates"
- world.10.d: "An emergency session of the Bundestag voted to formally designate central Berlin as a hazard zone beyond recovery threshold. Personnel have been evacuated. Canopy growth is visible from satellite imagery above the former governmental district. The Tiergarten is unrecognisable."
- world.10.a: "Keep the government running."
- world.10.b: "Let it grow."
-
-
- world.11.t: "Infrastructure Failures in Moscow's Outer Districts"
- world.11.d: "Russian state media has not acknowledged the reports. H&A intelligence has confirmed that maintenance crews sent to the Lyublino and Pechatniki districts have been unreachable for eleven days. Rail access to the outer ring road has been suspended. No reason was given."
- world.11.a: "The blackout is itself information."
- world.11.b: "Silence tells us more than the signal would."
-
- world.12.t: "Red Square Access Restricted"
- world.12.d: "Corroborated reports from Moscow indicate that Kremlin district access has been suspended for all non-essential personnel. Metro service is partially halted. H&A Containment's estimate, based on satellite thermal imagery, places the infestation depth at multiple city blocks. The Russian government has not confirmed."
- world.12.a: "Plan as if Moscow confirmed it."
- world.12.b: "The centre is always the last to admit it."
-
- world.13.t: "Moscow: Government Communications Offline"
- world.13.d: "H&A Intelligence received its last confirmed communication from a Russian government contact at 11:41. Subsequent signals have not been authenticated. Thermal satellite imagery of the central district shows heat signatures inconsistent with human infrastructure. Emergency broadcasts from eastern regions are advising inland movement."
- world.13.a: "We are watching an end."
- world.13.b: "The capital feeds the root structure well."
+ world.7.t: "London Has Fallen"
+ world.7.d: "The BBC's emergency broadcast stopped at 03:22. Fourteen minutes later there was one more transmission from Westminster, and nothing since.\n\nThe city's phone network is still switched on, and something is using it."
+ world.7.a: "Record everything it sends."
+ world.7.b: "We can hear further now."
 
 
- world.14.t: "Shinjuku District Readings Disputed"
- world.14.d: "The Tokyo Metropolitan Government has classified internal reports regarding biological anomalies in the Shinjuku and Shibuya ward perimeters. H&A's Tokyo monitoring team reports that foot traffic patterns changed three weeks before the classification order."
- world.14.a: "Press Tokyo for the reports."
- world.14.b: "Dense cities read cleanly from above."
+ world.8.t: "Something Is Moving Under Berlin"
+ world.8.d: "German geologists have picked up movement under the Tiergarten and the Spree. There is nothing on their maps that could cause it.\n\nThey are putting a team together to go down and look."
+ world.8.a: "Get them down there."
+ world.8.b: "They heard us."
 
- world.15.t: "Yamanote Line Suspended, Tokyo Wards Under Evacuation"
- world.15.d: "The Imperial Japanese Army has issued an evacuation order for eleven central Tokyo wards. The Yamanote Line loop has been suspended. Growth structures have been documented above ground in the Asakusa and Akihabara areas. H&A Containment has issued a Category Three regional alert."
- world.15.a: "Coordinate with the Imperial Army on population logistics."
- world.15.b: "Density accelerates the take."
+ world.9.t: "Central Berlin Evacuated"
+ world.9.d: "The German government has evacuated central Berlin, and the Bundestag has moved to an emergency site outside the city.\n\nH&A Containment says the parasites are spreading faster here than in any other European city so far."
+ world.9.a: "Keep the government safe."
+ world.9.b: "This is good ground."
 
- world.16.t: "Tokyo: Final Army Transmission"
- world.16.d: "The last authenticated communication from the Imperial Army's Tokyo Command came by radio relay from Shibuya at 08:15. The SkyTree broadcast relay has been offline for forty hours. Aerial observation shows canopy coverage above the former central wards. No communication has been received from north of Shinjuku."
- world.16.a: "We keep moving."
- world.16.b: "A node this size will anchor regional expansion for years."
-
-
- world.17.t: "CDC Preliminary Alert: New York"
- world.17.d: "The U.S. Centers for Disease Control has issued a restricted preliminary alert regarding biological anomalies in the Staten Island and Queens boroughs. The alert cites unexplained root-like growth in storm drain infrastructure. H&A received a copy through secondary channels."
- world.17.a: "Get ahead of this before the press does."
- world.17.b: "The harbour infrastructure is already useful to us."
-
- world.18.t: "Manhattan Access Restricted"
- world.18.d: "Bridge and tunnel access to Manhattan has been restricted to emergency vehicles. Below-ground assessments of the subway system have been suspended after multiple teams lost contact. H&A's northeastern logistics hub has been relocated to Philadelphia."
- world.18.a: "The city must not be written off."
- world.18.b: "The financial centre is no longer functioning as one."
-
- world.19.t: "New York: City Hall Dark"
- world.19.d: "The city government has stopped answering. Its last statement was released at 14:00 and asked for a coordinated federal response. Aerial observation of Manhattan shows growth extending above the roofline of buildings across the lower island. There is no further communication from within the cordon."
- world.19.a: "Then the response goes on without the city."
- world.19.b: "The infrastructure holds. The people were the variable."
+ world.10.t: "Berlin Has Fallen"
+ world.10.d: "The Bundestag has voted to give up central Berlin. The last soldiers left the government district this morning.\n\nThe growth above it can be seen from orbit."
+ world.10.a: "We lost Berlin."
+ world.10.b: "Berlin is ours."
 
 
- world.20.t: "Unusual Growth Near Northern Beijing"
- world.20.d: "Intelligence sources indicate that construction teams working in the northern district have encountered growth structures inconsistent with any known biological category. The Chinese government has placed a news blackout on the region. H&A has two assets in Beijing. One has not reported in nine days."
- world.20.a: "The other asset is more valuable now."
- world.20.b: "Northern approach vectors are always productive."
+ world.11.t: "Repair Crews Missing in Moscow"
+ world.11.d: "Nobody has heard from the repair crews in Lyublino and Pechatniki for eleven days. Trains to the outer districts have been cancelled without a reason.\n\nRussian television hasn't mentioned any of it."
+ world.11.a: "Find out what they're hiding."
+ world.11.b: "They are keeping quiet for us."
 
- world.21.t: "Forbidden City District Under Military Lockdown"
- world.21.d: "Satellite imagery has confirmed military vehicle concentrations around Zhongnanhai and the Forbidden City perimeter. Communications from the central government district are now routed exclusively through secured military channels. H&A Containment estimates the growth has reached the palace grounds."
- world.21.a: "Seal the district."
- world.21.b: "Old power centres absorb well. The roots remember the depth."
+ world.12.t: "The Kremlin Is Closed Off"
+ world.12.d: "Only essential staff are allowed near the Kremlin, and half of the Moscow metro is closed. Satellites show the parasites under several blocks of the centre.\n\nThe Russian government says it's a gas leak."
+ world.12.a: "That's no gas leak."
+ world.12.b: "We are under the walls."
 
- world.22.t: "Beijing Central District: Communications Terminated"
- world.22.d: "H&A has lost all contact with its remaining Beijing assets. Chinese state media has ceased broadcasting from the capital. Emergency government functions are being routed from Chongqing. Thermal imaging of the Zhongnanhai compound shows no heat signatures consistent with human activity."
- world.22.a: "The world is smaller tonight."
- world.22.b: "The eastern network begins here."
+ world.13.t: "Moscow Has Fallen"
+ world.13.d: "The last call from the Russian government came at 11:41. Somebody has been sending messages from its offices since then, and we don't know who.\n\nRadio stations further east are telling people to leave the cities."
+ world.13.a: "Don't answer them."
+ world.13.b: "Moscow is ours."
+
+
+ world.14.t: "Tokyo Classifies Reports From Shinjuku"
+ world.14.d: "Tokyo has classified its reports about something growing in Shinjuku and Shibuya.\n\nThe H&A team in the city says people started avoiding some of the streets there three weeks ago."
+ world.14.a: "Ask Tokyo for the reports."
+ world.14.b: "There are so many of them here."
+
+ world.15.t: "Eleven Tokyo Wards Evacuated"
+ world.15.d: "The Japanese army is evacuating eleven wards in the centre of Tokyo. The Yamanote Line has stopped running.\n\nThe parasites have come above ground in Asakusa and Akihabara."
+ world.15.a: "Help them get people out."
+ world.15.b: "They can't move everyone."
+
+ world.16.t: "Tokyo Has Fallen"
+ world.16.d: "The army's command in Tokyo sent its last message from Shibuya at 08:15. The Skytree has been off the air for almost two days.\n\nPlanes over the city report growth covering all of the central wards."
+ world.16.a: "We lost Tokyo."
+ world.16.b: "Tokyo is ours."
+
+
+ world.17.t: "CDC Warning for New York"
+ world.17.d: "The CDC has sent out a warning about roots growing in the storm drains of Staten Island and Queens. It went to hospitals and the police, and it isn't meant for the public."
+ world.17.a: "The press will have it by tonight."
+ world.17.b: "The harbour is a good place to start."
+
+ world.18.t: "Manhattan Closed Off"
+ world.18.d: "Only emergency vehicles are allowed across the bridges and tunnels to Manhattan. Several teams went into the subway and didn't come back, so nobody else is being sent down.\n\nH&A has moved its supply depot to Philadelphia."
+ world.18.a: "Don't give up on the city."
+ world.18.b: "It is an island. They can't leave."
+
+ world.19.t: "New York Has Fallen"
+ world.19.d: "City Hall asked Washington for help at 14:00 and hasn't answered since. In Lower Manhattan the growth is higher than the buildings.\n\nNobody inside the cordon is picking up."
+ world.19.a: "We lost New York."
+ world.19.b: "New York is ours."
+
+
+ world.20.t: "Construction Crews Find Growth in Beijing"
+ world.20.d: "Construction crews in the north of Beijing have dug into something that's growing. The Chinese government has banned all news from the district.\n\nH&A has two people in the city. One of them hasn't called in for nine days."
+ world.20.a: "Get the other one out."
+ world.20.b: "They dug down to us."
+
+ world.21.t: "The Forbidden City Under Lockdown"
+ world.21.d: "The Chinese army has surrounded the Forbidden City and the government district next to it. All calls out of there now go through the military.\n\nH&A Containment thinks the parasites are already under the palace."
+ world.21.a: "China won't admit it."
+ world.21.b: "We are under the palace."
+
+ world.22.t: "Beijing Has Fallen"
+ world.22.d: "Chinese state television has gone off the air in Beijing, and the government is working from Chongqing. H&A has lost contact with its last person in the city.\n\nSatellites don't see anyone moving in the government district."
+ world.22.a: "We lost Beijing."
+ world.22.b: "Beijing is ours."
 
  world.31.t: "Landfall in West Africa"
- world.31.d: "Something came down along the Gulf of Guinea coast, and the footage leaving the region does not agree with itself: growth where growth should not be, whole districts gone silent, roads closed by things the cameras never quite hold in frame. Foreign desks run the story below the fold. It is a long way away, and the object in the sky has used up the world's alarm for now. Governments issue statements of concern and schedule follow-up briefings. Somewhere else, it is somebody else's problem."
- world.31.a: "A tragedy, somewhere else."
- world.31.b: "It is not somewhere else."
+ world.31.d: "Something came down on the coast of the Gulf of Guinea. Videos from there show plants nobody recognises and empty streets, and several towns have stopped answering.\n\nMost newspapers put it on page six. Everyone is still looking at the object in the sky."
+ world.31.a: "That's a long way from here."
+ world.31.b: "That's right next to us."
  world.31.c: "Landfall."
  world.32.t: "The Coast Goes Quiet"
- world.32.d: "The reports from the Bight coast stopped contradicting each other three days ago, which is worse than when they disagreed. Seven states of coastline and interior have stopped answering. Reconnaissance flights bring back imagery of structured growth, green-lit and spreading, and columns of people walking out of it who do not all arrive. The capitals abroad have sent condolences and observers. Whatever this is, it begins here, and no one else is coming."
+ world.32.d: "Seven states on the Bight of Benin have stopped answering. Planes sent over them photographed something growing there that glows green, and large groups of people walking out of it. Not all of them make it.\n\nOther countries have sent observers. Nobody has sent troops."
  world.32.a: "Mobilise. Now."
  world.32.b: "Contain the panic first."
 
@@ -444,6 +457,7 @@
  ldnews.5.t: "The Tokyo Games Open"
  ldnews.5.d: "The Games of the XXXII Olympiad opened in Tokyo on schedule, in front of sixty-eight thousand people and a security cordon twice the size planned. The delegations from the Bight coast did not arrive, and their flags were carried in by volunteers from the host city. The organisers describe ticket sales as strong."
  ldnews.5.a: "Good for Tokyo."
+ ldnews.5.a_jap: "Welcome to Tokyo."
  ldnews.5.b: "Win the medal table."
  ldnews.5.c: "More noise."
  ldnews.6.t: "Eurovision Suspended"
@@ -566,10 +580,10 @@
  RULE_SRP_OCCUPATION_FLIP_FAST_DESC: "Ground is absorbed while it is still only lightly infested. A breakthrough becomes permanent almost as soon as it happens."
 
  RULE_SRP_CRISIS_LAYER: "Crisis Layer"
- RULE_SRP_CRISIS_LAYER_DESC: "Proto-Supreme sites and the directed spore burst. Sites still appear through the Iris's focuses, so this changes their severity and availability, not how often they are seeded."
- RULE_SRP_CRISIS_LAYER_OFF_DESC: "No Proto-Supreme sites form and the directed spore burst is unavailable. The slow infestation grind remains, but its sharpest crises do not."
- RULE_SRP_CRISIS_LAYER_NORMAL_DESC: "The intended setting. Proto-Supreme sites and spore bursts behave as designed."
- RULE_SRP_CRISIS_LAYER_INTENSE_DESC: "Spore bursts hit harder, each Proto-Supreme site darkens the sky twice as fast, and the bulbs are harder to destroy."
+ RULE_SRP_CRISIS_LAYER_DESC: "Proto-Supreme sites and the Directed Burst. Sites still appear through the Iris's focuses, so this changes their severity and availability, not how often they are seeded."
+ RULE_SRP_CRISIS_LAYER_OFF_DESC: "No Proto-Supreme sites form and the Directed Burst is unavailable. The slow infestation grind remains, but its sharpest crises do not."
+ RULE_SRP_CRISIS_LAYER_NORMAL_DESC: "The intended setting. Proto-Supreme sites and Directed Bursts behave as designed."
+ RULE_SRP_CRISIS_LAYER_INTENSE_DESC: "Directed Bursts hit harder, each Proto-Supreme site darkens the sky twice as fast, and the bulbs are harder to destroy."
 
  RULE_SRP_CONTAINMENT_EFFICIENCY: "Containment Efficiency"
  RULE_SRP_CONTAINMENT_EFFICIENCY_DESC: "How much ground humanity wins back per day of cleanup. Scales the suppression doctrine decay rates and the Containment Node bonus. Infestation Growth never touches decay, so this is the other half of that dial."
@@ -664,17 +678,17 @@
  SRP_escalation_brink_range: "The Brink"
 
  SRP_escalation_detente_idea: "Detente"
- SRP_escalation_detente_idea_desc: "Open channels with Washington keep the rivalry quiet. Resources that would feed a standoff are spent on the real war instead."
+ SRP_escalation_detente_idea_desc: "Open channels with Washington keep the rivalry quiet, and the money it would cost goes elsewhere."
  SRP_escalation_entente_idea: "Entente"
- SRP_escalation_entente_idea_desc: "Working cooperation with the United States holds. Both governments concentrate on the parasite emergency rather than on each other. While the parasites are active and the rivalry stays this cool, the two powers may sit in the same alliance."
+ SRP_escalation_entente_idea_desc: "Working cooperation with the United States holds. While the rivalry stays this cool, the two powers could even sit in the same alliance, if something worse than each other came along."
  SRP_escalation_standoff_idea: "Wary Coexistence"
  SRP_escalation_standoff_idea_desc: "No crisis and no agreement. Both governments budget for the other, maintain the postings, and read each other's exercises closely. The arrangement costs a little and settles nothing."
  SRP_escalation_rivalry_idea: "Renewed Rivalry"
- SRP_escalation_rivalry_idea_desc: "The old hostility has resurfaced. Posturing on both sides draws attention away from the containment effort."
+ SRP_escalation_rivalry_idea_desc: "The old hostility has resurfaced, and any month can bring an incident at sea or in the air. The second Canadian summit still ends in a cold peace at this level, but not forever."
  SRP_escalation_coldwar_idea: "Cold War Footing"
- SRP_escalation_coldwar_idea_desc: "Proxy pressure, embargo and counter-intelligence consume industry and patience. The standoff is expensive long before it turns to shooting."
+ SRP_escalation_coldwar_idea_desc: "Proxy pressure, embargo and counter-intelligence consume industry and patience. If the second Canadian summit meets at this level, it ends in war."
  SRP_escalation_brink_idea: "On the Brink"
- SRP_escalation_brink_idea_desc: "One incident away from open war. Mobilisation, fear and propaganda run hot, and the parasite front pays the price."
+ SRP_escalation_brink_idea_desc: "Mobilisation, fear and propaganda run hot. If the second Canadian summit meets at this level, it ends in a nuclear war."
 
 
  SRP_diplomatic_outreach: "Quiet Diplomacy"
@@ -685,24 +699,24 @@
  SRP_economic_pressure_desc: "Squeeze the rival's markets and supply lines. Inflicts a lasting economic penalty on them and drives the standoff sharply toward confrontation."
 
  srp_flashpoint.1.t: "Intercept Over the North Atlantic"
- srp_flashpoint.1.d: "An American interceptor pair closed to within thirty metres of a Federation maritime patrol aircraft over the North Atlantic and held position there for eleven minutes. The patrol crew's recording is clear, time-stamped, and already on the desk of every relevant ministry. Washington has said nothing."
+ srp_flashpoint.1.d: "Two American fighters flew thirty metres away from one of our patrol planes over the North Atlantic, for eleven minutes. Our crew filmed all of it. The Americans haven't said a word."
  srp_flashpoint.1.a: "Protest through the attache channel."
  srp_flashpoint.1.b: "Release the recording to the press."
  srp_flashpoint.1.c: "Escorts hold course next time."
 
  srp_flashpoint.2.t: "Freighters Held in American Ports"
- srp_flashpoint.2.d: "United States customs authorities have impounded three Federation-flagged freighters over sanctions paperwork that was, by every prior reading, in order. The cargo is industrial and the legal case is thin. The signal is not subtle."
+ srp_flashpoint.2.d: "American customs are holding three of our freighters because of their paperwork. The paperwork is the same as always."
  srp_flashpoint.2.a: "Negotiate the release quietly."
- srp_flashpoint.2.b: "Begin reciprocal inspections of American shipping."
+ srp_flashpoint.2.b: "Inspect American ships too."
 
  srp_flashpoint.3.t: "Contact in the Exercise Area"
- srp_flashpoint.3.d: "A Federation submarine has been tracked inside the boundary of an active United States Navy exercise area for six hours. It is not hiding particularly well, which the analysts read as the point. The carrier group commander is requesting instructions."
+ srp_flashpoint.3.d: "A European submarine has been sitting in the middle of our naval exercise for six hours. It isn't even hiding. The admiral wants to know what to do."
  srp_flashpoint.3.a: "Shadow it and log everything."
  srp_flashpoint.3.b: "Force it to the surface."
  srp_flashpoint.3.c: "Lodge a public protest."
 
  srp_flashpoint.4.t: "Expulsions from Federation Capitals"
- srp_flashpoint.4.d: "The European Federation has expelled four American military attaches over what its interior ministry calls collection activity incompatible with diplomatic status. The four are already in the air. State and Defense disagree, as usual, about whether the charge was accurate. It was."
+ srp_flashpoint.4.d: "The Europeans have sent four of our military attachés home. They say they were spying. They were."
  srp_flashpoint.4.a: "Reciprocate in kind."
  srp_flashpoint.4.b: "Let it pass."
  srp_flashpoint.4.c: "Expel twice as many."
@@ -710,16 +724,16 @@
  SRP_goal_ep_anti_parasite_front: "Open the Anti-Parasite Front"
  SRP_goal_ep_anti_parasite_front_desc: "The European Pact takes the field against the Hive. Federal forces, and those of its partners, commit to the war the rest of the world is still pretending to ignore."
  SRP_goal_ep_war_industry: "Continental War Industry"
- SRP_goal_ep_war_industry_desc: "Convert the Federation's factories to a war footing."
+ SRP_goal_ep_war_industry_desc: "Run eight hundred factories for the war."
  SRP_goal_ep_outlast_america: "Outlast the United States"
  SRP_goal_ep_outlast_america_desc: "The old rival will exhaust itself on its own ambitions. The Pact need only still be standing when it does."
 
  SRP_goal_wa_hemisphere: "Reassert the Hemisphere"
  SRP_goal_wa_hemisphere_desc: "From the Arctic to the Horn, the Americas answer to Washington. No European foothold will be tolerated in the New World."
  SRP_goal_wa_arsenal: "Arsenal of the Hemisphere"
- SRP_goal_wa_arsenal_desc: "American industry, mobilized. Enough steel and shells to arm the Western Alliance twice over."
+ SRP_goal_wa_arsenal_desc: "Run seven hundred factories, enough to arm the whole Western Alliance."
  SRP_goal_wa_break_efh: "Break the European Federation"
- SRP_goal_wa_break_efh_desc: "Forget the parasites. The Federation is what stands in the way. Break it and the century is American again."
+ SRP_goal_wa_break_efh_desc: "The Federation is what stands in the way. Break it and the century is American again."
 
  SRP_goal_ph_proliferate: "Proliferate"
  SRP_goal_ph_proliferate_desc: "The presence becomes endemic. What was anomaly is now ecology."
@@ -809,7 +823,7 @@
 
  srp_consortium.12.t: "Consortium Breakthrough: Fusion Drive Technology"
  srp_consortium.12.d: "A Consortium member has successfully developed a viable carrier fusion drive. The magnetic confinement specifications have been shared, giving our naval engineers a significant research advantage."
- srp_consortium.12.a: "Remarkable. Our engineers will begin at once."
+ srp_consortium.12.a: "Our engineers will begin at once."
 
  srp_consortium.13.t: "Consortium Breakthrough: SF6 Jet Engine"
  srp_consortium.13.d: "A Consortium member has cracked SF6 combustion cycle engine design. Flight test data and thrust specifications have been distributed, accelerating our own aerospace research."
@@ -817,7 +831,7 @@
 
  srp_consortium.14.t: "Consortium Breakthrough: Parasite Weak-Point Analysis"
  srp_consortium.14.d: "A Consortium member has completed the parasite weak-point targeting algorithm. Combat data on parasite physiology and where the membrane gives has been shared across all members."
- srp_consortium.14.a: "Distribute the findings to our armoured divisions."
+ srp_consortium.14.a: "Give the findings to our tank divisions."
 
  srp_consortium.15.t: "Consortium Breakthrough: Onboard Fuel Synthesis"
  srp_consortium.15.d: "A Consortium member has developed carrier-based electrolytic fuel synthesis. The design specifications have been shared, giving our naval engineers a foundation to build from."
@@ -848,9 +862,21 @@
  LD_PARASITE_DIPLO_BLOCKED_TT: "Parasite entities do not engage in agreements with human nations."
  LD_PARASITE_FACTION_BLOCKED_TT: "Parasite entities cannot participate in human military alliances."
  LD_EFH_USA_FACTION_BLOCKED_TT: "Deep strategic rivalries prevent these blocs from entering the same alliance."
+ LD_RSF_USA_FACTION_BLOCKED_TT: "Russia and the United States don't trust each other enough for an alliance."
  LD_EFH_USA_GUARANTEE_BLOCKED_TT: "The European Federation and the United States do not extend security guarantees to each other."
  LD_parasite_isolation: "Parasite Isolation"
  LD_efh_usa_friction: "Ongoing kaltkrieg"
+ LD_trade_china_europe: "Trade between Europe and China"
+ LD_trade_pacific: "Trade across the Pacific"
+ LD_fehlinger_maps: "Fehlinger-Jahn's maps of Russia"
+ LD_trade_russia_europe: "Little trade with Russia"
+ LD_trade_japan_europe: "Japan trades with America first"
+ LD_atlantic_trade_entente: "Atlantic trade: $SRP_escalation_entente_idea$"
+ LD_atlantic_trade_detente: "Atlantic trade: $SRP_escalation_detente_idea$"
+ LD_atlantic_trade_standoff: "Atlantic trade: $SRP_escalation_standoff_idea$"
+ LD_atlantic_trade_rivalry: "Atlantic trade: $SRP_escalation_rivalry_idea$"
+ LD_atlantic_trade_coldwar: "Atlantic trade: $SRP_escalation_coldwar_idea$"
+ LD_atlantic_trade_brink: "Atlantic trade: $SRP_escalation_brink_idea$"
  LD_rsf_hostile_to_efh: "Geopolitical Tension"
  LD_rsf_hostile_to_chn: "Eastern Rivalry"
  LD_knx_efh_channel: "Back Channel"
@@ -893,7 +919,7 @@
  generic_sentinel_t3_desc: "Sentinel Arms incorporates feedback from active combat zones into its production line. The result is a weapons family that performs consistently under the worst possible conditions."
 
  generic_sentinel_t4a: "Penetrator Lots"
- generic_sentinel_t4a_desc: "Sentinel Arms sets aside a ball lot with hardened cores for units that meet parasites. The lot is labelled and issued in separate crates."
+ generic_sentinel_t4a_desc: "Sentinel Arms sets aside a lot with hardened cores. It's labelled and comes in separate crates."
 
  generic_sentinel_t4b: "Bulk Procurement"
  generic_sentinel_t4b_desc: "Orders are pooled across ministries into one annual contract. The unit price falls and the rejection rate with it."

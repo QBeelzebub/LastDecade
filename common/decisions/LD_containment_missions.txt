@@ -12,7 +12,7 @@ SRP_situation = {
 		}
 
 		available = {
-			check_variable = { LD_contested_states < 2 }
+			custom_trigger_tooltip = { tooltip = LD_tt_contested_2 check_variable = { LD_contested_states < 2 } }
 		}
 
 		visible = {

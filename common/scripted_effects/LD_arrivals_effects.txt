@@ -15,6 +15,8 @@ LDA_arrivals_efh_tick = {
 			date < 2024.6.1
 			has_global_flag = LDA_register_sent
 			check_variable = { global.LDA_arrivals_m > 0.4 }
+			controls_state = 21
+			controls_state = 117
 		}
 		set_country_flag = LDA_arr_1_fired
 		log = "LDASIA|ldarr.1|[This.GetTag]|[GetDateText]"
@@ -39,7 +41,7 @@ LDA_arrivals_efh_tick = {
 			NOT = { has_country_flag = LDA_arr_11_fired }
 			date > 2021.6.1
 			date < 2023.1.1
-			335 = { controller = { is_full_parasite = yes } }
+			335 = { LD_hive_controls = yes }
 			country_exists = CHN
 			NOT = { has_war_with = CHN }
 		}
@@ -55,7 +57,7 @@ LDA_arrivals_usa_tick = {
 			NOT = { has_country_flag = LDA_arr_21_fired }
 			date > 2021.6.1
 			date < 2023.1.1
-			335 = { controller = { is_full_parasite = yes } }
+			335 = { LD_hive_controls = yes }
 			country_exists = CHN
 			NOT = { has_war_with = CHN }
 		}

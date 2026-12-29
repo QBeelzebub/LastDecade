@@ -10,8 +10,13 @@ EFH_rheinmetall_land_mio = {
 
 	initial_trait = {
 		name = EFH_rheinmetall_land_initial
+		equipment_bonus = {
+			hard_attack = 0.12
+			breakthrough = 0.1
+			armor_value = 0.08
+		}
 		production_bonus = {
-			production_cost_factor = -0.03
+			production_cost_factor = 0.3
 		}
 	}
 
@@ -205,8 +210,13 @@ EFH_knds_land_mio = {
 
 	initial_trait = {
 		name = EFH_knds_land_initial
+		equipment_bonus = {
+			maximum_speed = 0.08
+			armor_value = -0.12
+			hard_attack = -0.05
+		}
 		production_bonus = {
-			production_cost_factor = -0.03
+			production_cost_factor = -0.22
 		}
 	}
 
@@ -398,7 +408,12 @@ EFH_tkms_naval_mio = {
 	initial_trait = {
 		name = EFH_tkms_naval_initial
 		equipment_bonus = {
-			reliability = 0.03
+			torpedo_attack = 0.15
+			sub_visibility = -0.1
+			anti_air_attack = -0.1
+		}
+		production_bonus = {
+			production_cost_factor = 0.2
 		}
 	}
 
@@ -586,7 +601,12 @@ EFH_naval_group_mio = {
 	initial_trait = {
 		name = EFH_naval_group_initial
 		equipment_bonus = {
-			reliability = 0.03
+			naval_speed = 0.05
+			max_strength = -0.12
+			reliability = -0.03
+		}
+		production_bonus = {
+			production_cost_factor = -0.2
 		}
 	}
 
@@ -773,8 +793,12 @@ EFH_airbus_aerospace_mio = {
 	initial_trait = {
 		name = EFH_airbus_aero_initial
 		equipment_bonus = {
-			build_cost_ic = -0.03
-			reliability = 0.03
+			air_range = 0.15
+			reliability = 0.08
+			air_agility = -0.12
+		}
+		production_bonus = {
+			production_cost_factor = -0.12
 		}
 	}
 
@@ -971,8 +995,14 @@ EFH_diehl_ordnance_mio = {
 
 	initial_trait = {
 		name = EFH_diehl_ord_initial
+		equipment_bonus = {
+			soft_attack = -0.1
+			hard_attack = -0.12
+			reliability = -0.05
+		}
 		production_bonus = {
-			production_cost_factor = -0.03
+			production_cost_factor = -0.3
+			production_efficiency_gain_factor = 0.05
 		}
 	}
 
@@ -1144,8 +1174,13 @@ EFH_mbda_ordnance_mio = {
 
 	initial_trait = {
 		name = EFH_mbda_ord_initial
+		equipment_bonus = {
+			hard_attack = 0.15
+			ap_attack = 0.12
+			soft_attack = 0.1
+		}
 		production_bonus = {
-			production_cost_factor = -0.03
+			production_cost_factor = 0.35
 		}
 	}
 
@@ -1320,8 +1355,13 @@ EFH_thales_ordnance_mio = {
 
 	initial_trait = {
 		name = EFH_thales_ord_initial
+		equipment_bonus = {
+			reliability = 0.12
+			defense = 0.12
+			soft_attack = -0.06
+		}
 		production_bonus = {
-			production_cost_factor = -0.03
+			production_cost_factor = 0.05
 		}
 	}
 
@@ -1493,8 +1533,13 @@ EFH_leonardo_logistics_mio = {
 
 	initial_trait = {
 		name = EFH_leonardo_log_initial
+		equipment_bonus = {
+			maximum_speed = 0.1
+			reliability = -0.15
+			defense = -0.05
+		}
 		production_bonus = {
-			production_efficiency_gain_factor = 0.05
+			production_cost_factor = -0.25
 		}
 	}
 
@@ -1662,8 +1707,13 @@ EFH_saab_aerospace_mio = {
 	initial_trait = {
 		name = EFH_saab_aero_initial
 		equipment_bonus = {
-			build_cost_ic = -0.03
-			reliability = 0.03
+			air_agility = 0.15
+			reliability = 0.05
+			air_defence = -0.12
+			air_range = -0.05
+		}
+		production_bonus = {
+			production_cost_factor = -0.08
 		}
 	}
 
@@ -1853,8 +1903,13 @@ EFH_heckler_koch_infantry_mio = {
 	initial_trait = {
 		name = EFH_hk_initial
 		equipment_bonus = {
-			build_cost_ic = -0.03
-			reliability = 0.03
+			soft_attack = 0.15
+			defense = 0.12
+			breakthrough = 0.1
+			reliability = 0.1
+		}
+		production_bonus = {
+			production_cost_factor = 0.4
 		}
 	}
 

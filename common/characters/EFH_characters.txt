@@ -6,22 +6,19 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_04" }
-			army = { small = "GFX_idea_europe_generic_operative_female_22" }
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = EFH_ashley_woods
-			allowed = { original_tag = EFH }
-			traits = { EFH_ha_controversial_researcher }
-			cost = 150
-			ai_will_do = { base = 0 }
+			army = { small = "GFX_idea_generic_political_advisor_female_europe" }
 		}
 		advisor = {
 			slot = srp_hab_director
 			idea_token = EFH_ashley_woods_hab
 			allowed = { original_tag = EFH }
-			available = { srp_cab_avail_EFH_ashley_woods_hab = yes }
-			traits = { EFH_ha_controversial_researcher }
+			available = {
+				OR = {
+					srp_cab_avail_EFH_ashley_woods_hab = yes
+					has_country_flag = EFH_hyperbiology_founded
+				}
+			}
+			traits = { EFH_ha_first_employee }
 			cost = 100
 			ai_will_do = { base = 0 }
 			on_add = { owner = { srp_cab_seated_EFH_ashley_woods_hab = yes } }
@@ -36,13 +33,20 @@ characters = {
 			army = { small = GFX_idea_europe_generic_3 }
 		}
 		advisor = {
-			slot = political_advisor
-			idea_token = EFH_reinhard_voss
+			slot = srp_hab_staff
+			idea_token = EFH_reinhard_voss_hab
 			allowed = { original_tag = EFH }
-			available = { has_country_flag = EFH_directorate_formed }
+			available = {
+				OR = {
+					srp_cab_avail_EFH_reinhard_voss_hab = yes
+					has_country_flag = EFH_directorate_formed
+				}
+			}
 			traits = { EFH_ha_institutional_shield }
-			cost = 150
+			cost = 100
 			ai_will_do = { base = 0 }
+			on_add = { owner = { srp_cab_seated_EFH_reinhard_voss_hab = yes } }
+			on_remove = { owner = { srp_cab_unseated_EFH_reinhard_voss_hab = yes } }
 		}
 	}
 
@@ -50,7 +54,7 @@ characters = {
 		name = "Henrik Jørgensen"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_1 }
-			army = { small = GFX_idea_europe_generic_1 }
+			army = { small = GFX_idea_GER_generic_1 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -66,7 +70,7 @@ characters = {
 		name = "Guy Verhofstadt"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_2 }
-			army = { small = GFX_idea_europe_generic_2 }
+			army = { small = GFX_idea_generic_communist_revolutionary_commonwealth_2d }
 		}
 		advisor = {
 			slot = political_advisor
@@ -83,7 +87,7 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_05" }
-			army = { small = "GFX_idea_europe_generic_operative_female_3" }
+			army = { small = "GFX_idea_LD_woman_europe_3" }
 		}
 		advisor = {
 			slot = political_advisor
@@ -100,7 +104,7 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_01" }
-			army = { small = "GFX_idea_europe_generic_operative_female_7" }
+			army = { small = "GFX_idea_LD_woman_europe_7" }
 		}
 		advisor = {
 			slot = political_advisor
@@ -116,7 +120,7 @@ characters = {
 		name = "Charles Michel"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_3 }
-			army = { small = GFX_idea_europe_generic_3 }
+			army = { small = GFX_idea_europe_generic_5 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -133,7 +137,7 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_10" }
-			army = { small = "GFX_idea_europe_generic_operative_female_10" }
+			army = { small = "GFX_idea_LD_woman_europe_10" }
 		}
 		advisor = {
 			slot = political_advisor
@@ -149,7 +153,7 @@ characters = {
 		name = "Thierry Breton"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_1 }
-			army = { small = GFX_idea_europe_generic_4 }
+			army = { small = GFX_idea_generic_political_advisor_europe_4 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -165,7 +169,7 @@ characters = {
 		name = "Daniel Freund"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_2 }
-			army = { small = GFX_idea_europe_generic_5 }
+			army = { small = GFX_idea_SOV_generic_1 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -199,7 +203,7 @@ characters = {
 		name = "Josep Borrell"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_1 }
-			army = { small = GFX_idea_europe_generic_land_2 }
+			army = { small = GFX_idea_generic_fascist_demagogue_commonwealth_2d }
 		}
 		advisor = {
 			slot = theorist
@@ -217,7 +221,7 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_03" }
-			army = { small = "GFX_idea_europe_generic_operative_female_17" }
+			army = { small = "GFX_idea_LD_woman_europe_17" }
 		}
 		advisor = {
 			slot = theorist
@@ -404,7 +408,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "GFX_portrait_generic_europe_female_13"
-				small = "GFX_idea_europe_generic_operative_female_11"
+				small = "GFX_idea_LD_woman_europe_11"
 			}
 		}
 		advisor = {
@@ -443,7 +447,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "GFX_portrait_generic_europe_female_07"
-				small = "GFX_idea_europe_generic_operative_female_25"
+				small = "GFX_idea_LD_woman_europe_25"
 			}
 		}
 		advisor = {
@@ -552,7 +556,7 @@ characters = {
 		portraits = {
 			army = {
 				large = GFX_Portrait_Europe_Generic_land_2
-				small = GFX_idea_europe_generic_land_2
+				small = GFX_idea_generic_army_europe_4
 			}
 		}
 		advisor = {
@@ -570,7 +574,7 @@ characters = {
 		name = "Christian Drosten"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_2 }
-			army = { small = GFX_idea_europe_generic_2 }
+			army = { small = GFX_idea_FRA_generic_1 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -588,7 +592,7 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_12" }
-			army = { small = "GFX_idea_europe_generic_operative_female_4" }
+			army = { small = "GFX_idea_LD_woman_europe_4" }
 		}
 		advisor = {
 			slot = political_advisor
@@ -606,7 +610,7 @@ characters = {
 		name = "Mark Rutte"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_1 }
-			army = { small = GFX_idea_europe_generic_4 }
+			army = { small = GFX_idea_ITA_generic_1 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -624,7 +628,7 @@ characters = {
 		name = "Olaf Scholz"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_1 }
-			army = { small = GFX_idea_europe_generic_1 }
+			army = { small = GFX_idea_ENG_generic_1 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -643,7 +647,7 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_14" }
-			army = { small = "GFX_idea_europe_generic_operative_female_16" }
+			army = { small = "GFX_idea_LD_woman_europe_16" }
 		}
 		advisor = {
 			slot = political_advisor
@@ -660,7 +664,7 @@ characters = {
 		name = "Boris Johnson"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_3 }
-			army = { small = GFX_idea_europe_generic_5 }
+			army = { small = GFX_idea_generic_army_europe_6 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -679,22 +683,6 @@ characters = {
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_2 }
 			army = { small = GFX_idea_europe_generic_6 }
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = EFH_matthias_kroger
-			allowed = { original_tag = EFH }
-			visible = {
-				any_military_industrial_organization = {
-					has_mio_trait = EFH_ha_hyper_t3a
-				}
-			}
-			traits = { EFH_ha_liaison }
-			cost = 150
-			ai_will_do = { base = 2 }
-			on_add = {
-				owner = { EFH_bop_low_ha_effect = yes }
-			}
 		}
 		advisor = {
 			slot = srp_hab_staff
@@ -734,7 +722,7 @@ characters = {
 		portraits = {
 			army = {
 				large = GFX_Portrait_Europe_Generic_land_4
-				small = GFX_idea_europe_generic_land_4
+				small = GFX_idea_generic_army_europe_4
 			}
 		}
 		advisor = {
@@ -753,7 +741,7 @@ characters = {
 		portraits = {
 			army = {
 				large = GFX_Portrait_Europe_Generic_navy_2
-				small = GFX_idea_europe_generic_navy_2
+				small = GFX_idea_generic_navy_fleet_log_commonwealth_2d
 			}
 		}
 		advisor = {
@@ -793,7 +781,7 @@ characters = {
 		gender = female
 		portraits = {
 			civilian = { large = "GFX_portrait_generic_europe_female_08" }
-			army = { small = "GFX_idea_europe_generic_operative_female_23" }
+			army = { small = "GFX_idea_LD_woman_europe_23" }
 		}
 		advisor = {
 			slot = political_advisor
@@ -827,7 +815,7 @@ characters = {
 		name = "Larry"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_3 }
-			army = { small = GFX_idea_europe_generic_6 }
+			army = { small = GFX_idea_europe_generic_land_5 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -863,7 +851,7 @@ characters = {
 		name = "Palmerston"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_2 }
-			army = { small = GFX_idea_europe_generic_5 }
+			army = { small = GFX_idea_generic_navy_anti_submarine_commonwealth_2d }
 		}
 		advisor = {
 			slot = political_advisor
@@ -898,7 +886,7 @@ characters = {
 		name = "Emmanuel Macron"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_1 }
-			army = { small = GFX_idea_europe_generic_2 }
+			army = { small = GFX_idea_generic_air_europe_3 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -916,7 +904,7 @@ characters = {
 		name = "Karl Lauterbach"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_2 }
-			army = { small = GFX_idea_europe_generic_3 }
+			army = { small = GFX_idea_generic_democratic_reformer_commonwealth_2d }
 		}
 		advisor = {
 			slot = political_advisor
@@ -959,7 +947,7 @@ characters = {
 		name = "Jeremy Clarkson"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_1 }
-			army = { small = GFX_idea_europe_generic_6 }
+			army = { small = GFX_idea_generic_army_europe_5 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -996,7 +984,7 @@ characters = {
 		name = "Gunther Fehlinger-Jahn"
 		portraits = {
 			civilian = { large = GFX_Portrait_Europe_Generic_3 }
-			army = { small = GFX_idea_europe_generic_5 }
+			army = { small = GFX_idea_USA_generic_1 }
 		}
 		advisor = {
 			slot = political_advisor
@@ -1005,7 +993,19 @@ characters = {
 			traits = { EFH_dissolve_russia }
 			cost = 100
 			ai_will_do = { base = 1 }
-			on_remove = { ROOT = { set_country_flag = EFH_larry_saw_politician_go } }
+			on_add = {
+				if = {
+					limit = { country_exists = RSF }
+					RSF = { add_opinion_modifier = { target = EFH modifier = LD_fehlinger_maps } }
+				}
+			}
+			on_remove = {
+				if = {
+					limit = { country_exists = RSF }
+					RSF = { remove_opinion_modifier = { target = EFH modifier = LD_fehlinger_maps } }
+				}
+				ROOT = { set_country_flag = EFH_larry_saw_politician_go }
+			}
 		}
 	}
 }

@@ -1,0 +1,19 @@
+LD_iron_road = {
+	icon = GFX_decision_category_srp_warplan
+	priority = 300
+	visible_when_empty = yes
+
+	allowed = { OR = { original_tag = EFH original_tag = IRS } }
+
+	visible = { EFH = { OR = { has_country_flag = LDI_clearing has_country_flag = LDI_on_the_way } } }
+}
+
+LD_hiroshima = {
+	icon = GFX_decision_category_srp_warplan
+	priority = 301
+	visible_when_empty = yes
+
+	allowed = { OR = { original_tag = EFH original_tag = IRS } }
+
+	visible = { has_global_flag = LDH_digging }
+}

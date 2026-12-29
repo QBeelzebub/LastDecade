@@ -4,7 +4,7 @@ RSF_emergency_decrees = {
 	RSF_emergency_industrial_push = {
 		icon = GFX_decision_srp_command
 		available = {
-			has_country_flag = RSF_emergency_decrees_unlocked
+			hidden_trigger = { has_country_flag = RSF_emergency_decrees_unlocked }
 		}
 		visible = {
 			has_country_flag = RSF_emergency_decrees_unlocked
@@ -23,7 +23,7 @@ RSF_emergency_decrees = {
 	RSF_emergency_conscription_decree = {
 		icon = GFX_decision_srp_volunteer
 		available = {
-			has_country_flag = RSF_emergency_decrees_unlocked
+			hidden_trigger = { has_country_flag = RSF_emergency_decrees_unlocked }
 		}
 		visible = {
 			has_country_flag = RSF_emergency_decrees_unlocked
@@ -64,7 +64,7 @@ RSF_military_ops = {
 		}
 
 		available = {
-			has_country_flag = RSF_eastern_deployed
+			hidden_trigger = { has_country_flag = RSF_eastern_deployed }
 			FROM = { is_controlled_by = ROOT }
 		}
 		visible = {

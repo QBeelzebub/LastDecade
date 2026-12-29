@@ -1,0 +1,67 @@
+LD_atlantic_truce = {
+	if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|suspension" }
+	white_peace = EFH
+	set_global_flag = LD_first_atlantic_war_ended
+	remove_ideas = LD_first_war_mobilisation
+	add_named_threat = { threat = -8 name = SRP_threat_armed_truce }
+	add_ideas = LD_armed_truce
+	EFH = {
+		LD_war_first_end = yes
+		LD_atlantic_war_spirits_end = yes
+		add_ideas = LD_armed_truce
+		clr_country_flag = LD_atlantic_war_1_active
+		if = {
+			limit = { has_country_flag = EFH_panama_resistance_active }
+			add_ideas = EFH_panama_access
+		}
+	}
+	news_event = { id = ldwar.22 days = 1 }
+}
+
+LD_second_atlantic_truce = {
+	if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|second_truce" }
+	every_enemy_country = {
+		limit = {
+			is_in_faction_with = EFH
+			NOT = { tag = EFH }
+			NOT = { tag = KNX }
+		}
+		white_peace = USA
+	}
+	EFH = {
+		every_enemy_country = {
+			limit = {
+				is_in_faction_with = USA
+				NOT = { tag = USA }
+			}
+			white_peace = EFH
+		}
+	}
+	white_peace = EFH
+	clr_global_flag = LD_second_atlantic_war_open
+	clr_global_flag = LD_truce_canal_ceded
+	remove_ideas = LD_second_war_mobilisation
+	add_named_threat = { threat = -8 name = SRP_threat_armed_truce }
+	if = { limit = { NOT = { has_idea = LD_armed_truce } } add_ideas = LD_armed_truce }
+	EFH = {
+		if = { limit = { has_idea = LD_joint_offensive } remove_ideas = LD_joint_offensive }
+		if = { limit = { has_idea = LD_federation_air_offensive } remove_ideas = LD_federation_air_offensive }
+		if = { limit = { NOT = { has_idea = LD_armed_truce } } add_ideas = LD_armed_truce }
+		LD_atlantic_war_spirits_end = yes
+		add_war_support = -0.05
+	}
+	if = {
+		limit = { country_exists = KNX KNX = { has_idea = LD_joint_offensive } }
+		KNX = { remove_ideas = LD_joint_offensive }
+	}
+	news_event = { id = ldwar.22 days = 1 }
+}
+
+LD_atlantic_war_spirits_end = {
+	if = { limit = { has_idea = EFH_nuclear_war_blowback } remove_ideas = EFH_nuclear_war_blowback }
+	if = { limit = { has_idea = EFH_nuclear_war_rally } remove_ideas = EFH_nuclear_war_rally }
+	if = {
+		limit = { country_exists = USA USA = { has_idea = USA_nuclear_war_shock } }
+		USA = { remove_ideas = USA_nuclear_war_shock }
+	}
+}

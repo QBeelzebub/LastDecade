@@ -66,7 +66,7 @@ DIPLOMACY_LEND_LEASE_ENABLE_TRIGGER = {
 					NOT = { has_country_flag = KNX_human_diplomacy_unlocked }
 				}
 			}
-			FROM = { NOT = { has_country_flag = is_parasite_nation } }
+			FROM = { NOT = { is_full_parasite = yes } }
 		}
 		custom_trigger_tooltip = {
 			tooltip = LD_PARASITE_DIPLO_BLOCKED_TT
@@ -75,7 +75,7 @@ DIPLOMACY_LEND_LEASE_ENABLE_TRIGGER = {
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			FROM = {
 				OR = {
 					tag = IRS
@@ -159,7 +159,7 @@ DIPLOMACY_INCOMING_LEND_LEASE_ENABLE_TRIGGER = {
 					NOT = { has_country_flag = KNX_human_diplomacy_unlocked }
 				}
 			}
-			FROM = { NOT = { has_country_flag = is_parasite_nation } }
+			FROM = { NOT = { is_full_parasite = yes } }
 		}
 		custom_trigger_tooltip = {
 			tooltip = LD_PARASITE_DIPLO_BLOCKED_TT
@@ -168,7 +168,7 @@ DIPLOMACY_INCOMING_LEND_LEASE_ENABLE_TRIGGER = {
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			FROM = {
 				OR = {
 					tag = IRS
@@ -231,7 +231,7 @@ DIPLOMACY_MILACC_ENABLE_TRIGGER = {
 					NOT = { has_country_flag = KNX_human_diplomacy_unlocked }
 				}
 			}
-			FROM = { NOT = { has_country_flag = is_parasite_nation } }
+			FROM = { NOT = { is_full_parasite = yes } }
 		}
 		custom_trigger_tooltip = {
 			tooltip = LD_PARASITE_DIPLO_BLOCKED_TT
@@ -240,7 +240,7 @@ DIPLOMACY_MILACC_ENABLE_TRIGGER = {
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			FROM = {
 				OR = {
 					tag = IRS
@@ -303,7 +303,7 @@ DIPLOMACY_OFFER_MILACC_ENABLE_TRIGGER = {
 					NOT = { has_country_flag = KNX_human_diplomacy_unlocked }
 				}
 			}
-			FROM = { NOT = { has_country_flag = is_parasite_nation } }
+			FROM = { NOT = { is_full_parasite = yes } }
 		}
 		custom_trigger_tooltip = {
 			tooltip = LD_PARASITE_DIPLO_BLOCKED_TT
@@ -312,7 +312,7 @@ DIPLOMACY_OFFER_MILACC_ENABLE_TRIGGER = {
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			FROM = {
 				OR = {
 					tag = IRS
@@ -375,7 +375,7 @@ DIPLOMACY_DOCKING_RIGHTS_ENABLE_TRIGGER = {
 					NOT = { has_country_flag = KNX_human_diplomacy_unlocked }
 				}
 			}
-			FROM = { NOT = { has_country_flag = is_parasite_nation } }
+			FROM = { NOT = { is_full_parasite = yes } }
 		}
 		custom_trigger_tooltip = {
 			tooltip = LD_PARASITE_DIPLO_BLOCKED_TT
@@ -384,7 +384,7 @@ DIPLOMACY_DOCKING_RIGHTS_ENABLE_TRIGGER = {
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			FROM = {
 				OR = {
 					tag = IRS
@@ -447,7 +447,7 @@ DIPLOMACY_OFFER_DOCKING_RIGHTS_ENABLE_TRIGGER = {
 					NOT = { has_country_flag = KNX_human_diplomacy_unlocked }
 				}
 			}
-			FROM = { NOT = { has_country_flag = is_parasite_nation } }
+			FROM = { NOT = { is_full_parasite = yes } }
 		}
 		custom_trigger_tooltip = {
 			tooltip = LD_PARASITE_DIPLO_BLOCKED_TT
@@ -456,7 +456,7 @@ DIPLOMACY_OFFER_DOCKING_RIGHTS_ENABLE_TRIGGER = {
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = is_parasite_nation }
+			NOT = { is_full_parasite = yes }
 			FROM = {
 				OR = {
 					tag = IRS
@@ -526,6 +526,26 @@ DIPLOMACY_JOIN_FACTION_ENABLE_TRIGGER = {
 			always = no
 		}
 	}
+	if = {
+		limit = {
+			original_tag = RSF
+			FROM = { original_tag = USA }
+		}
+		custom_trigger_tooltip = {
+			tooltip = LD_RSF_USA_FACTION_BLOCKED_TT
+			always = no
+		}
+	}
+	if = {
+		limit = {
+			original_tag = USA
+			FROM = { original_tag = RSF }
+		}
+		custom_trigger_tooltip = {
+			tooltip = LD_RSF_USA_FACTION_BLOCKED_TT
+			always = no
+		}
+	}
 }
 
 DIPLOMACY_OFFER_JOIN_FACTION_ENABLE_TRIGGER = {
@@ -583,6 +603,19 @@ DIPLOMACY_OFFER_JOIN_FACTION_ENABLE_TRIGGER = {
 		}
 		custom_trigger_tooltip = {
 			tooltip = LD_EFH_USA_FACTION_BLOCKED_TT
+			always = no
+		}
+	}
+	if = {
+		limit = {
+			OR = {
+				AND = { is_in_faction_with = USA FROM = { original_tag = RSF } }
+				AND = { original_tag = USA FROM = { original_tag = RSF } }
+				AND = { original_tag = RSF FROM = { original_tag = USA } }
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = LD_RSF_USA_FACTION_BLOCKED_TT
 			always = no
 		}
 	}

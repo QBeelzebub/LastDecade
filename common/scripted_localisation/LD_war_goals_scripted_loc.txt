@@ -1,0 +1,12 @@
+defined_text = {
+	name = GetLDCityHolder
+	text = {
+		trigger = { is_controlled_by = EFH }
+		localization_key = LD_city_efh
+	}
+	text = {
+		trigger = { is_controlled_by = USA }
+		localization_key = LD_city_usa
+	}
+	text = { localization_key = LD_city_other }
+}

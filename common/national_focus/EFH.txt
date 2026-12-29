@@ -34,10 +34,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_gov_long_peace_tt
 			EFH_bop_very_low_ef_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.60 days = 2 }
-			}
 		}
 	}
 
@@ -89,10 +85,6 @@ focus_tree = {
 		prerequisite = { focus = EFH_consolidate_federal_authority }
 		completion_reward = {
 			add_political_power = 30
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.50 days = 1 }
-			}
 		}
 	}
 
@@ -114,10 +106,6 @@ focus_tree = {
 			add_to_variable = { var = EFH_separatist_pressure value = -12 }
 			EFH_party_clamp_support_effect = yes
 			EFH_bop_low_ef_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.51 days = 1 }
-			}
 		}
 	}
 
@@ -142,7 +130,6 @@ focus_tree = {
 			EFH_party_clamp_support_effect = yes
 			EFH_party_check_separatist_thresholds_effect = yes
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.52 days = 1 }
 		}
 	}
 
@@ -159,10 +146,6 @@ focus_tree = {
 			add_political_power = 40
 			add_stability = 0.05
 			EFH_bop_low_ef_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.77 days = 2 }
-			}
 		}
 	}
 
@@ -201,7 +184,6 @@ focus_tree = {
 				EFH_ind_long_peace_dividend = yes
 			}
 			custom_effect_tooltip = EFH_ind_long_peace_dividend_tt
-			news_event = { id = efh.102 days = 5 }
 		}
 	}
 
@@ -253,10 +235,6 @@ focus_tree = {
 		completion_reward = {
 			army_experience = 25
 			add_political_power = 25
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.72 days = 2 }
-			}
 		}
 	}
 
@@ -347,10 +325,6 @@ focus_tree = {
 			custom_effect_tooltip = EFH_mil_combined_arms_command_tt
 			add_command_power = 100
 			EFH_bop_very_low_ef_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.73 days = 1 }
-			}
 		}
 	}
 
@@ -364,14 +338,13 @@ focus_tree = {
 		cost = 3.75
 		ai_will_do = { base = 10 }
 		prerequisite = { focus = EFH_end_of_long_peace }
+		bypass = {
+			has_war_with = USA
+		}
 		completion_reward = {
 			add_political_power = 25
 			SRP_escalate_low_effect = yes
 			EFH_bop_very_low_ef_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.66 days = 3 }
-			}
 		}
 	}
 
@@ -384,6 +357,9 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 10 }
 		prerequisite = { focus = EFH_atlantic_rivalry_doctrine }
+		bypass = {
+			has_war_with = USA
+		}
 		completion_reward = {
 			add_political_power = 25
 			SRP_escalate_low_effect = yes
@@ -436,10 +412,6 @@ focus_tree = {
 			custom_effect_tooltip = EFH_later_standoff_conventional_tt
 			SRP_escalate_low_effect = yes
 			EFH_bop_very_low_ef_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.67 days = 1 }
-			}
 		}
 	}
 
@@ -452,6 +424,9 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 10 }
 		prerequisite = { focus = EFH_nuclear_brinkmanship focus = EFH_conventional_primacy }
+		bypass = {
+			has_war_with = USA
+		}
 		completion_reward = {
 			add_political_power = 30
 			EFH_bop_low_ef_effect = yes
@@ -473,7 +448,6 @@ focus_tree = {
 			SRP_escalate_low_effect = yes
 			EFH_bop_very_low_ef_effect = yes
 			custom_effect_tooltip = EFH_northern_intelligence_posture_tt
-			news_event = { id = efh.82 days = 2 }
 		}
 	}
 
@@ -492,7 +466,6 @@ focus_tree = {
 			SRP_escalate_low_effect = yes
 			EFH_bop_very_low_ef_effect = yes
 			custom_effect_tooltip = EFH_canal_zone_watch_tt
-			news_event = { id = efh.83 days = 2 }
 		}
 	}
 
@@ -505,6 +478,9 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 30 }
 		prerequisite = { focus = EFH_brinkmanship_posture }
+		bypass = {
+			has_war_with = USA
+		}
 		completion_reward = {
 			army_experience = 25
 			hidden_effect = {
@@ -524,7 +500,7 @@ focus_tree = {
 		id = EFH_alignment_initiative
 		icon = GFX_srp_focus_treaty
 		relative_position_id = EFH_end_of_long_peace
-		x = 24
+		x = 27
 		y = 1
 		cost = 5
 		ai_will_do = { base = 5 }
@@ -536,7 +512,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_gov_alignment_initiative_tt
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.69 days = 3 }
 		}
 	}
 
@@ -544,17 +519,23 @@ focus_tree = {
 		id = EFH_tokyo_dialogue
 		icon = GFX_srp_focus_summit
 		relative_position_id = EFH_alignment_initiative
-		x = 0
+		x = -3
 		y = 1
 		cost = 5
-		ai_will_do = { base = 2 }
+		ai_will_do = { base = 5 }
 		prerequisite = { focus = EFH_alignment_initiative }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_JAP JAP = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			JAP = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			add_political_power = 25
 			set_country_flag = EFH_japan_early_contact
 			EFH_bop_very_low_ef_effect = yes
 			custom_effect_tooltip = EFH_tokyo_dialogue_tt
-			news_event = { id = efh.70 days = 1 }
 		}
 	}
 
@@ -591,6 +572,13 @@ focus_tree = {
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_tokyo_dialogue }
 		mutually_exclusive = { focus = EFH_pacific_security_cooperation }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_JAP JAP = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			JAP = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			hidden_effect = {
 				EFH_ind_techno_industrial = yes
@@ -615,13 +603,34 @@ focus_tree = {
 		x = 1
 		y = 1
 		cost = 5
-		ai_will_do = { base = 2 }
+		ai_will_do = { base = 10 }
 		prerequisite = { focus = EFH_pacific_security_cooperation focus = EFH_techno_industrial_compact }
+		mutually_exclusive = { focus = EFH_beijing_channel }
+		available = {
+			has_country_flag = EFH_prologue_closed
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_JAP JAP = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			JAP = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
-			add_political_power = 30
+			add_political_power = 105
 			set_country_flag = EFH_japan_axis_formed
+			set_country_flag = EFH_pacific_framework_set
+			hidden_effect = {
+				EFH_gov_japan_sphere_deepened = yes
+				EFH_gov_pacific_framework = yes
+			}
+			custom_effect_tooltip = EFH_gov_japan_sphere_deepened_tt
+			custom_effect_tooltip = EFH_gov_pacific_framework_tt
+			5 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			if = {
+				limit = { has_country_flag = EFH_japan_early_contact }
+				custom_effect_tooltip = EFH_groundwork_japan_contact_tt
+				add_political_power = 20
+			}
 			EFH_bop_low_ef_effect = yes
-			news_event = { id = efh.54 days = 1 }
 			custom_effect_tooltip = EFH_efh_japan_axis_tt
 		}
 	}
@@ -630,12 +639,14 @@ focus_tree = {
 		id = EFH_eastern_outreach
 		icon = GFX_srp_focus_channel
 		relative_position_id = EFH_alignment_initiative
-		x = -2
+		x = 3
 		y = 1
 		cost = 5
 		ai_will_do = { base = 1 }
 		prerequisite = { focus = EFH_alignment_initiative }
-		mutually_exclusive = { focus = EFH_pacific_framework }
+		bypass = {
+			OR = { CHN = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } } SAC = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } } }
+		}
 		completion_reward = {
 			add_political_power = 25
 			set_country_flag = EFH_sac_early_contact
@@ -648,7 +659,6 @@ focus_tree = {
 			}
 			EFH_bop_very_low_ef_effect = yes
 			custom_effect_tooltip = EFH_eastern_outreach_tt
-			news_event = { id = efh.71 days = 2 }
 		}
 	}
 
@@ -671,10 +681,6 @@ focus_tree = {
 			custom_effect_tooltip = EFH_gov_prepared_federation_tt
 			set_country_flag = EFH_federation_consolidated
 			EFH_bop_very_low_ef_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.78 days = 1 }
-			}
 		}
 	}
 
@@ -700,7 +706,6 @@ focus_tree = {
 				category = land_doctrine
 			}
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.79 days = 2 }
 		}
 	}
 
@@ -713,36 +718,15 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 1 }
 		prerequisite = { focus = EFH_brinkmanship_posture }
+		bypass = {
+			has_war_with = USA
+		}
 		completion_reward = {
 			army_experience = 25
 			add_ideas = EFH_continental_war_plan_spirit
 			set_country_flag = EFH_us_war_plan_drawn
 			add_war_support = 0.05
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.80 days = 1 }
-		}
-	}
-
-	focus = {
-		id = EFH_pacific_framework
-		icon = GFX_srp_focus_reach
-		relative_position_id = EFH_efh_japan_axis
-		x = 2
-		y = 1
-		cost = 5
-		ai_will_do = { base = 1 }
-		prerequisite = { focus = EFH_efh_japan_axis }
-		mutually_exclusive = { focus = EFH_eastern_outreach }
-		completion_reward = {
-			add_political_power = 25
-			hidden_effect = {
-				EFH_gov_pacific_framework = yes
-			}
-			custom_effect_tooltip = EFH_gov_pacific_framework_tt
-			set_country_flag = EFH_pacific_framework_set
-			5 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
-			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.81 days = 1 }
 		}
 	}
 
@@ -760,7 +744,6 @@ focus_tree = {
 			add_political_power = 30
 			add_stability = 0.03
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.55 days = 2 }
 		}
 	}
 
@@ -785,7 +768,6 @@ focus_tree = {
 			EFH_party_clamp_support_effect = yes
 			EFH_party_check_separatist_thresholds_effect = yes
 			EFH_bop_low_ef_effect = yes
-			news_event = { id = efh.56 days = 1 }
 		}
 	}
 
@@ -811,7 +793,6 @@ focus_tree = {
 			EFH_party_clamp_support_effect = yes
 			EFH_party_check_separatist_thresholds_effect = yes
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.57 days = 1 }
 		}
 	}
 
@@ -880,7 +861,6 @@ focus_tree = {
 			EFH_party_clamp_support_effect = yes
 			EFH_party_check_separatist_thresholds_effect = yes
 			EFH_bop_low_ha_effect = yes
-			news_event = { id = efh.58 days = 1 }
 		}
 	}
 
@@ -929,7 +909,6 @@ focus_tree = {
 			add_political_power = 20
 			add_stability = 0.03
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.91 days = 3 }
 		}
 	}
 
@@ -950,7 +929,6 @@ focus_tree = {
 			set_country_flag = EFH_biosecurity_prepared
 			custom_effect_tooltip = EFH_later_biosecurity_tt
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.92 days = 1 }
 		}
 	}
 
@@ -970,7 +948,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_gov_biocontainment_tt
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.93 days = 1 }
 		}
 	}
 
@@ -987,6 +964,9 @@ focus_tree = {
 		available = {
 			has_country_flag = EFH_prologue_closed
 		}
+		bypass = {
+			has_war_with = USA
+		}
 		completion_reward = {
 			add_ideas = EFH_kaltkrieg_posture
 			add_to_variable = { var = EFH_party_continuity value = 2 }
@@ -994,10 +974,6 @@ focus_tree = {
 			add_to_variable = { var = EFH_party_social_green value = -1 }
 			add_to_variable = { var = EFH_party_sovereigntist value = -2 }
 			EFH_party_clamp_support_effect = yes
-			if = {
-				limit = { NOT = { has_country_flag = EFH_legacy_2020_baseline } }
-				news_event = { id = efh.84 days = 2 }
-			}
 		}
 	}
 
@@ -1010,6 +986,7 @@ focus_tree = {
 		cost = 3.75
 		ai_will_do = { base = 30 }
 		prerequisite = { focus = EFH_kaltkrieg_opening_posture }
+		bypass = { has_war_with = USA }
 		completion_reward = {
 			remove_ideas = EFH_kaltkrieg_posture
 			add_ideas = EFH_kaltkrieg_posture_subdued
@@ -1034,7 +1011,20 @@ focus_tree = {
 		ai_will_do = { base = 30 }
 		prerequisite = { focus = EFH_summit_position }
 		available = {
-			has_country_flag = EFH_summit_collapsed
+			if = {
+				limit = { NOT = { has_war_with = USA } }
+				has_country_flag = EFH_summit_collapsed
+			}
+		}
+		bypass = { has_war_with = USA }
+		bypass_effect = {
+			if = {
+				limit = { has_idea = EFH_kaltkrieg_posture_subdued }
+				remove_ideas = EFH_kaltkrieg_posture_subdued
+				add_ideas = EFH_kaltkrieg_posture
+			}
+			set_country_flag = EFH_us_intel_ops_unlocked
+			custom_effect_tooltip = EFH_intel_ops_unlocked_tt
 		}
 		completion_reward = {
 			remove_ideas = EFH_kaltkrieg_posture_subdued
@@ -1042,7 +1032,6 @@ focus_tree = {
 			add_political_power = 15
 			set_country_flag = EFH_us_intel_ops_unlocked
 			custom_effect_tooltip = EFH_intel_ops_unlocked_tt
-			news_event = { id = efh.103 days = 1 }
 		}
 	}
 
@@ -1156,6 +1145,8 @@ focus_tree = {
 		available = {
 			has_country_flag = EFH_second_summit_incident
 		}
+		bypass = { has_war_with = USA }
+		bypass_effect = { set_country_flag = EFH_northern_war_authorized }
 		completion_reward = {
 			set_country_flag = EFH_northern_war_authorized
 			SRP_escalate_high_effect = yes
@@ -1242,7 +1233,6 @@ focus_tree = {
 				tooltip = EFH_gate_escalation_coldwar_tt
 				check_variable = { EFH_USA_escalation > 64 }
 			}
-			check_variable = { EFH_USA_escalation > 64 }
 		}
 		completion_reward = {
 			hidden_effect = {
@@ -1274,6 +1264,13 @@ focus_tree = {
 		cost = 3.75
 		ai_will_do = { base = 5 }
 		prerequisite = { focus = EFH_kaltkrieg_opening_posture }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_JAP JAP = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			JAP = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			hidden_effect = {
 				EFH_nav_japan_sphere_anchor = yes
@@ -1301,7 +1298,6 @@ focus_tree = {
 				tooltip = EFH_gate_escalation_rivalry_tt
 				check_variable = { EFH_USA_escalation > 49 }
 			}
-			check_variable = { EFH_USA_escalation > 49 }
 		}
 		completion_reward = {
 			hidden_effect = {
@@ -1309,7 +1305,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_ind_trade_bloc_expansion_tt
 			add_political_power = 15
-			news_event = { id = efh.85 days = 2 }
 		}
 	}
 
@@ -1332,7 +1327,6 @@ focus_tree = {
 			}
 			SRP_escalate_medium_effect = yes
 			custom_effect_tooltip = EFH_economic_pressure_tt
-			news_event = { id = efh.86 days = 1 }
 		}
 	}
 
@@ -1345,6 +1339,9 @@ focus_tree = {
 		cost = 3.75
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_economic_pressure_campaign }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_congo_holds LD_congo_holds = yes }
+		}
 		completion_reward = {
 			add_political_power = 20
 			set_country_flag = EFH_africa_resource_competition_active
@@ -1355,6 +1352,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_panama_pressure
+		dynamic = yes
 		icon = GFX_srp_focus_canal
 		relative_position_id = EFH_northern_theater_preparation
 		x = 2
@@ -1363,9 +1361,21 @@ focus_tree = {
 		ai_will_do = { base = 5 }
 		prerequisite = { focus = EFH_northern_theater_preparation }
 		completion_reward = {
+			hidden_effect = {
+				if = { limit = { controls_state = 685 } set_country_flag = EFH_canal_1_ours }
+				else_if = { limit = { LD_canal_in_the_war = yes } set_country_flag = EFH_canal_1_war }
+			}
 			add_political_power = 15
 			set_country_flag = EFH_panama_diplomatic_contact
-			SRP_escalate_low_effect = yes
+			if = {
+				limit = { controls_state = 685 }
+				685 = { add_building_construction = { type = naval_base province = 7617 level = 2 instant_build = yes } }
+			}
+			else_if = {
+				limit = { LD_canal_in_the_war = yes }
+				navy_experience = 25
+			}
+			else = { SRP_escalate_low_effect = yes }
 			if = {
 				limit = { has_country_flag = EFH_canal_zone_watch_active }
 				custom_effect_tooltip = EFH_groundwork_canal_tt
@@ -1377,6 +1387,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_panama_deals
+		dynamic = yes
 		icon = GFX_srp_focus_company
 		relative_position_id = EFH_panama_pressure
 		x = 0
@@ -1386,15 +1397,31 @@ focus_tree = {
 		prerequisite = { focus = EFH_panama_pressure }
 		completion_reward = {
 			hidden_effect = {
-				EFH_ind_panama_economic_presence = yes
+				if = { limit = { controls_state = 685 } set_country_flag = EFH_canal_2_ours }
+				else_if = { limit = { LD_canal_in_the_war = yes } set_country_flag = EFH_canal_2_war }
 			}
-			custom_effect_tooltip = EFH_ind_panama_economic_presence_tt
-			SRP_escalate_low_effect = yes
+			if = {
+				limit = { LD_canal_in_the_war = yes }
+				navy_experience = 10
+				add_timed_idea = { idea = EFH_canal_landing_plans days = 365 }
+			}
+			else = {
+				hidden_effect = {
+					EFH_ind_panama_economic_presence = yes
+				}
+				custom_effect_tooltip = EFH_ind_panama_economic_presence_tt
+				if = {
+					limit = { controls_state = 685 }
+					685 = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+				}
+				else = { SRP_escalate_low_effect = yes }
+			}
 		}
 	}
 
 	focus = {
 		id = EFH_panama_cores
+		dynamic = yes
 		icon = GFX_srp_focus_warplan
 		relative_position_id = EFH_panama_deals
 		x = 0
@@ -1403,18 +1430,31 @@ focus_tree = {
 		ai_will_do = { base = 5 }
 		prerequisite = { focus = EFH_panama_deals }
 		completion_reward = {
-			set_country_flag = EFH_panama_cores_established
-			685 = {
-				add_core_of = EFH
+			hidden_effect = {
+				if = { limit = { controls_state = 685 } set_country_flag = EFH_canal_3_ours }
+				else_if = { limit = { LD_canal_in_the_war = yes } set_country_flag = EFH_canal_3_war }
 			}
-			SRP_escalate_medium_effect = yes
-			custom_effect_tooltip = EFH_panama_cores_tt
+			set_country_flag = EFH_panama_cores_established
+			if = {
+				limit = { 685 = { NOT = { is_core_of = EFH } } }
+				685 = { add_core_of = EFH }
+			}
+			else = {
+				add_political_power = 50
+				navy_experience = 15
+			}
+			if = {
+				limit = { NOT = { controls_state = 685 } }
+				if = { limit = { NOT = { has_war_with = USA } } SRP_escalate_medium_effect = yes }
+				custom_effect_tooltip = EFH_panama_cores_tt
+			}
 			news_event = { id = efh.89 days = 1 }
 		}
 	}
 
 	focus = {
 		id = EFH_panama_resistance
+		dynamic = yes
 		icon = GFX_srp_focus_crate
 		relative_position_id = EFH_panama_cores
 		x = 0
@@ -1423,24 +1463,39 @@ focus_tree = {
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_panama_cores }
 		completion_reward = {
-			set_country_flag = EFH_panama_resistance_active
-			685 = {
-				add_core_of = EFH
-				force_enable_resistance = {
-					clear = no
-					occupier = USA
-					occupied = EFH
-				}
-				if = { limit = { NOT = { has_resistance = yes } NOT = { is_controlled_by = EFH } } start_resistance = EFH }
-				set_resistance = 30
-				add_resistance_target = {
-					amount = 50
-					occupier = USA
-					occupied = EFH
-				}
+			hidden_effect = {
+				if = { limit = { controls_state = 685 } set_country_flag = EFH_canal_4_ours }
+				else_if = { limit = { LD_canal_in_the_war = yes } set_country_flag = EFH_canal_4_war }
 			}
-			SRP_escalate_medium_effect = yes
-			custom_effect_tooltip = EFH_panama_resistance_tt
+			if = {
+				limit = { controls_state = 685 }
+				685 = {
+					add_building_construction = { type = coastal_bunker province = 7617 level = 2 instant_build = yes }
+					add_building_construction = { type = anti_air_building level = 3 instant_build = yes }
+				}
+				navy_experience = 15
+			}
+			else = {
+				set_country_flag = EFH_panama_resistance_active
+				685 = {
+					force_enable_resistance = {
+						clear = no
+						occupier = USA
+						occupied = EFH
+					}
+					if = { limit = { NOT = { has_resistance = yes } } start_resistance = EFH }
+				}
+				if = { limit = { has_war_with = USA } 685 = { set_resistance = 50 } }
+				else = { 685 = { set_resistance = 30 } SRP_escalate_medium_effect = yes }
+				685 = {
+					add_resistance_target = {
+						amount = 50
+						occupier = USA
+						occupied = EFH
+					}
+				}
+				custom_effect_tooltip = EFH_panama_resistance_tt
+			}
 			country_event = { id = efh.90 days = 1 }
 		}
 	}
@@ -1449,6 +1504,7 @@ focus_tree = {
 	focus = {
 		id = EFH_second_space_race
 		icon = GFX_srp_focus_launch
+		prerequisite = { focus = EFH_end_of_long_peace }
 		x = 10
 		y = 0
 		cost = 5
@@ -1464,7 +1520,6 @@ focus_tree = {
 			add_to_variable = { var = EFH_party_social_green value = -1 }
 			add_to_variable = { var = EFH_party_sovereigntist value = -1 }
 			EFH_party_clamp_support_effect = yes
-			news_event = { id = efh.74 days = 3 }
 		}
 	}
 
@@ -1499,7 +1554,6 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_ideas = EFH_laytheo_in_development
-			news_event = { id = efh.2 days = 1 }
 		}
 	}
 
@@ -1549,7 +1603,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_lay_laytheo_surveillance_tt
 			custom_effect_tooltip = EFH_laytheo_beckon_detection_tt
-			news_event = { id = efh.75 days = 1 }
 		}
 	}
 
@@ -1571,7 +1624,6 @@ focus_tree = {
 			custom_effect_tooltip = EFH_lay_laytheo_orbital_logistics_tt
 			set_country_flag = HA_lunar_programme_approved
 			custom_effect_tooltip = EFH_laytheo_orbital_logistics_tt
-			news_event = { id = efh.76 days = 1 }
 		}
 	}
 
@@ -1582,12 +1634,7 @@ focus_tree = {
 		x = 14
 		y = 0
 		cost = @EFH_HA_hyper_founded_weeks
-		prerequisite = { focus = EFH_research_coordination }
 		available = {
-			custom_trigger_tooltip = {
-				tooltip = parasites_emerged_focus_tt
-				has_global_flag = parasites_emerged
-			}
 			if = {
 				limit = { has_country_flag = EFH_HA_hyper_founded_in_progress }
 				set_temp_variable = { temp_focus_days = @EFH_HA_hyper_founded_weeks }
@@ -1602,7 +1649,7 @@ focus_tree = {
 			}
 			else = {
 				custom_override_tooltip = {
-					tooltip = EFH_HNA_focus_not_started_tt
+					tooltip = EFH_HNA_starts_after_lawsuit_tt
 					always = no
 				}
 			}
@@ -1618,6 +1665,7 @@ focus_tree = {
 			EFH_bop_low_ha_effect = yes
 			news_event = { id = efh_hna.4 days = 1 }
 			hidden_effect = {
+				country_event = { id = efh_hna.9 days = 3 }
 				country_event = { id = efh_hna.22 days = 1 }
 			}
 		}
@@ -1648,7 +1696,7 @@ focus_tree = {
 			}
 			else = {
 				custom_override_tooltip = {
-					tooltip = EFH_HNA_focus_not_started_tt
+					tooltip = EFH_HNA_starts_after_founding_tt
 					always = no
 				}
 			}
@@ -1656,7 +1704,6 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 40
 			mio:EFH_ha_hyperbiology_mio = { add_mio_funds = 5000 }
-			add_research_slot = 1
 			EFH_bop_low_ha_effect = yes
 			custom_effect_tooltip = EFH_HA_hyperbiology_research_fund_tt
 			hidden_effect = {
@@ -1690,7 +1737,7 @@ focus_tree = {
 			}
 			else = {
 				custom_override_tooltip = {
-					tooltip = EFH_HNA_focus_not_started_tt
+					tooltip = EFH_HNA_starts_after_flight_tt
 					always = no
 				}
 			}
@@ -1732,7 +1779,7 @@ focus_tree = {
 			}
 			else = {
 				custom_override_tooltip = {
-					tooltip = EFH_HNA_focus_not_started_tt
+					tooltip = EFH_HNA_starts_after_fund_tt
 					always = no
 				}
 			}
@@ -1764,6 +1811,10 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_country_flag = EFH_hyperbiology_expanded
+			if = {
+				limit = { amount_research_slots < 6 }
+				add_research_slot = 1
+			}
 			custom_effect_tooltip = EFH_expand_hyperbiology_tt
 			if = {
 				limit = { has_idea = EFH_integration_agreement_full }
@@ -1784,7 +1835,6 @@ focus_tree = {
 				}
 				custom_effect_tooltip = EFH_gov_hyperbiology_oversight_drag_tt
 			}
-			news_event = { id = efh.104 days = 1 }
 		}
 	}
 
@@ -1803,7 +1853,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_ind_hyperbiology_facilities_tt
 			EFH_bop_very_low_ha_effect = yes
-			news_event = { id = efh.105 days = 1 }
 		}
 	}
 
@@ -1824,7 +1873,6 @@ focus_tree = {
 			custom_effect_tooltip = EFH_res_live_specimen_program_tt
 			mio:EFH_ha_hyperbiology_mio = { add_mio_funds = 3000 }
 			EFH_bop_low_ha_effect = yes
-			news_event = { id = efh.106 days = 1 }
 		}
 	}
 
@@ -1840,6 +1888,9 @@ focus_tree = {
 		available = {
 			country_exists = IRS
 			NOT = { has_war_with = IRS }
+		}
+		bypass = {
+			has_war_with = IRS
 		}
 		completion_reward = {
 			declare_war_on = {
@@ -1861,6 +1912,9 @@ focus_tree = {
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_hyperbiology_facilities }
 		prerequisite = { focus = EFH_live_specimen_acquisition }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive OR = { is_ai = yes LD_has_fought_the_hive = yes } }
+		}
 		completion_reward = {
 			add_tech_bonus = { bonus = 0.5 uses = 1 category = srp_parasite_tech name = EFH_branch_parasite_study }
 			hidden_effect = {
@@ -1868,7 +1922,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_parasite_warfare_tt
 			EFH_bop_very_low_ha_effect = yes
-			news_event = { id = efh.107 days = 1 }
 		}
 	}
 
@@ -1883,7 +1936,17 @@ focus_tree = {
 		ai_will_do = { base = 1 }
 		prerequisite = { focus = EFH_branch_parasite_study }
 		available = {
-			has_idea = EFH_ashley_woods
+			custom_trigger_tooltip = {
+				tooltip = EFH_terms_of_appointment_ashley_tt
+				srp_cab_is_seated_EFH_ashley_woods_hab = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = EFH_terms_of_appointment_seat_tt
+				OR = {
+					srp_cab_is_seated_EFH_reinhard_voss_hab = yes
+					srp_cab_hab_staff_free = yes
+				}
+			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = EFH_terms_of_appointment_tt
@@ -1896,15 +1959,19 @@ focus_tree = {
 			EFH_bop_medium_ha_effect = yes
 			hidden_effect = {
 				set_country_flag = EFH_directorate_formed
-				activate_advisor = EFH_reinhard_voss
+				if = {
+					limit = { NOT = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes } }
+					activate_advisor = EFH_reinhard_voss_hab
+					srp_cab_seated_EFH_reinhard_voss_hab = yes
+				}
 				set_can_be_fired_in_advisor_role = {
 					character = EFH_ashley_woods
-					slot = political_advisor
+					slot = srp_hab_director
 					value = no
 				}
 				set_can_be_fired_in_advisor_role = {
 					character = EFH_reinhard_voss
-					slot = political_advisor
+					slot = srp_hab_staff
 					value = no
 				}
 				country_event = { id = efh_directorate.1 days = 1 }
@@ -1913,34 +1980,17 @@ focus_tree = {
 	}
 
 
-	focus = {
-		id = EFH_HNA_independence
-		icon = GFX_srp_focus_company
-		relative_position_id = EFH_HA_hyperbiology_founded
-		x = 2
-		y = 1
-		cost = 0.75
-		prerequisite = { focus = EFH_HA_hyperbiology_founded }
-		completion_reward = {
-			custom_effect_tooltip = EFH_HNA_independence_tt
-			hidden_effect = {
-				set_country_flag = EFH_HNA_independence_granted
-				country_event = { id = efh_hna.1 days = 7 }
-			}
-		}
-		ai_will_do = { base = 10 }
-	}
 
 	focus = {
 		id = EFH_HNA_autonomous_placeholder
 		icon = GFX_srp_focus_moon
-		relative_position_id = EFH_HNA_independence
+		relative_position_id = EFH_HA_hyperbiology_founded
 		text_icon = GER_inner_circle_focus_style
-		x = 0
+		x = 2
 		y = 1
 		cost = @EFH_HNA_autonomous_time_tier_1
 		ai_will_do = { base = 1 }
-		prerequisite = { focus = EFH_HNA_independence }
+		prerequisite = { focus = EFH_HA_hyperbiology_founded }
 		available = {
 			if = {
 				limit = { has_country_flag = EFH_HNA_autonomous_placeholder_in_progress_flag }
@@ -1956,7 +2006,7 @@ focus_tree = {
 			}
 			else = {
 				custom_override_tooltip = {
-					tooltip = EFH_HNA_focus_not_started_tt
+					tooltip = EFH_HNA_starts_after_founding_tt
 					always = no
 				}
 			}
@@ -1987,9 +2037,10 @@ focus_tree = {
 	focus = {
 		id = EFH_eter_completion
 		icon = GFX_srp_focus_union
-		x = 20
-		y = 0
+		x = 18
+		y = -6
 		cost = 5
+		prerequisite = { focus = EFH_end_of_long_peace }
 		ai_will_do = { base = 5 }
 		completion_reward = {
 			7 = {
@@ -2007,7 +2058,7 @@ focus_tree = {
 		id = EFH_fusion_licensing_act
 		icon = GFX_srp_focus_fusion
 		relative_position_id = EFH_eter_completion
-		x = -2
+		x = -1
 		y = 1
 		cost = 3.75
 		ai_will_do = { base = 2 }
@@ -2071,7 +2122,7 @@ focus_tree = {
 	focus = {
 		id = EFH_research_coordination
 		icon = GFX_srp_focus_research
-		x = 16
+		x = 14
 		y = -5
 		cost = 3.75
 		ai_will_do = { base = 5 }
@@ -2207,9 +2258,10 @@ focus_tree = {
 	focus = {
 		id = EFH_industrial_procurement_strategy
 		icon = GFX_srp_focus_contract
-		relative_position_id = EFH_member_state_accord
-		x = -4
-		y = 1
+		prerequisite = { focus = EFH_long_peace_dividend }
+		relative_position_id = EFH_long_peace_dividend
+		x = 0
+		y = 3
 		cost = 3.75
 		ai_will_do = { base = 5 }
 		available = {
@@ -2218,7 +2270,6 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 15
 			set_country_flag = EFH_ha_procurement_open
-			news_event = { id = efh.61 days = 2 }
 		}
 	}
 
@@ -2234,11 +2285,16 @@ focus_tree = {
 		mutually_exclusive = { focus = EFH_ha_supply_dominance }
 		completion_reward = {
 			add_political_power = -30
-			add_research_slot = 1
+			add_tech_bonus = {
+				name = EFH_ha_research_consortium
+				bonus = 0.5
+				uses = 2
+				category = srp_industry_tech
+				category = srp_electronics_tech
+			}
 			set_country_flag = EFH_procurement_ha_path
 			custom_effect_tooltip = EFH_later_procurement_ha_tt
 			EFH_bop_low_ha_effect = yes
-			news_event = { id = efh.62 days = 1 }
 		}
 	}
 
@@ -2261,7 +2317,6 @@ focus_tree = {
 			5 = { add_extra_state_shared_building_slots = 2 }
 			set_country_flag = EFH_procurement_ef_path
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.63 days = 1 }
 		}
 	}
 
@@ -2284,7 +2339,6 @@ focus_tree = {
 					add_resource = { type = aluminium amount = 50 }
 				}
 			}
-			news_event = { id = efh.64 days = 1 }
 		}
 	}
 
@@ -2407,7 +2461,6 @@ focus_tree = {
 				tooltip = EFH_gate_panic_elevated_tt
 				check_variable = { public_panic > 199 }
 			}
-			check_variable = { public_panic > 199 }
 		}
 		completion_reward = {
 			add_political_power = 100
@@ -2503,6 +2556,9 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_continental_monitoring_network }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_hive_our_problem LD_hive_is_our_problem = yes }
+		}
 		completion_reward = {
 			add_political_power = 50
 			add_stability = 0.05
@@ -2545,7 +2601,6 @@ focus_tree = {
 			custom_effect_tooltip = EFH_para_anti_parasite_command_tt
 			custom_effect_tooltip = EFH_parasite_warfare_tt
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.98 days = 1 }
 		}
 	}
 
@@ -2573,7 +2628,6 @@ focus_tree = {
 				SRP_recalculate_public_panic_effect = yes
 			}
 			EFH_bop_low_ef_effect = yes
-			news_event = { id = efh.108 days = 1 }
 		}
 	}
 
@@ -2597,7 +2651,6 @@ focus_tree = {
 			custom_effect_tooltip = EFH_parasite_warfare_tt
 			mio:EFH_ha_land_mio = { add_mio_funds = 3000 }
 			EFH_bop_low_ha_effect = yes
-			news_event = { id = efh.109 days = 1 }
 		}
 	}
 
@@ -2678,7 +2731,6 @@ focus_tree = {
 					add_political_power = 25
 				}
 			}
-			news_event = { id = efh.31 days = 1 }
 		}
 	}
 
@@ -2738,7 +2790,6 @@ focus_tree = {
 				tooltip = EFH_gate_panic_high_tt
 				check_variable = { public_panic > 399 }
 			}
-			check_variable = { public_panic > 399 }
 		}
 		completion_reward = {
 			add_political_power = 40
@@ -2754,6 +2805,7 @@ focus_tree = {
 
 	focus = {
 		id = EFH_rtg_penetrator_program
+		dynamic = yes
 		icon = GFX_srp_focus_round
 		relative_position_id = EFH_board_reorientation
 		x = 0
@@ -2761,20 +2813,23 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 5 }
 		prerequisite = { focus = EFH_governance_suspension }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive OR = { is_ai = yes LD_has_fought_the_hive = yes } }
+		}
 		completion_reward = {
 			add_tech_bonus = {
-				name = EFH_rtg_penetrator_program
+				name = EFH_rtg_penetrator_program_first
 				bonus = 0.5
 				uses = 1
 				category = srp_parasite_tech
 			}
 			hidden_effect = {
+				if = { limit = { has_tech = srp_rtg_rounds } set_country_flag = EFH_rtg_rounds_in_use }
 				EFH_para_rtg_penetrator = yes
 			}
 			custom_effect_tooltip = EFH_parasite_warfare_tt
 				mio:EFH_ha_thermonuclear_mio = { add_mio_funds = 5000 }
 			EFH_bop_very_low_ha_effect = yes
-			news_event = { id = efh.100 days = 1 }
 		}
 	}
 
@@ -2806,6 +2861,9 @@ focus_tree = {
 		ai_will_do = { base = 2 }
 		relative_position_id = EFH_parasite_threat_assessment
 		prerequisite = { focus = EFH_parasite_threat_assessment }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_dispatchers_out OR = { is_ai = yes has_global_flag = srp_combat_hive_dispatchers date > 2023.3.1 } }
+		}
 		completion_reward = {
 			add_political_power = 25
 			country_event = { id = efh.32 days = 1 }
@@ -2826,6 +2884,7 @@ focus_tree = {
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_dispatcher_identified }
 		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_fought_the_hive OR = { is_ai = yes LD_has_fought_the_hive = yes } }
 			date > 2022.1.1
 		}
 		completion_reward = {
@@ -2834,7 +2893,6 @@ focus_tree = {
 				EFH_para_root_burning = yes
 			}
 			custom_effect_tooltip = EFH_parasite_warfare_tt
-			news_event = { id = efh.33 days = 1 }
 		}
 	}
 
@@ -2853,7 +2911,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_mil_defensible_lines_tt
 			add_stability = 0.03
-			news_event = { id = efh.101 days = 1 }
 		}
 	}
 
@@ -2928,7 +2985,6 @@ focus_tree = {
 				category = srp_naval_tech
 			}
 			EFH_bop_very_low_ha_effect = yes
-			news_event = { id = efh.94 days = 2 }
 		}
 	}
 
@@ -3003,7 +3059,6 @@ focus_tree = {
 				category = srp_air_tech
 			}
 			EFH_bop_very_low_ha_effect = yes
-			news_event = { id = efh.95 days = 2 }
 		}
 	}
 
@@ -3028,7 +3083,7 @@ focus_tree = {
 		id = EFH_fissile_foundation
 		icon = GFX_srp_focus_fissile
 		relative_position_id = EFH_eter_completion
-		x = 2
+		x = 1
 		y = 5
 		cost = 5
 		ai_will_do = { base = 5 }
@@ -3120,9 +3175,10 @@ focus_tree = {
 	focus = {
 		id = EFH_global_positioning
 		icon = GFX_srp_focus_orbit
+		prerequisite = { focus = EFH_alignment_initiative }
 		relative_position_id = EFH_alignment_initiative
-		x = -4
-		y = 6
+		x = 0
+		y = 1
 		cost = 5
 		ai_will_do = { base = 5 }
 		available = {
@@ -3140,72 +3196,21 @@ focus_tree = {
 
 
 	focus = {
-		id = EFH_pacific_partnership
-		icon = GFX_srp_focus_reach
-		relative_position_id = EFH_global_positioning
-		x = -2
-		y = 1
-		cost = 5
-		ai_will_do = { base = 10 }
-		prerequisite = { focus = EFH_global_positioning }
-		mutually_exclusive = { focus = EFH_beijing_channel }
-		completion_reward = {
-			add_political_power = 50
-			hidden_effect = {
-				EFH_gov_japan_sphere_deepened = yes
-			}
-			custom_effect_tooltip = EFH_gov_japan_sphere_deepened_tt
-			EFH_bop_very_low_ef_effect = yes
-			custom_effect_tooltip = EFH_japan_sphere_tt
-			if = {
-				limit = { has_country_flag = EFH_japan_early_contact }
-				custom_effect_tooltip = EFH_groundwork_japan_contact_tt
-				add_political_power = 20
-			}
-		}
-	}
-
-	focus = {
-		id = EFH_japan_tech_exchange
-		icon = GFX_srp_focus_swap
-		relative_position_id = EFH_pacific_partnership
-		x = 0
-		y = 1
-		cost = 5
-		ai_will_do = { base = 5 }
-		prerequisite = { focus = EFH_pacific_partnership }
-		completion_reward = {
-			add_tech_bonus = {
-				name = EFH_japan_tech_exchange
-				bonus = 0.5
-				uses = 1
-				category = electronics
-			}
-			add_tech_bonus = {
-				name = EFH_japan_tech_exchange
-				bonus = 0.5
-				uses = 1
-				category = srp_armor_tech
-			}
-			hidden_effect = {
-				EFH_res_japan_tech_coop = yes
-			}
-			custom_effect_tooltip = EFH_res_japan_tech_coop_tt
-			EFH_bop_very_low_ef_effect = yes
-		}
-	}
-
-	focus = {
 		id = EFH_pacific_defense_pact
 		icon = GFX_srp_focus_treaty
-		relative_position_id = EFH_japan_tech_exchange
+		relative_position_id = EFH_efh_japan_axis
 		x = 0
 		y = 1
 		cost = 5
 		ai_will_do = { base = 5 }
-		prerequisite = { focus = EFH_japan_tech_exchange }
+		prerequisite = { focus = EFH_efh_japan_axis }
 		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_JAP JAP = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
 			date > 2022.6.1
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			JAP = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
 		}
 		completion_reward = {
 			set_country_flag = EFH_japan_aligned
@@ -3216,12 +3221,24 @@ focus_tree = {
 			SRP_escalate_medium_effect = yes
 			EFH_bop_low_ef_effect = yes
 			news_event = { id = efh_geo.1 days = 1 }
-			if = {
-				limit = { has_country_flag = EFH_pacific_framework_set }
-				custom_effect_tooltip = EFH_groundwork_pacific_framework_tt
-				add_political_power = 25
-				add_war_support = 0.03
+			add_political_power = 25
+			add_war_support = 0.03
+			add_tech_bonus = {
+				name = EFH_pacific_defense_pact
+				bonus = 0.5
+				uses = 1
+				category = electronics
 			}
+			add_tech_bonus = {
+				name = EFH_pacific_defense_pact
+				bonus = 0.5
+				uses = 1
+				category = srp_armor_tech
+			}
+			hidden_effect = {
+				EFH_res_japan_tech_coop = yes
+			}
+			custom_effect_tooltip = EFH_res_japan_tech_coop_tt
 			if = {
 				limit = { has_country_flag = EFH_japan_security_path }
 				custom_effect_tooltip = EFH_groundwork_japan_security_tt
@@ -3247,10 +3264,17 @@ focus_tree = {
 		icon = GFX_srp_focus_reach
 		relative_position_id = EFH_global_positioning
 		x = 0
-		y = 2
+		y = 1
 		cost = 5
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_global_positioning }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_SAC SAC = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			SAC = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			add_political_power = 30
 			set_country_flag = EFH_SAC_sphere
@@ -3259,7 +3283,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_ind_sac_economic_presence_tt
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.87 days = 2 }
 			if = {
 				limit = { has_country_flag = EFH_sac_early_contact }
 				custom_effect_tooltip = EFH_groundwork_sac_tt
@@ -3277,6 +3300,13 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_south_american_outreach }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_SAC SAC = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			SAC = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			hidden_effect = {
 				EFH_ind_sac_infrastructure = yes
@@ -3301,6 +3331,9 @@ focus_tree = {
 		available = {
 			date > 2022.1.1
 		}
+		bypass = {
+			has_war_with = USA
+		}
 		completion_reward = {
 			set_country_flag = EFH_hemispheric_claim_asserted
 			hidden_effect = {
@@ -3317,13 +3350,20 @@ focus_tree = {
 	focus = {
 		id = EFH_beijing_channel
 		icon = GFX_srp_focus_channel
-		relative_position_id = EFH_global_positioning
-		x = 2
+		relative_position_id = EFH_eastern_outreach
+		x = 0
 		y = 1
 		cost = 5
 		ai_will_do = { base = 2 }
-		prerequisite = { focus = EFH_global_positioning }
-		mutually_exclusive = { focus = EFH_pacific_partnership }
+		prerequisite = { focus = EFH_eastern_outreach }
+		mutually_exclusive = { focus = EFH_efh_japan_axis }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_CHN CHN = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+			has_country_flag = EFH_prologue_closed
+		}
+		bypass = {
+			CHN = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			add_political_power = 25
 			set_country_flag = EFH_china_contact
@@ -3332,7 +3372,6 @@ focus_tree = {
 			}
 			custom_effect_tooltip = EFH_gov_beijing_channel_tt
 			EFH_bop_very_low_ef_effect = yes
-			news_event = { id = efh.88 days = 2 }
 			if = {
 				limit = { has_country_flag = EFH_china_early_contact }
 				custom_effect_tooltip = EFH_groundwork_china_tt
@@ -3350,6 +3389,13 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_beijing_channel }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_CHN CHN = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			CHN = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			hidden_effect = {
 				EFH_ind_sino_efh_trade = yes
@@ -3371,6 +3417,13 @@ focus_tree = {
 		cost = 5
 		ai_will_do = { base = 2 }
 		prerequisite = { focus = EFH_trade_normalization }
+		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_still_there_CHN CHN = { exists = yes has_capitulated = no NOT = { is_full_parasite = yes } } }
+		}
+		bypass_if_unavailable = yes
+		bypass = {
+			CHN = { OR = { exists = no has_capitulated = yes is_full_parasite = yes } }
+		}
 		completion_reward = {
 			set_country_flag = EFH_eurasian_buffer_active
 			hidden_effect = {
@@ -3379,7 +3432,7 @@ focus_tree = {
 			custom_effect_tooltip = EFH_gov_eurasian_buffer_tt
 			SRP_escalate_low_effect = yes
 			EFH_bop_low_ef_effect = yes
-			country_event = { id = efh_geo.2 days = 1 }
+			hidden_effect = { country_event = { id = efh_geo.2 days = 1 } }
 		}
 	}
 

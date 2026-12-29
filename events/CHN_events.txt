@@ -7,6 +7,7 @@ country_event = {
 	picture = GFX_report_event_ow_europe
 	is_triggered_only = yes
 	immediate = {
+		log = "EVT|[THIS.GetTag]|chn_diplomacy.1"
 		log = "CHNDIPL chn_diplomacy.1 FIRED on [This.GetTag]"
 	}
 	option = {
@@ -42,6 +43,7 @@ country_event = {
 
 country_event = {
 	id = chn_diplomacy.2
+	immediate = { log = "EVT|[THIS.GetTag]|chn_diplomacy.2" }
 	title = chn_diplomacy.2.t
 	desc = chn_diplomacy.2.d
 	picture = GFX_report_event_ow_america
@@ -104,6 +106,7 @@ country_event = {
 
 country_event = {
 	id = chn_diplomacy.3
+	immediate = { log = "EVT|[THIS.GetTag]|chn_diplomacy.3" }
 	title = chn_diplomacy.3.t
 	desc = chn_diplomacy.3.d
 	picture = GFX_report_event_ow_reactor
@@ -169,12 +172,14 @@ country_event = {
 	is_triggered_only = yes
 	trigger = { tag = EFH country_exists = CHN }
 	immediate = {
+		log = "EVT|[THIS.GetTag]|chn_diplomacy.4"
 		log = "CHNDIPL chn_diplomacy.4 FIRED on [This.GetTag]"
 	}
 	option = {
 		name = chn_diplomacy.4.a
 		ai_chance = { base = 70 }
 		log = "CHNDIPL chn_diplomacy.4 option A (approve trade) chosen by [This.GetTag]"
+		custom_effect_tooltip = CHN_supply_contracts_tt
 		CHN = {
 			CHN_accept_efh_trade_effect = yes
 			clr_country_flag = CHN_efh_trade_pending
@@ -187,12 +192,14 @@ country_event = {
 			modifier = { factor = 0 is_historical_focus_on = yes }
 		}
 		log = "CHNDIPL chn_diplomacy.4 option B (refuse trade) chosen by [This.GetTag]"
+		add_political_power = 25
 		CHN = { clr_country_flag = CHN_efh_trade_pending }
 	}
 }
 
 country_event = {
 	id = chn_diplomacy.5
+	immediate = { log = "EVT|[THIS.GetTag]|chn_diplomacy.5" }
 	title = chn_diplomacy.5.t
 	desc = {
 		trigger = { has_country_flag = CHN_efh_aligned }
@@ -217,6 +224,7 @@ country_event = {
 
 country_event = {
 	id = chn_diplomacy.6
+	immediate = { log = "EVT|[THIS.GetTag]|chn_diplomacy.6" }
 	title = chn_diplomacy.6.t
 	desc = {
 		trigger = { has_country_flag = CHN_fusion_licensed }
@@ -234,6 +242,7 @@ country_event = {
 
 country_event = {
 	id = chn_diplomacy.7
+	immediate = { log = "EVT|[THIS.GetTag]|chn_diplomacy.7" }
 	title = chn_diplomacy.7.t
 	desc = chn_diplomacy.7.d
 	picture = GFX_report_event_ow_europe
@@ -279,6 +288,9 @@ country_event = {
 	picture = GFX_report_event_ow_war
 	is_triggered_only = yes
 	trigger = { tag = CHN }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|chn_diplomacy.8" LD_important_event = yes }
+
 	option = {
 		name = chn_diplomacy.8.a
 		ai_chance = { base = 100 }

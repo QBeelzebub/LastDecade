@@ -320,10 +320,10 @@
  ld_parasite_carrier_ops_ld_parasite_drop_timing: "Drop Timing"
  ld_parasite_carrier_ops_ld_parasite_payload_discipline: "Payload Discipline"
  ld_parasite_carrier_ops_ld_parasite_deep_insertion: "Deep Insertion"
- LD_SUBDOCTRINE_PARASITE_SPORE_SCOUTING: "Aerial Spore Scouting"
+ LD_SUBDOCTRINE_PARASITE_SPORE_SCOUTING: "Aerial Scouting"
  LD_SUBDOCTRINE_PARASITE_SPORE_SCOUTING_DESC: "Airborne units maintain theatre coverage, mapping human positions and tracking movement patterns for Beckon coordination."
  ld_parasite_spore_scouting_ld_parasite_aerial_mapping: "Aerial Mapping"
- ld_parasite_spore_scouting_ld_parasite_spore_dispersal: "Spore Dispersal"
+ ld_parasite_spore_scouting_ld_parasite_spore_dispersal: "Buglin Drops"
  ld_parasite_spore_scouting_ld_parasite_altitude_sweep: "Altitude Sweep"
  ld_parasite_spore_scouting_ld_parasite_recon_cycling: "Recon Cycling"
  LD_SUBDOCTRINE_PARASITE_HEAVY_CARRIER_DOCTRINE: "Heavy Carrier Strike"
@@ -606,7 +606,7 @@
  adopt_controlled_burns_desc: "Mandate controlled burns of infested terrain nationwide. Replaces any current emergency response doctrine."
 
  adopt_chemical_suppression: "Adopt Chemical Suppression"
- adopt_chemical_suppression_desc: "Authorise chemical agents for use against the infestation. Requires the chemical suppression programme and a population already gripped by panic. Replaces any current emergency response doctrine."
+ adopt_chemical_suppression_desc: "Authorise chemical agents for use against the parasites. Requires the chemical suppression programme and a population already gripped by panic. Replaces any current emergency response doctrine."
 
  adopt_dirty_bomb_protocol: "Adopt Dirty Bomb Protocol"
  adopt_dirty_bomb_protocol_desc: "Authorise radiological denial of infested ground. Requires the radiological weapons programme and a nation on the edge of collapse. Replaces any current emergency response doctrine."
@@ -617,14 +617,14 @@
  srp_chemical_suppression_desc: "Units trained for contact with parasites and equipped with defoliants and flame. They have their own rules of engagement, and their own showers."
 
  infestation_crisis.1.t: "The Line Is Breaking"
- infestation_crisis.1.d: "Infestation in [event_target:infestation_crisis_state.GetName] has passed the point where it spreads on its own. Our forces report biomass in the streets and the water supply, and there are still civilians sheltering in cellars across the region.\n\nWe have about a month. If the infestation is not driven back by then, [event_target:infestation_crisis_state.GetName] is lost."
+ infestation_crisis.1.d: "There's so much infestation in [infestation_crisis_state.GetName] that it spreads by itself now. It's in the streets and in the water, and there are still people hiding in their cellars.\n\nWe have about a month to push it back. After that we lose the whole state."
  infestation_crisis.1.a: "Hold this ground."
  infestation_crisis.1.b: "Prepare people for the loss."
 
  infestation_crisis.2.t: "A Region Consumed"
- infestation_crisis.2.d: "[event_target:infestation_crisis_state.GetName] is gone. The last transmissions cut out hours ago, and the infestation has overrun every remaining position. Nobody left inside can be reached now."
+ infestation_crisis.2.d: "The parasites have taken the last positions in [infestation_crisis_state.GetName]. The radio went quiet a few hours ago, and we can't reach anyone who's still inside."
  infestation_crisis.2.a: "Record the loss."
 
  infestation_crisis.3.t: "There Will Be No Treaty"
- infestation_crisis.3.d: "Territory we had listed as occupied has been struck from the national register, and the survey office has stopped printing maps that include it.\n\nNo peace conference gives this ground back. What the parasites hold long enough, they keep, and the only way to reverse it is an army."
+ infestation_crisis.3.d: "Some of the ground the parasites hold isn't on our maps anymore. They've had it for too long.\n\nNobody can negotiate with them for it. If we want it back, we need an army."
  infestation_crisis.3.a: "Then we take it back."

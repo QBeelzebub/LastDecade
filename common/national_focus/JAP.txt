@@ -178,7 +178,7 @@ focus_tree = {
 		cost = 7
 		ai_will_do = {
 			base = 30
-			modifier = { factor = 2.5 country_exists = EFH EFH = { has_completed_focus = EFH_pacific_partnership } }
+			modifier = { factor = 2.5 country_exists = EFH EFH = { has_completed_focus = EFH_efh_japan_axis } }
 			modifier = { factor = 0.5 country_exists = EFH EFH = { has_completed_focus = EFH_beijing_channel } }
 		}
 		completion_reward = {
@@ -201,7 +201,7 @@ focus_tree = {
 		cost = 7
 		ai_will_do = {
 			base = 70
-			modifier = { factor = 0.5 country_exists = EFH EFH = { has_completed_focus = EFH_pacific_partnership } }
+			modifier = { factor = 0.5 country_exists = EFH EFH = { has_completed_focus = EFH_efh_japan_axis } }
 			modifier = { factor = 1.5 country_exists = EFH EFH = { has_completed_focus = EFH_beijing_channel } }
 		}
 		completion_reward = {
@@ -443,6 +443,7 @@ focus_tree = {
 		cost = 7
 		ai_will_do = { base = 5 }
 		available = {
+			custom_trigger_tooltip = { tooltip = LD_tt_hive_our_problem LD_hive_is_our_problem = yes }
 			has_global_flag = parasites_emerged
 			date > 2021.6.1
 		}

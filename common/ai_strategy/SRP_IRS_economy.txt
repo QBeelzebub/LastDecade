@@ -222,11 +222,11 @@ IRS_better_parasites_tozoon = {
 	enable = {
 		has_tech = late_primitive_parasites
 		NOT = { has_equipment = { primitive_tozoon_equipment > 1999 } }
-		num_of_military_factories > 59
+		num_of_military_factories > 39
 	}
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_tozoon_equipment value = 18 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = primitive_tozoon_equipment value = 24 }
 }
 
 IRS_better_parasites_vigilante = {
@@ -234,11 +234,11 @@ IRS_better_parasites_vigilante = {
 	enable = {
 		has_tech = early_pure_parasites
 		NOT = { has_equipment = { vigilante_battery_equipment > 1999 } }
-		num_of_military_factories > 79
+		num_of_military_factories > 59
 	}
 	abort_when_not_enabled = yes
 
-	ai_strategy = { type = equipment_production_min_factories_archetype id = vigilante_battery_equipment value = 20 }
+	ai_strategy = { type = equipment_production_min_factories_archetype id = vigilante_battery_equipment value = 24 }
 }
 
 IRS_better_parasites_monarch = {

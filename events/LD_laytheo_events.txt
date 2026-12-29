@@ -3,6 +3,7 @@ add_namespace = laytheo
 
 country_event = {
 	id = laytheo.1
+	immediate = { log = "EVT|[THIS.GetTag]|laytheo.1" }
 	title = laytheo.1.t
 	desc = laytheo.1.d
 	picture = GFX_report_event_ow_launch_pad
@@ -17,6 +18,7 @@ country_event = {
 
 country_event = {
 	id = laytheo.2
+	immediate = { log = "EVT|[THIS.GetTag]|laytheo.2" }
 	title = laytheo.2.t
 	desc = laytheo.2.d
 	picture = GFX_report_event_ow_iris_orbit
@@ -32,6 +34,7 @@ country_event = {
 
 country_event = {
 	id = laytheo.3
+	immediate = { log = "EVT|[THIS.GetTag]|laytheo.3" }
 	title = laytheo.3.t
 	desc = laytheo.3.d
 	picture = GFX_report_event_ow_dish
@@ -47,6 +50,7 @@ country_event = {
 
 country_event = {
 	id = laytheo.4
+	immediate = { log = "EVT|[THIS.GetTag]|laytheo.4" }
 	title = laytheo.4.t
 	desc = laytheo.4.d
 	picture = GFX_report_event_ow_hive_bulb

@@ -1,0 +1,19 @@
+
+on_actions = {
+
+	on_monthly_EFH = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date > 2018.4.10
+					date < 2018.12.1
+					has_country_flag = EFH_party_system_initialized
+					NOT = { has_country_flag = LD_king_1 }
+				}
+				set_country_flag = LD_king_1
+				country_event = { id = ldking.1 days = 12 }
+			}
+		}
+	}
+}

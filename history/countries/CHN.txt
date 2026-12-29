@@ -153,7 +153,7 @@ create_equipment_variant = {
     }
 }
 create_equipment_variant = {
-    name = "H-20 Bomber"
+    name = "H-6K"
     type = srp_strategic_bomber_1_airframe
     parent_version = 0
     modules = {
@@ -299,3 +299,28 @@ create_equipment_variant = {
         rear_1_custom_slot = ship_torpedo_sub_4
     }
 }
+
+create_import = {
+	resource = aluminium
+	factories = 6
+	exporter = EFH
+}
+create_import = {
+	resource = steel
+	factories = 5
+	exporter = EFH
+}
+create_import = {
+	resource = chromium
+	factories = 4
+	exporter = EFH
+}
+
+recruit_character = CHN_luo_jianhua
+recruit_character = CHN_fang_meilin
+recruit_character = CHN_tan_guoqiang
+recruit_character = CHN_shen_yulan
+recruit_character = CHN_he_zhigang
+recruit_character = CHN_ren_guowei
+recruit_character = CHN_lin_haiming
+recruit_character = CHN_peng_xiaofeng

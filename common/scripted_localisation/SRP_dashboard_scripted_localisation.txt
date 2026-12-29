@@ -1,6 +1,19 @@
 
 defined_text = {
+	name = SRP_GetPhaseLabel
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_row_next_label
+	}
+	text = { localization_key = SRP_row_phase_name }
+}
+
+defined_text = {
 	name = SRP_GetPhaseValue
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_row_next
+	}
 	text = {
 		trigger = {
 			IRS = { has_country_flag = IRS_phase_3_active }
@@ -24,6 +37,12 @@ defined_text = {
 			IRS = { has_country_flag = IRS_phase_0_active }
 		}
 		localization_key = SRP_phase_0
+	}
+	text = {
+		trigger = {
+			date > 2020.1.1
+		}
+		localization_key = SRP_phase_m1_ready
 	}
 	text = { localization_key = SRP_phase_m1 }
 }
@@ -178,6 +197,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			OR = { has_active_mission = LD_second_summit_early_clock has_active_mission = LD_second_summit_now_clock }
+		}
+		localization_key = SRP_next_summit_2_early
+	}
+	text = {
+		trigger = {
 			has_active_mission = LD_second_summit_clock
 		}
 		localization_key = SRP_next_summit_2_clock
@@ -239,6 +264,7 @@ defined_text = {
 		trigger = {
 			OR = {
 				has_active_mission = EFH_first_federal_election_mission
+				has_active_mission = EFH_first_federal_election_mission_2020
 				has_active_mission = EFH_regular_federal_election_mission
 			}
 		}
@@ -348,6 +374,10 @@ defined_text = {
 		}
 		localization_key = SRP_row_warheads_label
 	}
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
 	text = { localization_key = SRP_row_infestation_label }
 }
 
@@ -359,11 +389,19 @@ defined_text = {
 		}
 		localization_key = SRP_row_warheads
 	}
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
 	text = { localization_key = SRP_row_infestation_value }
 }
 
 defined_text = {
 	name = SRP_Slot5Label
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
 	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }
@@ -376,6 +414,10 @@ defined_text = {
 defined_text = {
 	name = SRP_Slot5Value
 	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
+	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }
 		}
@@ -386,6 +428,10 @@ defined_text = {
 
 defined_text = {
 	name = SRP_Slot6Label
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
 	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }
@@ -398,6 +444,10 @@ defined_text = {
 defined_text = {
 	name = SRP_Slot6Value
 	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
+	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }
 		}
@@ -408,6 +458,10 @@ defined_text = {
 
 defined_text = {
 	name = SRP_Slot7Label
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
 	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }
@@ -420,6 +474,10 @@ defined_text = {
 defined_text = {
 	name = SRP_Slot7Value
 	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
+	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }
 		}
@@ -431,6 +489,10 @@ defined_text = {
 defined_text = {
 	name = SRP_Slot8Label
 	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
+	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }
 		}
@@ -441,6 +503,10 @@ defined_text = {
 
 defined_text = {
 	name = SRP_Slot8Value
+	text = {
+		trigger = { SRP_panel_before_landing = yes }
+		localization_key = SRP_blank
+	}
 	text = {
 		trigger = {
 			OR = { original_tag = EFH original_tag = USA }

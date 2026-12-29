@@ -1,0 +1,190 @@
+
+add_namespace = ldlate
+
+country_event = {
+	id = ldlate.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.1" }
+	title = ldlate.1.t
+	desc = ldlate.1.d
+	picture = GFX_report_event_ow_hive_bulb
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.1.a
+		add_equipment_to_stockpile = { type = infantry_equipment amount = -200 }
+		event_target:LDL_state = {
+			add_to_variable = { iris_infestation_level = -15 }
+			clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
+		}
+		custom_effect_tooltip = ldlate.1.a_tt
+	}
+
+	option = {
+		name = ldlate.1.b
+		add_political_power = 30
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldlate.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.2" }
+	title = ldlate.2.t
+	desc = ldlate.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.2.a
+		add_political_power = -10
+		add_timed_idea = { idea = LD_small_goodwill days = 365 }
+	}
+
+	option = {
+		name = ldlate.2.b
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = ldlate.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.3" }
+	title = ldlate.3.t
+	desc = ldlate.3.d
+	picture = GFX_report_event_ow_economy
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.3.a
+		add_timed_idea = { idea = LD_late_coffee_army days = 180 }
+	}
+
+	option = {
+		name = ldlate.3.b
+		add_timed_idea = { idea = LD_late_coffee_home days = 180 }
+	}
+
+	option = {
+		name = ldlate.3.c
+		add_political_power = 60
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldlate.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.4" }
+	title = ldlate.4.t
+	desc = ldlate.4.d
+	picture = GFX_report_event_ow_european_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.4.a
+		add_timed_idea = { idea = LD_late_escort_duty days = 60 }
+	}
+
+	option = {
+		name = ldlate.4.b
+		add_political_power = 20
+		add_war_support = 0.01
+	}
+}
+
+country_event = {
+	id = ldlate.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.5" }
+	title = ldlate.5.t
+	desc = ldlate.5.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.5.a
+		add_political_power = -15
+		add_war_support = 0.04
+	}
+
+	option = {
+		name = ldlate.5.b
+		add_political_power = 25
+		add_timed_idea = { idea = LD_small_letters days = 180 }
+	}
+}
+
+country_event = {
+	id = ldlate.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.6" }
+	title = ldlate.6.t
+	desc = ldlate.6.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.6.a
+		army_experience = 10
+		add_war_support = 0.01
+		hidden_effect = { country_event = { id = ldlate.16 days = 60 random_days = 20 } }
+	}
+
+	option = {
+		name = ldlate.6.b
+		add_tech_bonus = { bonus = 0.25 uses = 1 category = srp_parasite_tech name = LDL_private }
+	}
+}
+
+country_event = {
+	id = ldlate.7
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.7" }
+	title = ldlate.7.t
+	desc = ldlate.7.d
+	picture = GFX_report_event_ow_hive
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.7.a
+		add_political_power = -15
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+
+	option = {
+		name = ldlate.7.b
+		add_political_power = 35
+		custom_effect_tooltip = LD_life_panic_up_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = 15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
+	}
+}
+
+country_event = {
+	id = ldlate.16
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.16" }
+	title = ldlate.16.t
+	desc = ldlate.16.d
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = ldlate.16.a
+		army_experience = 10
+	}
+}
+
+country_event = {
+	id = ldlate.100
+	immediate = { log = "EVT|[THIS.GetTag]|ldlate.100" }
+	title = ldlate.100.t
+	desc = ldlate.100.d
+	picture = GFX_report_event_ow_iris_orbit
+	is_triggered_only = yes
+
+	option = { name = ldlate.100.a }
+}

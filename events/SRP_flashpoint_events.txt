@@ -3,6 +3,7 @@ add_namespace = srp_flashpoint
 
 country_event = {
 	id = srp_flashpoint.1
+	immediate = { log = "EVT|[THIS.GetTag]|srp_flashpoint.1" }
 	title = srp_flashpoint.1.t
 	desc = srp_flashpoint.1.d
 	picture = GFX_report_event_ow_eurofighter
@@ -32,6 +33,7 @@ country_event = {
 
 country_event = {
 	id = srp_flashpoint.2
+	immediate = { log = "EVT|[THIS.GetTag]|srp_flashpoint.2" }
 	title = srp_flashpoint.2.t
 	desc = srp_flashpoint.2.d
 	picture = GFX_report_event_usa_destroyers
@@ -55,6 +57,7 @@ country_event = {
 
 country_event = {
 	id = srp_flashpoint.3
+	immediate = { log = "EVT|[THIS.GetTag]|srp_flashpoint.3" }
 	title = srp_flashpoint.3.t
 	desc = srp_flashpoint.3.d
 	picture = GFX_report_event_usa_destroyers
@@ -84,6 +87,7 @@ country_event = {
 
 country_event = {
 	id = srp_flashpoint.4
+	immediate = { log = "EVT|[THIS.GetTag]|srp_flashpoint.4" }
 	title = srp_flashpoint.4.t
 	desc = srp_flashpoint.4.d
 	picture = GFX_report_event_ow_spy

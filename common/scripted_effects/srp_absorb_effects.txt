@@ -1,5 +1,6 @@
 
 SRP_absorb_state_for_IRS = {
+	LD_swallowed_ground_remember = yes
 	add_core_of = IRS
 	every_country = {
 		limit = { NOT = { is_full_parasite = yes } }
@@ -111,6 +112,7 @@ SRP_absorb_state_for_IRS = {
 }
 
 SRP_absorb_state_for_KNX = {
+	LD_swallowed_ground_remember = yes
 	remove_core_of = IRS
 	if = {
 		limit = { has_dynamic_modifier = { modifier = irs_consumed_state } }

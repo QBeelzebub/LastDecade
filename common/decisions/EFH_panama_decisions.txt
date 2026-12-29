@@ -8,12 +8,11 @@ SRP_situation = {
 
 		visible = {
 			has_country_flag = EFH_panama_resistance_active
-			685 = { is_owned_by = USA }
+			685 = { is_owned_by = USA is_controlled_by = USA }
 		}
 
 		available = {
-			NOT = { has_country_flag = EFH_panama_bolster_cd }
-			NOT = { has_war_with = USA }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_panama_bolster_cd } }
 			685 = { resistance < 100 }
 		}
 
@@ -21,7 +20,7 @@ SRP_situation = {
 
 		complete_effect = {
 			685 = {
-				add_core_of = EFH
+				if = { limit = { NOT = { is_core_of = EFH } } add_core_of = EFH }
 				force_enable_resistance = {
 					clear = no
 					occupier = USA
@@ -52,7 +51,7 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = USA_panama_suppress_cd }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_panama_suppress_cd } }
 			685 = { resistance > 0 }
 		}
 

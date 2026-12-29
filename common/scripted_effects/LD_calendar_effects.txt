@@ -65,6 +65,10 @@ LD_ordinary_life_tick_effect = {
 		if = {
 			limit = {
 				date > 2020.9.1
+				OR = {
+					LD_hive_near_home = yes
+					check_variable = { global.LD_hive_states > 25 }
+				}
 				NOT = { has_country_flag = ldlife_antibiotics_fired }
 			}
 			set_country_flag = ldlife_antibiotics_fired
@@ -74,6 +78,10 @@ LD_ordinary_life_tick_effect = {
 		else_if = {
 			limit = {
 				date > 2021.3.1
+				OR = {
+					LD_hive_near_home = yes
+					check_variable = { global.LD_hive_states > 25 }
+				}
 				NOT = { has_country_flag = ldlife_coth_cures_fired }
 			}
 			set_country_flag = ldlife_coth_cures_fired
@@ -85,6 +93,9 @@ LD_ordinary_life_tick_effect = {
 				date > 2021.7.1
 				check_variable = { global.LD_hive_states > 8 }
 				any_owned_state = { is_coastal = yes }
+				NOT = { original_tag = JAP }
+				NOT = { original_tag = SAC }
+				NOT = { original_tag = CHN }
 				NOT = { has_country_flag = ldlife_marine_insurers_fired }
 			}
 			set_country_flag = ldlife_marine_insurers_fired
@@ -94,7 +105,10 @@ LD_ordinary_life_tick_effect = {
 		else_if = {
 			limit = {
 				date > 2021.10.1
-				check_variable = { global.LD_hive_states > 15 }
+				OR = {
+					srp_combat_in_parasite_war = yes
+					any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
+				}
 				NOT = { has_country_flag = ldlife_fall_markets_fired }
 			}
 			set_country_flag = ldlife_fall_markets_fired
@@ -104,10 +118,7 @@ LD_ordinary_life_tick_effect = {
 		else_if = {
 			limit = {
 				date > 2021.11.1
-				OR = {
-					any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
-					check_variable = { global.LD_hive_states > 25 }
-				}
+				any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
 				NOT = { has_country_flag = ldlife_buglin_disclosure_fired }
 			}
 			set_country_flag = ldlife_buglin_disclosure_fired
@@ -117,11 +128,7 @@ LD_ordinary_life_tick_effect = {
 		else_if = {
 			limit = {
 				date > 2022.4.1
-				OR = {
-					any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
-					any_neighbor_country = { is_full_parasite = yes }
-					check_variable = { global.LD_hive_states > 35 }
-				}
+				any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
 				NOT = { has_country_flag = ldlife_grafter_insurers_fired }
 			}
 			set_country_flag = ldlife_grafter_insurers_fired
@@ -131,11 +138,7 @@ LD_ordinary_life_tick_effect = {
 		else_if = {
 			limit = {
 				date > 2022.8.1
-				OR = {
-					any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
-					has_war_with = IRS
-					check_variable = { global.LD_hive_states > 45 }
-				}
+				any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
 				NOT = { has_country_flag = ldlife_sf6_cellars_fired }
 			}
 			set_country_flag = ldlife_sf6_cellars_fired
@@ -146,10 +149,8 @@ LD_ordinary_life_tick_effect = {
 			limit = {
 				date > 2023.3.1
 				OR = {
+					srp_combat_in_parasite_war = yes
 					any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
-					any_neighbor_country = { is_full_parasite = yes }
-					has_war_with = IRS
-					check_variable = { global.LD_hive_states > 55 }
 				}
 				NOT = { has_country_flag = ldlife_school_routes_fired }
 			}
@@ -157,5 +158,39 @@ LD_ordinary_life_tick_effect = {
 			set_country_flag = { flag = LD_life_event_cd value = 1 days = 90 }
 			country_event = { id = ldlife.8 days = 5 }
 		}
+	}
+}
+
+LD_shipping_crisis_tick = {
+	if = {
+		limit = {
+			has_country_flag = ldlife_marine_insurers_fired
+			NOT = { has_country_flag = LD_shipping_crisis }
+			has_idea = LD_life_state_underwriting
+		}
+		remove_ideas = LD_life_state_underwriting
+		add_ideas = LD_life_state_underwriting
+		set_country_flag = LD_shipping_crisis
+	}
+	if = {
+		limit = {
+			has_country_flag = ldlife_marine_insurers_fired
+			NOT = { has_country_flag = LD_shipping_crisis }
+			has_idea = LD_life_private_convoys
+		}
+		remove_ideas = LD_life_private_convoys
+		add_ideas = LD_life_private_convoys
+		set_country_flag = LD_shipping_crisis
+	}
+	if = {
+		limit = {
+			has_country_flag = LD_shipping_crisis
+			NOT = { country_exists = IRS }
+			NOT = { country_exists = TET }
+		}
+		clr_country_flag = LD_shipping_crisis
+		if = { limit = { has_idea = LD_life_state_underwriting } remove_ideas = LD_life_state_underwriting }
+		if = { limit = { has_idea = LD_life_private_convoys } remove_ideas = LD_life_private_convoys }
+		if = { limit = { has_idea = LD_life_escorted_shipping } remove_ideas = LD_life_escorted_shipping }
 	}
 }

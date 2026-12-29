@@ -1,0 +1,46 @@
+
+LD_summit_waiting = {
+	original_tag = EFH
+	has_completed_focus = EFH_summit_position
+	NOT = { has_country_flag = EFH_summit_collapsed }
+	NOT = { has_country_flag = EFH_summit_convened }
+	country_exists = USA
+	NOT = { has_war_with = USA }
+}
+
+LD_contractor_waiting = {
+	original_tag = EFH
+	has_completed_focus = EFH_runway_to_orbit_feasibility
+	NOT = { has_country_flag = EFH_laytheo_contractor_selected }
+}
+
+LD_second_summit_counting = {
+	OR = {
+		has_active_mission = LD_second_summit_clock
+		has_active_mission = LD_second_summit_early_clock
+		has_active_mission = LD_second_summit_now_clock
+	}
+}
+
+LD_second_summit_movable = {
+	original_tag = EFH
+	OR = {
+		has_country_flag = EFH_summit_collapsed
+		date > 2020.8.31
+	}
+	country_exists = USA
+	NOT = { has_war_with = USA }
+	NOT = { has_global_flag = LD_summit_early }
+	NOT = { has_global_flag = LD_second_summit_convened }
+	NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+	NOT = { has_global_flag = LD_atlantic_conventional_opened }
+	NOT = { has_global_flag = LD_summit_settled }
+	NOT = { has_global_flag = LD_first_atlantic_war_ended }
+}
+
+LD_wants_all_news = {
+	any_country = {
+		is_ai = no
+		has_country_flag = ow_set_all_news
+	}
+}

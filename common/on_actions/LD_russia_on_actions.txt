@@ -1,0 +1,69 @@
+
+on_actions = {
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = { FROM.FROM = { state = 219 } }
+				if = {
+					limit = {
+						FROM = { tag = RSF }
+						NOT = { tag = SWR }
+						NOT = { has_global_flag = LDR_moscow_lost }
+						FROM = { has_war_with = ROOT }
+					}
+					set_global_flag = LDR_moscow_lost
+					log = "LDRUS|moscow_lost|[Root.GetTag]|[GetDateText]"
+					RSF = { country_event = { id = ldrus.1 hours = 6 } }
+					news_event = { id = ldrus.30 hours = 12 }
+					if = {
+						limit = {
+							NOT = { is_full_parasite = yes }
+							EFH = { has_war_with = RSF }
+							OR = {
+								tag = EFH
+								is_in_faction_with = EFH
+							}
+						}
+						EFH = { country_event = { id = ldrus.10 days = 3 } }
+					}
+					else_if = {
+						limit = {
+							is_full_parasite = yes
+							EFH = { has_war_with = RSF }
+						}
+						EFH = { country_event = { id = ldrus.20 days = 3 } }
+					}
+				}
+				else_if = {
+					limit = {
+						tag = RSF
+						has_global_flag = LDR_moscow_lost
+						NOT = { has_global_flag = LDR_russia_broke_up }
+					}
+					clr_global_flag = LDR_moscow_lost
+					log = "LDRUS|moscow_back|[Root.GetTag]|[GetDateText]"
+					country_event = { id = ldrus.2 days = 2 }
+				}
+				else_if = {
+					limit = {
+						is_full_parasite = yes
+						has_global_flag = LDR_moscow_lost
+						FROM = {
+							NOT = { tag = RSF }
+							NOT = { is_full_parasite = yes }
+							OR = {
+								tag = EFH
+								is_in_faction_with = EFH
+							}
+						}
+						NOT = { has_global_flag = LDR_moscow_eaten }
+					}
+					set_global_flag = LDR_moscow_eaten
+					log = "LDRUS|moscow_eaten|[Root.GetTag]|[GetDateText]"
+					news_event = { id = ldrus.32 hours = 12 }
+				}
+			}
+		}
+	}
+}

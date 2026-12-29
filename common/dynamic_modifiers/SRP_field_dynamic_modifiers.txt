@@ -1,7 +1,7 @@
 srp_field_depot_modifier = {
 	icon = "GFX_modifiers_srp_field_depot_modifier"
 
-	remove_trigger = { controller = { is_full_parasite = yes } }
+	remove_trigger = { LD_hive_controls = yes }
 
 	supply_factor = 0.40
 	local_supplies_for_controller = 0.75

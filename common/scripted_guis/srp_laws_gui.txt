@@ -374,6 +374,7 @@ scripted_gui = {
 					if = { limit = { OR = { srp_cab_cand_ok_EFH_agnieszka_zielinska_hab = yes srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes } } add_to_array = { srp_law_pick = 5015 } }
 					if = { limit = { OR = { srp_cab_cand_ok_EFH_petra_lindner_hab = yes srp_cab_is_seated_EFH_petra_lindner_hab = yes } } add_to_array = { srp_law_pick = 5016 } }
 					if = { limit = { OR = { srp_cab_cand_ok_EFH_matthias_kroger_hab = yes srp_cab_is_seated_EFH_matthias_kroger_hab = yes } } add_to_array = { srp_law_pick = 5017 } }
+					if = { limit = { OR = { srp_cab_cand_ok_EFH_reinhard_voss_hab = yes srp_cab_is_seated_EFH_reinhard_voss_hab = yes } } add_to_array = { srp_law_pick = 5018 } }
 				}
 			}
 			srp_law_cat_political_head_click = {
@@ -1293,6 +1294,14 @@ scripted_gui = {
 			srp_law_opt_5017_dismiss_click = {
 				deactivate_advisor = EFH_matthias_kroger_hab
 				srp_cab_unseated_EFH_matthias_kroger_hab = yes
+				add_to_variable = { srp_law_dirty = 1 }
+			}
+			srp_law_opt_5018_enact_click = {
+				srp_cab_hire_EFH_reinhard_voss_hab = yes
+			}
+			srp_law_opt_5018_dismiss_click = {
+				deactivate_advisor = EFH_reinhard_voss_hab
+				srp_cab_unseated_EFH_reinhard_voss_hab = yes
 				add_to_variable = { srp_law_dirty = 1 }
 			}
 			srp_law_picker_close_click = { set_variable = { srp_law_open = 0 } add_to_variable = { srp_law_dirty = 1 } }
@@ -2378,6 +2387,16 @@ scripted_gui = {
 			srp_law_opt_5017_dismiss_visible = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
 			srp_law_opt_5017_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_matthias_kroger_hab_locked } }
 			srp_law_opt_5017_current_visible = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
+			srp_law_opt_5018_enact_click_enabled = {
+				NOT = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
+				srp_cab_avail_EFH_reinhard_voss_hab = yes
+				srp_cab_hab_staff_free = yes
+				has_political_power > 99
+			}
+			srp_law_opt_5018_enact_visible = { NOT = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes } }
+			srp_law_opt_5018_dismiss_visible = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
+			srp_law_opt_5018_dismiss_click_enabled = { NOT = { has_country_flag = srp_cab_EFH_reinhard_voss_hab_locked } }
+			srp_law_opt_5018_current_visible = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
 		}
 
 	}

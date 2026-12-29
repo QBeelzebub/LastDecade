@@ -1,0 +1,6 @@
+LD_city_is_lost = {
+	OR = {
+		LD_hive_controls = yes
+		check_variable = { iris_infestation_level > 49 }
+	}
+}

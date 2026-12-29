@@ -3,6 +3,7 @@ add_namespace = swr
 
 country_event = {
 	id = swr.1
+	immediate = { log = "EVT|[THIS.GetTag]|swr.1" }
 	title = swr.1.t
 	desc = swr.1.d
 	picture = GFX_report_event_gathering_protest
@@ -34,6 +35,7 @@ country_event = {
 
 country_event = {
 	id = swr.2
+	immediate = { log = "EVT|[THIS.GetTag]|swr.2" }
 	title = swr.2.t
 	desc = swr.2.d
 	picture = GFX_report_event_ow_nuclear

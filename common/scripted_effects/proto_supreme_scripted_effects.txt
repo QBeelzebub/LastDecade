@@ -21,7 +21,7 @@ IRS_spawn_proto_supreme_hiroshima = {
 		every_country = {
 			limit = {
 				is_major = yes
-				NOT = { is_parasite_nation = yes }
+				NOT = { is_full_parasite = yes }
 			}
 			country_event = { id = proto_supreme.1 days = 1 }
 		}
@@ -40,7 +40,7 @@ proto_supreme_destroy_site = {
 
 proto_supreme_refresh_global_debuff = {
 	every_country = {
-		limit = { NOT = { is_parasite_nation = yes } }
+		limit = { NOT = { is_full_parasite = yes } }
 		if = { limit = { has_idea = proto_supreme_atmospheric_collapse_1 } remove_ideas = proto_supreme_atmospheric_collapse_1 }
 		if = { limit = { has_idea = proto_supreme_atmospheric_collapse_2 } remove_ideas = proto_supreme_atmospheric_collapse_2 }
 		if = { limit = { has_idea = proto_supreme_atmospheric_collapse_3 } remove_ideas = proto_supreme_atmospheric_collapse_3 }

@@ -56,7 +56,7 @@ focus_tree = {
 		prerequisite = { focus = AFR_katanga_tender }
 		mutually_exclusive = { focus = AFR_open_the_auction }
 		available = {
-			NOT = { has_country_flag = AFR_tender_lapsed }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_AFR_tender_lapsed NOT = { has_country_flag = AFR_tender_lapsed } }
 		}
 		ai_will_do = { base = 30 }
 		completion_reward = {
@@ -82,7 +82,7 @@ focus_tree = {
 		prerequisite = { focus = AFR_katanga_tender }
 		mutually_exclusive = { focus = AFR_sell_to_amsterdam }
 		available = {
-			NOT = { has_country_flag = AFR_tender_lapsed }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_AFR_tender_lapsed NOT = { has_country_flag = AFR_tender_lapsed } }
 		}
 		ai_will_do = { base = 10 }
 		completion_reward = {
@@ -323,7 +323,7 @@ focus_tree = {
 		prerequisite = { focus = AFR_road_stations }
 		available = {
 			has_war_with = IRS
-			NOT = { has_country_flag = AFR_no_line }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_AFR_no_line NOT = { has_country_flag = AFR_no_line } }
 		}
 		ai_will_do = { base = 30 }
 		completion_reward = {
@@ -430,7 +430,7 @@ focus_tree = {
 		mutually_exclusive = { focus = AFR_the_atlas focus = AFR_the_cape }
 		available = {
 			has_war_with = IRS
-			NOT = { has_country_flag = AFR_no_line }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_AFR_no_line NOT = { has_country_flag = AFR_no_line } }
 			controls_state = 907
 		}
 		ai_will_do = { base = 10 }
@@ -465,7 +465,7 @@ focus_tree = {
 		mutually_exclusive = { focus = AFR_the_nile focus = AFR_the_cape }
 		available = {
 			has_war_with = IRS
-			NOT = { has_country_flag = AFR_no_line }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_AFR_no_line NOT = { has_country_flag = AFR_no_line } }
 			controls_state = 459
 		}
 		ai_will_do = { base = 20 }
@@ -506,7 +506,7 @@ focus_tree = {
 		mutually_exclusive = { focus = AFR_the_nile focus = AFR_the_atlas }
 		available = {
 			has_war_with = IRS
-			NOT = { has_country_flag = AFR_no_line }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_AFR_no_line NOT = { has_country_flag = AFR_no_line } }
 			controls_state = 275
 		}
 		ai_will_do = { base = 5 }

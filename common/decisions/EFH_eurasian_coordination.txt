@@ -17,7 +17,7 @@ SRP_situation = {
 				NOT = { has_country_flag = CHN_usa_aligned }
 				has_capitulated = no
 			}
-			has_country_flag = EFH_china_leaning_efh
+			hidden_trigger = { has_country_flag = EFH_china_leaning_efh }
 			CHN = { has_country_flag = CHN_efh_trade_accepted }
 		}
 
@@ -52,6 +52,7 @@ SRP_situation = {
 		visible = {
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
+			has_global_flag = parasites_emerged
 		}
 
 		available = {
@@ -62,7 +63,7 @@ SRP_situation = {
 				NOT = { has_country_flag = CHN_usa_aligned }
 				has_capitulated = no
 			}
-			has_country_flag = EFH_china_leaning_efh
+			hidden_trigger = { has_country_flag = EFH_china_leaning_efh }
 			NOT = { has_idea = EFH_sino_research_exchange_active }
 		}
 
@@ -88,6 +89,8 @@ SRP_situation = {
 		visible = {
 			original_tag = EFH
 			has_country_flag = EFH_china_leaning_efh
+			has_global_flag = parasites_emerged
+			CHN = { LD_hive_near_home = yes }
 		}
 
 		available = {
@@ -98,7 +101,7 @@ SRP_situation = {
 				NOT = { has_country_flag = CHN_usa_aligned }
 				has_capitulated = no
 			}
-			has_country_flag = EFH_china_leaning_efh
+			hidden_trigger = { has_country_flag = EFH_china_leaning_efh }
 			country_exists = IRS
 		}
 

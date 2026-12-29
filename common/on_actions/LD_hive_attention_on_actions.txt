@@ -1,0 +1,70 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { OR = { original_tag = IRS original_tag = TET } }
+				if = {
+					limit = { is_ai = yes difficulty > 0 any_enemy_country = { is_ai = no } }
+					if = { limit = { NOT = { has_idea = LD_hive_attention } } add_ideas = LD_hive_attention }
+				}
+				else_if = { limit = { has_idea = LD_hive_attention } remove_ideas = LD_hive_attention }
+
+				if = {
+					limit = { original_tag = IRS has_global_flag = parasites_emerged }
+					LD_set_hive_temper = yes
+					if = {
+						limit = { NOT = { date > 2023.12.31 } NOT = { has_idea = LD_far_from_the_hive } }
+						add_ideas = LD_far_from_the_hive
+					}
+					else_if = {
+						limit = { date > 2023.12.31 has_idea = LD_far_from_the_hive }
+						swap_ideas = { remove_idea = LD_far_from_the_hive add_idea = LD_far_from_the_hive_2 }
+					}
+					else_if = {
+						limit = { date > 2025.12.31 has_idea = LD_far_from_the_hive_2 }
+						remove_ideas = LD_far_from_the_hive_2
+					}
+				}
+
+				if = {
+					limit = {
+						original_tag = IRS
+						is_ai = yes
+						EFH = { is_ai = yes }
+						date > 2022.11.30
+						NOT = { date > 2025.12.31 }
+						OR = { has_war_with = EFH has_war_with = ARU }
+						NOT = {
+							446 = { LD_hive_controls = yes }
+							453 = { LD_hive_controls = yes }
+						}
+					}
+					if = {
+						limit = { NOT = { has_idea = LD_the_way_out } NOT = { has_idea = LD_the_way_out_2 } }
+						add_ideas = LD_the_way_out
+					}
+					else_if = {
+						limit = { has_idea = LD_the_way_out date > 2024.5.31 }
+						swap_ideas = { remove_idea = LD_the_way_out add_idea = LD_the_way_out_2 }
+					}
+				}
+				else = {
+					if = { limit = { has_idea = LD_the_way_out } remove_ideas = LD_the_way_out }
+					if = { limit = { has_idea = LD_the_way_out_2 } remove_ideas = LD_the_way_out_2 }
+				}
+
+				if = {
+					limit = { has_global_flag = parasites_emerged }
+					set_variable = { LD_rooted = global.LD_hive_states }
+					divide_variable = { LD_rooted = 1600 }
+					clamp_variable = { var = LD_rooted min = 0 max = 0.25 }
+					if = {
+						limit = { NOT = { has_dynamic_modifier = { modifier = LD_rooted_ground } } }
+						add_dynamic_modifier = { modifier = LD_rooted_ground }
+					}
+					force_update_dynamic_modifier = yes
+				}
+			}
+		}
+	}
+}

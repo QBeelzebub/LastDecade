@@ -1,0 +1,275 @@
+
+LDR_move_capital_east = {
+	if = {
+		limit = { 653 = { is_owned_by = PREV is_controlled_by = PREV } }
+		set_capital = { state = 653 }
+	}
+	else_if = {
+		limit = { 572 = { is_owned_by = PREV is_controlled_by = PREV } }
+		set_capital = { state = 572 }
+	}
+	else_if = {
+		limit = { 398 = { is_owned_by = PREV is_controlled_by = PREV } }
+		set_capital = { state = 398 }
+	}
+	else_if = {
+		limit = { 570 = { is_owned_by = PREV is_controlled_by = PREV } }
+		set_capital = { state = 570 }
+	}
+	else_if = {
+		limit = { 566 = { is_owned_by = PREV is_controlled_by = PREV } }
+		set_capital = { state = 566 }
+	}
+	else_if = {
+		limit = { 408 = { is_owned_by = PREV is_controlled_by = PREV } }
+		set_capital = { state = 408 }
+	}
+}
+
+LDR_truce_in_the_west = {
+	every_other_country = {
+		limit = {
+			has_war_with = ROOT
+			NOT = { is_full_parasite = yes }
+			OR = {
+				tag = EFH
+				is_in_faction_with = EFH
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				is_controlled_by = PREV
+			}
+			PREV = { transfer_state = PREV }
+		}
+		white_peace = ROOT
+	}
+	remove_ideas = LD_opportunist_offensive
+	set_global_flag = LDR_truce_in_the_west_signed
+}
+
+LDR_set_up_piece = {
+	inherit_technology = ROOT
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_popularities = {
+		democratic = 20
+		fascism = 5
+		communism = 15
+		neutrality = 60
+	}
+	set_stability = 0.45
+	set_war_support = 0.55
+	add_political_power = 100
+	add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 producer = RSF }
+	add_ideas = LDR_new_government
+	division_template = {
+		name = "Territorial Division"
+		regiments = {
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+			artillery_brigade = { x = 2 y = 0 }
+		}
+		support = {
+			engineer = { x = 0 y = 0 }
+		}
+	}
+	set_variable = { public_panic = ROOT.public_panic }
+	set_variable = { public_panic_last = ROOT.public_panic }
+	SRP_public_panic_own_floor_effect = yes
+	SRP_recalculate_public_panic_effect = yes
+	if = {
+		limit = { ROOT = { has_war_with = IRS } }
+		IRS = {
+			declare_war_on = {
+				target = PREV
+				type = annex_everything
+			}
+			add_ai_strategy = { type = antagonize id = PREV value = 250 }
+			add_ai_strategy = { type = conquer id = PREV value = 200 }
+		}
+	}
+}
+
+LDR_garrison_changes_sides_siberia = {
+	delete_unit = { state = 40 }
+	delete_unit = { state = 329 }
+	delete_unit = { state = 330 }
+	delete_unit = { state = 516 }
+	delete_unit = { state = 563 }
+	delete_unit = { state = 564 }
+	delete_unit = { state = 565 }
+	delete_unit = { state = 566 }
+	delete_unit = { state = 567 }
+	delete_unit = { state = 568 }
+	delete_unit = { state = 569 }
+	delete_unit = { state = 570 }
+	delete_unit = { state = 575 }
+	delete_unit = { state = 576 }
+	delete_unit = { state = 577 }
+	delete_unit = { state = 578 }
+	delete_unit = { state = 654 }
+	delete_unit = { state = 817 }
+	delete_unit = { state = 818 }
+	delete_unit = { state = 819 }
+	delete_unit = { state = 820 }
+	delete_unit = { state = 878 }
+}
+
+LDR_garrison_changes_sides_far_east = {
+	delete_unit = { state = 408 }
+	delete_unit = { state = 409 }
+	delete_unit = { state = 537 }
+	delete_unit = { state = 560 }
+	delete_unit = { state = 561 }
+	delete_unit = { state = 562 }
+	delete_unit = { state = 574 }
+	delete_unit = { state = 637 }
+	delete_unit = { state = 644 }
+	delete_unit = { state = 655 }
+	delete_unit = { state = 657 }
+	delete_unit = { state = 822 }
+	delete_unit = { state = 874 }
+	delete_unit = { state = 875 }
+	delete_unit = { state = 876 }
+	delete_unit = { state = 877 }
+}
+
+LDR_garrison_changes_sides_central_asia = {
+	delete_unit = { state = 402 }
+	delete_unit = { state = 404 }
+	delete_unit = { state = 405 }
+	delete_unit = { state = 406 }
+	delete_unit = { state = 407 }
+	delete_unit = { state = 583 }
+	delete_unit = { state = 584 }
+	delete_unit = { state = 585 }
+	delete_unit = { state = 586 }
+	delete_unit = { state = 587 }
+	delete_unit = { state = 588 }
+	delete_unit = { state = 589 }
+	delete_unit = { state = 590 }
+	delete_unit = { state = 732 }
+	delete_unit = { state = 742 }
+	delete_unit = { state = 823 }
+	delete_unit = { state = 830 }
+	delete_unit = { state = 831 }
+	delete_unit = { state = 832 }
+	delete_unit = { state = 881 }
+	delete_unit = { state = 882 }
+}
+
+LDR_break_up = {
+	set_global_flag = LDR_russia_broke_up
+	if = {
+		limit = { any_owned_state = { LDR_state_siberia = yes is_controlled_by = ROOT } }
+		LDR_garrison_changes_sides_siberia = yes
+		create_dynamic_country = {
+			original_tag = RSF
+			copy_tag = RSF
+			save_global_event_target_as = LDR_siberia
+			every_state = {
+				limit = { is_owned_by = ROOT is_controlled_by = ROOT LDR_state_siberia = yes }
+				event_target:LDR_siberia = { transfer_state = PREV }
+				add_core_of = event_target:LDR_siberia
+				remove_core_of = ROOT
+			}
+			if = {
+				limit = { owns_state = 570 }
+				set_capital = { state = 570 }
+			}
+			set_cosmetic_tag = LDR_SIB
+			create_country_leader = {
+				name = "Ilya Demidov"
+				picture = "GFX_Portrait_Europe_Generic_2"
+				ideology = despotism
+				expire = "2050.1.1"
+			}
+			LDR_set_up_piece = yes
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Territorial Division\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+					owner = event_target:LDR_siberia
+					count = 12
+				}
+			}
+		}
+	}
+	if = {
+		limit = { any_owned_state = { LDR_state_far_east = yes is_controlled_by = ROOT } }
+		LDR_garrison_changes_sides_far_east = yes
+		create_dynamic_country = {
+			original_tag = RSF
+			copy_tag = RSF
+			save_global_event_target_as = LDR_far_east
+			every_state = {
+				limit = { is_owned_by = ROOT is_controlled_by = ROOT LDR_state_far_east = yes }
+				event_target:LDR_far_east = { transfer_state = PREV }
+				add_core_of = event_target:LDR_far_east
+				remove_core_of = ROOT
+			}
+			if = {
+				limit = { owns_state = 408 }
+				set_capital = { state = 408 }
+			}
+			set_cosmetic_tag = LDR_FAR
+			create_country_leader = {
+				name = "Vera Astakhova"
+				picture = "GFX_portrait_generic_europe_female_04"
+				ideology = despotism
+				expire = "2050.1.1"
+			}
+			LDR_set_up_piece = yes
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Territorial Division\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+					owner = event_target:LDR_far_east
+					count = 8
+				}
+			}
+		}
+	}
+	if = {
+		limit = { any_owned_state = { LDR_state_central_asia = yes is_controlled_by = ROOT } }
+		LDR_garrison_changes_sides_central_asia = yes
+		create_dynamic_country = {
+			original_tag = RSF
+			copy_tag = RSF
+			save_global_event_target_as = LDR_central_asia
+			every_state = {
+				limit = { is_owned_by = ROOT is_controlled_by = ROOT LDR_state_central_asia = yes }
+				event_target:LDR_central_asia = { transfer_state = PREV }
+				add_core_of = event_target:LDR_central_asia
+				remove_core_of = ROOT
+			}
+			if = {
+				limit = { owns_state = 586 }
+				set_capital = { state = 586 }
+			}
+			set_cosmetic_tag = LDR_CAS
+			create_country_leader = {
+				name = "Daniyar Akhmetov"
+				picture = "GFX_Portrait_Asia_Generic_2"
+				ideology = despotism
+				expire = "2050.1.1"
+			}
+			LDR_set_up_piece = yes
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Territorial Division\" start_experience_factor = 0.3 start_equipment_factor = 0.8"
+					owner = event_target:LDR_central_asia
+					count = 10
+				}
+			}
+		}
+	}
+	LDR_move_capital_east = yes
+	SRP_nogov_record_start_effect = yes
+}

@@ -1,0 +1,43 @@
+on_actions = {
+	on_monthly_EFH = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					LD_summit_waiting = yes
+					NOT = { has_country_flag = LD_remind_summit_wait }
+				}
+				if = {
+					limit = { NOT = { has_country_flag = LD_remind_summit_seen } }
+					set_country_flag = LD_remind_summit_seen
+					set_country_flag = { flag = LD_remind_summit_wait value = 1 days = 40 }
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = LD_remind_summit_told } }
+					set_country_flag = LD_remind_summit_told
+					set_country_flag = { flag = LD_remind_summit_wait value = 1 days = 85 }
+					country_event = { id = ldremind.1 days = 2 }
+				}
+				else = {
+					country_event = { id = ldremind.2 days = 2 }
+				}
+			}
+			if = {
+				limit = {
+					is_ai = no
+					LD_contractor_waiting = yes
+					NOT = { has_country_flag = LD_remind_contractor_wait }
+				}
+				if = {
+					limit = { NOT = { has_country_flag = LD_remind_contractor_seen } }
+					set_country_flag = LD_remind_contractor_seen
+					set_country_flag = { flag = LD_remind_contractor_wait value = 1 days = 40 }
+				}
+				else = {
+					set_country_flag = { flag = LD_remind_contractor_wait value = 1 days = 115 }
+					country_event = { id = ldremind.3 days = 3 }
+				}
+			}
+		}
+	}
+}

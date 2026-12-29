@@ -42,7 +42,7 @@ IRS_hive = {
 
 		available = {
 			original_tag = IRS
-			has_country_flag = IRS_swarm_hunger_completed
+			hidden_trigger = { has_country_flag = IRS_swarm_hunger_completed }
 			any_controlled_state = {
 				is_coastal = yes
 				beckon_cluster > 0
@@ -99,7 +99,7 @@ IRS_hive = {
 
 		available = {
 			original_tag = IRS
-			has_country_flag = IRS_swarm_hunger_completed
+			hidden_trigger = { has_country_flag = IRS_swarm_hunger_completed }
 			any_controlled_state = {
 				is_coastal = yes
 				beckon_cluster > 0
@@ -156,7 +156,7 @@ IRS_hive = {
 
 		available = {
 			original_tag = IRS
-			has_country_flag = IRS_swarm_hunger_completed
+			hidden_trigger = { has_country_flag = IRS_swarm_hunger_completed }
 			any_controlled_state = {
 				is_coastal = yes
 				beckon_cluster > 0
@@ -212,7 +212,7 @@ IRS_hive = {
 
 		available = {
 			original_tag = IRS
-			has_country_flag = IRS_swarm_hunger_completed
+			hidden_trigger = { has_country_flag = IRS_swarm_hunger_completed }
 			any_controlled_state = {
 				is_coastal = yes
 				beckon_cluster > 0

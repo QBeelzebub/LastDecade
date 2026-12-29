@@ -28,10 +28,6 @@ country_event = {
 					popup = no
 				}
 				add_research_slot = 1
-				add_equipment_to_stockpile = {
-					type = preeminent_parasite_equipment_1
-					amount = 10
-				}
 				add_manpower = 100000
 				add_political_power = 100
 			}
@@ -73,10 +69,6 @@ country_event = {
 			}
 			KNX = {
 				add_equipment_to_stockpile = {
-					type = pure_parasite_equipment_1
-					amount = 300
-				}
-				add_equipment_to_stockpile = {
 					type = rupter_equipment_1
 					amount = 18000
 				}
@@ -110,6 +102,7 @@ country_event = {
 
 country_event = {
 	id = knx.2
+	immediate = { log = "EVT|[THIS.GetTag]|knx.2" }
 	title = knx.2.t
 	desc = knx.2.d
 	picture = GFX_report_event_ow_knox
@@ -127,6 +120,7 @@ country_event = {
 
 country_event = {
 	id = knx.3
+	immediate = { log = "EVT|[THIS.GetTag]|knx.3" }
 	title = knx.3.t
 	desc = knx.3.d
 	picture = GFX_report_event_ow_spy
@@ -147,7 +141,9 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|knx.4"
 		hidden_effect = {
+			set_country_flag = KNX_went_to_toronto
 			EFH = { country_event = { id = knx.5 days = 1 } }
 		}
 	}
@@ -165,26 +161,23 @@ country_event = {
 	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|knx.5" LD_important_event = yes }
+
 	option = {
 		name = knx.5.a
 		ai_chance = { base = 10 }
 		KNX = { set_country_flag = KNX_vagrant_contact_accepted_by_efh }
 		EFH = { set_country_flag = KNX_vagrant_contact_accepted }
 		add_political_power = 100
-	}
-
-	option = {
-		name = knx.5.b
-		ai_chance = { base = 1 }
-		EFH = { set_country_flag = KNX_vagrant_contact_rejected }
-		KNX = { set_country_flag = KNX_vagrant_contact_rejected_by_efh }
-		add_political_power = -25
+		hidden_effect = { country_event = { id = ldknx.1 days = 10 } }
 	}
 }
 
 
 country_event = {
 	id = knx.6
+	immediate = { log = "EVT|[THIS.GetTag]|knx.6" }
 	title = knx.6.t
 	desc = knx.6.d
 	picture = GFX_report_event_ow_knox
@@ -213,6 +206,7 @@ country_event = {
 
 country_event = {
 	id = knx.7
+	immediate = { log = "EVT|[THIS.GetTag]|knx.7" }
 	title = knx.7.t
 	desc = knx.7.d
 	picture = GFX_report_event_ow_evacuation
@@ -222,17 +216,20 @@ country_event = {
 		name = knx.7.a
 		ai_chance = { base = 100 }
 		if = {
-			limit = { is_government_in_exile = no }
+			limit = {
+				is_in_faction_with = EFH
+				is_government_in_exile = no
+				EFH = { has_capitulated = no }
+			}
 			become_exiled_in = { target = EFH legitimacy = 50 }
 		}
-		set_global_flag = KNX_in_exile
-		set_global_flag = { flag = KNX_exile_first_year days = 365 value = 1 }
 	}
 }
 
 
 country_event = {
 	id = knx.8
+	immediate = { log = "EVT|[THIS.GetTag]|knx.8" }
 	title = knx.8.t
 	desc = knx.8.d
 	picture = GFX_report_event_ow_knox
@@ -291,6 +288,7 @@ country_event = {
 
 country_event = {
 	id = knx.9
+	immediate = { log = "EVT|[THIS.GetTag]|knx.9" }
 	title = knx.9.t
 	desc = knx.9.d
 	picture = GFX_report_event_ow_knox
@@ -303,19 +301,11 @@ country_event = {
 
 country_event = {
 	id = knx.900
+	immediate = { log = "EVT|[THIS.GetTag]|knx.900" }
 	title = knx.900.t
 	desc = knx.900.d
 	picture = GFX_report_event_ow_knox
 	is_triggered_only = yes
-
-	option = {
-		name = knx.900.a
-		trigger = {
-			NOT = { has_global_flag = SRP_knox_claimed }
-		}
-		custom_effect_tooltip = SRP_claim_knox_tt
-		hidden_effect = { SRP_claim_knox = yes }
-	}
 
 	option = {
 		name = knx.900.b
@@ -324,6 +314,7 @@ country_event = {
 
 country_event = {
 	id = knx.901
+	immediate = { log = "EVT|[THIS.GetTag]|knx.901" }
 	title = knx.901.t
 	desc = knx.901.d
 	picture = GFX_report_event_ow_knox

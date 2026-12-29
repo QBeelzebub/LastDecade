@@ -130,8 +130,8 @@
 
  USA_lockheed_mio: "Lockheed Martin"
  USA_lockheed_mio_desc: "The world's largest defense contractor, Lockheed Martin dominates the stealth fighter and multi-role platform markets. Their F-35 program is the backbone of American air power."
- USA_lockheed_initial: "Advanced Composite Fabrication"
- USA_lockheed_initial_desc: "Shared composite fabrication standards across every Lockheed contract. Reduces baseline production cost and improves reliability."
+ USA_lockheed_initial: "Nothing Else Comes Close"
+ USA_lockheed_initial_desc: "The best fighter in the world, according to everyone who has flown it and everyone who sells it. The spare parts are ordered a year ahead."
  USA_lockheed_root: "Skunk Works Program"
  USA_lockheed_root_desc: "Lockheed's advanced projects division consolidates its fighter work under a single contract. Early investment improves research throughput and air-superiority performance while lowering unit cost."
  USA_lockheed_t2a: "Air Superiority Division"
@@ -151,8 +151,8 @@
 
  USA_boeing_mio: "Boeing Defense & Space"
  USA_boeing_mio_desc: "Boeing's defense division fields the full spectrum of large airframes, from tactical strike platforms to long-range patrol aircraft. Nobody else can build large airframes at that rate, and everybody's logistics plan assumes they will."
- USA_boeing_initial: "Modular Airframe Standards"
- USA_boeing_initial_desc: "Common modular standards across Boeing's large airframes. Reduces production cost and improves reliability."
+ USA_boeing_initial: "Ahead of Schedule"
+ USA_boeing_initial_desc: "The aircraft leave the plant early. The inspectors have asked to be told where the bolts are, and the company has promised to look."
  USA_boeing_root: "Integrated Defense Systems"
  USA_boeing_root_desc: "Boeing's defense division consolidates its large-platform work, improving research throughput and bombing baseline while lowering unit cost."
  USA_boeing_t2a: "Tactical Strike Division"
@@ -168,8 +168,8 @@
 
  USA_northrop_mio: "Northrop Grumman"
  USA_northrop_mio_desc: "Northrop Grumman builds America's stealth bombers, and the nuclear deterrent is planned around what they can reach."
- USA_northrop_initial: "Low-Observable Fabrication"
- USA_northrop_initial_desc: "Stealth fabrication methods applied across the bomber line. Improves bombing baseline and reduces production cost."
+ USA_northrop_initial: "Priced per Pound of Gold"
+ USA_northrop_initial_desc: "Nobody sees it arrive. The Senate has seen the bill, and asked whether there was a zero too many."
  USA_northrop_root: "Global Strike Architecture"
  USA_northrop_root_desc: "Northrop's deep-strike program improves research throughput and bombing baseline while lowering airframe cost."
  USA_northrop_t2a: "Stealth Penetration Systems"
@@ -185,8 +185,8 @@
 
  USA_raytheon_mio: "Raytheon Technologies"
  USA_raytheon_mio_desc: "Raytheon Technologies is the premier supplier of air defense systems, guided munitions, and precision anti-armor weapons. The Patriot battery and Javelin missile are their signature products."
- USA_raytheon_initial: "Precision Manufacturing Standards"
- USA_raytheon_initial_desc: "Precision manufacturing standards across the munitions line reduce production cost."
+ USA_raytheon_initial: "A Missile for Everything"
+ USA_raytheon_initial_desc: "It costs more than the house it protects, and it does protect the house."
  USA_raytheon_root: "Fire Control Technology"
  USA_raytheon_root_desc: "Raytheon's targeting backbone improves research throughput and reliability while lowering production cost."
  USA_raytheon_t2a: "Air Defense Systems"
@@ -202,8 +202,8 @@
 
  USA_general_dynamics_mio: "General Dynamics Land Systems"
  USA_general_dynamics_mio_desc: "General Dynamics Land Systems builds the M1 Abrams and keeps it in production. When the Army fights on tracks, it is mostly fighting in their hulls."
- USA_general_dynamics_initial: "Abrams Production Baseline"
- USA_general_dynamics_initial_desc: "Established Abrams tooling and supply lines reduce armor production cost."
+ USA_general_dynamics_initial: "Seventy Tons of It"
+ USA_general_dynamics_initial_desc: "Crews trust it and bridges do not. It gets there in the end."
  USA_general_dynamics_root: "Platform Integration Division"
  USA_general_dynamics_root_desc: "Ground platform integration improves research throughput and reliability while lowering production cost."
  USA_general_dynamics_t2a: "Abrams Armor Initiative"
@@ -219,8 +219,8 @@
 
  USA_hii_mio: "Huntington Ingalls Industries"
  USA_hii_mio_desc: "Huntington Ingalls is America's largest military shipbuilder, responsible for every nuclear-powered carrier and the majority of its attack submarines. Their Newport News and Ingalls yards are irreplaceable."
- USA_hii_initial: "Modular Naval Construction"
- USA_hii_initial_desc: "Modular shipbuilding techniques improve hull reliability across the yards."
+ USA_hii_initial: "Hard to Sink"
+ USA_hii_initial_desc: "Thick hulls, spare pumps and a second one of everything. The captains would trade some of it for speed."
  USA_hii_root: "Naval Architecture Division"
  USA_hii_root_desc: "HII's design backbone improves research throughput, hull reliability, and speed while lowering construction cost."
  USA_hii_t2a: "Carrier Strike Group Development"
@@ -286,11 +286,17 @@
 
 
  usa.1.t: "The Federal Government Has Lost All Credibility"
- usa.1.d: "Years of broken promises and visible failure against the parasites have burned through what was left of public trust. Power is already slipping out of Washington's hands, and the military, the private sector and the political fringe are each moving to claim it."
+ usa.1.d: "After years of broken promises and lost ground, almost nobody trusts the government anymore. The army, the big companies and the radicals have all noticed, and each of them thinks they should be in charge."
 
  usa.1.a: "Let Harlan restore order."
  usa.1.b: "The military must take the helm."
  usa.1.c: "We hold. Whatever it costs."
+ usa.90.t: "Harlan Takes Washington"
+ usa.90.d: "Victor Harlan runs the United States now. The next election is cancelled, and the country is called the American State.\n\nThere's a new flag as well. It has an axe on it."
+ usa.90.a: "At least they're honest about it."
+ usa.91.t: "Generals in Washington"
+ usa.91.d: "The American army has taken over the government. The generals say there will be elections again once things have calmed down. They haven't said when that is."
+ usa.91.a: "They never do."
 
 
  USA_fossil_fuel_expansion: "Energy Extraction Act"
@@ -443,63 +449,17 @@
  USA_groundwork_war_plan_tt: "War Plan North guides the deployment: +25 Army Experience, +3% War Support."
  USA_groundwork_union_tt: "The union was consolidated before the crisis: +25 Political Power, +2% Stability."
 
- usa.50.t: "The National Mood"
- usa.50.d: "The polling tells two stories at once: a public proud of its country's strength and deeply unsure it is being governed for them. The administration reads the same numbers the rivals abroad are reading, and likes them less."
- usa.50.a: "The country is restless."
 
- usa.51.t: "The Populist Surge"
- usa.51.d: "The rallies are bigger than the establishment wants to admit, and the names rising through them care less every month for the old consensus. The networks have started covering them live."
- usa.51.a: "Let it run."
 
- usa.52.t: "The Establishment Holds"
- usa.52.d: "The institutions absorb the shock, as they were built to. The professionals keep their desks, the consensus keeps its grip, and the republic carries on much as before. The people who lost the argument are still registered to vote."
- usa.52.a: "Steady as she goes."
 
  usa.53.t: "Nuclear Close Call"
- usa.53.d: "A flight of bombers misrouted, a radar return misread, an exercise that ran closer to the line than either capital meant it to. The moment passed inside a few hours and was filed away in records the public will never see."
+ usa.53.d: "$LD_IMPORTANT$Our bombers took a wrong turn during an exercise, and somebody in Europe misread the radar. For a few hours both sides were getting ready to launch.\n\nThe public will never hear about it."
  usa.53.a: "We blinked first, and lived."
  usa.53.b: "They blinked. Let them remember it."
 
- usa.54.t: "The American Century"
- usa.54.d: "The phrase is older than anyone using it, and Washington says it the way a man says a thing he is no longer quite sure of: loudly. By most measures it still holds, with the largest economy and the longest reach on Earth. The briefings admit that a federation of old European rivals has grown into a peer, and leave it out of the speeches."
- usa.54.a: "The century is still ours."
- usa.55.t: "The Atlantic Vigil"
- usa.55.d: "Washington says out loud what its analysts have written for years: the European Federation is a peer. Analysts move to the Europe desks, and the budget follows them."
- usa.55.a: "Watch the old world."
- usa.56.t: "Overmatch"
- usa.56.d: "The United States chooses to win the standoff the American way: with more of everything. More divisions, more tonnage, more of the industrial weight that carried the country through the last war with Europe. Detroit gets the first contracts."
- usa.56.a: "Out-build them all."
- usa.57.t: "Cold War Footing"
- usa.57.d: "The United States settles into the long confrontation like a country that knows how to do this. Cold war is familiar ground: a known game with known moves, against a rival that can be out-spent and out-waited. The Pentagon pulls its old planning documents and finds most of them still apply."
- usa.57.a: "We know this game."
 
- usa.58.t: "The Union Governs"
- usa.58.d: "Whichever way the national mood broke, someone now has to run the country. The coalition holds, the appropriations pass, and the cable channels keep score."
- usa.58.a: "Make the system work."
- usa.59.t: "The Union on the Eve"
- usa.59.d: "The domestic settlement is as firm as American politics ever gets, which is to say firm enough and not a day longer. The country is prosperous, armed and sure of itself, and the midterms are about taxes."
- usa.59.a: "We are ready for anything."
- usa.60.t: "The Procurement Debate"
- usa.60.d: "The Pentagon argues, as it always does, between the silicon and the steel: the high-technology edge against the mass industrial arsenal. It is a good argument between two correct answers, and the United States is rich enough to be wrong about it."
- usa.60.a: "Buy the future we expect."
- usa.61.t: "Force Projection"
- usa.61.d: "The reforms add up to the instrument the United States has spent a century perfecting: a military that can put decisive force anywhere on Earth at short notice. Carrier groups, airlift, and a supply tail that reaches every ocean."
- usa.61.a: "Reach anywhere, win anywhere."
- usa.62.t: "The National War College"
- usa.62.d: "The war colleges gather the country's best officers to think about the next war. Every wargame has a European flag on the other side, and every scenario assumes an adversary that can be deterred, negotiated with or defeated. The curriculum is excellent."
- usa.62.a: "Teach the next war."
- usa.63.t: "War Plan North"
- usa.63.d: "The plan is drawn for the war Washington considers most likely: a continental campaign northward, against the Federation's reach into the Americas, fought over the cold ground between the great powers. It is thorough, professional, and updated on schedule."
- usa.63.a: "Plan for the likely war."
 
- usa.64.t: "Burn It"
- usa.64.d: "Faced with something it does not understand, the United States reaches for the answer it has never once doubted: overwhelming force, applied with fire. The Federation's careful institutionalists would call the fire protocol reckless. The men who wrote it call it decisive, and so far the field reports agree with them."
- usa.64.a: "When in doubt, burn it down."
 
- usa.61.desc: ""
- usa.62.desc: ""
- usa.63.desc: ""
- usa.64.desc: ""
  USA_invest_in_state_infrastructure: "Invest in State Infrastructure"
  USA_congress_invest_in_state_infrastructure_tt: "An additional level of infrastructure has been constructed."
  USA_congress_invest_in_state_factory_tt: "An additional Civilian Factory has been constructed."
@@ -509,54 +469,18 @@
  USA_invest_in_state_dockyard: "Invest in State Shipbuilding"
  USA_congress_invest_in_dockyard_tooltip: "An additional Dockyard has been constructed."
  USA_build_infrastructure_tt: "You will be expected to invest in a state's infrastructure."
- usa.65.t: "A Security Incident"
- usa.65.d: "The crisis is real, and the United States files it under a heading it can manage. Outbreaks become security incidents and containment becomes a law-enforcement matter, split across enough agencies that none of them has to say what it is facing."
- usa.65.a: "Keep it contained, keep it quiet."
 
- usa.66.t: "No Deal"
- usa.66.d: "The Federation extends a hand across the table and the United States, after a decent interval of pretending to consider it, declines. The reasons are recited well: trust must be earned, the rival's motives are suspect, a superpower does not need permission. Nobody in Washington can picture the country as the junior partner, and nobody tries."
- usa.66.a: "We deal from strength or not at all."
- usa.67.t: "A Wary Handshake"
- usa.67.d: "Against the instincts of half its government, the United States takes the Federation's hand. At home it reads as weakness to everyone who measures strength in defiance. The men who signed it have read the same classified pages the Federation has, and they are not explaining themselves on television."
- usa.67.a: "Just this once, together."
 
- usa.68.t: "Guns Over Butter"
- usa.68.d: "The United States puts the economy on a war footing and asks the public to feel the difference. Factories that made cars make other things now. The shelves thin in places they have not thinned in living memory. The word sacrifice reappears in speeches after a long absence. The arsenal grows."
- usa.68.a: "The war comes first."
- usa.69.t: "Butter Over Guns"
- usa.69.d: "The United States bets that a country with the lights on and the shelves full fights better in the long run than one bled white for the front. The money goes into the dull civilian capacity that lets a society take a blow and keep working. The generals call it softness, in writing."
- usa.69.a: "A nation worth defending."
 
- usa.70.t: "The Northern Front"
- usa.70.d: "American forces move quietly into position across the Canadian theater, the long cold border that would be the front line of any war with the Federation. The logistics are laid in, the staffs rehearse, the war that War Plan North imagined begins to acquire roads and depots and timetables. It is competent, deliberate, and aimed with total precision at the wrong enemy."
- usa.70.a: "Hold the northern line."
 
- usa.71.t: "The Cyber Edge"
- usa.71.d: "The United States bets on the war of the unseen: networks, code, the quiet sabotage of an enemy's nervous system before a shot is fired. It is the most American kind of advantage, decisive results delivered from a chair in Maryland. Against a rival state it is formidable."
- usa.71.a: "Win it in the wires."
- usa.72.t: "Fire Doctrine"
- usa.72.d: "The United States doubles down on what it already trusts: fire, in quantity, delivered with industrial efficiency. The doctrine becomes a whole science of burning. The joke in the briefing rooms is that the most advanced military on Earth has rediscovered the flamethrower and found it to be its best idea in years."
- usa.72.a: "Burn it, and keep burning."
 
- usa.73.t: "Economic Nationalism"
- usa.73.d: "The administration plants its flag on the factory floor: tariffs, buy-American mandates, and the promise that the country's wealth is made by and for the people who live in it. It is popular where it is meant to be and infuriating where it is meant to be. The plants start coming home."
- usa.73.a: "Build it here, keep it here."
- usa.74.t: "The Open Market"
- usa.74.d: "The administration bets on openness: free trade, light regulation and the old faith that a market left alone grows faster than one fenced in. The efficiency comes from long, lean, global supply chains with no slack anywhere in them. The markets are happy and the growth is real."
- usa.74.a: "Let the market run."
 
  USA_groundwork_standoff_nuclear_tt: "The nuclear-superiority posture carries into the footing as deterrent confidence: +3% War Support and +50 Command Power."
  USA_groundwork_standoff_conventional_tt: "The conventional-overmatch posture carries into the footing as a readier, harder-drilled force: +25 Army Experience."
  USA_groundwork_procurement_tech_tt: "The technology-edge procurement choice projects as a smarter force: an electronics research bonus."
  USA_groundwork_procurement_mass_tt: "The mass-arsenal procurement choice projects as a deeper force: +20,000 Manpower."
 
- usa.75.t: "The Peace Dividend"
- usa.75.d: "The long absence of a real war has made the country rich and comfortable and a little soft, and the United States enjoys the dividend without examining it too closely. The economy hums, the malls are full, and the military is a thing that happens to other people in other countries."
- usa.75.a: "Enjoy the good years."
 
- usa.76.t: "Continental Sovereignty"
- usa.76.d: "Whatever the summit was, it is behind us now. We reaffirm the principle we never set aside: this hemisphere is American, the decisions that shape it are made in Washington, and no transatlantic federation gets a vote in the affairs of the New World."
- usa.76.a: "This hemisphere is ours."
 
  USA_stand_up_containment_command: "Stand Up the Containment Command"
  USA_stand_up_containment_command_desc: "The Joint Containment Boards have argued their way into a working structure. Give it a mandate, a budget and a chain of command, and make it permanent. The incidents keep happening, and now they have a form to fill in."
@@ -603,16 +527,9 @@
  USA_continental_defense_command: "Continental Defense Command"
  USA_continental_defense_command_desc: "The hemispheric and domestic programs are folded into one command. On paper it is the most capable continental defense apparatus on Earth. Most of it faces the Atlantic."
 
- USA_approaches_secured_tt: "Forces redeploy to the northern and maritime approaches."
 
 
- usa.3.t: "The Hemisphere First"
- usa.3.d: "The arrival of the Iris produced six weeks of cooperation with the European Federation and then a return to form. The United States is dominant in the Americas, formidable in the Pacific, and done pretending the Federation is a partner. The hemisphere is the priority. The rest of the world will manage."
- usa.3.a: "The hemisphere is the priority."
 
- usa.2.t: "Anomalous Contamination Reports"
- usa.2.d: "Soil sampling along several coastlines returns bacterial anomalies that match no catalogued organism. The reports are filed as industrial contamination and routed to the relevant state authorities. The samples are not flagged for federal review."
- usa.2.a: "File them locally."
 
  USA_doctrine_reckoning: "The Organisms Adapted"
  USA_doctrine_reckoning_desc: "The parasite activity logged through 2021 as anomalous and manageable is neither any more. Across the continental theaters the organisms now counter the tactics that worked last year. The Fire Protocol still helps, and the doctrine is rebuilt around what it cannot do."
@@ -627,9 +544,6 @@
  USA_root_clearance_doctrine_spirit: "Root Clearance"
  USA_root_clearance_doctrine_spirit_desc: "Sectors are not secure until the ground beneath them is dead."
 
- usa.4.t: "The Organisms Adapted"
- usa.4.d: "The infestations logged as local incidents through 2021 were weak and predictable. They are neither now. The reports converging on Washington describe organisms that counter fire and fortification alike. Calling it local has stopped working, and the budget was written for local."
- usa.4.a: "Rebuild the doctrine."
 
 
  USA_establish_transatlantic_desk: "Stand Up the Transatlantic Desk"
@@ -684,20 +598,11 @@
  USA_knox_incendiary_raid_desc: "§YInfestation in [FROM.GetName]:§! [FROM.GetBeckonStageLabel], [?FROM.iris_infestation_level|0] / 100\n\nA heavier clearance raid, available once the cordon is established. Takes the target down by 16 and damages a Beckon cluster."
 
  usa.77.t: "Eastern Kentucky"
- usa.77.d: "The reports stop being anomalies and start being a map. Knox County and the ground around it no longer answer to the state government, the National Guard units sent in do not report back, and the perimeter is expanding on a schedule. Whatever is running it is deliberate and unhurried. Washington stops calling it a containment incident. It is a hostile power on American soil, and it started here to grow outward."
+ usa.77.d: "Knox County doesn't answer anymore. The National Guard units we sent in don't either. The area is growing by the same distance every week.\n\nSomebody is running it, and they're on American soil."
  usa.77.a: "Draw the line at the cordon."
  usa.78.t: "The Call (Non-Canon)"
- usa.78.d: "In the record, this call was never taken. Here it is. Someone speaks for Knox County, asks for a specific person, and offers terms instead of expansion. It is not what happened, and everyone in the room knows it. But the Western Alliance has an empty chair, and for once the thing across the table is willing to sit in it."
+ usa.78.d: "This never happened, but here it is anyway.\n\nSomeone is calling from Knox County. They ask for one person by name, and they want to make a deal."
  usa.78.a: "Take the call."
- usa.79.t: "Ridgelines and River Crossings"
- usa.79.d: "The cordon goes up. Roads blocked, crossings held, formations dug into the ridgelines for a stay measured in seasons. It does not push inward, not yet. It holds the shape of the problem in place so the clearance teams can work, and it waits out an enemy that was built to wait."
- usa.79.a: "Hold the ring."
- usa.80.t: "Inside the Wire"
- usa.80.d: "The clearance teams move in under the cordon. Fire leads, because fire is the only thing that reliably works, and restraint is not in the orders. Progress is measured in acres and paid for in materiel. Knox grows it back slower than it is burned, which is the entire theory of the operation, and the theory holds as long as the fire does."
- usa.80.a: "Keep burning."
- usa.81.t: "No Version Where It Stands"
- usa.81.d: "The cordon held. The clearance held. The planners deliver the assessment they have delivered since the first briefing: Knox County is dug in, sited to be defended, and favored on every metric that decides a ground campaign. It will cost more than it should and it may not be enough. The order is signed anyway. Whatever else this decade becomes, it does not include a standing Knox County hive."
- usa.81.a: "Give the order."
 
 
  USA_fire_protocol_bonus: "Fire Protocol Adoption"

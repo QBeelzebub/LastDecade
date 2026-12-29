@@ -359,7 +359,7 @@ focus_tree = {
 		prerequisite = { focus = KNX_selective_disclosure }
 		available = {
 			EFH = {
-				has_completed_focus = EFH_HNA_independence
+				has_completed_focus = EFH_HA_hyperbiology_founded
 				custom_trigger_tooltip = {
 					tooltip = KNX_vagrant_goes_to_canada_efh_canada_tt
 					OR = {
@@ -390,6 +390,7 @@ focus_tree = {
 				}
 			}
 		}
+		bypass = { has_country_flag = KNX_went_to_toronto }
 		completion_reward = {
 			country_event = { id = knx.4 days = 1 }
 		}

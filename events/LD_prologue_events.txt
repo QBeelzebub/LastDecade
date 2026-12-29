@@ -3,66 +3,144 @@ add_namespace = ldpro
 
 news_event = {
 	id = ldpro.1
-	title = ldpro.1.t
-	desc = ldpro.1.d
+	immediate = { log = "EVT|[THIS.GetTag]|ldpro.1" }
+	title = { text = ldpro.1.t trigger = { NOT = { original_tag = USA } } }
+	title = { text = ldpro.1.t_usa trigger = { original_tag = USA } }
+	desc = { text = ldpro.1.d trigger = { NOT = { original_tag = USA } } }
+	desc = { text = ldpro.1.d_usa trigger = { original_tag = USA } }
 	picture = GFX_news_event_generic_sign_treaty2
 
 	is_triggered_only = yes
 
 	option = {
 		name = ldpro.1.a
+		trigger = { NOT = { original_tag = USA } }
+	}
+	option = {
+		name = ldpro.1.a_usa
+		trigger = { original_tag = USA }
+	}
+	option = {
+		name = ldpro.1.b
+		trigger = { NOT = { original_tag = USA } }
+		ai_chance = { base = 0 }
+		add_political_power = 50
+		SRP_escalate_low_effect = yes
+	}
+	option = {
+		name = ldpro.1.b_usa
+		trigger = { original_tag = USA }
+		ai_chance = { base = 0 }
+		add_political_power = 50
+		SRP_escalate_low_effect = yes
 	}
 }
 
 news_event = {
 	id = ldpro.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldpro.2" }
 	title = ldpro.2.t
-	desc = ldpro.2.d
+	desc = { text = ldpro.2.d trigger = { NOT = { original_tag = USA } } }
+	desc = { text = ldpro.2.d_usa trigger = { original_tag = USA } }
 	picture = GFX_news_event_generic_naval_treaty
 
 	is_triggered_only = yes
 
 	option = {
 		name = ldpro.2.a
+		trigger = { NOT = { original_tag = USA } }
+	}
+	option = {
+		name = ldpro.2.a_usa
+		trigger = { original_tag = USA }
 	}
 }
 
 news_event = {
 	id = ldpro.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldpro.3" }
 	title = ldpro.3.t
-	desc = ldpro.3.d
+	desc = { text = ldpro.3.d trigger = { NOT = { original_tag = USA } } }
+	desc = { text = ldpro.3.d_usa trigger = { original_tag = USA } }
 	picture = GFX_news_event_ow_spy
 
 	is_triggered_only = yes
 
 	option = {
 		name = ldpro.3.a
+		trigger = { NOT = { original_tag = USA } }
+	}
+	option = {
+		name = ldpro.3.a_usa
+		trigger = { original_tag = USA }
+	}
+	option = {
+		name = ldpro.3.b
+		trigger = { NOT = { original_tag = USA } }
+		ai_chance = { base = 0 }
+		army_experience = 15
+		SRP_escalate_low_effect = yes
+	}
+	option = {
+		name = ldpro.3.b_usa
+		trigger = { original_tag = USA }
+		ai_chance = { base = 0 }
+		army_experience = 15
+		SRP_escalate_low_effect = yes
 	}
 }
 
 news_event = {
 	id = ldpro.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldpro.4" }
 	title = ldpro.4.t
-	desc = ldpro.4.d
+	desc = { text = ldpro.4.d trigger = { NOT = { original_tag = USA } } }
+	desc = { text = ldpro.4.d_usa trigger = { original_tag = USA } }
 	picture = GFX_news_event_fighters
 
 	is_triggered_only = yes
 
 	option = {
 		name = ldpro.4.a
+		trigger = { NOT = { original_tag = USA } }
+	}
+	option = {
+		name = ldpro.4.a_usa
+		trigger = { original_tag = USA }
+	}
+	option = {
+		name = ldpro.4.b
+		trigger = { NOT = { original_tag = USA } }
+		ai_chance = { base = 0 }
+		air_experience = 15
+		SRP_escalate_low_effect = yes
+	}
+	option = {
+		name = ldpro.4.b_usa
+		trigger = { original_tag = USA }
+		ai_chance = { base = 0 }
+		air_experience = 15
+		SRP_escalate_low_effect = yes
 	}
 }
 
 news_event = {
 	id = ldpro.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldpro.5" }
 	title = ldpro.5.t
-	desc = ldpro.5.d
+	desc = { text = ldpro.5.d trigger = { NOT = { original_tag = USA } } }
+	desc = { text = ldpro.5.d_usa trigger = { original_tag = USA } }
 	picture = GFX_news_event_ow_dish
 
 	is_triggered_only = yes
 
 	option = {
 		name = ldpro.5.a
+		trigger = { NOT = { original_tag = USA } }
+	}
+	option = {
+		name = ldpro.5.a_usa
+		trigger = { original_tag = USA }
 	}
 }
 
@@ -74,7 +152,8 @@ news_event = {
 
 	is_triggered_only = yes
 
-	immediate = { if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|prologue_closed" } }
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldpro.10" if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|prologue_closed" } }
 
 	option = {
 		name = ldpro.10.a
@@ -83,6 +162,7 @@ news_event = {
 
 country_event = {
 	id = ldpro.20
+	immediate = { log = "EVT|[THIS.GetTag]|ldpro.20" }
 	title = ldpro.20.t
 	desc = ldpro.20.d
 	picture = GFX_report_event_ow_quarantine
@@ -92,7 +172,6 @@ country_event = {
 	option = {
 		name = ldpro.20.a
 		add_political_power = 25
-		add_stability = 0.02
 		set_country_flag = EFH_contamination_contained
 		EFH_bop_very_low_ef_effect = yes
 	}
@@ -100,6 +179,7 @@ country_event = {
 
 country_event = {
 	id = ldpro.21
+	immediate = { log = "EVT|[THIS.GetTag]|ldpro.21" }
 	title = ldpro.21.t
 	desc = ldpro.21.d
 	picture = GFX_report_event_generic_riot

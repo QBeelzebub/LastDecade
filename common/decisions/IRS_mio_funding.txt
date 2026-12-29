@@ -5,13 +5,14 @@ IRS_hive = {
 
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_growth }
+			has_global_flag = parasites_emerged
 			tag = IRS
 		}
 
 		available = {
 			tag = IRS
-			NOT = { has_country_flag = IRS_beckon_funding_cooldown }
-			check_variable = { IRS_evolution_points > 49 }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_beckon_funding_cooldown } }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_50 check_variable = { IRS_evolution_points > 49 } }
 			has_equipment = { rupter_equipment > 99 }
 		}
 

@@ -95,11 +95,6 @@ division_template = {
 }
 
 instant_effect = {
-	add_equipment_to_stockpile = {
-		type = basic_parasite_equipment_1
-		amount = 5000
-		producer = IRS
-	}
 	add_equipment_to_stockpile = { type = rupter_equipment_1            amount = 6000 producer = IRS }
 	add_equipment_to_stockpile = { type = primitive_longarms_equipment_1 amount = 1000 producer = IRS }
 	add_equipment_to_stockpile = { type = primitive_reeker_equipment_1   amount = 1000 producer = IRS }
@@ -107,19 +102,10 @@ instant_effect = {
 	add_equipment_to_stockpile = { type = monarch_hunter_equipment_1     amount = 800  producer = IRS }
 	add_equipment_production = {
 		equipment = {
-			type = basic_parasite_equipment_1
-			creator = "IRS"
-		}
-		requested_factories = 2
-		progress = 0.50
-		efficiency = 60
-	}
-	add_equipment_production = {
-		equipment = {
 			type = rupter_equipment_1
 			creator = "IRS"
 		}
-		requested_factories = 2
+		requested_factories = 4
 		progress = 0.50
 		efficiency = 60
 	}

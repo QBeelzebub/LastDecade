@@ -11,6 +11,14 @@ ideas = {
 				stability_factor = 0.05
 				production_speed_buildings_factor = 0.05
 			}
+			targeted_modifier = {
+				tag = EFH
+				trade_cost_for_target_factor = 0.25
+			}
+			targeted_modifier = {
+				tag = USA
+				trade_cost_for_target_factor = 0.25
+			}
 		}
 
 		SRP_escalation_entente_idea = {
@@ -33,6 +41,14 @@ ideas = {
 				war_support_factor = 0.02
 				stability_factor = -0.01
 			}
+			targeted_modifier = {
+				tag = EFH
+				trade_cost_for_target_factor = 0.75
+			}
+			targeted_modifier = {
+				tag = USA
+				trade_cost_for_target_factor = 0.75
+			}
 		}
 
 
@@ -43,6 +59,14 @@ ideas = {
 			modifier = {
 				war_support_factor = 0.05
 				stability_factor = -0.03
+			}
+			targeted_modifier = {
+				tag = EFH
+				trade_cost_for_target_factor = 1.5
+			}
+			targeted_modifier = {
+				tag = USA
+				trade_cost_for_target_factor = 1.5
 			}
 		}
 
@@ -55,6 +79,14 @@ ideas = {
 				stability_factor = -0.05
 				consumer_goods_factor = 0.05
 			}
+			targeted_modifier = {
+				tag = EFH
+				trade_cost_for_target_factor = 3
+			}
+			targeted_modifier = {
+				tag = USA
+				trade_cost_for_target_factor = 3
+			}
 		}
 
 		SRP_escalation_brink_idea = {
@@ -65,6 +97,14 @@ ideas = {
 				war_support_factor = 0.10
 				stability_factor = -0.08
 				consumer_goods_factor = 0.10
+			}
+			targeted_modifier = {
+				tag = EFH
+				trade_cost_for_target_factor = 5
+			}
+			targeted_modifier = {
+				tag = USA
+				trade_cost_for_target_factor = 5
 			}
 		}
 	}

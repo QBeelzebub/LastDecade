@@ -11,7 +11,7 @@ IRS_hive = {
 		available = {
 			tag = IRS
 			has_tech = ancient_manifestation
-			num_of_available_civilian_factories > 3
+			num_of_civilian_factories_available_for_projects > 3
 			any_owned_state = {
 				beckon_cluster > 1
 				dispatcher > 0
@@ -49,7 +49,7 @@ IRS_hive = {
 		available = {
 			tag = IRS
 			has_tech = ancient_manifestation
-			num_of_available_civilian_factories > 3
+			num_of_civilian_factories_available_for_projects > 3
 			any_owned_state = {
 				beckon_cluster > 2
 				dispatcher > 0

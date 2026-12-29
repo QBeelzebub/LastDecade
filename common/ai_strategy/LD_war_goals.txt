@@ -1,0 +1,84 @@
+
+LD_goal_efh_detroit_push = {
+	allowed = { original_tag = EFH }
+	enable = {
+		has_country_flag = LD_goal_efh_detroit_aim
+		has_war_with = USA
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request state = 393 value = 60 }
+	ai_strategy = { type = force_concentration_target_weight state = 393 value = 200 }
+}
+
+LD_goal_efh_boston_push = {
+	allowed = { original_tag = EFH }
+	enable = {
+		has_country_flag = LD_goal_efh_boston_aim
+		has_war_with = USA
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request state = 357 value = 60 }
+	ai_strategy = { type = force_concentration_target_weight state = 357 value = 200 }
+}
+
+LD_goal_efh_newyork_push = {
+	allowed = { original_tag = EFH }
+	enable = {
+		has_country_flag = LD_goal_efh_newyork_aim
+		has_war_with = USA
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request state = 358 value = 60 }
+	ai_strategy = { type = force_concentration_target_weight state = 358 value = 200 }
+}
+
+LD_goal_efh_ohio_push = {
+	allowed = { original_tag = EFH }
+	enable = {
+		has_country_flag = LD_goal_efh_ohio_aim
+		has_war_with = USA
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request state = 261 value = 60 }
+	ai_strategy = { type = force_concentration_target_weight state = 261 value = 200 }
+}
+
+LD_goal_usa_toronto_push = {
+	allowed = { original_tag = USA }
+	enable = {
+		has_country_flag = LD_goal_usa_toronto_aim
+		has_war_with = EFH
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request state = 276 value = 60 }
+	ai_strategy = { type = force_concentration_target_weight state = 276 value = 200 }
+}
+
+LD_goal_usa_halifax_push = {
+	allowed = { original_tag = USA }
+	enable = {
+		has_country_flag = LD_goal_usa_halifax_aim
+		has_war_with = EFH
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request state = 464 value = 60 }
+	ai_strategy = { type = force_concentration_target_weight state = 464 value = 200 }
+}
+
+LD_goal_usa_montreal_push = {
+	allowed = { original_tag = USA }
+	enable = {
+		has_country_flag = LD_goal_usa_montreal_aim
+		has_war_with = EFH
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request state = 468 value = 60 }
+	ai_strategy = { type = force_concentration_target_weight state = 468 value = 200 }
+}

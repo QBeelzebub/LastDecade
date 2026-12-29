@@ -16,7 +16,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = CHN_media_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = CHN_media_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
                 check_variable = { public_panic > 0 }
@@ -62,7 +62,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = CHN_enforcement_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = CHN_enforcement_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_100
                 check_variable = { public_panic > 100 }
@@ -111,11 +111,11 @@ CHN_development = {
 			has_capitulated = no
 			has_completed_focus = CHN_align_EFH
 			NOT = { is_in_faction_with = USA }
-			NOT = { has_country_flag = CHN_usa_aligned }
-			NOT = { has_country_flag = CHN_efh_aligned }
-			NOT = { has_country_flag = CHN_efh_offer_pending }
-			NOT = { has_country_flag = CHN_usa_offer_pending }
-			NOT = { has_country_flag = CHN_efh_retry_cd }
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_not_usa NOT = { has_country_flag = CHN_usa_aligned } }
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_not_efh NOT = { has_country_flag = CHN_efh_aligned } }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_efh_offer NOT = { has_country_flag = CHN_efh_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_usa_offer NOT = { has_country_flag = CHN_usa_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = CHN_efh_retry_cd } }
 			EFH = { has_war = no is_subject = no has_capitulated = no }
 		}
 		cost = 50
@@ -142,11 +142,11 @@ CHN_development = {
 			has_capitulated = no
 			has_completed_focus = CHN_align_USA
 			NOT = { is_in_faction_with = EFH }
-			NOT = { has_country_flag = CHN_efh_aligned }
-			NOT = { has_country_flag = CHN_usa_aligned }
-			NOT = { has_country_flag = CHN_efh_offer_pending }
-			NOT = { has_country_flag = CHN_usa_offer_pending }
-			NOT = { has_country_flag = CHN_usa_retry_cd }
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_not_efh NOT = { has_country_flag = CHN_efh_aligned } }
+			hidden_trigger = { NOT = { has_country_flag = CHN_usa_aligned } }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_efh_offer NOT = { has_country_flag = CHN_efh_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_usa_offer NOT = { has_country_flag = CHN_usa_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = CHN_usa_retry_cd } }
 			USA = { has_war = no is_subject = no has_capitulated = no }
 		}
 		cost = 50
@@ -171,13 +171,13 @@ CHN_development = {
 		}
 		available = {
 			country_exists = EFH
-			has_country_flag = CHN_efh_aligned
+			hidden_trigger = { has_country_flag = CHN_efh_aligned }
 			has_completed_focus = CHN_export_mentality
 			is_subject = no
 			has_capitulated = no
 			NOT = { has_war_with = EFH }
-			NOT = { has_country_flag = CHN_usa_aligned }
-			NOT = { has_country_flag = CHN_efh_trade_pending }
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_not_usa NOT = { has_country_flag = CHN_usa_aligned } }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_efh_offer NOT = { has_country_flag = CHN_efh_trade_pending } }
 			EFH = { is_subject = no has_capitulated = no }
 		}
 		cost = 50
@@ -201,12 +201,12 @@ CHN_development = {
 			has_capitulated = no
 			has_completed_focus = CHN_align_EFH
 			has_completed_focus = CHN_fusion_licence
-			has_country_flag = CHN_efh_aligned
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_with_efh has_country_flag = CHN_efh_aligned }
 			NOT = { is_in_faction_with = USA }
-			NOT = { has_country_flag = CHN_usa_aligned }
-			NOT = { has_country_flag = CHN_fusion_licensed }
-			NOT = { has_country_flag = CHN_fusion_offer_pending }
-			NOT = { has_country_flag = CHN_fusion_retry_cd }
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_not_usa NOT = { has_country_flag = CHN_usa_aligned } }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_fusion_licence NOT = { has_country_flag = CHN_fusion_licensed } }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_efh_offer NOT = { has_country_flag = CHN_fusion_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = CHN_fusion_retry_cd } }
 			NOT = { has_tech = srp_fusion_reactor_1 }
 			EFH = { has_tech = srp_fusion_reactor_1 has_war = no is_subject = no has_capitulated = no }
 		}
@@ -230,15 +230,15 @@ CHN_development = {
 			tag = CHN
 			has_completed_focus = CHN_chip_dominance
 			has_completed_focus = CHN_export_mentality
-			has_country_flag = CHN_efh_aligned
-			NOT = { has_country_flag = CHN_usa_aligned }
+			hidden_trigger = { has_country_flag = CHN_efh_aligned }
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_not_usa NOT = { has_country_flag = CHN_usa_aligned } }
 			has_tech = srp_compute_3
 			country_exists = EFH
 			has_war = no
 			is_subject = no
 			has_capitulated = no
 			NOT = { is_in_faction_with = USA }
-			NOT = { has_country_flag = CHN_compute_export_cd }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = CHN_compute_export_cd } }
 			NOT = { has_idea = CHN_compute_export_capacity }
 			any_owned_state = { is_controlled_by = ROOT srp_data_center > 0 }
 			EFH = { has_war = no has_capitulated = no is_subject = no NOT = { has_idea = CHN_compute_export_customer } }
@@ -265,15 +265,15 @@ CHN_development = {
 			tag = CHN
 			has_completed_focus = CHN_chip_dominance
 			has_completed_focus = CHN_export_mentality
-			has_country_flag = CHN_usa_aligned
-			NOT = { has_country_flag = CHN_efh_aligned }
+			hidden_trigger = { has_country_flag = CHN_usa_aligned }
+			custom_trigger_tooltip = { tooltip = LD_tt_chn_not_efh NOT = { has_country_flag = CHN_efh_aligned } }
 			has_tech = srp_compute_3
 			country_exists = USA
 			has_war = no
 			is_subject = no
 			has_capitulated = no
 			NOT = { is_in_faction_with = EFH }
-			NOT = { has_country_flag = CHN_compute_export_cd }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = CHN_compute_export_cd } }
 			NOT = { has_idea = CHN_compute_export_capacity }
 			any_owned_state = { is_controlled_by = ROOT srp_data_center > 0 }
 			USA = { has_war = no has_capitulated = no is_subject = no NOT = { has_idea = CHN_compute_export_customer } }

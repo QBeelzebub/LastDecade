@@ -1904,6 +1904,33 @@ defined_text = {
 	text = { localization_key = srp_law_status_open }
 }
 defined_text = {
+	name = srp_law_done_name
+	text = { trigger = { check_variable = { ow_law_done = 1 } } localization_key = srp_law_srp_emergency_powers }
+	text = { trigger = { check_variable = { ow_law_done = 2 } } localization_key = srp_law_mobilization_laws }
+	text = { trigger = { check_variable = { ow_law_done = 3 } } localization_key = srp_law_srp_suppression }
+	text = { trigger = { check_variable = { ow_law_done = 4 } } localization_key = srp_law_economy }
+	text = { trigger = { check_variable = { ow_law_done = 5 } } localization_key = srp_law_trade_laws }
+	text = { trigger = { check_variable = { ow_law_done = 6 } } localization_key = srp_law_srp_fiscal_policy }
+	text = { trigger = { check_variable = { ow_law_done = 7 } } localization_key = srp_law_srp_machine_intelligence }
+	text = { trigger = { check_variable = { ow_law_done = 8 } } localization_key = srp_law_srp_press }
+	text = { trigger = { check_variable = { ow_law_done = 9 } } localization_key = srp_law_srp_movement }
+	text = { trigger = { check_variable = { ow_law_done = 10 } } localization_key = srp_law_srp_draft_exemptions }
+	text = { trigger = { check_variable = { ow_law_done = 11 } } localization_key = srp_law_srp_training }
+	text = { trigger = { check_variable = { ow_law_done = 12 } } localization_key = srp_law_srp_rules_of_engagement }
+	text = { trigger = { check_variable = { ow_law_done = 13 } } localization_key = srp_law_srp_rationing }
+	text = { trigger = { check_variable = { ow_law_done = 14 } } localization_key = srp_law_srp_labour }
+	text = { trigger = { check_variable = { ow_law_done = 15 } } localization_key = srp_law_srp_medical }
+	text = { trigger = { check_variable = { ow_law_done = 16 } } localization_key = srp_law_srp_displaced }
+	text = { trigger = { check_variable = { ow_law_done = 17 } } localization_key = srp_law_srp_civil_defence }
+	text = { trigger = { check_variable = { ow_law_done = 18 } } localization_key = srp_law_srp_lgbt_rights }
+	text = { trigger = { check_variable = { ow_law_done = 19 } } localization_key = srp_law_srp_women_service }
+	text = { trigger = { check_variable = { ow_law_done = 20 } } localization_key = srp_law_srp_education }
+	text = { trigger = { check_variable = { ow_law_done = 21 } } localization_key = srp_law_srp_penal }
+	text = { trigger = { check_variable = { ow_law_done = 22 } } localization_key = srp_law_srp_relay_density }
+	text = { trigger = { check_variable = { ow_law_done = 23 } } localization_key = srp_law_srp_lineage_priority }
+	text = { localization_key = srp_law_none }
+}
+defined_text = {
 	name = srp_law_picker_title
 	text = { trigger = { check_variable = { srp_law_open = 6 } } localization_key = srp_law_srp_emergency_powers }
 	text = { trigger = { check_variable = { srp_law_open = 1 } } localization_key = srp_law_mobilization_laws }
@@ -1978,6 +2005,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_director = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_director = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_director = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
@@ -1999,6 +2027,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_director = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_director = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_director = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_director = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
@@ -2020,6 +2049,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
@@ -2041,6 +2071,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_1 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
@@ -2062,6 +2093,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
@@ -2083,6 +2115,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_2 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
@@ -2104,6 +2137,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
@@ -2125,6 +2159,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_3 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
@@ -2146,6 +2181,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_name }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_name }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_name }
 	text = { localization_key = srp_cab_seat_empty_name }
 }
 defined_text = {
@@ -2167,6 +2203,7 @@ defined_text = {
 	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5015 } } localization_key = srp_cab_cand_EFH_agnieszka_zielinska_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5016 } } localization_key = srp_cab_cand_EFH_petra_lindner_hab_portrait }
 	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5017 } } localization_key = srp_cab_cand_EFH_matthias_kroger_hab_portrait }
+	text = { trigger = { check_variable = { srp_cab_hab_staff_4 = 5018 } } localization_key = srp_cab_cand_EFH_reinhard_voss_hab_portrait }
 	text = { localization_key = srp_cab_seat_empty_portrait }
 }
 defined_text = {
@@ -2335,6 +2372,16 @@ defined_text = {
 	text = { trigger = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes } localization_key = srp_cab_status_seated }
 	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
 	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_matthias_kroger_hab = yes } } localization_key = srp_cab_status_not_yet }
+	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
+	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
+	text = { localization_key = srp_cab_status_open }
+}
+defined_text = {
+	name = srp_law_opt_5018_status
+	text = { trigger = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes has_country_flag = srp_cab_EFH_reinhard_voss_hab_locked } localization_key = srp_cab_status_locked_in }
+	text = { trigger = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes } localization_key = srp_cab_status_seated }
+	text = { trigger = { NOT = { srp_cab_hab_open = yes } } localization_key = srp_cab_status_closed }
+	text = { trigger = { NOT = { srp_cab_cand_ok_EFH_reinhard_voss_hab = yes } } localization_key = srp_cab_status_not_yet }
 	text = { trigger = { NOT = { srp_cab_hab_can_hire = yes } } localization_key = srp_cab_hab_hire_req }
 	text = { trigger = { NOT = { has_political_power > 99 } } localization_key = srp_law_status_pp }
 	text = { localization_key = srp_cab_status_open }

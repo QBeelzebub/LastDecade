@@ -1,0 +1,20 @@
+LD_hive_owns_and_holds = {
+	OR = {
+		is_owned_by = IRS
+		is_owned_by = TET
+		is_owned_by = KNX
+	}
+	OR = {
+		is_controlled_by = IRS
+		is_controlled_by = TET
+		is_controlled_by = KNX
+	}
+}
+
+LD_hive_controls = {
+	OR = {
+		is_controlled_by = IRS
+		is_controlled_by = TET
+		is_controlled_by = KNX
+	}
+}

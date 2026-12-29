@@ -30,3 +30,19 @@ soundeffect = {
 	max_audible_behaviour = fail
 	volume = 0.7
 }
+
+sound = {
+	name = "srp_important_01"
+	file = "srp/important.wav"
+	always_load = no
+}
+
+soundeffect = {
+	name = srp_important
+	sounds = {
+		sound = srp_important_01
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.4
+}

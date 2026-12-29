@@ -3,7 +3,10 @@ srp_law_crisis = {
 	OR = {
 		has_war = yes
 		threat > 0.25
-		has_global_flag = parasites_emerged
+		AND = {
+			has_global_flag = parasites_emerged
+			LD_hive_is_our_problem = yes
+		}
 		has_country_flag = srp_law_crisis_declared
 	}
 }
@@ -89,12 +92,23 @@ srp_law_shown_srp_selective_service = {
 	NOT = { is_full_parasite = yes }
 }
 srp_law_req_srp_national_service_requirement = {
+	OR = {
+		srp_law_crisis = yes
+		AND = {
+			OR = { tag = EFH tag = USA }
+			check_variable = { EFH_USA_escalation > 64 }
+		}
+	}
 	has_war_support > 0.25
 }
 srp_law_shown_srp_national_service_requirement = {
 	NOT = { is_full_parasite = yes }
 }
 srp_law_req_srp_universal_conscription = {
+	OR = {
+		has_war = yes
+		has_global_flag = parasites_emerged
+	}
 	has_war_support > 0.40
 }
 srp_law_shown_srp_universal_conscription = {
@@ -108,7 +122,23 @@ srp_law_shown_srp_nogov_every_hand_armed = {
 	has_idea = SRP_no_functioning_government
 }
 srp_law_req_srp_desperate_enlistment = {
-	has_war_support > 0.60
+	OR = {
+		AND = {
+			is_ai = yes
+			has_war = yes
+			OR = {
+				any_enemy_country = { is_full_parasite = yes }
+				surrender_progress > 0.10
+			}
+			has_war_support > 0.60
+		}
+		AND = {
+			has_war = yes
+			surrender_progress > 0.10
+			OR = { has_idea = srp_universal_conscription has_idea = srp_desperate_enlistment }
+			has_war_support > 0.60
+		}
+	}
 }
 srp_law_shown_srp_desperate_enlistment = {
 	NOT = { is_full_parasite = yes }
@@ -172,6 +202,7 @@ srp_law_has_srp_suppression = {
 	NOT = { is_full_parasite = yes }
 	OR = {
 		has_global_flag = parasites_emerged
+		LD_hive_is_our_problem = yes
 		NOT = { has_idea = srp_suppression_none }
 	}
 }
@@ -226,19 +257,61 @@ srp_law_shown_srp_peacetime_economy = {
 	NOT = { is_full_parasite = yes }
 }
 srp_law_req_srp_crisis_mobilization = {
-	has_war_support > 0.10
+	OR = {
+		srp_law_crisis = yes
+		AND = {
+			OR = { tag = EFH tag = USA }
+			check_variable = { EFH_USA_escalation > 64 }
+		}
+	}
+	OR = {
+		has_war_support > 0.25
+		AND = { is_ai = yes has_war_support > 0.10 }
+	}
 }
 srp_law_shown_srp_crisis_mobilization = {
 	NOT = { is_full_parasite = yes }
 }
 srp_law_req_srp_wartime_direction = {
-	has_war_support > 0.25
+	OR = {
+		AND = {
+			is_ai = yes
+			OR = {
+				has_war = yes
+				has_global_flag = parasites_emerged
+			}
+			has_war_support > 0.25
+		}
+		AND = {
+			OR = {
+				has_war = yes
+				AND = { has_global_flag = parasites_emerged LD_hive_is_our_problem = yes }
+			}
+			OR = { has_idea = srp_crisis_mobilization has_idea = srp_wartime_direction has_idea = srp_total_war_production has_idea = srp_emergency_command_economy }
+			has_war_support > 0.40
+		}
+	}
 }
 srp_law_shown_srp_wartime_direction = {
 	NOT = { is_full_parasite = yes }
 }
 srp_law_req_srp_total_war_production = {
-	has_war_support > 0.50
+	OR = {
+		AND = {
+			is_ai = yes
+			has_war = yes
+			has_war_support > 0.50
+		}
+		AND = {
+			has_war = yes
+			OR = {
+				any_enemy_country = { is_major = yes }
+				surrender_progress > 0.05
+			}
+			OR = { has_idea = srp_wartime_direction has_idea = srp_total_war_production has_idea = srp_emergency_command_economy }
+			has_war_support > 0.60
+		}
+	}
 }
 srp_law_shown_srp_total_war_production = {
 	NOT = { is_full_parasite = yes }
@@ -251,7 +324,23 @@ srp_law_shown_srp_nogov_salvage_economy = {
 	has_idea = SRP_no_functioning_government
 }
 srp_law_req_srp_emergency_command_economy = {
-	has_war_support > 0.70
+	OR = {
+		AND = {
+			is_ai = yes
+			has_war = yes
+			OR = {
+				any_enemy_country = { is_full_parasite = yes }
+				surrender_progress > 0.10
+			}
+			has_war_support > 0.70
+		}
+		AND = {
+			has_war = yes
+			surrender_progress > 0.10
+			OR = { has_idea = srp_total_war_production has_idea = srp_emergency_command_economy }
+			has_war_support > 0.80
+		}
+	}
 }
 srp_law_shown_srp_emergency_command_economy = {
 	NOT = { is_full_parasite = yes }
@@ -1199,6 +1288,7 @@ srp_law_shown_srp_lineage_tromos = {
 
 srp_cab_has_hab = {
 	original_tag = EFH
+	OR = { has_global_flag = parasites_emerged has_country_flag = EFH_hyperbiology_founded }
 }
 srp_cab_hab_open = {
 	has_country_flag = EFH_hyperbiology_founded
@@ -1401,4 +1491,15 @@ srp_cab_avail_EFH_matthias_kroger_hab = {
 	srp_cab_hab_open = yes
 	srp_cab_hab_can_hire = yes
 	srp_cab_cand_ok_EFH_matthias_kroger_hab = yes
+}
+srp_cab_is_seated_EFH_reinhard_voss_hab = {
+	has_country_flag = srp_cab_EFH_reinhard_voss_hab_seated
+}
+srp_cab_cand_ok_EFH_reinhard_voss_hab = {
+	always = yes
+}
+srp_cab_avail_EFH_reinhard_voss_hab = {
+	srp_cab_hab_open = yes
+	srp_cab_hab_can_hire = yes
+	srp_cab_cand_ok_EFH_reinhard_voss_hab = yes
 }

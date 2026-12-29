@@ -1,0 +1,54 @@
+
+LD_war_first_begin = {
+	if = {
+		limit = { NOT = { has_country_flag = LD_war_first_running } }
+		custom_effect_tooltip = LD_war_first_tt
+		hidden_effect = {
+			set_country_flag = LD_war_first_running
+			if = { limit = { has_idea = LD_war_before_the_ground } remove_ideas = LD_war_before_the_ground }
+			set_variable = { LD_wf_n = -1 }
+			LD_war_first_step = yes
+			if = { limit = { NOT = { has_dynamic_modifier = { modifier = LD_war_first } } } add_dynamic_modifier = { modifier = LD_war_first } }
+			country_event = { id = ldwar.27 days = 30 }
+		}
+	}
+	else = { custom_effect_tooltip = LD_war_first_goes_on_tt }
+}
+
+LD_war_first_step = {
+	add_to_variable = { LD_wf_n = 1 }
+	clamp_variable = { var = LD_wf_n max = 5 }
+	set_temp_variable = { ld_wf = LD_wf_n }
+	multiply_temp_variable = { ld_wf = 0.10 }
+	set_variable = { LD_wf_stability = -0.30 }
+	subtract_from_variable = { LD_wf_stability = ld_wf }
+	set_variable = { LD_wf_support = -0.20 }
+	subtract_from_variable = { LD_wf_support = ld_wf }
+	set_variable = { LD_wf_output = -0.30 }
+	subtract_from_variable = { LD_wf_output = ld_wf }
+	set_variable = { LD_wf_attack = -0.30 }
+	subtract_from_variable = { LD_wf_attack = ld_wf }
+	set_variable = { LD_wf_supply = 0.30 }
+	add_to_variable = { LD_wf_supply = ld_wf }
+	force_update_dynamic_modifier = yes
+	if = {
+		limit = { country_exists = IRS }
+		IRS = {
+			set_variable = { LD_wf_iris = 0.50 }
+			add_to_variable = { LD_wf_iris = ld_wf }
+			if = { limit = { NOT = { has_dynamic_modifier = { modifier = LD_war_first_iris } } } add_dynamic_modifier = { modifier = LD_war_first_iris } }
+			force_update_dynamic_modifier = yes
+		}
+	}
+	if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|beat|war_first_step_[?LD_wf_n|0]" }
+}
+
+LD_war_first_end = {
+	clr_country_flag = LD_war_first_running
+	if = { limit = { has_idea = LD_war_before_the_ground } remove_ideas = LD_war_before_the_ground }
+	if = { limit = { has_dynamic_modifier = { modifier = LD_war_first } } remove_dynamic_modifier = { modifier = LD_war_first } }
+	if = {
+		limit = { country_exists = IRS }
+		IRS = { if = { limit = { has_dynamic_modifier = { modifier = LD_war_first_iris } } remove_dynamic_modifier = { modifier = LD_war_first_iris } } }
+	}
+}

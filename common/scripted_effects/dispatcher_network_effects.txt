@@ -3,7 +3,7 @@ SRP_refresh_dispatcher_network = {
 		limit = {
 			dispatcher > 0
 			owner = { is_full_parasite = yes }
-			controller = { is_full_parasite = yes }
+			LD_hive_controls = yes
 			NOT = { has_dynamic_modifier = { modifier = dispatcher_parasite_network } }
 		}
 		add_dynamic_modifier = { modifier = dispatcher_parasite_network }

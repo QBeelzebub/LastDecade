@@ -11,7 +11,7 @@ KNX_county = {
 
 		available = {
 			tag = KNX
-			has_country_flag = KNX_passive_listening_unlocked
+			hidden_trigger = { has_country_flag = KNX_passive_listening_unlocked }
 		}
 
 		fire_only_once = no
@@ -43,7 +43,7 @@ KNX_county = {
 
 		available = {
 			tag = KNX
-			has_country_flag = KNX_efh_channel_open
+			hidden_trigger = { has_country_flag = KNX_efh_channel_open }
 			EFH = { exists = yes }
 		}
 
@@ -80,7 +80,7 @@ KNX_county = {
 
 		available = {
 			tag = KNX
-			has_country_flag = KNX_resource_exchange_terms_set
+			hidden_trigger = { has_country_flag = KNX_resource_exchange_terms_set }
 			EFH = { exists = yes }
 		}
 
@@ -117,7 +117,7 @@ KNX_county = {
 
 		available = {
 			tag = KNX
-			has_country_flag = KNX_selective_disclosure_active
+			hidden_trigger = { has_country_flag = KNX_selective_disclosure_active }
 			EFH = { exists = yes }
 		}
 
@@ -154,9 +154,9 @@ KNX_county = {
 
 		available = {
 			tag = KNX
-			has_country_flag = KNX_efh_strategic_partner
+			hidden_trigger = { has_country_flag = KNX_efh_strategic_partner }
 			EFH = { exists = yes }
-			NOT = { has_country_flag = KNX_hyperbiology_exchange_active }
+			custom_trigger_tooltip = { tooltip = LD_tt_no_hyp NOT = { has_country_flag = KNX_hyperbiology_exchange_active } }
 		}
 
 		fire_only_once = yes
@@ -189,7 +189,7 @@ KNX_county = {
 
 		available = {
 			tag = KNX
-			has_country_flag = KNX_hyperbiology_exchange_active
+			hidden_trigger = { has_country_flag = KNX_hyperbiology_exchange_active }
 			EFH = { exists = yes }
 		}
 
@@ -225,7 +225,7 @@ KNX_county = {
 
 		available = {
 			tag = KNX
-			has_country_flag = KNX_efh_strategic_partner
+			hidden_trigger = { has_country_flag = KNX_efh_strategic_partner }
 			EFH = { exists = yes }
 		}
 

@@ -1,0 +1,25 @@
+
+defined_text = {
+	name = LD_AnmonMembers
+	text = { trigger = { check_variable = { EFH_anmon_stage < 1 } } localization_key = EFH_anmon_members_0 }
+	text = { trigger = { check_variable = { EFH_anmon_stage = 1 } } localization_key = EFH_anmon_members_1 }
+	text = { trigger = { check_variable = { EFH_anmon_stage = 2 } } localization_key = EFH_anmon_members_2 }
+	text = { trigger = { check_variable = { EFH_anmon_stage = 3 } } localization_key = EFH_anmon_members_3 }
+	text = { trigger = { check_variable = { EFH_anmon_stage = 4 } } localization_key = EFH_anmon_members_4 }
+	text = { localization_key = EFH_anmon_members_5 }
+}
+
+defined_text = {
+	name = LD_AnmonNext
+	text = { trigger = { check_variable = { EFH_anmon_stage < 1 } } localization_key = EFH_anmon_members_1 }
+	text = { trigger = { check_variable = { EFH_anmon_stage = 1 } } localization_key = EFH_anmon_members_2 }
+	text = { trigger = { check_variable = { EFH_anmon_stage = 2 } } localization_key = EFH_anmon_members_3 }
+	text = { trigger = { check_variable = { EFH_anmon_stage = 3 } } localization_key = EFH_anmon_members_4 }
+	text = { localization_key = EFH_anmon_members_5 }
+}
+
+defined_text = {
+	name = LD_AnmonLine
+	text = { trigger = { has_country_flag = EFH_anmon_registered } localization_key = EFH_anmon_line }
+	text = { localization_key = SRP_blank }
+}

@@ -16,6 +16,7 @@ LDE_tick = {
 		limit = {
 			NOT = { has_country_flag = LDE_2_fired }
 			is_full_parasite = no
+			srp_combat_in_parasite_war = yes
 			date > 2021.6.1
 			date < 2024.1.1
 		}
@@ -143,5 +144,26 @@ LDE_poke_the_globe = {
 		}
 		set_country_flag = LDE_22_fired
 		country_event = { id = ldegg.22 }
+	}
+}
+
+LDE_wrong_planet = {
+	if = {
+		limit = {
+			is_full_parasite = no
+			has_global_flag = parasites_emerged
+			NOT = { has_country_flag = LDE_ascension_just_hit }
+		}
+		set_country_flag = { flag = LDE_ascension_just_hit value = 1 days = 5 }
+		if = {
+			limit = { NOT = { has_country_flag = LDE_23_fired } }
+			set_country_flag = LDE_23_fired
+			country_event = { id = ldegg.23 days = 1 }
+		}
+		else_if = {
+			limit = { NOT = { has_country_flag = LDE_24_fired } }
+			set_country_flag = LDE_24_fired
+			country_event = { id = ldegg.24 days = 1 }
+		}
 	}
 }

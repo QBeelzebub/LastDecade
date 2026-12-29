@@ -1,0 +1,176 @@
+
+LDH_strike = {
+	launch_nuke = {
+		state = 529
+		use_nuke = no
+	}
+	if = {
+		limit = { check_variable = { SRP_nuclear_warheads > 0 } }
+		subtract_from_variable = { SRP_nuclear_warheads = 1 }
+	}
+	else_if = {
+		limit = { num_of_nukes > 0 }
+		add_nuclear_bombs = -1
+	}
+	529 = {
+		damage_building = { type = industrial_complex damage = 5 }
+		damage_building = { type = infrastructure damage = 3 }
+		if = {
+			limit = { check_variable = { iris_infestation_level > 20 } }
+			set_variable = { iris_infestation_level = 20 }
+		}
+	}
+	IRS = {
+		add_ideas = proto_supreme_setback
+		country_event = { id = proto_supreme.5 days = 180 }
+	}
+	set_global_flag = LDH_struck
+	LDH_close = yes
+	news_event = { id = ldhiro.10 hours = 12 }
+}
+
+LDH_too_late = {
+	IRS_spawn_proto_supreme_hiroshima = yes
+	set_global_flag = LDH_grew
+	LDH_close = yes
+}
+
+LDH_start_digging = {
+	set_global_flag = LDH_digging
+	set_variable = { global.LDH_dug = 0 }
+	set_variable = { global.LDH_growth = 0 }
+	log = "LDIRON|digging|[Root.GetTag]|[GetDateText]"
+	if = {
+		limit = { country_exists = IRS }
+		IRS = { country_event = { id = ldhiro.9 days = 1 } }
+	}
+}
+
+LDH_week = {
+	if = {
+		limit = { LDH_city_is_held = yes }
+		add_to_variable = { global.LDH_dug = 1 }
+	}
+	else = {
+		add_to_variable = { global.LDH_growth = 1 }
+	}
+	log = "LDIRON|week|dug=[?global.LDH_dug]|growth=[?global.LDH_growth]"
+	if = {
+		limit = { check_variable = { global.LDH_growth > 15 } }
+		country_event = { id = ldhiro.5 }
+	}
+	else_if = {
+		limit = { check_variable = { global.LDH_dug > 19 } }
+		country_event = { id = ldhiro.8 }
+	}
+}
+
+LDH_close = {
+	clr_global_flag = LDH_digging
+	set_global_flag = LDH_done
+	set_country_flag = { flag = LDI_wait value = 1 days = 240 }
+	log = "LDIRON|hiroshima_done|[Root.GetTag]|[GetDateText]"
+}
+
+LDI_count_rail = {
+	set_variable = { LDI_rail_lost = 0 }
+	if = {
+		limit = { 653 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 571 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 570 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 568 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 566 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 564 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 563 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 561 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 409 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+	if = {
+		limit = { 408 = { controller = { OR = { is_full_parasite = yes has_war_with = EFH } } } }
+		add_to_variable = { LDI_rail_lost = 1 }
+	}
+}
+
+LDI_depart = {
+	set_country_flag = LDI_on_the_way
+	clr_country_flag = LDI_clearing
+	add_manpower = -8000
+	add_equipment_to_stockpile = { type = infantry_equipment amount = -4000 }
+	log = "LDIRON|departed|[Root.GetTag]|[GetDateText]"
+	country_event = { id = ldiron.2 days = 5 }
+}
+
+LDI_deliver = {
+	if = {
+		limit = { LDI_japan_waits = yes }
+		if = {
+			limit = { check_variable = { LDI_rail_lost < 3 } }
+			JAP = {
+				add_timed_idea = { idea = LDI_deliveries_full days = 730 }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 8000 producer = EFH }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { LDI_rail_lost < 7 } }
+			JAP = {
+				add_timed_idea = { idea = LDI_deliveries_half days = 730 }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = EFH }
+			}
+		}
+		else = {
+			JAP = { add_timed_idea = { idea = LDI_deliveries_last days = 730 } }
+		}
+		JAP = { add_opinion_modifier = { target = EFH modifier = trade_deal } }
+	}
+	else = {
+		if = {
+			limit = { check_variable = { LDI_rail_lost < 3 } }
+			add_manpower = 22000
+			add_stability = 0.05
+		}
+		else_if = {
+			limit = { check_variable = { LDI_rail_lost < 7 } }
+			add_manpower = 12000
+			add_stability = 0.03
+		}
+		else = { add_manpower = 3000 }
+	}
+	if = {
+		limit = { check_variable = { LDI_rail_lost < 3 } }
+		add_manpower = 7000
+		add_war_support = 0.05
+	}
+	else_if = {
+		limit = { check_variable = { LDI_rail_lost < 7 } }
+		add_manpower = 4000
+	}
+	else = {
+		add_manpower = 500
+		add_war_support = -0.05
+	}
+}

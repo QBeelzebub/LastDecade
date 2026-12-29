@@ -1,0 +1,76 @@
+
+LDAR_tick = {
+	LDAR_count_manual = yes
+	set_temp_variable = { ldar_free = amount_research_slots }
+	subtract_from_temp_variable = { ldar_free = ldar_busy }
+	set_temp_variable = { ldar_speed = 1 }
+	add_to_temp_variable = { ldar_speed = modifier@research_speed_factor }
+	clamp_temp_variable = { var = ldar_speed min = 0.1 }
+
+	set_temp_variable = { ldar_k = LDAR_t^num }
+	while_loop_effect = {
+		limit = { check_variable = { ldar_k > 0 } }
+		subtract_from_temp_variable = { ldar_k = 1 }
+		set_temp_variable = { ldar_i = LDAR_t^ldar_k }
+		LDAR_look = yes
+		if = {
+			limit = { check_variable = { ldar_hand = 1 } NOT = { check_variable = { ldar_k < ldar_free } } }
+			subtract_from_temp_variable = { ldar_free = 1 }
+		}
+		if = {
+			limit = { check_variable = { ldar_gone = 1 } }
+			if = { limit = { is_debug = yes } log = "LDAR|[GetDateText]|dropped|[?LDAR_tok^ldar_k.GetTokenKey]" }
+			remove_from_array = { array = LDAR_t index = ldar_k }
+			remove_from_array = { array = LDAR_left index = ldar_k }
+			remove_from_array = { array = LDAR_tok index = ldar_k }
+		}
+		else_if = {
+			limit = { check_variable = { ldar_k < ldar_free } }
+			subtract_from_variable = { LDAR_left^ldar_k = ldar_speed }
+			if = {
+				limit = { check_variable = { LDAR_left^ldar_k < 0.01 } }
+				LDAR_grant = yes
+				if = { limit = { is_debug = yes } log = "LDAR|[GetDateText]|done|[?LDAR_tok^ldar_k.GetTokenKey]" }
+				remove_from_array = { array = LDAR_t index = ldar_k }
+				remove_from_array = { array = LDAR_left index = ldar_k }
+				remove_from_array = { array = LDAR_tok index = ldar_k }
+			}
+		}
+	}
+
+	set_temp_variable = { ldar_stop = 0 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { ldar_stop = 0 }
+			check_variable = { LDAR_t^num < ldar_free }
+		}
+		set_temp_variable = { ldar_new = 0 }
+		add_to_variable = { LDAR_turn = 1 }
+		if = { limit = { check_variable = { LDAR_turn > 2 } } set_variable = { LDAR_turn = 0 } }
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = ow_set_auto_research_home
+					AND = {
+						NOT = { has_country_flag = ow_set_auto_research_war }
+						check_variable = { LDAR_turn = 0 }
+					}
+				}
+			}
+			LDAR_pick_home = yes
+			if = { limit = { check_variable = { ldar_new = 0 } } LDAR_pick_war = yes }
+		}
+		else = {
+			LDAR_pick_war = yes
+			if = { limit = { check_variable = { ldar_new = 0 } } LDAR_pick_home = yes }
+		}
+		if = {
+			limit = { check_variable = { ldar_new > 0 } }
+			add_to_array = { array = LDAR_t value = ldar_new }
+			add_to_array = { array = LDAR_left value = ldar_days }
+			add_to_array = { array = LDAR_tok value = ldar_tok }
+			if = { limit = { is_debug = yes } log = "LDAR|[GetDateText]|start|[?ldar_tok.GetTokenKey]|days=[?ldar_days|0]|speed=[?ldar_speed|2]|busy=[?ldar_busy|0]|free=[?ldar_free|0]" }
+		}
+		else = { set_temp_variable = { ldar_stop = 1 } }
+	}
+}

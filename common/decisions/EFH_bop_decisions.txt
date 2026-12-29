@@ -18,7 +18,7 @@ EFH_balance_of_power_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = EFH_bop_ef_assert_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_bop_ef_assert_cooldown } }
 		}
 
 		cost = 50
@@ -65,7 +65,7 @@ EFH_balance_of_power_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = EFH_bop_ha_lobby_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_bop_ha_lobby_cooldown } }
 		}
 
 		cost = 50

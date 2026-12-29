@@ -46,7 +46,7 @@ IRS_hive = {
 		}
 
 		available = {
-			has_country_flag = IRS_seeding_ops_phase0_active
+			hidden_trigger = { has_country_flag = IRS_seeding_ops_phase0_active }
 			FROM = {
 				is_controlled_by = ROOT
 				beckon_cluster > 0
@@ -82,7 +82,7 @@ IRS_hive = {
 		}
 
 		available = {
-			has_country_flag = IRS_emergence_ops_phase0_active
+			hidden_trigger = { has_country_flag = IRS_emergence_ops_phase0_active }
 		}
 
 		fire_only_once = no

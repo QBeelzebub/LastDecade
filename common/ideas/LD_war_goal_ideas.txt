@@ -1,0 +1,94 @@
+
+ideas = {
+	country = {
+
+		LD_lost_detroit = {
+			picture = srp_armour
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.1
+			}
+		}
+
+		LD_lost_boston = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = -0.15
+				convoy_escort_efficiency = -0.15
+			}
+		}
+
+		LD_lost_newyork = {
+			picture = srp_armour
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+			}
+		}
+
+		LD_held_boston = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				convoy_escort_efficiency = 0.1
+			}
+		}
+
+		LD_lost_toronto = {
+			picture = srp_armour
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.05
+			}
+		}
+
+		LD_lost_halifax = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.1
+				army_org_regain = -0.1
+			}
+		}
+
+		LD_lost_montreal = {
+			picture = srp_armour
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+				industrial_capacity_factory = -0.05
+			}
+		}
+
+		LD_held_halifax = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.1
+				army_org_regain = 0.05
+			}
+		}
+
+		LD_road_to_knox = {
+			picture = srp_warplan
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_regain = 0.1
+				land_reinforce_rate = 0.02
+			}
+		}
+	}
+}

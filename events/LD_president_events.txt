@@ -1,0 +1,49 @@
+
+add_namespace = ldpres
+
+country_event = {
+	id = ldpres.1
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { has_country_leader = { character = USA_Leader ruling_only = yes } }
+
+	immediate = {
+		hidden_effect = {
+			create_country_leader = {
+				name = "Paul Garrity"
+				desc = "USA_paul_garrity_DESC"
+				picture = "GFX_portrait_USA_paul_garrity"
+				expire = "2065.1.1"
+				ideology = liberalism
+				traits = { }
+			}
+			news_event = { id = ldpres.2 hours = 6 }
+		}
+	}
+}
+
+news_event = {
+	id = ldpres.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldpres.2" }
+	title = ldpres.2.t
+	desc = ldpres.2.d
+	picture = GFX_news_event_ow_capitol
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ldpres.2.a
+		trigger = {
+			NOT = { tag = USA }
+			NOT = { is_full_parasite = yes }
+		}
+	}
+	option = {
+		name = ldpres.2.b
+		trigger = { tag = USA }
+	}
+	option = {
+		name = ldpres.2.c
+		trigger = { is_full_parasite = yes }
+	}
+}

@@ -90,6 +90,7 @@ country_event = {
 
 country_event = {
 	id = irs_lineage.21
+	immediate = { log = "EVT|[THIS.GetTag]|irs_lineage.21" }
 	title = irs_lineage.21.t
 	desc = irs_lineage.21.d
 	picture = GFX_report_event_ow_hive_spread
@@ -99,6 +100,7 @@ country_event = {
 
 country_event = {
 	id = irs_lineage.22
+	immediate = { log = "EVT|[THIS.GetTag]|irs_lineage.22" }
 	title = irs_lineage.22.t
 	desc = irs_lineage.22.d
 	picture = GFX_report_event_ow_hive_spread

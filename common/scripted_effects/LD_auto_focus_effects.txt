@@ -1,0 +1,31 @@
+
+LDAF_tick = {
+	LDAF_look = yes
+	if = {
+		limit = { check_variable = { ldaf_busy = 0 } has_capitulated = no }
+		if = {
+			limit = { check_variable = { LDAF_cur = 0 } }
+			set_temp_variable = { ldaf_new = 0 }
+			LDAF_pick = yes
+			if = {
+				limit = { check_variable = { ldaf_new > 0 } }
+				set_variable = { LDAF_cur = ldaf_new }
+				set_variable = { LDAF_left = ldaf_days }
+				set_variable = { LDAF_tok = ldaf_tok }
+				if = { limit = { is_debug = yes } log = "LDAF|[GetDateText]|start|[?LDAF_tok.GetTokenKey]|days=[?LDAF_left|0]" }
+			}
+		}
+		else_if = {
+			limit = { has_political_power > 1 }
+			hidden_effect = { add_political_power = -1 }
+			subtract_from_variable = { LDAF_left = 1 }
+			if = {
+				limit = { check_variable = { LDAF_left < 0.01 } }
+				set_temp_variable = { ldaf_i = LDAF_cur }
+				set_variable = { LDAF_cur = 0 }
+				if = { limit = { is_debug = yes } log = "LDAF|[GetDateText]|done|[?LDAF_tok.GetTokenKey]" }
+				LDAF_grant = yes
+			}
+		}
+	}
+}

@@ -20,11 +20,12 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		has_idea = EFH_ashley_woods
-		has_idea = EFH_reinhard_voss
+		srp_cab_is_seated_EFH_ashley_woods_hab = yes
+		srp_cab_is_seated_EFH_reinhard_voss_hab = yes
 	}
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|efh_directorate.2"
 		hidden_effect = {
 			EFH_directorate_roll_posture_effect = yes
 			country_event = { id = efh_directorate.2 days = 730 }
@@ -44,6 +45,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|efh_directorate.1"
 		hidden_effect = {
 			EFH_directorate_posture_1_effect = yes
 			country_event = { id = efh_directorate.2 days = 730 }

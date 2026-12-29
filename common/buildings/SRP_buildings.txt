@@ -59,11 +59,8 @@ buildings = {
 			shares_slots = yes
 			state_max = 6
 		}
-		country_modifiers = {
-			enable_for_controllers = { IRS KNX }
-			modifiers = {
-				production_speed_buildings_factor = 0.03
-			}
+		state_modifiers = {
+			state_production_speed_buildings_factor = 0.10
 		}
 		local_resources_parasite_biomass = 5
 		local_resources_oil = 3
@@ -80,15 +77,10 @@ buildings = {
 			shares_slots = yes
 			state_max = 2
 		}
-		country_modifiers = {
-			enable_for_controllers = { IRS KNX }
-			modifiers = {
-				production_speed_buildings_factor = 0.05
-			}
-		}
 		state_modifiers = {
 			land_bunker_effectiveness_factor = 0.6
 			local_building_slots = 4
+			state_production_speed_buildings_factor = 0.15
 		}
 		local_resources_nexus_biomass = 1
 	}
@@ -123,11 +115,8 @@ buildings = {
 			shares_slots = yes
 			state_max = 10
 		}
-		country_modifiers = {
-			enable_for_controllers = { EFH }
-			modifiers = {
-				production_speed_buildings_factor = 0.02
-			}
+		state_modifiers = {
+			state_production_speed_buildings_factor = 0.05
 		}
 		local_resources_parasite_biomass = 5
 	}
@@ -159,12 +148,12 @@ buildings = {
 	}
 
 	srp_fissile_extractor = {
-		base_cost = 75000
+		base_cost = 25000
 		base_cost_conversion = 500
 		value = 2
 		damage_factor = 0.5
 		show_modifier = yes
-		per_level_extra_cost = -5000
+		per_level_extra_cost = -1000
 		hide_if_missing_tech = yes
 		level_cap = {
 			shares_slots = yes
@@ -179,12 +168,12 @@ buildings = {
 	}
 
 	srp_fusion_reactor = {
-		base_cost = 100000
+		base_cost = 50000
 		base_cost_conversion = 400
 		value = 4
 		damage_factor = 0.5
 		show_modifier = yes
-		per_level_extra_cost = -10000
+		per_level_extra_cost = -4000
 		hide_if_missing_tech = yes
 		level_cap = {
 			shares_slots = yes
@@ -255,8 +244,8 @@ buildings = {
 		}
 		country_modifiers = {
 			modifiers = {
-				supply_node_range = 0.05
-				land_reinforce_rate = 0.05
+				supply_node_range = 0.01
+				land_reinforce_rate = 0.005
 			}
 		}
 	}
@@ -347,9 +336,9 @@ buildings = {
 		}
 		country_modifiers = {
 			modifiers = {
-				research_speed_factor = 0.03
-				encryption = 0.05
-				enemy_operative_detection_chance_factor = 0.05
+				research_speed_factor = 0.005
+				encryption = 0.01
+				enemy_operative_detection_chance_factor = 0.01
 			}
 		}
 		state_modifiers = {
@@ -371,9 +360,9 @@ buildings = {
 		}
 		country_modifiers = {
 			modifiers = {
-				research_speed_factor = 0.05
-				encryption = 0.08
-				enemy_operative_detection_chance_factor = 0.08
+				research_speed_factor = 0.008
+				encryption = 0.015
+				enemy_operative_detection_chance_factor = 0.015
 			}
 		}
 		state_modifiers = {

@@ -142,13 +142,6 @@ RSF_ai_behavior = {
 	option  = { name = AGGRESSIVE text = "RULE_OPTION_SRP_AGGRESSIVE" desc = "RSF_AI_BEHAVIOR_AGGRESSIVE_DESC" }
 }
 
-SWR_ai_behavior = {
-	name = "SWR_AI_BEHAVIOR"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = { name = DEFAULT   text = "RULE_OPTION_DEFAULT" desc = "SWR_AI_BEHAVIOR_DEFAULT_DESC" }
-	option  = { name = CAUTIOUS  text = "RULE_OPTION_SRP_CAUTIOUS"   desc = "SWR_AI_BEHAVIOR_CAUTIOUS_DESC" }
-	option  = { name = AGGRESSIVE text = "RULE_OPTION_SRP_AGGRESSIVE" desc = "SWR_AI_BEHAVIOR_AGGRESSIVE_DESC" }
-}
 
 TET_ai_behavior = {
 	name = "TET_AI_BEHAVIOR"

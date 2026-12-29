@@ -86,7 +86,7 @@ LD_world_news_tick_effect = {
 		}
 		set_global_flag = ldnews_eurovision_2020
 		if = {
-			limit = { has_global_flag = parasites_emerged }
+			limit = { EFH = { LD_hive_near_home = yes } }
 			log = "LDNEWS ldnews.13 fired from [This.GetTag], [GetDateText]"
 			news_event = { id = ldnews.13 hours = 6 }
 		}

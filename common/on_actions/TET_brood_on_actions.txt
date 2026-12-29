@@ -1,0 +1,34 @@
+on_actions = {
+	on_monthly_TET = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = TET_tidal_rooting
+					country_exists = IRS
+				}
+				add_equipment_to_stockpile = { type = rupter_equipment_1 amount = 2500 producer = IRS }
+				add_equipment_to_stockpile = { type = primitive_reeker_equipment_1 amount = 2500 producer = IRS }
+			}
+			if = {
+				limit = {
+					country_exists = OCE
+					NOT = { has_war_with = OCE }
+					is_ai = yes
+					IRS = { is_ai = yes }
+					OR = {
+						controls_state = 668
+						controls_state = 669
+						controls_state = 673
+						controls_state = 721
+						controls_state = 1054
+					}
+				}
+				declare_war_on = {
+					target = OCE
+					type = annex_everything
+				}
+				log = "LDLOG|[GetDate]|TET|brood_goes_south"
+			}
+		}
+	}
+}

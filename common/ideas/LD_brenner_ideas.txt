@@ -1,0 +1,15 @@
+
+ideas = {
+	country = {
+		LD_brenner_map_table = {
+			picture = srp_anomaly
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.10
+				max_planning = 0.05
+				political_power_factor = -0.03
+			}
+		}
+	}
+}

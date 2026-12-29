@@ -1,0 +1,16 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { NOT = { is_full_parasite = yes } }
+				every_core_state = {
+					limit = {
+						NOT = { is_owned_by = PREV }
+						NOT = { any_country = { owns_state = PREV } }
+					}
+					log = "LDLOG|[GetDate]|WORLD|ownerless_state|[THIS.GetName]"
+				}
+			}
+		}
+	}
+}

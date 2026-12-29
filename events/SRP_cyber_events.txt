@@ -3,9 +3,22 @@ add_namespace = srp_cyber
 country_event = {
 	id = srp_cyber.1
 	title = srp_cyber.1.t
-	desc = srp_cyber.1.d
+	desc = { text = srp_cyber.1.d trigger = { check_variable = { srp_cyber_hits < 2 } } }
+	desc = { text = srp_cyber.1.d_2 trigger = { check_variable = { srp_cyber_hits = 2 } } }
+	desc = { text = srp_cyber.1.d_3 trigger = { check_variable = { srp_cyber_hits > 2 } } }
 	picture = GFX_report_event_ow_ai
 	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|srp_cyber.1"
+		hidden_effect = {
+			if = {
+				limit = { check_variable = { srp_cyber_hits > 2 } }
+				set_variable = { srp_cyber_hits = 1 }
+			}
+			add_to_variable = { srp_cyber_hits = 1 }
+		}
+	}
 
 	option = {
 		name = srp_cyber.1.a
@@ -23,6 +36,7 @@ country_event = {
 
 country_event = {
 	id = srp_cyber.2
+	immediate = { log = "EVT|[THIS.GetTag]|srp_cyber.2" }
 	title = srp_cyber.2.t
 	desc = srp_cyber.2.d
 	picture = GFX_report_event_ow_ai

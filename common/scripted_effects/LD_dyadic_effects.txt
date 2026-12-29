@@ -1,0 +1,26 @@
+LD_dyadic_grant = {
+	set_country_flag = is_parasite_nation
+	set_country_flag = is_hybrid_nation
+	set_technology = { inborn_parasites = 1 popup = no }
+	clr_country_flag = LD_dyadic_waiting
+}
+
+LD_dyadic_check = {
+	if = {
+		limit = {
+			has_country_flag = is_hybrid_nation
+			NOT = { LD_dyadic_ready = yes }
+		}
+		clr_country_flag = is_parasite_nation
+		clr_country_flag = is_hybrid_nation
+		set_technology = { inborn_parasites = 0 popup = no }
+		set_country_flag = LD_dyadic_waiting
+	}
+	else_if = {
+		limit = {
+			has_country_flag = LD_dyadic_waiting
+			LD_dyadic_ready = yes
+		}
+		LD_dyadic_grant = yes
+	}
+}

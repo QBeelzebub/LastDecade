@@ -3,6 +3,7 @@ add_namespace = ldjap
 
 country_event = {
 	id = ldjap.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.1" }
 	title = ldjap.1.t
 	desc = ldjap.1.d
 	picture = GFX_report_event_ow_hive_sea
@@ -25,7 +26,6 @@ country_event = {
 		name = ldjap.1.b
 		ai_chance = { base = 25 }
 		add_political_power = -75
-		add_stability = 0.02
 		add_manpower = 4000
 		set_country_flag = LDJ_islands_emptied
 	}
@@ -41,6 +41,7 @@ country_event = {
 
 country_event = {
 	id = ldjap.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.2" }
 	title = ldjap.2.t
 	desc = ldjap.2.d
 	picture = GFX_report_event_ow_hive_spread
@@ -49,7 +50,6 @@ country_event = {
 	option = {
 		name = ldjap.2.a
 		ai_chance = { base = 55 }
-		add_stability = -0.02
 		add_war_support = 0.04
 		custom_effect_tooltip = LD_life_panic_up_20_tt
 		hidden_effect = {
@@ -63,13 +63,14 @@ country_event = {
 		name = ldjap.2.b
 		ai_chance = { base = 45 }
 		add_political_power = -50
-		add_stability = -0.04
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 		navy_experience = -10
 	}
 }
 
 country_event = {
 	id = ldjap.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.3" }
 	title = ldjap.3.t
 	desc = ldjap.3.d
 	picture = GFX_report_event_ow_evacuation
@@ -79,7 +80,7 @@ country_event = {
 		name = ldjap.3.a
 		ai_chance = { base = 40 }
 		add_political_power = -60
-		add_stability = 0.02
+		add_manpower = 15000
 		add_war_support = -0.02
 		set_country_flag = LDJ_children_north
 	}
@@ -114,6 +115,7 @@ country_event = {
 
 country_event = {
 	id = ldjap.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.4" }
 	title = ldjap.4.t
 	desc = {
 		trigger = {
@@ -142,7 +144,7 @@ country_event = {
 			has_country_flag = LDJ_children_north
 		}
 		ai_chance = { base = 50 }
-		add_stability = 0.02
+		add_manpower = 10000
 		add_political_power = -40
 	}
 
@@ -172,7 +174,7 @@ country_event = {
 			has_country_flag = LDJ_shelters_dug
 		}
 		ai_chance = { base = 50 }
-		add_stability = 0.02
+		navy_experience = 10
 		add_political_power = -30
 	}
 
@@ -189,6 +191,7 @@ country_event = {
 
 country_event = {
 	id = ldjap.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.5" }
 	title = ldjap.5.t
 	desc = ldjap.5.d
 	picture = GFX_report_event_ow_europe
@@ -233,13 +236,14 @@ country_event = {
 	option = {
 		name = ldjap.5.c
 		ai_chance = { base = 20 }
-		add_stability = 0.02
+		add_timed_idea = { idea = LD_small_shelves days = 365 }
 		add_political_power = -10
 	}
 }
 
 country_event = {
 	id = ldjap.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.6" }
 	title = ldjap.6.t
 	desc = ldjap.6.d
 	picture = GFX_report_event_ow_war
@@ -288,6 +292,7 @@ country_event = {
 
 country_event = {
 	id = ldjap.7
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.7" }
 	title = ldjap.7.t
 	desc = ldjap.7.d
 	picture = GFX_report_event_ow_evacuation
@@ -298,7 +303,6 @@ country_event = {
 		ai_chance = { base = 40 }
 		add_manpower = 12000
 		add_political_power = -50
-		add_stability = 0.02
 		CHN = {
 			add_opinion_modifier = {
 				target = ROOT
@@ -311,7 +315,7 @@ country_event = {
 		name = ldjap.7.b
 		ai_chance = { base = 40 }
 		add_timed_idea = { idea = LDJ_yard_passes days = 365 }
-		add_stability = -0.02
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 	}
 
 	option = {
@@ -335,6 +339,7 @@ country_event = {
 
 country_event = {
 	id = ldjap.8
+	immediate = { log = "EVT|[THIS.GetTag]|ldjap.8" }
 	title = ldjap.8.t
 	desc = ldjap.8.d
 	picture = GFX_report_event_ow_hive_sea
@@ -343,20 +348,25 @@ country_event = {
 	option = {
 		name = ldjap.8.a
 		ai_chance = { base = 50 }
-		add_stability = 0.03
+		custom_effect_tooltip = LD_life_panic_down_15_tt
+		hidden_effect = {
+			add_to_variable = { var = public_panic value = -15 }
+			clamp_variable = { var = public_panic min = 0 max = 1000 }
+			SRP_recalculate_public_panic_effect = yes
+		}
 		add_political_power = -30
 	}
 
 	option = {
 		name = ldjap.8.b
 		ai_chance = { base = 30 }
-		add_stability = 0.01
+		army_experience = 5
 	}
 
 	option = {
 		name = ldjap.8.c
 		ai_chance = { base = 20 }
 		add_war_support = 0.03
-		add_stability = -0.01
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 	}
 }

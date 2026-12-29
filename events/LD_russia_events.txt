@@ -1,0 +1,296 @@
+
+add_namespace = ldrus
+
+country_event = {
+	id = ldrus.1
+	title = ldrus.1.t
+	desc = { text = ldrus.1.d.efh trigger = { 219 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } } } }
+	desc = { text = ldrus.1.d.irs trigger = { 219 = { LD_hive_controls = yes } } }
+	desc = { text = ldrus.1.d.other trigger = { 219 = { controller = { NOT = { is_full_parasite = yes } NOT = { tag = EFH } NOT = { is_in_faction_with = EFH } } } } }
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldrus.1"
+		LD_important_event = yes
+		hidden_effect = {
+			LDR_move_capital_east = yes
+			add_ideas = LDR_government_in_the_east
+		}
+	}
+
+	option = {
+		name = ldrus.1.a
+		effect_tooltip = { add_ideas = LDR_government_in_the_east }
+		ai_chance = { base = 50 }
+		add_stability = -0.05
+		capital_scope = {
+			add_extra_state_shared_building_slots = 4
+			add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+		}
+	}
+	option = {
+		name = ldrus.1.b
+		effect_tooltip = { add_ideas = LDR_government_in_the_east }
+		ai_chance = { base = 50 }
+		add_manpower = 60000
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = ldrus.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldrus.2" }
+	title = ldrus.2.t
+	desc = ldrus.2.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	trigger = { 219 = { is_controlled_by = ROOT } }
+
+	option = {
+		name = ldrus.2.a
+		set_capital = { state = 219 }
+		remove_ideas = LDR_government_in_the_east
+		add_stability = 0.10
+		add_war_support = 0.10
+	}
+}
+
+country_event = {
+	id = ldrus.3
+	title = ldrus.3.t
+	desc = ldrus.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldrus.3" LD_important_event = yes }
+
+	option = {
+		name = ldrus.3.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = ldrus.3.a_tt
+		add_war_support = 0.05
+		hidden_effect = {
+			LDR_truce_in_the_west = yes
+			log = "LDRUS|truce|[Root.GetTag]|[GetDateText]"
+		}
+	}
+	option = {
+		name = ldrus.3.b
+		ai_chance = { base = 0 }
+		add_war_support = 0.10
+		hidden_effect = { EFH = { country_event = { id = ldrus.11 hours = 6 } } }
+	}
+}
+
+country_event = {
+	id = ldrus.4
+	title = ldrus.4.t
+	desc = ldrus.4.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldrus.4" LD_important_event = yes }
+
+	option = {
+		name = ldrus.4.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = ldrus.4.a_tt
+		add_stability = -0.05
+		hidden_effect = {
+			LDR_truce_in_the_west = yes
+			LDR_break_up = yes
+			log = "LDRUS|break_up|[Root.GetTag]|[GetDateText]"
+			news_event = { id = ldrus.31 days = 1 }
+		}
+	}
+	option = {
+		name = ldrus.4.b
+		ai_chance = { base = 0 }
+		add_stability = -0.15
+		add_war_support = 0.10
+		hidden_effect = { EFH = { country_event = { id = ldrus.11 hours = 6 } } }
+	}
+}
+
+country_event = {
+	id = ldrus.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldrus.5" }
+	title = ldrus.5.t
+	desc = ldrus.5.d
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = ldrus.5.a
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = ldrus.10
+	title = ldrus.10.t
+	desc = { text = ldrus.10.d trigger = { RSF = { LDR_can_break_up = yes } } }
+	desc = { text = ldrus.10.d.whole trigger = { NOT = { RSF = { LDR_can_break_up = yes } } } }
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	trigger = {
+		country_exists = RSF
+		has_war_with = RSF
+		219 = {
+			controller = {
+				OR = {
+					tag = EFH
+					is_in_faction_with = EFH
+				}
+			}
+		}
+	}
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldrus.10" LD_important_event = yes }
+
+	option = {
+		name = ldrus.10.a
+		trigger = { RSF = { LDR_can_break_up = yes } }
+		ai_chance = {
+			base = 40
+			modifier = { factor = 3 RSF = { surrender_progress > 0.5 } }
+		}
+		custom_effect_tooltip = ldrus.10.a_tt
+		add_political_power = 50
+		hidden_effect = { RSF = { country_event = { id = ldrus.4 hours = 6 } } }
+	}
+	option = {
+		name = ldrus.10.b
+		ai_chance = { base = 45 }
+		custom_effect_tooltip = ldrus.10.b_tt
+		add_stability = 0.03
+		hidden_effect = { RSF = { country_event = { id = ldrus.3 hours = 6 } } }
+	}
+	option = {
+		name = ldrus.10.c
+		ai_chance = {
+			base = 15
+			modifier = { factor = 0 has_war_with = IRS }
+		}
+		add_war_support = 0.05
+		hidden_effect = { country_event = { id = ldrus.10 days = 180 } }
+	}
+}
+
+country_event = {
+	id = ldrus.11
+	immediate = { log = "EVT|[THIS.GetTag]|ldrus.11" }
+	title = ldrus.11.t
+	desc = { text = ldrus.11.d.irs trigger = { 219 = { LD_hive_controls = yes } } }
+	desc = { text = ldrus.11.d trigger = { NOT = { 219 = { LD_hive_controls = yes } } } }
+	picture = GFX_report_event_ow_war
+	is_triggered_only = yes
+
+	option = {
+		name = ldrus.11.a
+		add_war_support = 0.05
+		hidden_effect = {
+			country_event = { id = ldrus.10 days = 180 }
+			country_event = { id = ldrus.20 days = 181 }
+		}
+	}
+}
+
+country_event = {
+	id = ldrus.20
+	title = ldrus.20.t
+	desc = ldrus.20.d
+	picture = GFX_report_event_ow_europe
+	is_triggered_only = yes
+	trigger = {
+		country_exists = RSF
+		has_war_with = RSF
+		219 = { LD_hive_controls = yes }
+	}
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldrus.20" LD_important_event = yes }
+
+	option = {
+		name = ldrus.20.a
+		ai_chance = { base = 80 }
+		custom_effect_tooltip = ldrus.10.b_tt
+		add_stability = 0.03
+		hidden_effect = { RSF = { country_event = { id = ldrus.3 hours = 6 } } }
+	}
+	option = {
+		name = ldrus.20.b
+		ai_chance = {
+			base = 20
+			modifier = { factor = 0 has_war_with = IRS }
+		}
+		add_war_support = 0.03
+		hidden_effect = {
+			RSF = { country_event = { id = ldrus.5 hours = 6 } }
+			country_event = { id = ldrus.20 days = 180 }
+		}
+	}
+}
+
+news_event = {
+	id = ldrus.30
+	immediate = { log = "EVT|[THIS.GetTag]|ldrus.30" }
+	title = ldrus.30.t
+	desc = { text = ldrus.30.d.efh trigger = { 219 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } } } }
+	desc = { text = ldrus.30.d.irs trigger = { 219 = { LD_hive_controls = yes } } }
+	desc = { text = ldrus.30.d.other trigger = { 219 = { controller = { NOT = { is_full_parasite = yes } NOT = { tag = EFH } NOT = { is_in_faction_with = EFH } } } } }
+	picture = GFX_news_event_generic_ruins
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ldrus.30.a
+		trigger = { NOT = { is_full_parasite = yes } }
+	}
+	option = {
+		name = ldrus.30.b
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldrus.31
+	immediate = { log = "EVT|[THIS.GetTag]|ldrus.31" }
+	title = ldrus.31.t
+	desc = ldrus.31.d
+	picture = GFX_news_event_generic_parliament
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ldrus.31.a
+		trigger = { NOT = { is_full_parasite = yes } }
+	}
+	option = {
+		name = ldrus.31.b
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+news_event = {
+	id = ldrus.32
+	immediate = { log = "EVT|[THIS.GetTag]|ldrus.32" }
+	title = ldrus.32.t
+	desc = ldrus.32.d
+	picture = GFX_news_event_ow_hive
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ldrus.32.a
+		trigger = { NOT = { is_full_parasite = yes } }
+	}
+	option = {
+		name = ldrus.32.b
+		trigger = { is_full_parasite = yes }
+	}
+}

@@ -1,0 +1,64 @@
+
+add_namespace = ldremind
+
+country_event = {
+	id = ldremind.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldremind.1" }
+	title = ldremind.1.t
+	desc = ldremind.1.d
+	picture = GFX_report_event_ow_federation
+	is_triggered_only = yes
+
+	trigger = {
+		LD_summit_waiting = yes
+	}
+
+	option = {
+		name = ldremind.1.a
+		add_political_power = -25
+		set_country_flag = EFH_summit_convened
+		news_event = { id = efh.10 days = 1 }
+	}
+	option = {
+		name = ldremind.1.b
+		custom_effect_tooltip = ldremind.1.b_tt
+	}
+}
+
+country_event = {
+	id = ldremind.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldremind.2" }
+	title = ldremind.2.t
+	desc = ldremind.2.d
+	picture = GFX_report_event_ow_america
+	is_triggered_only = yes
+
+	trigger = {
+		LD_summit_waiting = yes
+	}
+
+	option = {
+		name = ldremind.2.a
+		add_political_power = -25
+		set_country_flag = EFH_summit_convened
+		news_event = { id = efh.10 days = 1 }
+	}
+}
+
+country_event = {
+	id = ldremind.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldremind.3" }
+	title = ldremind.3.t
+	desc = ldremind.3.d
+	picture = GFX_report_event_ow_launch_pad
+	is_triggered_only = yes
+
+	trigger = {
+		LD_contractor_waiting = yes
+	}
+
+	option = {
+		name = ldremind.3.a
+		custom_effect_tooltip = ldremind.3.a_tt
+	}
+}

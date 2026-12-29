@@ -1,0 +1,10 @@
+on_actions = {
+	on_daily = {
+		effect = {
+			if = {
+				limit = { is_ai = no has_country_flag = ow_set_auto_research }
+				LDAR_tick = yes
+			}
+		}
+	}
+}

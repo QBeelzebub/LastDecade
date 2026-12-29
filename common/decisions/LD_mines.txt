@@ -1,0 +1,2110 @@
+
+prospect_for_resources = {
+
+	LD_mine_kemi = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 148 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 148
+			148 = { NOT = { has_state_flag = LD_mine_kemi_open } }
+		}
+		available = {
+			controls_state = 148
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			148 = {
+				set_state_flag = LD_mine_kemi_open
+				add_resource = { type = chromium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_guleman = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 350 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 350
+			350 = { NOT = { has_state_flag = LD_mine_guleman_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 350
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			350 = {
+				set_state_flag = LD_mine_guleman_open
+				add_resource = { type = chromium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_kralupy = {
+		icon = GFX_decision_LD_rubber
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 9 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 9
+			9 = { NOT = { has_state_flag = LD_mine_kralupy_open } }
+		}
+		available = {
+			controls_state = 9
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = rubber amount < 1 }
+			}
+		}
+		remove_effect = {
+			9 = {
+				set_state_flag = LD_mine_kralupy_open
+				add_resource = { type = rubber amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_ravenna = {
+		icon = GFX_decision_LD_rubber
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 161 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 161
+			161 = { NOT = { has_state_flag = LD_mine_ravenna_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 161
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = rubber amount < 1 }
+			}
+		}
+		remove_effect = {
+			161 = {
+				set_state_flag = LD_mine_ravenna_open
+				add_resource = { type = rubber amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_kiruna = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 666 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 666
+			666 = { NOT = { has_state_flag = LD_mine_kiruna_open } }
+		}
+		available = {
+			controls_state = 666
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			666 = {
+				set_state_flag = LD_mine_kiruna_open
+				add_resource = { type = steel amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_parnassos = {
+		icon = GFX_decision_LD_aluminium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 47 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 47
+			47 = { NOT = { has_state_flag = LD_mine_parnassos_open } }
+		}
+		available = {
+			controls_state = 47
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = aluminium amount < 1 }
+			}
+		}
+		remove_effect = {
+			47 = {
+				set_state_flag = LD_mine_parnassos_open
+				add_resource = { type = aluminium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_panasqueira = {
+		icon = GFX_decision_LD_tungsten
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 181 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 181
+			181 = { NOT = { has_state_flag = LD_mine_panasqueira_open } }
+		}
+		available = {
+			controls_state = 181
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = tungsten amount < 1 }
+			}
+		}
+		remove_effect = {
+			181 = {
+				set_state_flag = LD_mine_panasqueira_open
+				add_resource = { type = tungsten amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_sverdrup = {
+		icon = GFX_decision_LD_oil
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 142 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 142
+			142 = { NOT = { has_state_flag = LD_mine_sverdrup_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 142
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = oil amount < 1 }
+			}
+		}
+		remove_effect = {
+			142 = {
+				set_state_flag = LD_mine_sverdrup_open
+				add_resource = { type = oil amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_katowice = {
+		icon = GFX_decision_LD_coal
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 762 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 762
+			762 = { NOT = { has_state_flag = LD_mine_katowice_open } }
+		}
+		available = {
+			controls_state = 762
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = coal amount < 1 }
+			}
+		}
+		remove_effect = {
+			762 = {
+				set_state_flag = LD_mine_katowice_open
+				add_resource = { type = coal amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_rozna = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 75 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 75
+			75 = { NOT = { has_state_flag = LD_mine_rozna_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 75
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			75 = {
+				set_state_flag = LD_mine_rozna_open
+				add_resource = { type = fissile_material amount = 3 }
+			}
+		}
+	}
+
+	LD_mine_retortillo = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 788 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 788
+			788 = { NOT = { has_state_flag = LD_mine_retortillo_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 788
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			788 = {
+				set_state_flag = LD_mine_retortillo_open
+				add_resource = { type = fissile_material amount = 3 }
+			}
+		}
+	}
+
+	LD_mine_baton_rouge = {
+		icon = GFX_decision_LD_rubber
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 371 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 371
+			371 = { NOT = { has_state_flag = LD_mine_baton_rouge_open } }
+		}
+		available = {
+			controls_state = 371
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = rubber amount < 1 }
+			}
+		}
+		remove_effect = {
+			371 = {
+				set_state_flag = LD_mine_baton_rouge_open
+				add_resource = { type = rubber amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_stillwater = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 388 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 388
+			388 = { NOT = { has_state_flag = LD_mine_stillwater_open } }
+		}
+		available = {
+			controls_state = 388
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			388 = {
+				set_state_flag = LD_mine_stillwater_open
+				add_resource = { type = chromium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_arkansas = {
+		icon = GFX_decision_LD_aluminium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 372 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 372
+			372 = { NOT = { has_state_flag = LD_mine_arkansas_open } }
+		}
+		available = {
+			controls_state = 372
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = aluminium amount < 1 }
+			}
+		}
+		remove_effect = {
+			372 = {
+				set_state_flag = LD_mine_arkansas_open
+				add_resource = { type = aluminium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_permian = {
+		icon = GFX_decision_LD_oil
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 375 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 375
+			375 = { NOT = { has_state_flag = LD_mine_permian_open } }
+		}
+		available = {
+			controls_state = 375
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = oil amount < 1 }
+			}
+		}
+		remove_effect = {
+			375 = {
+				set_state_flag = LD_mine_permian_open
+				add_resource = { type = oil amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_mesabi = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 391 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 391
+			391 = { NOT = { has_state_flag = LD_mine_mesabi_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 391
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			391 = {
+				set_state_flag = LD_mine_mesabi_open
+				add_resource = { type = steel amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_pine_creek = {
+		icon = GFX_decision_LD_tungsten
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 378 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 378
+			378 = { NOT = { has_state_flag = LD_mine_pine_creek_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 378
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = tungsten amount < 1 }
+			}
+		}
+		remove_effect = {
+			378 = {
+				set_state_flag = LD_mine_pine_creek_open
+				add_resource = { type = tungsten amount = 25 }
+			}
+		}
+	}
+
+	LD_mine_mcarthur = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 865 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 865
+			865 = { NOT = { has_state_flag = LD_mine_mcarthur_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 865
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			865 = {
+				set_state_flag = LD_mine_mcarthur_open
+				add_resource = { type = fissile_material amount = 5 }
+			}
+		}
+	}
+
+	LD_mine_white_mesa = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 380 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 380
+			380 = { NOT = { has_state_flag = LD_mine_white_mesa_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 380
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			380 = {
+				set_state_flag = LD_mine_white_mesa_open
+				add_resource = { type = fissile_material amount = 3 }
+			}
+		}
+	}
+
+	LD_mine_pingguo = {
+		icon = GFX_decision_LD_aluminium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 594 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 594
+			594 = { NOT = { has_state_flag = LD_mine_pingguo_open } }
+		}
+		available = {
+			controls_state = 594
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = aluminium amount < 1 }
+			}
+		}
+		remove_effect = {
+			594 = {
+				set_state_flag = LD_mine_pingguo_open
+				add_resource = { type = aluminium amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_bayan_obo = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 1043 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 1043
+			1043 = { NOT = { has_state_flag = LD_mine_bayan_obo_open } }
+		}
+		available = {
+			controls_state = 1043
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			1043 = {
+				set_state_flag = LD_mine_bayan_obo_open
+				add_resource = { type = steel amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_panzhihua = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 751 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 751
+			751 = { NOT = { has_state_flag = LD_mine_panzhihua_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 751
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			751 = {
+				set_state_flag = LD_mine_panzhihua_open
+				add_resource = { type = steel amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_luobusa = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 322 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 322
+			322 = { NOT = { has_state_flag = LD_mine_luobusa_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 322
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			322 = {
+				set_state_flag = LD_mine_luobusa_open
+				add_resource = { type = chromium amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_ordos = {
+		icon = GFX_decision_LD_coal
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 746 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 746
+			746 = { NOT = { has_state_flag = LD_mine_ordos_open } }
+		}
+		available = {
+			controls_state = 746
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = coal amount < 1 }
+			}
+		}
+		remove_effect = {
+			746 = {
+				set_state_flag = LD_mine_ordos_open
+				add_resource = { type = coal amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_karamay = {
+		icon = GFX_decision_LD_oil
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 617 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 617
+			617 = { NOT = { has_state_flag = LD_mine_karamay_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 617
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = oil amount < 1 }
+			}
+		}
+		remove_effect = {
+			617 = {
+				set_state_flag = LD_mine_karamay_open
+				add_resource = { type = oil amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_yokkaichi = {
+		icon = GFX_decision_LD_rubber
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 532 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 532
+			532 = { NOT = { has_state_flag = LD_mine_yokkaichi_open } }
+		}
+		available = {
+			controls_state = 532
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = rubber amount < 1 }
+			}
+		}
+		remove_effect = {
+			532 = {
+				set_state_flag = LD_mine_yokkaichi_open
+				add_resource = { type = rubber amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_chiba = {
+		icon = GFX_decision_LD_rubber
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 282 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 282
+			282 = { NOT = { has_state_flag = LD_mine_chiba_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 282
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = rubber amount < 1 }
+			}
+		}
+		remove_effect = {
+			282 = {
+				set_state_flag = LD_mine_chiba_open
+				add_resource = { type = rubber amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_sangdong = {
+		icon = GFX_decision_LD_tungsten
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 1029 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 1029
+			1029 = { NOT = { has_state_flag = LD_mine_sangdong_open } }
+		}
+		available = {
+			controls_state = 1029
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = tungsten amount < 1 }
+			}
+		}
+		remove_effect = {
+			1029 = {
+				set_state_flag = LD_mine_sangdong_open
+				add_resource = { type = tungsten amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_ningyo = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 1020 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 1020
+			1020 = { NOT = { has_state_flag = LD_mine_ningyo_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 1020
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			1020 = {
+				set_state_flag = LD_mine_ningyo_open
+				add_resource = { type = fissile_material amount = 2 }
+			}
+		}
+	}
+
+	LD_mine_weipa = {
+		icon = GFX_decision_LD_aluminium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 872 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 872
+			872 = { NOT = { has_state_flag = LD_mine_weipa_open } }
+		}
+		available = {
+			controls_state = 872
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = aluminium amount < 1 }
+			}
+		}
+		remove_effect = {
+			872 = {
+				set_state_flag = LD_mine_weipa_open
+				add_resource = { type = aluminium amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_pilbara = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 870 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 870
+			870 = { NOT = { has_state_flag = LD_mine_pilbara_open } }
+		}
+		available = {
+			controls_state = 870
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			870 = {
+				set_state_flag = LD_mine_pilbara_open
+				add_resource = { type = steel amount = 70 }
+			}
+		}
+	}
+
+	LD_mine_coobina = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 522 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 522
+			522 = { NOT = { has_state_flag = LD_mine_coobina_open } }
+		}
+		available = {
+			controls_state = 522
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			522 = {
+				set_state_flag = LD_mine_coobina_open
+				add_resource = { type = chromium amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_king_island = {
+		icon = GFX_decision_LD_tungsten
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 518 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 518
+			518 = { NOT = { has_state_flag = LD_mine_king_island_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 518
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = tungsten amount < 1 }
+			}
+		}
+		remove_effect = {
+			518 = {
+				set_state_flag = LD_mine_king_island_open
+				add_resource = { type = tungsten amount = 25 }
+			}
+		}
+	}
+
+	LD_mine_bowen = {
+		icon = GFX_decision_LD_coal
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 521 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 521
+			521 = { NOT = { has_state_flag = LD_mine_bowen_open } }
+		}
+		available = {
+			controls_state = 521
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = coal amount < 1 }
+			}
+		}
+		remove_effect = {
+			521 = {
+				set_state_flag = LD_mine_bowen_open
+				add_resource = { type = coal amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_olympic_dam = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 519 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 519
+			519 = { NOT = { has_state_flag = LD_mine_olympic_dam_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 519
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			519 = {
+				set_state_flag = LD_mine_olympic_dam_open
+				add_resource = { type = fissile_material amount = 5 }
+			}
+		}
+	}
+
+	LD_mine_bushveld = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 275 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 275
+			275 = { NOT = { has_state_flag = LD_mine_bushveld_open } }
+		}
+		available = {
+			controls_state = 275
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			275 = {
+				set_state_flag = LD_mine_bushveld_open
+				add_resource = { type = chromium amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_boke = {
+		icon = GFX_decision_LD_aluminium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 780 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 780
+			780 = { NOT = { has_state_flag = LD_mine_boke_open } }
+		}
+		available = {
+			controls_state = 780
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = aluminium amount < 1 }
+			}
+		}
+		remove_effect = {
+			780 = {
+				set_state_flag = LD_mine_boke_open
+				add_resource = { type = aluminium amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_zouerat = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 557 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 557
+			557 = { NOT = { has_state_flag = LD_mine_zouerat_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 557
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			557 = {
+				set_state_flag = LD_mine_zouerat_open
+				add_resource = { type = steel amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_imouraren = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 781 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 781
+			781 = { NOT = { has_state_flag = LD_mine_imouraren_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 781
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			781 = {
+				set_state_flag = LD_mine_imouraren_open
+				add_resource = { type = fissile_material amount = 4 }
+			}
+		}
+	}
+
+	LD_mine_husab = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 541 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 541
+			541 = { NOT = { has_state_flag = LD_mine_husab_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 541
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			541 = {
+				set_state_flag = LD_mine_husab_open
+				add_resource = { type = fissile_material amount = 4 }
+			}
+		}
+	}
+
+	LD_mine_sukinda = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 426 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 426
+			426 = { NOT = { has_state_flag = LD_mine_sukinda_open } }
+		}
+		available = {
+			controls_state = 426
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			426 = {
+				set_state_flag = LD_mine_sukinda_open
+				add_resource = { type = chromium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_damanjodi = {
+		icon = GFX_decision_LD_aluminium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 426 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 426
+			426 = { NOT = { has_state_flag = LD_mine_damanjodi_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 426
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = aluminium amount < 1 }
+			}
+		}
+		remove_effect = {
+			426 = {
+				set_state_flag = LD_mine_damanjodi_open
+				add_resource = { type = aluminium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_noamundi = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 435 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 435
+			435 = { NOT = { has_state_flag = LD_mine_noamundi_open } }
+		}
+		available = {
+			controls_state = 435
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			435 = {
+				set_state_flag = LD_mine_noamundi_open
+				add_resource = { type = steel amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_rumaila = {
+		icon = GFX_decision_LD_oil
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 1011 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 1011
+			1011 = { NOT = { has_state_flag = LD_mine_rumaila_open } }
+		}
+		available = {
+			controls_state = 1011
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = oil amount < 1 }
+			}
+		}
+		remove_effect = {
+			1011 = {
+				set_state_flag = LD_mine_rumaila_open
+				add_resource = { type = oil amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_samail = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 294 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 294
+			294 = { NOT = { has_state_flag = LD_mine_samail_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 294
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			294 = {
+				set_state_flag = LD_mine_samail_open
+				add_resource = { type = chromium amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_carajas = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 496 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 496
+			496 = { NOT = { has_state_flag = LD_mine_carajas_open } }
+		}
+		available = {
+			controls_state = 496
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			496 = {
+				set_state_flag = LD_mine_carajas_open
+				add_resource = { type = steel amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_triunfo = {
+		icon = GFX_decision_LD_rubber
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 502 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 502
+			502 = { NOT = { has_state_flag = LD_mine_triunfo_open } }
+		}
+		available = {
+			controls_state = 502
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = rubber amount < 1 }
+			}
+		}
+		remove_effect = {
+			502 = {
+				set_state_flag = LD_mine_triunfo_open
+				add_resource = { type = rubber amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_orinoco = {
+		icon = GFX_decision_LD_oil
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 489 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 489
+			489 = { NOT = { has_state_flag = LD_mine_orinoco_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 489
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = oil amount < 1 }
+			}
+		}
+		remove_effect = {
+			489 = {
+				set_state_flag = LD_mine_orinoco_open
+				add_resource = { type = oil amount = 60 }
+			}
+		}
+	}
+
+	LD_mine_santos = {
+		icon = GFX_decision_LD_oil
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 500 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 500
+			500 = { NOT = { has_state_flag = LD_mine_santos_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 500
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = oil amount < 1 }
+			}
+		}
+		remove_effect = {
+			500 = {
+				set_state_flag = LD_mine_santos_open
+				add_resource = { type = oil amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_cerrejon = {
+		icon = GFX_decision_LD_coal
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 306 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 306
+			306 = { NOT = { has_state_flag = LD_mine_cerrejon_open } }
+		}
+		available = {
+			controls_state = 306
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = coal amount < 1 }
+			}
+		}
+		remove_effect = {
+			306 = {
+				set_state_flag = LD_mine_cerrejon_open
+				add_resource = { type = coal amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_linden = {
+		icon = GFX_decision_LD_aluminium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 687 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 687
+			687 = { NOT = { has_state_flag = LD_mine_linden_open } }
+		}
+		available = {
+			controls_state = 687
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = aluminium amount < 1 }
+			}
+		}
+		remove_effect = {
+			687 = {
+				set_state_flag = LD_mine_linden_open
+				add_resource = { type = aluminium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_campo_formoso = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 499 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 499
+			499 = { NOT = { has_state_flag = LD_mine_campo_formoso_open } }
+		}
+		available = {
+			controls_state = 499
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			499 = {
+				set_state_flag = LD_mine_campo_formoso_open
+				add_resource = { type = chromium amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_llallagua = {
+		icon = GFX_decision_LD_tungsten
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 302 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 302
+			302 = { NOT = { has_state_flag = LD_mine_llallagua_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 302
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = tungsten amount < 1 }
+			}
+		}
+		remove_effect = {
+			302 = {
+				set_state_flag = LD_mine_llallagua_open
+				add_resource = { type = tungsten amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_caetite = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 499 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 499
+			499 = { NOT = { has_state_flag = LD_mine_caetite_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 499
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			499 = {
+				set_state_flag = LD_mine_caetite_open
+				add_resource = { type = fissile_material amount = 4 }
+			}
+		}
+	}
+
+	LD_mine_magnitogorsk = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 582 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 582
+			582 = { NOT = { has_state_flag = LD_mine_magnitogorsk_open } }
+		}
+		available = {
+			controls_state = 582
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			582 = {
+				set_state_flag = LD_mine_magnitogorsk_open
+				add_resource = { type = steel amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_khromtau = {
+		icon = GFX_decision_LD_chromium
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 587 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 587
+			587 = { NOT = { has_state_flag = LD_mine_khromtau_open } }
+		}
+		available = {
+			controls_state = 587
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = chromium amount < 1 }
+			}
+		}
+		remove_effect = {
+			587 = {
+				set_state_flag = LD_mine_khromtau_open
+				add_resource = { type = chromium amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_togliatti = {
+		icon = GFX_decision_LD_rubber
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 251 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 251
+			251 = { NOT = { has_state_flag = LD_mine_togliatti_open } }
+		}
+		available = {
+			controls_state = 251
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = rubber amount < 1 }
+			}
+		}
+		remove_effect = {
+			251 = {
+				set_state_flag = LD_mine_togliatti_open
+				add_resource = { type = rubber amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_romashkino = {
+		icon = GFX_decision_LD_oil
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 249 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 249
+			249 = { NOT = { has_state_flag = LD_mine_romashkino_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 249
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = oil amount < 1 }
+			}
+		}
+		remove_effect = {
+			249 = {
+				set_state_flag = LD_mine_romashkino_open
+				add_resource = { type = oil amount = 50 }
+			}
+		}
+	}
+
+	LD_mine_vorkuta = {
+		icon = GFX_decision_LD_coal
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 397 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 397
+			397 = { NOT = { has_state_flag = LD_mine_vorkuta_open } }
+		}
+		available = {
+			controls_state = 397
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = coal amount < 1 }
+			}
+		}
+		remove_effect = {
+			397 = {
+				set_state_flag = LD_mine_vorkuta_open
+				add_resource = { type = coal amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_tyrnyauz = {
+		icon = GFX_decision_LD_tungsten
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 827 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 827
+			827 = { NOT = { has_state_flag = LD_mine_tyrnyauz_open } }
+		}
+		available = {
+			has_tech = srp_advanced_construction
+			controls_state = 827
+			num_of_civilian_factories_available_for_projects > 7
+		}
+		cost = 50
+		days_remove = 120
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = tungsten amount < 1 }
+			}
+		}
+		remove_effect = {
+			827 = {
+				set_state_flag = LD_mine_tyrnyauz_open
+				add_resource = { type = tungsten amount = 30 }
+			}
+		}
+	}
+
+	LD_mine_inkai = {
+		icon = GFX_decision_LD_fissile_material
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 583 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 583
+			583 = { NOT = { has_state_flag = LD_mine_inkai_open } }
+		}
+		available = {
+			has_tech = srp_fissile_extraction_1
+			controls_state = 583
+			num_of_civilian_factories_available_for_projects > 9
+		}
+		cost = 75
+		days_remove = 180
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 10 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = fissile_material amount < 1 }
+			}
+		}
+		remove_effect = {
+			583 = {
+				set_state_flag = LD_mine_inkai_open
+				add_resource = { type = fissile_material amount = 5 }
+			}
+		}
+	}
+
+	LD_mine_anshan = {
+		icon = GFX_decision_LD_steel
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 716 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 716
+			716 = { NOT = { has_state_flag = LD_mine_anshan_open } }
+		}
+		available = {
+			controls_state = 716
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = steel amount < 1 }
+			}
+		}
+		remove_effect = {
+			716 = {
+				set_state_flag = LD_mine_anshan_open
+				add_resource = { type = steel amount = 40 }
+			}
+		}
+	}
+
+	LD_mine_fushun = {
+		icon = GFX_decision_LD_coal
+		allowed = { NOT = { SRP_is_parasite_tag = yes } }
+		highlight_states = { highlight_state_targets = { state = 715 } }
+		visible = {
+			NOT = { is_full_parasite = yes }
+			owns_state = 715
+			715 = { NOT = { has_state_flag = LD_mine_fushun_open } }
+		}
+		available = {
+			controls_state = 715
+			num_of_civilian_factories_available_for_projects > 4
+		}
+		cost = 35
+		days_remove = 90
+		fire_only_once = yes
+		modifier = { civilian_factory_use = 5 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0 has_political_power < 200 }
+			modifier = {
+				factor = 5
+				has_resources_in_country = { resource = coal amount < 1 }
+			}
+		}
+		remove_effect = {
+			715 = {
+				set_state_flag = LD_mine_fushun_open
+				add_resource = { type = coal amount = 40 }
+			}
+		}
+	}
+}

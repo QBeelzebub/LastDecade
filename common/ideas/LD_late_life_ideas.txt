@@ -1,0 +1,34 @@
+ideas = {
+
+	country = {
+
+		LD_late_coffee_army = {
+			picture = srp_growth
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.05
+				army_org_factor = 0.03
+			}
+		}
+
+		LD_late_coffee_home = {
+			picture = srp_growth
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.03
+				research_speed_factor = 0.03
+			}
+		}
+
+		LD_late_escort_duty = {
+			picture = srp_convoy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_speed_factor = -0.05
+			}
+		}
+	}
+}

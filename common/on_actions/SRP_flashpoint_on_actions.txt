@@ -16,10 +16,10 @@ on_actions = {
 						set_country_flag = { flag = SRP_flashpoint_cd value = 1 days = 60 }
 						hidden_effect = {
 							random_list = {
-								25 = { country_event = { id = srp_flashpoint.1 days = 2 } }
-								25 = { country_event = { id = srp_flashpoint.2 days = 2 } }
-								25 = { USA = { country_event = { id = srp_flashpoint.3 days = 2 } } }
-								25 = { USA = { country_event = { id = srp_flashpoint.4 days = 2 } } }
+								25 = { modifier = { factor = 0 has_global_flag = LD_flashpoint_1_done } set_global_flag = LD_flashpoint_1_done country_event = { id = srp_flashpoint.1 days = 2 } }
+								25 = { modifier = { factor = 0 has_global_flag = LD_flashpoint_2_done } set_global_flag = LD_flashpoint_2_done country_event = { id = srp_flashpoint.2 days = 2 } }
+								25 = { modifier = { factor = 0 has_global_flag = LD_flashpoint_3_done } set_global_flag = LD_flashpoint_3_done USA = { country_event = { id = srp_flashpoint.3 days = 2 } } }
+								25 = { modifier = { factor = 0 has_global_flag = LD_flashpoint_4_done } set_global_flag = LD_flashpoint_4_done USA = { country_event = { id = srp_flashpoint.4 days = 2 } } }
 							}
 						}
 					}

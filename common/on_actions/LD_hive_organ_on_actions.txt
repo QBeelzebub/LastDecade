@@ -1,0 +1,44 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					exists = yes
+					NOT = { is_full_parasite = yes }
+					NOT = { has_country_flag = LD_fought_the_hive }
+					srp_combat_in_parasite_war = yes
+				}
+				set_country_flag = LD_fought_the_hive
+			}
+			if = {
+				limit = {
+					exists = yes
+					is_full_parasite = yes
+					NOT = { has_idea = LD_hive_organ_growth }
+				}
+				add_ideas = LD_hive_organ_growth
+			}
+			if = {
+				limit = {
+					has_idea = LD_hive_organ_growth
+					OR = { has_idea = IRS_vitreous_root_lattice_deep has_idea = IRS_tromos_hollow_networks_deep }
+					NOT = { has_idea = LD_hive_organ_growth_deep }
+				}
+				if = {
+					limit = { has_idea = LD_hive_organ_growth_daughters }
+					remove_ideas = LD_hive_organ_growth_daughters
+				}
+				add_ideas = LD_hive_organ_growth_deep
+			}
+			else_if = {
+				limit = {
+					has_idea = LD_hive_organ_growth
+					OR = { has_idea = IRS_vitreous_root_lattice has_idea = IRS_tromos_hollow_networks }
+					NOT = { has_idea = LD_hive_organ_growth_daughters }
+					NOT = { has_idea = LD_hive_organ_growth_deep }
+				}
+				add_ideas = LD_hive_organ_growth_daughters
+			}
+		}
+	}
+}

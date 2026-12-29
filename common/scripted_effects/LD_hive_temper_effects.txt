@@ -1,0 +1,15 @@
+LD_set_hive_temper = {
+	set_variable = { LD_temper_defence = 1.00 } set_variable = { LD_temper_attack = -0.25 } set_variable = { LD_temper_break = -0.25 } set_variable = { LD_temper_speed = -0.10 }
+	if = { limit = { date > 2023.6.30 } set_variable = { LD_temper_defence = 0.85 } set_variable = { LD_temper_attack = -0.20 } set_variable = { LD_temper_break = -0.20 } set_variable = { LD_temper_speed = -0.05 } }
+	if = { limit = { date > 2023.12.31 } set_variable = { LD_temper_defence = 0.70 } set_variable = { LD_temper_attack = -0.10 } set_variable = { LD_temper_break = -0.10 } set_variable = { LD_temper_speed = -0.05 } }
+	if = { limit = { date > 2024.6.30 } set_variable = { LD_temper_defence = 0.55 } set_variable = { LD_temper_attack = -0.05 } set_variable = { LD_temper_break = -0.05 } set_variable = { LD_temper_speed = 0.00 } }
+	if = { limit = { date > 2024.12.31 } set_variable = { LD_temper_defence = 0.45 } set_variable = { LD_temper_attack = -0.10 } set_variable = { LD_temper_break = -0.10 } set_variable = { LD_temper_speed = 0.00 } }
+	if = { limit = { date > 2025.12.31 } set_variable = { LD_temper_defence = 0.30 } set_variable = { LD_temper_attack = 0.00 } set_variable = { LD_temper_break = 0.05 } set_variable = { LD_temper_speed = 0.05 } }
+	if = { limit = { date > 2026.12.31 } set_variable = { LD_temper_defence = 0.15 } set_variable = { LD_temper_attack = 0.15 } set_variable = { LD_temper_break = 0.20 } set_variable = { LD_temper_speed = 0.10 } }
+	if = { limit = { date > 2027.12.31 } set_variable = { LD_temper_defence = 0.00 } set_variable = { LD_temper_attack = 0.35 } set_variable = { LD_temper_break = 0.40 } set_variable = { LD_temper_speed = 0.15 } }
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = LD_hive_temper } } }
+		add_dynamic_modifier = { modifier = LD_hive_temper }
+	}
+	force_update_dynamic_modifier = yes
+}

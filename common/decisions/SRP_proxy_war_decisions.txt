@@ -14,7 +14,7 @@ SRP_situation = {
 			country_exists = EFH
 			NOT = { has_war_with = EFH }
 			OR = {
-				has_active_mission = LD_second_summit_clock
+				LD_second_summit_counting = yes
 				has_active_mission = LD_third_summit_clock
 				has_active_mission = LD_fourth_summit_clock
 				has_active_mission = LD_fifth_summit_clock
@@ -24,7 +24,7 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = USA_ef_separatism_cd }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_ef_separatism_cd } }
 			country_exists = EFH
 			NOT = { has_war_with = EFH }
 		}
@@ -81,8 +81,8 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = USA_ha_lobby_external_cd }
-			has_country_flag = USA_summit_cooperative_posture
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_ha_lobby_external_cd } }
+			hidden_trigger = { has_country_flag = USA_summit_cooperative_posture }
 			country_exists = EFH
 			NOT = { has_war_with = EFH }
 		}
@@ -120,12 +120,13 @@ SRP_situation = {
 			original_tag = EFH
 			country_exists = USA
 			NOT = { has_war_with = USA }
+			has_global_flag = parasites_emerged
 			has_country_flag = USA_summit_cooperative_posture
 		}
 
 		available = {
-			NOT = { has_country_flag = EFH_back_us_credibility_cd }
-			has_country_flag = USA_summit_cooperative_posture
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_back_us_credibility_cd } }
+			hidden_trigger = { has_country_flag = USA_summit_cooperative_posture }
 			country_exists = USA
 			NOT = { has_war_with = USA }
 		}
@@ -163,9 +164,10 @@ SRP_situation = {
 			original_tag = EFH
 			country_exists = USA
 			NOT = { has_war_with = USA }
+			has_global_flag = parasites_emerged
 			NOT = { has_country_flag = USA_summit_cooperative_posture }
 			OR = {
-				has_active_mission = LD_second_summit_clock
+				LD_second_summit_counting = yes
 				has_active_mission = LD_third_summit_clock
 				has_active_mission = LD_fourth_summit_clock
 				has_active_mission = LD_fifth_summit_clock
@@ -175,11 +177,11 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = EFH_undermine_us_narrative_cd }
-			NOT = { has_country_flag = USA_summit_cooperative_posture }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_undermine_us_narrative_cd } }
+			hidden_trigger = { NOT = { has_country_flag = USA_summit_cooperative_posture } }
 			country_exists = USA
 			NOT = { has_war_with = USA }
-			check_variable = { EFH_USA_escalation > 19 }
+			custom_trigger_tooltip = { tooltip = LD_tt_esc_20 check_variable = { EFH_USA_escalation > 19 } }
 		}
 
 		cost = 100
@@ -273,7 +275,7 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = EFH_procurement_espionage_cd }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_procurement_espionage_cd } }
 			country_exists = USA
 		}
 
@@ -363,7 +365,7 @@ SRP_situation = {
 				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
 			}
 			OR = {
-				has_active_mission = LD_second_summit_clock
+				LD_second_summit_counting = yes
 				has_active_mission = LD_third_summit_clock
 				has_active_mission = LD_fourth_summit_clock
 				has_active_mission = LD_fifth_summit_clock
@@ -379,8 +381,8 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = SRP_outreach_cd }
-			check_variable = { EFH_USA_escalation > 6 }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = SRP_outreach_cd } }
+			custom_trigger_tooltip = { tooltip = LD_tt_esc_7 check_variable = { EFH_USA_escalation > 6 } }
 			OR = {
 				AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
 				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
@@ -409,7 +411,7 @@ SRP_situation = {
 				factor = 0
 				srp_ai_story_mode = yes
 				OR = {
-					has_active_mission = LD_second_summit_clock
+					LD_second_summit_counting = yes
 					has_active_mission = LD_third_summit_clock
 					has_active_mission = LD_fourth_summit_clock
 					has_active_mission = LD_fifth_summit_clock
@@ -425,7 +427,7 @@ SRP_situation = {
 				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
 			}
 			OR = {
-				has_active_mission = LD_second_summit_clock
+				LD_second_summit_counting = yes
 				has_active_mission = LD_third_summit_clock
 				has_active_mission = LD_fourth_summit_clock
 				has_active_mission = LD_fifth_summit_clock
@@ -442,8 +444,8 @@ SRP_situation = {
 
 		available = {
 			date > 2021.1.1
-			NOT = { has_country_flag = SRP_proxy_theater_cd }
-			check_variable = { EFH_USA_escalation < 95 }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = SRP_proxy_theater_cd } }
+			custom_trigger_tooltip = { tooltip = LD_tt_esc_95 check_variable = { EFH_USA_escalation < 95 } }
 			OR = {
 				AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
 				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
@@ -475,7 +477,7 @@ SRP_situation = {
 				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
 			}
 			OR = {
-				has_active_mission = LD_second_summit_clock
+				LD_second_summit_counting = yes
 				has_active_mission = LD_third_summit_clock
 				has_active_mission = LD_fourth_summit_clock
 				has_active_mission = LD_fifth_summit_clock
@@ -492,8 +494,8 @@ SRP_situation = {
 
 		available = {
 			date > 2021.1.1
-			NOT = { has_country_flag = SRP_economic_pressure_cd }
-			check_variable = { EFH_USA_escalation < 95 }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = SRP_economic_pressure_cd } }
+			custom_trigger_tooltip = { tooltip = LD_tt_esc_95 check_variable = { EFH_USA_escalation < 95 } }
 			OR = {
 				AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
 				AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }

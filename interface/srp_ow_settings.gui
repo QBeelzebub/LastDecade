@@ -20,7 +20,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "srp_ow_settings_window"
 		position = { x = 0 y = 0 }
-		size = { width = 560 height = 580 }
+		size = { width = 560 height = 646 }
 		Orientation = center
 		Origo = center
 		moveable = yes
@@ -266,9 +266,72 @@ guiTypes = {
 			pdx_tooltip = "OW_SET_RING_TT"
 		}
 
+		instantTextBoxType = {
+			name = "ow_lbl_auto_research"
+			position = { x = 32 y = 469 }
+			font = "hoi_16mbs"
+			text = "OW_SET_AUTO_RESEARCH"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_AUTO_RESEARCH_TT"
+		}
+		buttonType = {
+			name = "ow_btn_auto_research"
+			position = { x = 354 y = 464 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetAutoResearch]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_AUTO_RESEARCH_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_research_popups"
+			position = { x = 32 y = 503 }
+			font = "hoi_16mbs"
+			text = "OW_SET_RESEARCH_POPUPS"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_RESEARCH_POPUPS_TT"
+		}
+		buttonType = {
+			name = "ow_btn_research_popups"
+			position = { x = 354 y = 498 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetResearchPopups]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_RESEARCH_POPUPS_TT"
+		}
+
+		instantTextBoxType = {
+			name = "ow_lbl_auto_focus"
+			position = { x = 32 y = 537 }
+			font = "hoi_16mbs"
+			text = "OW_SET_AUTO_FOCUS"
+			maxWidth = 310
+			maxHeight = 22
+			format = left
+			pdx_tooltip = "OW_SET_AUTO_FOCUS_TT"
+		}
+		buttonType = {
+			name = "ow_btn_auto_focus"
+			position = { x = 354 y = 532 }
+			quadTextureSprite = "GFX_srp_ow_opt_btn"
+			buttonText = "[ROOT.GetOwSetAutoFocus]"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "OW_SET_AUTO_FOCUS_TT"
+		}
+
 		buttonType = {
 			name = "ow_btn_close"
-			position = { x = 136 y = 528 }
+			position = { x = 136 y = 596 }
 			quadTextureSprite = "GFX_srp_menu_button_steel"
 			buttonFont = "hoi_24header"
 			buttonText = "CLOSE"

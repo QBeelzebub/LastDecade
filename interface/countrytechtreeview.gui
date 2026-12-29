@@ -66,7 +66,7 @@ guiTypes = {
 				name = "techtree_stripes"
 				position = { x= 0 y= 0 }
 				size = {
-					width = 1800 height = 1100
+					width = 2850 height = 1100
 					min = { width = 100%% height = 100%% }
 				}
 				clipping = no
@@ -129,9 +129,35 @@ guiTypes = {
 					format = center
 					Orientation = "UPPER_LEFT"
 				}
+
+				instantTextBoxType = {
+					name = "infantry_year_2019"
+					position = { x = 290 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2019"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+
+				instantTextBoxType = {
+					name = "infantry_year_2020"
+					position = { x = 500 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2020"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
 				instantTextBoxType = {
 					name = "infantry_year_1"
-					position = { x = 290 y = 50 }
+					position = { x = 710 y = 50 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -143,7 +169,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "infantry_year_2"
-					position = { x = 500 y = 50 }
+					position = { x = 920 y = 50 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -155,7 +181,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "infantry_year_3"
-					position = { x = 920 y = 50 }
+					position = { x = 1340 y = 50 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -167,7 +193,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "infantry_year_4"
-					position = { x = 1340 y = 50 }
+					position = { x = 1760 y = 50 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -178,8 +204,44 @@ guiTypes = {
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
+					name = "infantry_folder_war_2025"
+					position = { x = 1970 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2025"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "infantry_folder_war_2026"
+					position = { x = 2180 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2026"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "infantry_folder_war_2027"
+					position = { x = 2390 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2027"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
 					name = "infantry_year_5"
-					position = { x = 1550 y = 50 }
+					position = { x = 2600 y = 50 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -191,7 +253,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "infantry_year_6"
-					position = { x = 1760 y = 50 }
+					position = { x = 2810 y = 50 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -207,7 +269,42 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_incendiary_tree"
 				position = { x = 140 y = 170 }
-				size = { width = 1890 height = 45 }
+				size = { width = 2310 height = 45 }
+				slotsize = { width = 70 height = 45 }
+				format = "LEFT"
+			}
+			gridboxtype = {
+				name = "srp_drone_nets_tree"
+				position = { x = 140 y = 170 }
+				size = { width = 2310 height = 45 }
+				slotsize = { width = 70 height = 45 }
+				format = "LEFT"
+			}
+			gridboxtype = {
+				name = "srp_marksman_course_tree"
+				position = { x = 140 y = 170 }
+				size = { width = 2310 height = 45 }
+				slotsize = { width = 70 height = 45 }
+				format = "LEFT"
+			}
+			gridboxtype = {
+				name = "srp_boat_drill_tree"
+				position = { x = 140 y = 170 }
+				size = { width = 2310 height = 45 }
+				slotsize = { width = 70 height = 45 }
+				format = "LEFT"
+			}
+			gridboxtype = {
+				name = "srp_winter_school_tree"
+				position = { x = 140 y = 170 }
+				size = { width = 2310 height = 45 }
+				slotsize = { width = 70 height = 45 }
+				format = "LEFT"
+			}
+			gridboxtype = {
+				name = "srp_new_helmets_tree"
+				position = { x = 140 y = 170 }
+				size = { width = 2310 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -215,7 +312,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_containment_tree"
 				position = { x = 140 y = 170 }
-				size = { width = 1890 height = 45 }
+				size = { width = 2310 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -223,7 +320,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_bio_analysis_tree"
 				position = { x = 140 y = 170 }
-				size = { width = 1890 height = 45 }
+				size = { width = 2310 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -231,7 +328,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_chemical_suppression_tree"
 				position = { x = 140 y = 170 }
-				size = { width = 1890 height = 45 }
+				size = { width = 2310 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -239,7 +336,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_drone_infantry_1_tree"
 				position = { x = 140 y = 170 }
-				size = { width = 1890 height = 45 }
+				size = { width = 2310 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -247,7 +344,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_rtg_program_tree"
 				position = { x = 140 y = 170 }
-				size = { width = 1890 height = 45 }
+				size = { width = 2310 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -255,7 +352,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_motorized_1_tree"
 				position = { x = 140 y = 170 }
-				size = { width = 1890 height = 45 }
+				size = { width = 2310 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -295,11 +392,35 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "support_year_0"
-					position = { x = 145 y = 50 }
+					position = { x = 40 y = 50 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
 					text = "2018"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "support_year_2019"
+					position = { x = 180 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2019"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "support_year_2020"
+					position = { x = 320 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2020"
 					maxWidth = 190
 					maxHeight = 32
 					format = center
@@ -347,7 +468,31 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
+					text = "2025"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "support_year_2028"
+					position = { x = 1300 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
 					text = "2028"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "support_year_2030"
+					position = { x = 1510 y = 50 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2030"
 					maxWidth = 190
 					maxHeight = 32
 					format = center
@@ -362,63 +507,63 @@ guiTypes = {
 			gridboxtype = {
 				name = "tech_signal_company_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
 				name = "tech_field_hospital_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
 				name = "tech_logistics_company_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
 				name = "tech_recon_company_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
 				name = "tech_engineer_company_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
-				name = "tech_maintenance_company_tree"
+				name = "srp_printed_parts_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
 				name = "tech_support_equipment_2_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
 				name = "ld_civilian_train_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
 			gridboxtype = {
 				name = "srp_gendarmerie_tree"
 				position = { x = 100 y = 170 }
-				size = { width = 1050 height = 45 }
+				size = { width = 1600 height = 45 }
 				slotsize = { width = 70 height = 45 }
 				format = "LEFT"
 			}
@@ -886,8 +1031,44 @@ guiTypes = {
 						Orientation = "UPPER_LEFT"
 					}
 					instantTextBoxType = {
+						name = "nsb_armour_folder_war_2024"
+						position = { x = 0 y = 1391 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 0}
+						text = "2024"
+						maxWidth = 80
+						maxHeight = 32
+						format = center
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "nsb_armour_folder_war_2025"
+						position = { x = 0 y = 1481 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 0}
+						text = "2025"
+						maxWidth = 80
+						maxHeight = 32
+						format = center
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "nsb_armour_folder_war_2026"
+						position = { x = 0 y = 1571 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 0}
+						text = "2026"
+						maxWidth = 80
+						maxHeight = 32
+						format = center
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
 						name = "armour_year_9"
-						position = { x = 0 y = 1346 }
+						position = { x = 0 y = 1661 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 0}
@@ -899,7 +1080,7 @@ guiTypes = {
 					}
 					instantTextBoxType = {
 						name = "armour_year_10"
-						position = { x = 0 y = 1436 }
+						position = { x = 0 y = 1751 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 0}
@@ -932,6 +1113,27 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "srp_mbt_chassis_tree"
+				position = { x = 200 y = 110 }
+				size = { width = 1680 height = 1440 }
+				slotsize = { width = 70 height = 45 }
+				format = "UPPER_LEFT"
+			}
+			gridboxtype = {
+				name = "srp_crew_seats_tree"
+				position = { x = 200 y = 110 }
+				size = { width = 1680 height = 1440 }
+				slotsize = { width = 70 height = 45 }
+				format = "UPPER_LEFT"
+			}
+			gridboxtype = {
+				name = "srp_camouflage_nets_tree"
+				position = { x = 200 y = 110 }
+				size = { width = 1680 height = 1440 }
+				slotsize = { width = 70 height = 45 }
+				format = "UPPER_LEFT"
+			}
+			gridboxtype = {
+				name = "srp_tank_simulators_tree"
 				position = { x = 200 y = 110 }
 				size = { width = 1680 height = 1440 }
 				slotsize = { width = 70 height = 45 }
@@ -1014,7 +1216,7 @@ guiTypes = {
 				name = "techtree_stripes"
 				position = { x=0 y=0 }
 				size = {
-					width = 1680 height = 1390
+					width = 1680 height = 2220
 					min = { width = 100%% height = 100%% }
 				}
 				clipping = no
@@ -1040,12 +1242,12 @@ guiTypes = {
 
 					instantTextBoxType = {
 						name = "artillery_subtitle_rocket"
-						position = { x = 415 y = 460 }
+						position = { x = 445 y = 150 }
 						textureFile = ""
 						font = "hoi_33"
 						borderSize = { x = 0 y = 4 }
 						text = "ARTILLERY_TITLE_ROCKET"
-						maxWidth = 210
+						maxWidth = 330
 						maxHeight = 22
 						format = center
 						Orientation = "UPPER_LEFT"
@@ -1053,7 +1255,7 @@ guiTypes = {
 
 					instantTextBoxType = {
 						name = "artillery_subtitle_anti_tank"
-						position = { x = 655 y = 160 }
+						position = { x = 715 y = 55 }
 						textureFile = ""
 						font = "hoi_33"
 						borderSize = { x = 0 y = 4 }
@@ -1066,7 +1268,7 @@ guiTypes = {
 
 					instantTextBoxType = {
 						name = "artillery_subtitle_artillery"
-						position = { x = 105 y = 55 }
+						position = { x = 170 y = 55 }
 						textureFile = ""
 						font = "hoi_33"
 						borderSize = { x = 0 y = 4 }
@@ -1079,7 +1281,7 @@ guiTypes = {
 
 					instantTextBoxType = {
 						name = "artillery_subtitle_anti_air"
-						position = { x = -290 y = 160 }
+						position = { x = -10 y = 150 }
 						textureFile = ""
 						font = "hoi_33"
 						borderSize = { x = 0 y = 4 }
@@ -1098,8 +1300,47 @@ guiTypes = {
 					orientation = upper_left
 
 					instantTextBoxType = {
-						name = "artillery_year2"
+						name = "artillery_year_2018"
 						position = { x = 0 y = 140 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2018"
+						maxWidth = 170
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "artillery_year_2019"
+						position = { x = 0 y = 420 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2019"
+						maxWidth = 170
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "artillery_year_2020"
+						position = { x = 0 y = 560 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2020"
+						maxWidth = 170
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "artillery_year_2021"
+						position = { x = 0 y = 700 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1111,8 +1352,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year3"
-						position = { x = 0 y = 278 }
+						name = "artillery_year_2022"
+						position = { x = 0 y = 840 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1124,8 +1365,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year4"
-						position = { x = 0 y = 420 }
+						name = "artillery_year_2023"
+						position = { x = 0 y = 980 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1137,8 +1378,44 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year5"
-						position = { x = 0 y = 560 }
+						name = "artillery_folder_war_2024"
+						position = { x = 0 y = 1120 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2024"
+						maxWidth = 170
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "artillery_folder_war_2025"
+						position = { x = 0 y = 1260 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2025"
+						maxWidth = 170
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "artillery_folder_war_2026"
+						position = { x = 0 y = 1400 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2026"
+						maxWidth = 170
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "artillery_year_2027"
+						position = { x = 0 y = 1540 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1150,12 +1427,12 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year6"
-						position = { x = 0 y = 698 }
+						name = "artillery_year_2028"
+						position = { x = 0 y = 1680 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2030"
+						text = "2028"
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1163,8 +1440,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year7"
-						position = { x = 0 y = 838 }
+						name = "artillery_year_2032"
+						position = { x = 0 y = 1820 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1176,38 +1453,12 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year8"
-						position = { x = 0 y = 978 }
+						name = "artillery_year_2035"
+						position = { x = 0 y = 1960 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
 						text = "2035"
-						maxWidth = 170
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-
-					instantTextBoxType = {
-						name = "artillery_year9"
-						position = { x = 0 y = 1118 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = { x = 0 y = 4 }
-						text = ""
-						maxWidth = 170
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-
-					instantTextBoxType = {
-						name = "artillery_year10"
-						position = { x = 0 y = 1258 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = { x = 0 y = 4 }
-						text = ""
 						maxWidth = 170
 						maxHeight = 32
 						format = left
@@ -1222,8 +1473,47 @@ guiTypes = {
 					orientation = upper_right
 
 					instantTextBoxType = {
-						name = "artillery_year2"
+						name = "artillery_year_2018"
 						position = { x = 0 y = 140 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2018"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "artillery_year_2019"
+						position = { x = 0 y = 420 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2019"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "artillery_year_2020"
+						position = { x = 0 y = 560 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2020"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "artillery_year_2021"
+						position = { x = 0 y = 700 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1235,8 +1525,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year3"
-						position = { x = 0 y = 278 }
+						name = "artillery_year_2022"
+						position = { x = 0 y = 840 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1248,8 +1538,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year4"
-						position = { x = 0 y = 420 }
+						name = "artillery_year_2023"
+						position = { x = 0 y = 980 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1261,8 +1551,44 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year5"
-						position = { x = 0 y = 560 }
+						name = "artillery_folder_war_2024"
+						position = { x = 0 y = 1120 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2024"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "artillery_folder_war_2025"
+						position = { x = 0 y = 1260 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2025"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "artillery_folder_war_2026"
+						position = { x = 0 y = 1400 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = { x = 0 y = 4 }
+						text = "2026"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+					instantTextBoxType = {
+						name = "artillery_year_2027"
+						position = { x = 0 y = 1540 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1274,12 +1600,12 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year6"
-						position = { x = 0 y = 698 }
+						name = "artillery_year_2028"
+						position = { x = 0 y = 1680 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
-						text = "2030"
+						text = "2028"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1287,8 +1613,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year7"
-						position = { x = 0 y = 838 }
+						name = "artillery_year_2032"
+						position = { x = 0 y = 1820 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
@@ -1300,38 +1626,12 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "artillery_year8"
-						position = { x = 0 y = 978 }
+						name = "artillery_year_2035"
+						position = { x = 0 y = 1960 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = { x = 0 y = 4 }
 						text = "2035"
-						maxWidth = 130
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-
-					instantTextBoxType = {
-						name = "artillery_year9"
-						position = { x = 0 y = 1118 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = { x = 0 y = 4 }
-						text = ""
-						maxWidth = 130
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-
-					instantTextBoxType = {
-						name = "artillery_year10"
-						position = { x = 0 y = 1258 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = { x = 0 y = 4 }
-						text = ""
 						maxWidth = 130
 						maxHeight = 32
 						format = left
@@ -1342,7 +1642,14 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "srp_artillery_1_tree"
-				position = { x = 500 y = 172 }
+				position = { x = 300 y = 172 }
+				size = { width = 80% height = 80% }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+			gridboxtype = {
+				name = "srp_muzzle_radar_tree"
+				position = { x = 300 y = 172 }
 				size = { width = 80% height = 80% }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -1350,7 +1657,7 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "srp_atgm_1_tree"
-				position = { x = 990 y = 172 }
+				position = { x = 300 y = 172 }
 				size = { width = 80% height = 80% }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -1708,9 +2015,35 @@ guiTypes = {
 					format = center
 					Orientation = "UPPER_LEFT"
 				}
+
+				instantTextBoxType = {
+					name = "navsup_year_2019"
+					position = { x = 231 y = 20 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2019"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+
+				instantTextBoxType = {
+					name = "navsup_year_2020"
+					position = { x = 371 y = 20 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2020"
+					maxWidth = 190
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
 				instantTextBoxType = {
 					name = "navsup_year_1"
-					position = { x = 231 y = 20 }
+					position = { x = 511 y = 20 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -1722,7 +2055,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "navsup_year_2"
-					position = { x = 371 y = 20 }
+					position = { x = 651 y = 20 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -1753,7 +2086,14 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_asw_1_tree"
 				position = { x = 150 y = 110 }
-				size = { width = 420 height = 50 }
+				size = { width = 700 height = 50 }
+				slotsize = { width = 70 height = 50 }
+				format = "LEFT"
+			}
+			gridboxtype = {
+				name = "srp_quiet_radio_tree"
+				position = { x = 150 y = 110 }
+				size = { width = 700 height = 50 }
 				slotsize = { width = 70 height = 50 }
 				format = "LEFT"
 			}
@@ -1761,7 +2101,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_naval_missiles_1_tree"
 				position = { x = 150 y = 110 }
-				size = { width = 420 height = 50 }
+				size = { width = 700 height = 50 }
 				slotsize = { width = 70 height = 50 }
 				format = "LEFT"
 			}
@@ -1769,7 +2109,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_naval_ew_1_tree"
 				position = { x = 150 y = 110 }
-				size = { width = 420 height = 50 }
+				size = { width = 700 height = 50 }
 				slotsize = { width = 70 height = 50 }
 				format = "LEFT"
 			}
@@ -1777,7 +2117,7 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_mine_warfare_1_tree"
 				position = { x = 150 y = 110 }
-				size = { width = 420 height = 50 }
+				size = { width = 700 height = 50 }
 				slotsize = { width = 70 height = 50 }
 				format = "LEFT"
 			}
@@ -2122,7 +2462,7 @@ guiTypes = {
 				name = "techtree_stripes"
 				position = { x= 0 y= 0 }
 				size = {
-					width = 2240 height = 1300
+					width = 2240 height = 1750
 					min = { width=100%% height=100%% }
 				}
 				clipping = no
@@ -2158,9 +2498,35 @@ guiTypes = {
 					format = center
 					Orientation = "UPPER_LEFT"
 				}
+
+				instantTextBoxType = {
+					name = "airtech_year_2019"
+					position = { x = 30 y = 263 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2019"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+
+				instantTextBoxType = {
+					name = "airtech_year_2020"
+					position = { x = 30 y = 353 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2020"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
 				instantTextBoxType = {
 					name = "airtech_year_1"
-					position = { x = 30 y = 263 }
+					position = { x = 30 y = 443 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2172,7 +2538,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "airtech_year_2"
-					position = { x = 30 y = 353 }
+					position = { x = 30 y = 533 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2184,7 +2550,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "airtech_year_3"
-					position = { x = 30 y = 443 }
+					position = { x = 30 y = 623 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2195,8 +2561,44 @@ guiTypes = {
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
+					name = "bba_air_techs_folder_war_2024"
+					position = { x = 30 y = 713 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2024"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "bba_air_techs_folder_war_2025"
+					position = { x = 30 y = 803 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2025"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "bba_air_techs_folder_war_2026"
+					position = { x = 30 y = 893 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2026"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
 					name = "airtech_year_4"
-					position = { x = 30 y = 533 }
+					position = { x = 30 y = 983 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2208,7 +2610,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "airtech_year_5"
-					position = { x = 30 y = 623 }
+					position = { x = 30 y = 1073 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2330,7 +2732,7 @@ guiTypes = {
 				name = "size_filler"
 				position = { x=0 y=0 }
 				size = {
-					width = 1650 height = 1000
+					width = 1650 height = 1700
 					min = { width = 100%% height = 100%% }
 				}
 
@@ -2370,9 +2772,35 @@ guiTypes = {
 					format = center
 					Orientation = "UPPER_LEFT"
 				}
+
+				instantTextBoxType = {
+					name = "industry_year_2019"
+					position = { x = 0 y = 357 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2019"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+
+				instantTextBoxType = {
+					name = "industry_year_2020"
+					position = { x = 0 y = 457 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2020"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
 				instantTextBoxType = {
 					name = "industry_year_2"
-					position = { x = 0 y = 357 }
+					position = { x = 0 y = 557 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2384,7 +2812,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "industry_year_3"
-					position = { x = 0 y = 457 }
+					position = { x = 0 y = 657 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2396,7 +2824,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "industry_year_4"
-					position = { x = 0 y = 707 }
+					position = { x = 0 y = 907 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2407,8 +2835,56 @@ guiTypes = {
 					Orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
+					name = "industry_folder_war_2024"
+					position = { x = 0 y = 1057 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2024"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "industry_folder_war_2025"
+					position = { x = 0 y = 1157 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2025"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "industry_folder_war_2026"
+					position = { x = 0 y = 1257 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2026"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "industry_folder_war_2027"
+					position = { x = 0 y = 1357 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2027"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
 					name = "industry_year_5"
-					position = { x = 0 y = 957 }
+					position = { x = 0 y = 1457 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2420,7 +2896,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "industry_year_6"
-					position = { x = 0 y = 1057 }
+					position = { x = 0 y = 1557 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2489,35 +2965,49 @@ guiTypes = {
 			gridboxtype = {
 				name = "srp_fusion_economy_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 1000 }
+				size = { width = 70 height = 1400 }
+				slotsize = { width = 70 height = 50 }
+				format = "UP"
+			}
+			gridboxtype = {
+				name = "srp_machine_tools_tree"
+				position = { x = 200 y = 172 }
+				size = { width = 70 height = 1400 }
+				slotsize = { width = 70 height = 50 }
+				format = "UP"
+			}
+			gridboxtype = {
+				name = "srp_precision_farming_tree"
+				position = { x = 200 y = 172 }
+				size = { width = 70 height = 1400 }
 				slotsize = { width = 70 height = 50 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "srp_precision_mfg_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 1000 }
+				size = { width = 70 height = 1400 }
 				slotsize = { width = 70 height = 50 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "srp_logistics_1_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 1000 }
+				size = { width = 70 height = 1400 }
 				slotsize = { width = 70 height = 50 }
 				format = "UP"
 			}
 			gridboxtype = {
 				name = "srp_fissile_extraction_1_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 1000 }
+				size = { width = 70 height = 1400 }
 				slotsize = { width = 70 height = 50 }
 				format = "UP"
 			}
 			gridboxtype = {
-				name = "srp_synthetic_fuel_tree"
+				name = "srp_deep_refining_tree"
 				position = { x = 200 y = 172 }
-				size = { width = 70 height = 1000 }
+				size = { width = 70 height = 1400 }
 				slotsize = { width = 70 height = 50 }
 				format = "UP"
 			}
@@ -2542,7 +3032,7 @@ guiTypes = {
 				name = "size_filler"
 				position = { x=0 y=0 }
 				size = {
-					width = 710 height = 1100
+					width = 710 height = 1300
 					min = { width= 100%% height = 100%% }
 				}
 
@@ -2580,9 +3070,35 @@ guiTypes = {
 					format = center
 					Orientation = "UPPER_LEFT"
 				}
+
+				instantTextBoxType = {
+					name = "electronics_year_2019"
+					position = { x = 20 y = 257 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2019"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
+
+				instantTextBoxType = {
+					name = "electronics_year_2020"
+					position = { x = 20 y = 357 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0}
+					text = "2020"
+					maxWidth = 110
+					maxHeight = 32
+					format = center
+					Orientation = "UPPER_LEFT"
+				}
 				instantTextBoxType = {
 					name = "electronics_year_1"
-					position = { x = 20 y = 257 }
+					position = { x = 20 y = 457 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2594,7 +3110,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "electronics_year_2"
-					position = { x = 20 y = 357 }
+					position = { x = 20 y = 557 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2606,7 +3122,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "electronics_year_3"
-					position = { x = 20 y = 457 }
+					position = { x = 20 y = 657 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2618,7 +3134,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "electronics_year_4"
-					position = { x = 20 y = 557 }
+					position = { x = 20 y = 757 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2630,7 +3146,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "electronics_year_5"
-					position = { x = 20 y = 657 }
+					position = { x = 20 y = 857 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2642,7 +3158,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "electronics_year_6"
-					position = { x = 20 y = 757 }
+					position = { x = 20 y = 957 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2654,7 +3170,7 @@ guiTypes = {
 				}
 				instantTextBoxType = {
 					name = "electronics_year_7"
-					position = { x = 20 y = 857 }
+					position = { x = 20 y = 1057 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0}
@@ -2699,6 +3215,20 @@ guiTypes = {
 				format = "UP"
 			}
 			gridboxtype = {
+				name = "srp_laser_rangefinders_tree"
+				position = { x = 200 y = 172 }
+				size = { width = 70 height = 800 }
+				slotsize = { width = 70 height = 50 }
+				format = "UP"
+			}
+			gridboxtype = {
+				name = "srp_own_satnav_tree"
+				position = { x = 200 y = 172 }
+				size = { width = 70 height = 800 }
+				slotsize = { width = 70 height = 50 }
+				format = "UP"
+			}
+			gridboxtype = {
 				name = "srp_radar_1_tree"
 				position = { x = 200 y = 172 }
 				size = { width = 70 height = 800 }
@@ -2706,7 +3236,7 @@ guiTypes = {
 				format = "UP"
 			}
 			gridboxtype = {
-				name = "srp_cyber_1_tree"
+				name = "srp_password_rules_tree"
 				position = { x = 200 y = 172 }
 				size = { width = 70 height = 800 }
 				slotsize = { width = 70 height = 50 }
@@ -5062,6 +5592,44 @@ guiTypes = {
 				position = { x= 422 y = 5 }
 			}
 		}
+
+		instantTextboxType = {
+			name = "leader_bonuses_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "leader_bonuses_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "support_category_multipliers_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "support_category_multipliers_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
 	}
 
 	containerWindowType = {
@@ -5102,6 +5670,44 @@ guiTypes = {
 			size = { width = 400 height = 70 }
 			slotsize = { width = 45 height = 60 }
 			max_slots_horizontal = 10
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "leader_bonuses_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "leader_bonuses_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "support_category_multipliers_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "support_category_multipliers_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
 			format = "UPPER_LEFT"
 		}
 	}
@@ -5154,6 +5760,44 @@ guiTypes = {
 			max_slots_horizontal = 5
 			format = "UPPER_LEFT"
 		}
+
+		instantTextboxType = {
+			name = "leader_bonuses_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "leader_bonuses_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "support_category_multipliers_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "support_category_multipliers_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
 	}
 
 	containerWindowType = {
@@ -5202,6 +5846,44 @@ guiTypes = {
 			size = { width = 400 height = 400 }
 			slotsize = { width = 82 height = 70 }
 			max_slots_horizontal = 5
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "leader_bonuses_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "leader_bonuses_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "support_category_multipliers_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "support_category_multipliers_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
 			format = "UPPER_LEFT"
 		}
 	}
@@ -5269,6 +5951,44 @@ guiTypes = {
 			max_slots_horizontal = 5
 			format = "UPPER_LEFT"
 		}
+
+		instantTextboxType = {
+			name = "leader_bonuses_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "leader_bonuses_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "support_category_multipliers_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "support_category_multipliers_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
 	}
 
 	containerWindowType = {
@@ -5319,6 +6039,44 @@ guiTypes = {
 			max_slots_horizontal = 5
 			format = "UPPER_LEFT"
 		}
+
+		instantTextboxType = {
+			name = "leader_bonuses_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "leader_bonuses_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "support_category_multipliers_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "support_category_multipliers_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
 	}
 
 	containerWindowType = {
@@ -5347,6 +6105,44 @@ guiTypes = {
 			position = { x = 90 y = 25 }
 			size = { width = 100%% height = 100%% }
 			slotsize = { width = 200 height = 20 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "leader_bonuses_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "leader_bonuses_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "support_category_multipliers_header"
+			font = "hoi_16mbs"
+			position = { x = 35 y = 65 }
+			maxWidth = 500
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+
+		gridboxtype = {
+			name = "support_category_multipliers_grid"
+			position = { x = 90 y = 70 }
+			size = { width = 400 height = 400 }
+			slotsize = { width = 224 height = 30 }
 			max_slots_horizontal = 1
 			format = "UPPER_LEFT"
 		}

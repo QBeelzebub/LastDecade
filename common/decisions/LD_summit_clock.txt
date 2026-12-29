@@ -9,6 +9,7 @@ SRP_situation = {
 
 		activation = {
 			has_global_flag = LD_summit_dated
+			NOT = { has_global_flag = LD_summit_early }
 			date > 2021.8.31
 		OR = {
 			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
@@ -24,6 +25,7 @@ SRP_situation = {
 
 		visible = {
 			has_global_flag = LD_summit_dated
+			NOT = { has_global_flag = LD_summit_early }
 			date > 2021.8.31
 		OR = {
 			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
@@ -38,6 +40,131 @@ SRP_situation = {
 		selectable_mission = no
 		cancel_if_not_visible = yes
 		days_mission_timeout = 159
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				news_event = { id = efh.4 days = 0 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	LD_summit_move_forward = {
+		icon = GFX_decision_srp_summit
+		priority = 71
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			LD_second_summit_movable = yes
+			NOT = { has_active_mission = LD_second_summit_clock }
+		}
+
+		cost = 75
+		fire_only_once = yes
+
+		complete_effect = {
+			SRP_escalate_low_effect = yes
+			custom_effect_tooltip = LD_summit_move_forward_tt
+			hidden_effect = { LD_move_second_summit_forward = yes }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	LD_second_summit_early_clock = {
+		icon = GFX_decision_srp_clock
+		priority = 70
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		activation = {
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		has_global_flag = LD_summit_early
+		NOT = { has_global_flag = LD_summit_now }
+		NOT = { has_global_flag = LD_second_summit_convened }
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		available = { hidden_trigger = { always = no } }
+
+		visible = {
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		has_global_flag = LD_summit_early
+		NOT = { has_global_flag = LD_summit_now }
+		NOT = { has_global_flag = LD_second_summit_convened }
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 77
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = { original_tag = EFH }
+				news_event = { id = efh.4 days = 0 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	LD_second_summit_now_clock = {
+		icon = GFX_decision_srp_clock
+		priority = 70
+
+		allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+		activation = {
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		has_global_flag = LD_summit_now
+		NOT = { has_global_flag = LD_second_summit_convened }
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		available = { hidden_trigger = { always = no } }
+
+		visible = {
+		OR = {
+			AND = { original_tag = EFH country_exists = USA NOT = { has_war_with = USA } }
+			AND = { original_tag = USA country_exists = EFH NOT = { has_war_with = EFH } }
+		}
+		has_global_flag = LD_summit_now
+		NOT = { has_global_flag = LD_second_summit_convened }
+		NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+		NOT = { has_global_flag = LD_atlantic_conventional_opened }
+		NOT = { has_global_flag = LD_summit_settled }
+		NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		selectable_mission = no
+		cancel_if_not_visible = yes
+		days_mission_timeout = 35
 		is_good = no
 		fire_only_once = yes
 
@@ -202,9 +329,9 @@ SRP_situation = {
 
 		allowed = { original_tag = EFH }
 
-		visible = { has_active_mission = LD_second_summit_clock }
+		visible = { LD_second_summit_counting = yes }
 
-		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+		available = { custom_trigger_tooltip = { tooltip = LD_tt_prep_free NOT = { has_country_flag = LD_summit_prep_busy } } }
 
 		cost = 50
 		days_remove = 60
@@ -229,9 +356,9 @@ SRP_situation = {
 
 		allowed = { original_tag = EFH }
 
-		visible = { has_active_mission = LD_second_summit_clock }
+		visible = { LD_second_summit_counting = yes }
 
-		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+		available = { custom_trigger_tooltip = { tooltip = LD_tt_prep_free NOT = { has_country_flag = LD_summit_prep_busy } } }
 
 		cost = 50
 		days_remove = 45
@@ -258,9 +385,9 @@ SRP_situation = {
 
 		allowed = { original_tag = USA }
 
-		visible = { has_active_mission = LD_second_summit_clock }
+		visible = { LD_second_summit_counting = yes }
 
-		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+		available = { custom_trigger_tooltip = { tooltip = LD_tt_prep_free NOT = { has_country_flag = LD_summit_prep_busy } } }
 
 		cost = 50
 		days_remove = 60
@@ -285,9 +412,9 @@ SRP_situation = {
 
 		allowed = { OR = { original_tag = EFH original_tag = USA } }
 
-		visible = { has_active_mission = LD_second_summit_clock }
+		visible = { LD_second_summit_counting = yes }
 
-		available = { NOT = { has_country_flag = LD_summit_prep_busy } }
+		available = { custom_trigger_tooltip = { tooltip = LD_tt_prep_free NOT = { has_country_flag = LD_summit_prep_busy } } }
 
 		cost = 100
 		days_remove = 30

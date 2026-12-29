@@ -3,6 +3,7 @@ add_namespace = ldlife
 
 country_event = {
 	id = ldlife.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.1" }
 	title = ldlife.1.t
 	desc = ldlife.1.d
 	picture = GFX_report_event_generic_research_lab
@@ -11,7 +12,7 @@ country_event = {
 	option = {
 		name = ldlife.1.a
 		add_political_power = -20
-		add_stability = 0.02
+		add_manpower = 5000
 		custom_effect_tooltip = LD_life_panic_up_15_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = 15 }
@@ -37,6 +38,7 @@ country_event = {
 
 country_event = {
 	id = ldlife.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.2" }
 	title = ldlife.2.t
 	desc = ldlife.2.d
 	picture = GFX_report_event_journalists_speech
@@ -45,7 +47,6 @@ country_event = {
 	option = {
 		name = ldlife.2.a
 		add_political_power = -25
-		add_stability = 0.03
 		custom_effect_tooltip = LD_life_panic_down_20_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = -20 }
@@ -65,6 +66,7 @@ country_event = {
 
 country_event = {
 	id = ldlife.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.3" }
 	title = ldlife.3.t
 	desc = ldlife.3.d
 	picture = GFX_report_event_ow_economy
@@ -72,24 +74,23 @@ country_event = {
 
 	option = {
 		name = ldlife.3.a
-		add_timed_idea = {
-			idea = LD_life_state_underwriting
-			days = 180
-		}
+		add_ideas = LD_life_state_underwriting
+		set_country_flag = LD_shipping_crisis
+		custom_effect_tooltip = LD_shipping_crisis_tt
 	}
 
 	option = {
 		name = ldlife.3.b
 		add_political_power = 25
-		add_timed_idea = {
-			idea = LD_life_private_convoys
-			days = 180
-		}
+		add_ideas = LD_life_private_convoys
+		set_country_flag = LD_shipping_crisis
+		custom_effect_tooltip = LD_shipping_crisis_tt
 	}
 }
 
 country_event = {
 	id = ldlife.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.4" }
 	title = ldlife.4.t
 	desc = ldlife.4.d
 	picture = GFX_report_event_ow_economy
@@ -98,7 +99,6 @@ country_event = {
 	option = {
 		name = ldlife.4.a
 		add_political_power = -25
-		add_stability = 0.03
 		custom_effect_tooltip = LD_life_panic_down_20_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = -20 }
@@ -110,7 +110,6 @@ country_event = {
 	option = {
 		name = ldlife.4.b
 		add_political_power = 20
-		add_stability = -0.02
 		add_timed_idea = {
 			idea = LD_life_market_telemetry
 			days = 180
@@ -126,6 +125,7 @@ country_event = {
 
 country_event = {
 	id = ldlife.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.5" }
 	title = ldlife.5.t
 	desc = ldlife.5.d
 	picture = GFX_report_event_ow_quarantine
@@ -134,7 +134,6 @@ country_event = {
 	option = {
 		name = ldlife.5.a
 		add_political_power = -20
-		add_stability = 0.03
 		custom_effect_tooltip = LD_life_panic_down_15_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = -15 }
@@ -146,7 +145,6 @@ country_event = {
 	option = {
 		name = ldlife.5.b
 		add_political_power = 20
-		add_stability = -0.02
 		custom_effect_tooltip = LD_life_panic_up_15_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = 15 }
@@ -158,6 +156,7 @@ country_event = {
 
 country_event = {
 	id = ldlife.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.6" }
 	title = ldlife.6.t
 	desc = ldlife.6.d
 	picture = GFX_report_event_generic_factory
@@ -180,7 +179,6 @@ country_event = {
 	option = {
 		name = ldlife.6.b
 		add_political_power = 30
-		add_stability = -0.03
 		custom_effect_tooltip = LD_life_panic_up_20_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = 20 }
@@ -192,6 +190,7 @@ country_event = {
 
 country_event = {
 	id = ldlife.7
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.7" }
 	title = ldlife.7.t
 	desc = ldlife.7.d
 	picture = GFX_report_event_journalists_speech
@@ -200,7 +199,6 @@ country_event = {
 	option = {
 		name = ldlife.7.a
 		add_political_power = -20
-		add_stability = 0.02
 		custom_effect_tooltip = LD_life_panic_down_10_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = -10 }
@@ -213,12 +211,13 @@ country_event = {
 		name = ldlife.7.b
 		add_political_power = 15
 		add_war_support = 0.01
-		add_stability = -0.01
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 	}
 }
 
 country_event = {
 	id = ldlife.8
+	immediate = { log = "EVT|[THIS.GetTag]|ldlife.8" }
 	title = ldlife.8.t
 	desc = ldlife.8.d
 	picture = GFX_report_event_gathering_protest
@@ -241,7 +240,6 @@ country_event = {
 	option = {
 		name = ldlife.8.b
 		add_political_power = 25
-		add_stability = -0.02
 		custom_effect_tooltip = LD_life_panic_up_20_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = 20 }

@@ -52,12 +52,6 @@ parasite_unit_production = {
 
 	ai_strategy = {
 		type = equipment_production_min_factories_archetype
-		id = basic_parasite_equipment
-		value = 1
-	}
-
-	ai_strategy = {
-		type = equipment_production_min_factories_archetype
 		id = carrier_equipment
 		value = 1
 	}
@@ -76,7 +70,10 @@ parasite_unit_production = {
 
 parasite_rupter_flood = {
 	allowed = { is_full_parasite = yes }
-	enable = { NOT = { has_tech = advanced_pure_parasites } }
+	enable = {
+		NOT = { has_tech = advanced_pure_parasites }
+		NOT = { has_equipment = { rupter_equipment > 4999 } }
+	}
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_production_min_factories_archetype id = rupter_equipment value = 22 }
@@ -87,7 +84,7 @@ parasite_rupter_trickle = {
 	enable = {
 		has_tech = advanced_pure_parasites
 		NOT = { has_tech = late_preeminent_parasites }
-		NOT = { has_equipment = { rupter_equipment > 14999 } }
+		NOT = { has_equipment = { rupter_equipment > 4999 } }
 	}
 	abort_when_not_enabled = yes
 
@@ -98,7 +95,7 @@ parasite_rupter_filler = {
 	allowed = { is_full_parasite = yes }
 	enable = {
 		has_tech = late_preeminent_parasites
-		NOT = { has_equipment = { rupter_equipment > 14999 } }
+		NOT = { has_equipment = { rupter_equipment > 4999 } }
 	}
 	abort_when_not_enabled = yes
 
@@ -107,7 +104,7 @@ parasite_rupter_filler = {
 
 parasite_rupter_surplus = {
 	allowed = { is_full_parasite = yes }
-	enable = { has_equipment = { rupter_equipment > 14999 } }
+	enable = { has_equipment = { rupter_equipment > 4999 } }
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_variant_production_factor id = rupter_equipment value = -90 }
@@ -174,6 +171,15 @@ parasite_mangler_production = {
 	abort_when_not_enabled = yes
 
 	ai_strategy = { type = equipment_production_min_factories_archetype id = mangler_equipment value = 2 }
+}
+
+parasite_pure_deployment = {
+	allowed = { is_full_parasite = yes }
+	enable = { has_tech = early_pure_parasites }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = build_army id = parasite_pure_role value = 4000 }
+	ai_strategy = { type = build_army id = infantry value = -3000 }
 }
 
 parasite_armor_deployment = {

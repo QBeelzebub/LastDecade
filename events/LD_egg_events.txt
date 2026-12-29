@@ -3,6 +3,7 @@ add_namespace = ldegg
 
 country_event = {
 	id = ldegg.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.1" }
 	title = ldegg.1.t
 	desc = ldegg.1.d
 	picture = GFX_report_event_ow_hive
@@ -24,6 +25,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.2" }
 	title = ldegg.2.t
 	desc = ldegg.2.d
 	picture = GFX_report_event_ow_hive_spread
@@ -32,7 +34,7 @@ country_event = {
 	option = {
 		name = ldegg.2.a
 		ai_chance = { base = 50 }
-		add_stability = 0.01
+		army_experience = 3
 	}
 
 	option = {
@@ -44,6 +46,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.3" }
 	title = ldegg.3.t
 	desc = ldegg.3.d
 	picture = GFX_report_event_ow_america
@@ -52,7 +55,7 @@ country_event = {
 	option = {
 		name = ldegg.3.a
 		ai_chance = { base = 50 }
-		add_stability = 0.01
+		add_political_power = 5
 	}
 
 	option = {
@@ -66,12 +69,13 @@ country_event = {
 		name = ldegg.3.c
 		ai_chance = { base = 0 }
 		add_political_power = -5
-		add_stability = 0.02
+		army_experience = 5
 	}
 }
 
 country_event = {
 	id = ldegg.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.4" }
 	title = ldegg.4.t
 	desc = ldegg.4.d
 	picture = GFX_report_event_ow_company
@@ -81,14 +85,14 @@ country_event = {
 		name = ldegg.4.a
 		ai_chance = { base = 50 }
 		add_political_power = -5
-		add_stability = 0.01
+		add_command_power = 5
 	}
 
 	option = {
 		name = ldegg.4.b
 		ai_chance = { base = 50 }
 		add_political_power = 5
-		add_stability = -0.01
+		army_experience = -2
 	}
 
 	option = {
@@ -100,6 +104,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.5" }
 	title = ldegg.5.t
 	desc = ldegg.5.d
 	picture = GFX_report_event_ow_spy
@@ -108,7 +113,7 @@ country_event = {
 	option = {
 		name = ldegg.5.a
 		ai_chance = { base = 50 }
-		add_stability = 0.01
+		army_experience = 3
 	}
 
 	option = {
@@ -127,6 +132,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.6" }
 	title = ldegg.6.t
 	desc = {
 		trigger = {
@@ -152,13 +158,13 @@ country_event = {
 	option = {
 		name = ldegg.6.b
 		ai_chance = { base = 50 }
-		add_stability = 0.01
 		add_political_power = 5
 	}
 }
 
 country_event = {
 	id = ldegg.11
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.11" }
 	title = ldegg.11.t
 	desc = ldegg.11.d
 	picture = GFX_report_event_ow_europe
@@ -173,6 +179,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.12
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.12" }
 	title = ldegg.12.t
 	desc = ldegg.12.d
 	picture = GFX_report_event_ow_hive_sea
@@ -187,6 +194,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.13
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.13" }
 	title = ldegg.13.t
 	desc = ldegg.13.d
 	picture = GFX_report_event_ow_hive_spread
@@ -201,6 +209,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.14
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.14" }
 	title = ldegg.14.t
 	desc = ldegg.14.d
 	picture = GFX_report_event_ow_company
@@ -215,6 +224,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.15
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.15" }
 	title = ldegg.15.t
 	desc = ldegg.15.d
 	picture = GFX_report_event_ow_space
@@ -229,6 +239,7 @@ country_event = {
 
 country_event = {
 	id = ldegg.21
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.21" }
 	title = ldegg.21.t
 	desc = ldegg.21.d
 	picture = GFX_report_event_ow_europe
@@ -243,12 +254,13 @@ country_event = {
 	option = {
 		name = ldegg.21.b
 		ai_chance = { base = 50 }
-		add_stability = 0.01
+		add_political_power = 5
 	}
 }
 
 country_event = {
 	id = ldegg.22
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.22" }
 	title = ldegg.22.t
 	desc = ldegg.22.d
 	picture = GFX_report_event_ow_europe
@@ -258,5 +270,41 @@ country_event = {
 		name = ldegg.22.a
 		ai_chance = { base = 100 }
 		add_political_power = -1
+	}
+}
+
+country_event = {
+	id = ldegg.23
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.23" }
+	title = ldegg.23.t
+	desc = ldegg.23.d
+	picture = GFX_report_event_ow_space
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.23.a
+		ai_chance = { base = 50 }
+		add_war_support = 0.01
+	}
+
+	option = {
+		name = ldegg.23.b
+		ai_chance = { base = 50 }
+		add_political_power = 5
+	}
+}
+
+country_event = {
+	id = ldegg.24
+	immediate = { log = "EVT|[THIS.GetTag]|ldegg.24" }
+	title = ldegg.24.t
+	desc = ldegg.24.d
+	picture = GFX_report_event_ow_space
+	is_triggered_only = yes
+
+	option = {
+		name = ldegg.24.a
+		ai_chance = { base = 50 }
+		add_political_power = 1
 	}
 }

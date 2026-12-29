@@ -1,0 +1,15 @@
+
+on_actions = {
+
+	on_monthly_EFH = {
+		effect = {
+			if = {
+				limit = {
+					date > 2018.12.31
+					NOT = { has_completed_focus = EFH_eter_completion }
+				}
+				complete_national_focus = EFH_eter_completion
+			}
+		}
+	}
+}

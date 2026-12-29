@@ -1,0 +1,27 @@
+LD_count_lost_cities = {
+	set_variable = { global.LD_cities_lost = 0 }
+	if = { limit = { 907 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 558 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 295 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 547 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 461 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 291 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 266 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 443 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 439 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 429 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 501 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 278 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 797 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 2 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 16 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 126 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 64 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 219 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 608 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 613 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 282 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 285 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 358 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+	if = { limit = { 277 = { LD_city_is_lost = yes } } add_to_variable = { global.LD_cities_lost = 1 } }
+}

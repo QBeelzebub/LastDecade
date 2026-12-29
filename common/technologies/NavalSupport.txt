@@ -24,7 +24,7 @@ technologies = {
 		convoy_escort_efficiency = 0.1
 
 		path = {
-			leads_to_tech = srp_asw_drones
+			leads_to_tech = srp_torpedo_decoys
 			research_cost_coeff = 1
 		}
 
@@ -38,7 +38,7 @@ technologies = {
 
 		folder = {
 			name = mtgnavalsupportfolder
-			position = { x = 0 y = 4 }
+			position = { x = 0 y = 8 }
 		}
 
 		categories = { srp_naval_tech asw_tech }
@@ -71,6 +71,11 @@ technologies = {
 		navy_capital_ship_attack_factor = 0.05
 		strike_force_movement_org_loss = -0.05
 
+		path = {
+			leads_to_tech = srp_sea_skimmers
+			research_cost_coeff = 1
+		}
+
 		ai_will_do = { base = 3 }
 	}
 
@@ -82,7 +87,7 @@ technologies = {
 
 		folder = {
 			name = mtgnavalsupportfolder
-			position = { x = 4 y = 2 }
+			position = { x = 4 y = 6 }
 		}
 
 		categories = {
@@ -123,6 +128,15 @@ technologies = {
 		naval_detection = 0.03
 
 		convoy_escort_efficiency = 0.05
+
+		path = {
+			leads_to_tech = srp_minesweeping_boats
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = srp_sleeping_mines
+			research_cost_coeff = 1
+		}
 
 		ai_will_do = { base = 2 }
 	}

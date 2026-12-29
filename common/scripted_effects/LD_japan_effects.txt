@@ -28,7 +28,7 @@ LDJ_japan_tick = {
 			NOT = { has_country_flag = LDJ_3_fired }
 			date > 2021.6.1
 			date < 2024.1.1
-			335 = { controller = { is_full_parasite = yes } }
+			335 = { LD_hive_controls = yes }
 			526 = { is_controlled_by = ROOT }
 		}
 		set_country_flag = LDJ_3_fired
@@ -51,6 +51,7 @@ LDJ_japan_tick = {
 	if = {
 		limit = {
 			NOT = { has_country_flag = LDJ_5_fired }
+			controls_state = 282
 			date > 2022.8.31
 			date < 2022.12.1
 			EFH = {

@@ -1,0 +1,9 @@
+LD_move_second_summit_forward = {
+	set_global_flag = LD_summit_dated
+	set_global_flag = LD_summit_early
+	if = {
+		limit = { check_variable = { EFH_USA_escalation > 94 } }
+		set_global_flag = LD_summit_now
+	}
+	news_event = { id = efh.29 days = 1 }
+}

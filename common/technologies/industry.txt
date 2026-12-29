@@ -14,6 +14,7 @@ technologies = {
 		categories = { srp_industry_tech srp_construction_tech }
 
 		industrial_capacity_factory = 0.10
+		industrial_capacity_dockyard = 0.10
 		production_speed_buildings_factor = 0.05
 		consumer_goods_factor = -0.03
 
@@ -48,7 +49,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_modular_industry
+			leads_to_tech = srp_prefab_construction
 			research_cost_coeff = 1
 		}
 
@@ -64,13 +65,15 @@ technologies = {
 
 		folder = {
 			name = industry_folder
-			position = { x = 0 y = 6 }
+			position = { x = 0 y = 10 }
 		}
 
 		categories = { srp_industry_tech srp_construction_tech }
 
 		industrial_capacity_factory = 0.08
+		industrial_capacity_dockyard = 0.08
 		consumer_goods_factor = -0.02
+		global_building_slots_factor = 0.15
 		production_speed_buildings_factor = 0.05
 
 		enable_building = {
@@ -94,7 +97,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = industry_folder
-			position = { x = 0 y = 8 }
+			position = { x = 0 y = 12 }
 		}
 
 		categories = { srp_industry_tech srp_construction_tech }
@@ -104,6 +107,7 @@ technologies = {
 			level = 4
 		}
 		industrial_capacity_factory = 0.06
+		industrial_capacity_dockyard = 0.06
 		production_speed_buildings_factor = 0.08
 		global_building_slots = 1
 
@@ -124,7 +128,7 @@ technologies = {
 
 		folder = {
 			name = industry_folder
-			position = { x = 0 y = 16 }
+			position = { x = 0 y = 26 }
 		}
 
 		categories = { srp_industry_tech srp_construction_tech }
@@ -134,6 +138,7 @@ technologies = {
 			level = 3
 		}
 		industrial_capacity_factory = 0.16
+		industrial_capacity_dockyard = 0.16
 		consumer_goods_factor = -0.03
 		production_speed_buildings_factor = 0.17
 		global_building_slots = 2
@@ -157,10 +162,13 @@ technologies = {
 		categories = { srp_industry_tech }
 
 		industrial_capacity_factory = 0.05
+		industrial_capacity_dockyard = 0.05
+		production_factory_max_efficiency_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.10
 		production_speed_buildings_factor = 0.03
 
 		path = {
-			leads_to_tech = srp_automated_mfg
+			leads_to_tech = srp_industrial_robots
 			research_cost_coeff = 1
 		}
 
@@ -189,7 +197,7 @@ technologies = {
 
 		folder = {
 			name = industry_folder
-			position = { x = 2 y = 6 }
+			position = { x = 2 y = 10 }
 		}
 
 		categories = { srp_industry_tech }
@@ -199,6 +207,9 @@ technologies = {
 			level = 1
 		}
 		industrial_capacity_factory = 0.10
+		industrial_capacity_dockyard = 0.10
+		production_factory_max_efficiency_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.15
 		consumer_goods_factor = -0.01
 
 		path = {
@@ -217,7 +228,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = industry_folder
-			position = { x = 2 y = 8 }
+			position = { x = 2 y = 12 }
 		}
 
 		categories = { srp_industry_tech }
@@ -227,6 +238,9 @@ technologies = {
 			level = 2
 		}
 		industrial_capacity_factory = 0.22
+		industrial_capacity_dockyard = 0.22
+		production_factory_max_efficiency_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.15
 		consumer_goods_factor = -0.04
 		production_speed_buildings_factor = 0.05
 
@@ -259,7 +273,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_logistics_2
+			leads_to_tech = srp_container_terminals
 			research_cost_coeff = 1
 		}
 
@@ -275,7 +289,7 @@ technologies = {
 
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 8 }
+			position = { x = 4 y = 12 }
 		}
 
 		categories = { srp_industry_tech }
@@ -305,7 +319,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 10 }
+			position = { x = 4 y = 14 }
 		}
 
 		categories = { srp_industry_tech }
@@ -319,6 +333,10 @@ technologies = {
 		out_of_supply_factor = -0.11
 		supply_consumption_factor = -0.04
 
+		path = {
+			leads_to_tech = srp_canal_freight
+			research_cost_coeff = 1
+		}
 		ai_will_do = {
 			base = 2
 		}
@@ -328,11 +346,11 @@ technologies = {
 	srp_fissile_extraction_1 = {
 		allow = { NOT = { is_full_parasite = yes } }
 		research_cost = 1.5
-		start_year = 2023
+		start_year = 2018
 
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 8 }
+			position = { x = 6 y = 2 }
 		}
 
 		categories = { srp_industry_tech nuclear }
@@ -341,6 +359,8 @@ technologies = {
 			building = srp_fissile_extractor
 			level = 3
 		}
+
+		production_speed_srp_fissile_extractor_factor = 0.15
 
 		on_research_complete = {
 			modify_building_resources = {
@@ -360,7 +380,7 @@ technologies = {
 			}
 		}
 		path = {
-			leads_to_tech = srp_fissile_extraction_2
+			leads_to_tech = srp_ore_sorting
 			research_cost_coeff = 1
 		}
 
@@ -377,10 +397,10 @@ technologies = {
 	srp_fissile_extraction_2 = {
 		allow = { NOT = { is_full_parasite = yes } }
 		research_cost = 2.0
-		start_year = 2023
+		start_year = 2020
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 10 }
+			position = { x = 6 y = 6 }
 		}
 
 		categories = { srp_industry_tech nuclear }
@@ -389,6 +409,8 @@ technologies = {
 			building = srp_fissile_extractor
 			level = 4
 		}
+
+		production_speed_srp_fissile_extractor_factor = 0.15
 
 		on_research_complete = {
 			modify_building_resources = {
@@ -399,7 +421,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_fissile_extraction_3
+			leads_to_tech = srp_tailings
 			research_cost_coeff = 1
 		}
 
@@ -415,7 +437,7 @@ technologies = {
 
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 18 }
+			position = { x = 6 y = 28 }
 		}
 
 		categories = { srp_industry_tech nuclear }
@@ -424,6 +446,8 @@ technologies = {
 			building = srp_fissile_extractor
 			level = 5
 		}
+
+		production_speed_srp_fissile_extractor_factor = 0.20
 
 		on_research_complete = {
 			modify_building_resources = {
@@ -440,13 +464,19 @@ technologies = {
 
 
 	srp_fusion_reactor_1 = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = {
+				tooltip = LD_tt_fusion_is_european
+				OR = { original_tag = EFH has_country_flag = CHN_fusion_licensed date > 2025.12.31 }
+			}
+		}
 		research_cost = 2.0
 		start_year = 2023
 
 		folder = {
 			name = industry_folder
-			position = { x = 8 y = 10 }
+			position = { x = 8 y = 14 }
 		}
 
 		categories = { srp_industry_tech nuclear }
@@ -457,6 +487,7 @@ technologies = {
 		}
 		production_speed_srp_fusion_reactor_factor = 0.10
 		industrial_capacity_factory = 0.02
+		industrial_capacity_dockyard = 0.02
 
 		path = {
 			leads_to_tech = srp_fusion_reactor_2
@@ -475,7 +506,7 @@ technologies = {
 
 		folder = {
 			name = industry_folder
-			position = { x = 8 y = 12 }
+			position = { x = 8 y = 16 }
 		}
 
 		categories = { srp_industry_tech nuclear }
@@ -486,6 +517,7 @@ technologies = {
 		}
 		production_speed_srp_fusion_reactor_factor = 0.35
 		industrial_capacity_factory = 0.04
+		industrial_capacity_dockyard = 0.04
 
 		ai_will_do = {
 			base = 2
@@ -496,11 +528,11 @@ technologies = {
 	srp_synthetic_fuel = {
 		allow = { NOT = { is_full_parasite = yes } }
 		research_cost = 1.5
-		start_year = 2021
+		start_year = 2020
 
 		folder = {
 			name = industry_folder
-			position = { x = 10 y = 4 }
+			position = { x = 10 y = 6 }
 		}
 
 		categories = { srp_industry_tech synth_resources }
@@ -511,6 +543,19 @@ technologies = {
 		}
 
 		fuel_gain_factor = 0.10
+
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
+		path = {
+			leads_to_tech = srp_power_to_fuel
+			research_cost_coeff = 1
+		}
 
 		ai_will_do = { base = 2 }
 	}

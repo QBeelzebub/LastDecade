@@ -3,7 +3,7 @@ SRP_naval_dominance = {
 	objective_type = naval_dominance
 
 	available_for = {
-		AFR ARU ASI CHN IND EFH IRS KNX OCE RSF SAC SWR USA JAP
+		AFR ARU ASI CHN IND EFH IRS KNX OCE RSF SAC SWR USA JAP TET
 	}
 
 	min_priority = 50
@@ -14,7 +14,7 @@ SRP_naval_invasion_support = {
 	objective_type = naval_invasion_support
 
 	available_for = {
-		AFR ARU ASI CHN IND EFH IRS KNX OCE RSF SAC SWR USA JAP
+		AFR ARU ASI CHN IND EFH IRS KNX OCE RSF SAC SWR USA JAP TET
 	}
 
 	min_priority = 60
@@ -25,11 +25,22 @@ SRP_convoy_raiding = {
 	objective_type = convoy_raiding
 
 	available_for = {
-		AFR ARU ASI CHN IND EFH IRS KNX OCE RSF SAC SWR USA JAP
+		AFR ARU ASI CHN IND EFH IRS KNX OCE RSF SAC SWR JAP TET
 	}
 
 	min_priority = 10
 	max_priority = 22
+}
+
+USA_convoy_raiding = {
+	objective_type = convoy_raiding
+
+	available_for = {
+		USA
+	}
+
+	min_priority = 60
+	max_priority = 88
 }
 
 SRP_coast_defense = {
@@ -47,7 +58,7 @@ SRP_convoy_protection = {
 	objective_type = convoy_protection
 
 	available_for = {
-		AFR ARU ASI CHN IND EFH IRS OCE RSF SAC SWR USA JAP
+		AFR ARU ASI CHN IND EFH IRS OCE RSF SAC SWR USA JAP TET
 	}
 
 	min_priority = 12

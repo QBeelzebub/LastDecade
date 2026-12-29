@@ -1,0 +1,192 @@
+equipment_modules = {
+
+	srp_allround_cameras = {
+		abbreviation = "arc"
+		category = tank_special_module
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { breakthrough = 8 defense = 6 build_cost_ic = 2 }
+		xp_cost = 2
+	}
+
+	srp_thermal_cover = {
+		abbreviation = "thc"
+		category = tank_special_module
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { defense = 8 build_cost_ic = 1 }
+		xp_cost = 1
+	}
+
+	srp_crew_cooling = {
+		abbreviation = "acc"
+		category = tank_special_module
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { reliability = 0.08 breakthrough = 5 build_cost_ic = 1 }
+		xp_cost = 1
+	}
+
+	srp_tank_drone_rack = {
+		abbreviation = "tdr"
+		category = tank_special_module
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { soft_attack = 9 breakthrough = 3 build_cost_ic = 3 }
+		xp_cost = 3
+	}
+
+	srp_long_howitzer = {
+		abbreviation = "lhw"
+		category = tank_medium_main_armament
+		sfx = sfx_ui_sd_module_turret
+		parent = srp_modern_howitzer
+		allow_equipment_type = artillery
+		add_stats = { soft_attack = 40 hard_attack = -10 ap_attack = -8 breakthrough = -4 build_cost_ic = 5 maximum_speed = -0.5 }
+		multiply_stats = { armor_value = -0.5 }
+		build_cost_resources = { steel = 1 }
+		xp_cost = 2
+	}
+
+	srp_targeting_pod = {
+		abbreviation = "tpd"
+		category = plane_special_module_small
+		gui_category = plane_special_module_electronics
+		sfx = sfx_ui_sd_module_turret
+		add_equipment_type = { cas }
+		add_stats = { build_cost_ic = 4 weight = 1 }
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = { air_ground_attack = 7 }
+		}
+		allow_mission_type = { cas attack_logistics }
+		xp_cost = 2
+	}
+
+	srp_helmet_sight = {
+		abbreviation = "hms"
+		category = plane_special_module_small
+		gui_category = plane_special_module_electronics
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { air_attack = 7 air_agility = 6 build_cost_ic = 4 weight = 1 }
+		xp_cost = 2
+	}
+
+	srp_conformal_tanks = {
+		abbreviation = "cft"
+		category = plane_special_module_small
+		sfx = sfx_ui_sd_module_turret
+		parent = drop_tanks
+		add_stats = { build_cost_ic = 3 weight = 1 }
+		multiply_stats = { air_range = 0.30 }
+		xp_cost = 2
+	}
+
+	srp_guided_bombs = {
+		abbreviation = "lgb"
+		category = cas_weapon
+		sfx = sfx_ui_sd_module_turret
+		parent = bomb_locks
+		add_equipment_type = cas
+		add_stats = { build_cost_ic = 2 }
+		xp_cost = 2
+		allow_mission_type = { cas attack_logistics naval_bomber }
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = { air_agility = -13 weight = 4 air_ground_attack = 11 }
+		}
+		mission_type_stats = {
+			limit = { naval_bomber }
+			add_stats = { air_agility = -13 weight = 4 naval_strike_attack = 4 }
+			add_average_stats = { naval_strike_targetting = 6 }
+		}
+		dismantle_cost_ic = 0.5
+	}
+
+	srp_small_diameter_bombs = {
+		abbreviation = "sdb"
+		category = cas_weapon
+		sfx = sfx_ui_sd_module_turret
+		parent = srp_guided_bombs
+		add_equipment_type = cas
+		add_stats = { build_cost_ic = 3 }
+		xp_cost = 2
+		allow_mission_type = { cas attack_logistics naval_bomber }
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = { air_agility = -8 weight = 3 air_ground_attack = 15 }
+		}
+		mission_type_stats = {
+			limit = { naval_bomber }
+			add_stats = { air_agility = -8 weight = 3 naval_strike_attack = 5 }
+			add_average_stats = { naval_strike_targetting = 7 }
+		}
+		dismantle_cost_ic = 0.5
+	}
+
+	srp_rotary_rack = {
+		abbreviation = "rrk"
+		category = srp_bomb_bay
+		gui_category = srp_bomb_bay
+		sfx = sfx_ui_sd_module_turret
+		parent = srp_bomb_bay
+		add_equipment_type = strategic_bomber
+		add_stats = { build_cost_ic = 5 weight = 6 }
+		xp_cost = 3
+		allow_mission_type = { strategic_bomber cas attack_logistics }
+		mission_type_stats = {
+			limit = { strategic_bomber }
+			add_stats = { air_agility = -18 air_bombing = 36 weight = 8 }
+		}
+		mission_type_stats = {
+			limit = { cas attack_logistics }
+			add_stats = { air_agility = -13 air_ground_attack = 15 weight = 6 }
+		}
+		dismantle_cost_ic = 0.5
+	}
+
+	srp_durable_coating = {
+		abbreviation = "stl2"
+		category = plane_special_module_small
+		gui_category = plane_special_module_electronics
+		sfx = sfx_ui_sd_module_turret
+		parent = srp_stealth_coating
+		add_stats = { air_defence = 18 build_cost_ic = 12 weight = 1 }
+		xp_cost = 3
+	}
+
+	srp_quiet_blades = {
+		abbreviation = "qbl"
+		category = srp_helo_special
+		gui_category = srp_helo_special
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { air_defence = 6 air_agility = 6 build_cost_ic = 3 }
+		xp_cost = 2
+	}
+
+	srp_towed_array = {
+		abbreviation = "tar"
+		category = ship_sonar
+		sfx = sfx_ui_sd_module_sonar
+		parent = srp_towed_sonar
+		add_stats = { sub_detection = 25 build_cost_ic = 320 }
+		xp_cost = 3
+	}
+
+	srp_foil_launcher = {
+		abbreviation = "ffl"
+		category = ship_dp_secondaries
+		gui_category = ship_secondaries
+		sfx = sfx_ui_sd_module_turret
+		add_stats = { anti_air_attack = 26 build_cost_ic = 260 }
+		multiply_stats = { surface_visibility = -0.05 }
+		xp_cost = 2
+		critical_parts = { damaged_secondaries }
+	}
+
+	srp_sea_skimmer = {
+		abbreviation = "ssk"
+		category = ship_torpedo
+		sfx = sfx_ui_sd_module_turret
+		parent = srp_surface_missile_launcher
+		add_stats = { torpedo_attack = 32 hg_attack = 7 build_cost_ic = 240 }
+		xp_cost = 3
+		critical_parts = { damaged_torpedoes jammed_torpedo }
+	}
+}

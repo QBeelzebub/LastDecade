@@ -57,6 +57,34 @@ parasite_infantry = {
 			}
 		}
 	}
+}
+
+parasite_pure_line = {
+	available_for = {
+		IRS
+		KNX
+		TET
+	}
+
+	role = parasite_pure_role
+
+	upgrade_prio = {
+		base = 8
+	}
+
+	parasite_pure_seed = {
+		reinforce_prio = 1
+
+		upgrade_prio = {
+			base = 1
+		}
+
+		target_template = {
+			regiments = {
+				rupter_pack = 10
+			}
+		}
+	}
 
 	parasite_pure_swarm = {
 		reinforce_prio = 2

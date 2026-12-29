@@ -1,0 +1,34 @@
+LD_venice_strike = {
+	set_global_flag = LD_venice_struck
+	if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|venice" }
+	LD_woken_brood_template = yes
+	160 = {
+		teleport_armies = {
+			to_province = 3604
+			limit = { NOT = { tag = IRS } }
+		}
+	}
+	set_province_controller = 11584
+	160 = {
+		create_unit = {
+			division = "division_template = \"Woken Brood\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+			owner = IRS
+			prioritize_location = 11584
+			allow_spawning_on_enemy_provs = yes
+			count = 4
+		}
+		if = {
+			limit = { check_variable = { iris_infestation_level < 60 } }
+			set_variable = { iris_infestation_level = 60 }
+		}
+		SRP_refresh_infestation_state = yes
+	}
+	EFH = { country_event = ldven.1 }
+	set_global_flag = ldnews_venice
+	if = {
+		limit = { NOT = { has_global_flag = LD_european_city_lost } }
+		set_global_flag = ldnews_venice_first
+	}
+	set_global_flag = LD_european_city_lost
+	news_event = { id = ldnews.21 days = 2 }
+}

@@ -2,6 +2,7 @@ add_namespace = srp_consortium
 
 news_event = {
 	id = srp_consortium.1
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.1" }
 	title = srp_consortium.1.t
 	desc = srp_consortium.1.d
 	picture = GFX_news_event_generic_research_lab
@@ -39,6 +40,7 @@ country_event = {
 	}
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|srp_consortium.2"
 		if = {
 			limit = { is_debug = yes }
 			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|invited"
@@ -73,6 +75,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|srp_consortium.3"
 		if = {
 			limit = { is_debug = yes }
 			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|expelled"
@@ -92,6 +95,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|srp_consortium.4"
 		if = {
 			limit = { is_debug = yes }
 			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|knox_seat_lost"
@@ -111,6 +115,7 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		log = "EVT|[THIS.GetTag]|srp_consortium.20"
 		if = {
 			limit = { is_debug = yes }
 			log = "LDLOG|[GetDate]|[Root.GetTag]|consortium|bulletin no=[?global.SRP_consortium_bulletins|0]"
@@ -166,6 +171,7 @@ country_event = {
 
 country_event = {
 	id = srp_consortium.16
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.16" }
 	title = srp_consortium.16.t
 	desc = srp_consortium.16.d
 	picture = GFX_report_event_ow_nuclear
@@ -184,6 +190,7 @@ country_event = {
 
 country_event = {
 	id = srp_consortium.15
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.15" }
 	title = srp_consortium.15.t
 	desc = srp_consortium.15.d
 	picture = GFX_report_event_ow_reactor
@@ -202,6 +209,7 @@ country_event = {
 
 country_event = {
 	id = srp_consortium.14
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.14" }
 	title = srp_consortium.14.t
 	desc = srp_consortium.14.d
 	picture = GFX_report_event_generic_research_lab
@@ -226,6 +234,7 @@ country_event = {
 
 country_event = {
 	id = srp_consortium.13
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.13" }
 	title = srp_consortium.13.t
 	desc = srp_consortium.13.d
 	picture = GFX_report_event_ow_engine
@@ -244,6 +253,7 @@ country_event = {
 
 country_event = {
 	id = srp_consortium.12
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.12" }
 	title = srp_consortium.12.t
 	desc = srp_consortium.12.d
 	picture = GFX_report_event_ow_reactor
@@ -262,6 +272,7 @@ country_event = {
 
 country_event = {
 	id = srp_consortium.11
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.11" }
 	title = srp_consortium.11.t
 	desc = srp_consortium.11.d
 	picture = GFX_report_event_usa_destroyers
@@ -280,6 +291,7 @@ country_event = {
 
 country_event = {
 	id = srp_consortium.10
+	immediate = { log = "EVT|[THIS.GetTag]|srp_consortium.10" }
 	title = srp_consortium.10.t
 	desc = srp_consortium.10.d
 	picture = GFX_report_event_generic_army

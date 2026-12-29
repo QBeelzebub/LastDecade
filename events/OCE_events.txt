@@ -3,6 +3,7 @@ add_namespace = oce
 
 country_event = {
 	id = oce.1
+	immediate = { log = "EVT|[THIS.GetTag]|oce.1" }
 	title = oce.1.t
 	desc = oce.1.d
 	picture = GFX_report_event_ow_economy
@@ -18,6 +19,7 @@ country_event = {
 
 country_event = {
 	id = oce.2
+	immediate = { log = "EVT|[THIS.GetTag]|oce.2" }
 	title = oce.2.t
 	desc = oce.2.d
 	picture = GFX_report_event_ow_economy
@@ -33,6 +35,7 @@ country_event = {
 
 country_event = {
 	id = oce.3
+	immediate = { log = "EVT|[THIS.GetTag]|oce.3" }
 	title = oce.3.t
 	desc = oce.3.d
 	picture = GFX_report_event_ow_famine
@@ -46,6 +49,7 @@ country_event = {
 
 country_event = {
 	id = oce.4
+	immediate = { log = "EVT|[THIS.GetTag]|oce.4" }
 	title = oce.4.t
 	desc = oce.4.d
 	picture = GFX_report_event_ow_hive_sea
@@ -73,14 +77,21 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		if = {
-			limit = { has_idea = OCE_texas_reserve }
-			remove_ideas = OCE_texas_reserve
+		log = "EVT|[THIS.GetTag]|oce.5"
+		hidden_effect = {
+			if = {
+				limit = { has_idea = OCE_texas_reserve }
+				remove_ideas = OCE_texas_reserve
+			}
 		}
 	}
 
 	option = {
 		name = oce.5.a
+		if = {
+			limit = { has_country_flag = OCE_fuel_in_texas }
+			effect_tooltip = { remove_ideas = OCE_texas_reserve }
+		}
 		ai_chance = { base = 80 }
 		add_stability = 0.05
 		add_political_power = 25
@@ -88,6 +99,10 @@ country_event = {
 
 	option = {
 		name = oce.5.b
+		if = {
+			limit = { has_country_flag = OCE_fuel_in_texas }
+			effect_tooltip = { remove_ideas = OCE_texas_reserve }
+		}
 		ai_chance = { base = 10 }
 		USA = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports } }
 		EFH = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports_to_the_other_side } }
@@ -96,6 +111,10 @@ country_event = {
 
 	option = {
 		name = oce.5.c
+		if = {
+			limit = { has_country_flag = OCE_fuel_in_texas }
+			effect_tooltip = { remove_ideas = OCE_texas_reserve }
+		}
 		ai_chance = { base = 10 }
 		EFH = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports } }
 		USA = { add_opinion_modifier = { target = ROOT modifier = OCE_lent_ports_to_the_other_side } }
@@ -105,6 +124,7 @@ country_event = {
 
 country_event = {
 	id = oce.6
+	immediate = { log = "EVT|[THIS.GetTag]|oce.6" }
 	title = oce.6.t
 	desc = oce.6.d
 	picture = GFX_report_event_ow_hive
@@ -119,6 +139,7 @@ country_event = {
 
 country_event = {
 	id = oce.7
+	immediate = { log = "EVT|[THIS.GetTag]|oce.7" }
 	title = oce.7.t
 	desc = oce.7.d
 	picture = GFX_report_event_ow_hive_spread
@@ -168,6 +189,7 @@ country_event = {
 
 country_event = {
 	id = oce.8
+	immediate = { log = "EVT|[THIS.GetTag]|oce.8" }
 	title = oce.8.t
 	desc = oce.8.d
 	picture = GFX_report_event_ow_europe
@@ -195,6 +217,7 @@ country_event = {
 
 country_event = {
 	id = oce.9
+	immediate = { log = "EVT|[THIS.GetTag]|oce.9" }
 	title = oce.9.t
 	desc = {
 		trigger = { NOT = { check_variable = { OCE_states_lost > 0 } } }

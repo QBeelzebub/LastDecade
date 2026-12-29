@@ -11,7 +11,7 @@ SRP_space = {
 
 		available = {
 			has_completed_focus = EFH_runway_to_orbit_feasibility
-			NOT = { has_country_flag = EFH_laytheo_contractor_selected }
+			hidden_trigger = { NOT = { has_country_flag = EFH_laytheo_contractor_selected } }
 		}
 
 		fire_only_once = yes
@@ -33,15 +33,13 @@ SRP_situation = {
 
 		visible = {
 			original_tag = EFH
-			has_completed_focus = EFH_summit_position
-			NOT = { has_country_flag = EFH_summit_collapsed }
-			NOT = { has_country_flag = EFH_summit_convened }
+			LD_summit_waiting = yes
 		}
 
 		available = {
 			has_completed_focus = EFH_summit_position
-			NOT = { has_country_flag = EFH_summit_collapsed }
-			NOT = { has_country_flag = EFH_summit_convened }
+			hidden_trigger = { NOT = { has_country_flag = EFH_summit_collapsed } }
+			hidden_trigger = { NOT = { has_country_flag = EFH_summit_convened } }
 		}
 
 		fire_only_once = yes
@@ -68,10 +66,10 @@ SRP_situation = {
 		}
 
 		available = {
-			has_country_flag = USA_summit_cooperative_posture
+			hidden_trigger = { has_country_flag = USA_summit_cooperative_posture }
 			country_exists = USA
 			NOT = { has_war_with = USA }
-			NOT = { has_country_flag = EFH_research_accord_proposed }
+			hidden_trigger = { NOT = { has_country_flag = EFH_research_accord_proposed } }
 		}
 
 		fire_only_once = yes
@@ -94,7 +92,7 @@ SRP_situation = {
 	}
 }
 
-EFH_balance_of_power_category = {
+economy_decisions = {
 
 	EFH_long_peace_public_works = {
 		icon = GFX_decision_srp_build
@@ -165,6 +163,7 @@ EFH_balance_of_power_category = {
 		}
 
 		visible = {
+			has_country_flag = EFH_armageddon_declared
 			any_owned_state = {
 				is_fully_controlled_by = ROOT
 				srp_fissile_extractor > 0
@@ -228,7 +227,8 @@ EFH_balance_of_power_category = {
 		}
 
 		available = {
-			has_country_flag = EFH_africa_resource_competition_active
+			hidden_trigger = { has_country_flag = EFH_africa_resource_competition_active }
+			custom_trigger_tooltip = { tooltip = LD_tt_congo_holds LD_congo_holds = yes }
 		}
 
 		cost = 50
@@ -248,6 +248,41 @@ EFH_balance_of_power_category = {
 
 		ai_will_do = {
 			base = 5
+		}
+	}
+
+	EFH_arm_the_congo = {
+		icon = GFX_decision_srp_crate
+
+		visible = {
+			has_global_flag = parasites_emerged
+			LD_congo_holds = yes
+			AFR = { srp_combat_in_parasite_war = yes }
+			NOT = { has_war_with = AFR }
+		}
+
+		available = {
+			has_equipment = { infantry_equipment > 3999 }
+		}
+
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 180
+
+		complete_effect = {
+			send_equipment = {
+				type = infantry_equipment
+				amount = 4000
+				target = AFR
+			}
+			AFR = {
+				add_timed_idea = { idea = EFH_congo_lifeline days = 180 }
+				add_opinion_modifier = { target = ROOT modifier = EFH_congo_lifeline_opinion }
+			}
+		}
+
+		ai_will_do = {
+			base = 1
 		}
 	}
 
@@ -271,7 +306,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = EFH_solidarity_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_solidarity_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
                 check_variable = { public_panic > 0 }
@@ -319,7 +354,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = EFH_emergency_decree_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_emergency_decree_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_200
                 check_variable = { public_panic > 200 }
@@ -375,12 +410,11 @@ SRP_situation = {
                 check_variable = { public_panic > 799 }
             }
             has_war_with = IRS
-            surrender_progress > 0.30
             custom_trigger_tooltip = {
                 tooltip = EFH_armageddon_cities_tt
-                SRP_five_cities_50_infested = yes
+                LD_half_the_great_cities_lost = yes
             }
-            NOT = { has_country_flag = EFH_armageddon_declared }
+            hidden_trigger = { NOT = { has_country_flag = EFH_armageddon_declared } }
         }
 
         fire_only_once = yes
@@ -402,6 +436,8 @@ SRP_situation = {
                 limit = { has_mio_research_category = srp_parasite_tech }
                 add_mio_size = 5
             }
+            custom_effect_tooltip = EFH_armageddon_others_tt
+            hidden_effect = {
             every_country = {
                 limit = {
                     NOT = { tag = EFH }
@@ -409,11 +445,12 @@ SRP_situation = {
                     exists = yes
                 }
                 add_to_variable = { var = public_panic value = 75 }
-                hidden_effect = { SRP_recalculate_public_panic_effect = yes }
+                SRP_recalculate_public_panic_effect = yes
+            }
+            IRS = { country_event = { id = srp_armageddon.2 days = 2 } }
             }
             set_temp_variable = { srp_super_id = 6 }
             SRP_super_event = yes
-            IRS = { country_event = { id = srp_armageddon.2 days = 2 } }
         }
     }
 
@@ -430,7 +467,7 @@ SRP_situation = {
         }
 
         available = {
-            NOT = { has_country_flag = EFH_threat_briefing_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_threat_briefing_cd } }
         }
 
         cost = 30
@@ -457,7 +494,7 @@ SRP_situation = {
         }
 
         available = {
-            NOT = { has_country_flag = EFH_joint_readiness_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = EFH_joint_readiness_cd } }
         }
 
         cost = 30

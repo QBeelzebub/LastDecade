@@ -42,7 +42,11 @@ defined_text = {
 		localization_key = OW_OPT_OFF
 	}
 	text = {
-		localization_key = OW_OPT_ON
+		trigger = { has_country_flag = ow_set_all_news }
+		localization_key = OW_OPT_ALL
+	}
+	text = {
+		localization_key = OW_OPT_IMPORTANT_ONLY
 	}
 }
 
@@ -103,4 +107,63 @@ defined_text = {
 	text = {
 		localization_key = OW_OPT_ON
 	}
+}
+
+defined_text = {
+	name = GetOwSetAutoResearch
+	text = { trigger = { NOT = { has_country_flag = ow_set_auto_research } } localization_key = OW_OPT_OFF }
+	text = { trigger = { has_country_flag = ow_set_auto_research_war } localization_key = OW_OPT_WAR_FIRST }
+	text = { trigger = { has_country_flag = ow_set_auto_research_home } localization_key = OW_OPT_INDUSTRY_FIRST }
+	text = { localization_key = OW_OPT_ALL_ROUND }
+}
+
+defined_text = {
+	name = GetOwSetResearchPopups
+	text = { trigger = { has_country_flag = ow_set_research_popups_off } localization_key = OW_OPT_OFF }
+	text = { localization_key = OW_OPT_ON }
+}
+
+defined_text = {
+	name = GetLDARLine0
+	text = { trigger = { has_country_flag = ow_set_auto_research check_variable = { LDAR_t^num > 0 } } localization_key = LDAR_line_0 }
+	text = { localization_key = LDAR_line_none }
+}
+defined_text = {
+	name = GetLDARLine1
+	text = { trigger = { has_country_flag = ow_set_auto_research check_variable = { LDAR_t^num > 1 } } localization_key = LDAR_line_1 }
+	text = { localization_key = LDAR_line_none }
+}
+defined_text = {
+	name = GetLDARLine2
+	text = { trigger = { has_country_flag = ow_set_auto_research check_variable = { LDAR_t^num > 2 } } localization_key = LDAR_line_2 }
+	text = { localization_key = LDAR_line_none }
+}
+defined_text = {
+	name = GetLDARLine3
+	text = { trigger = { has_country_flag = ow_set_auto_research check_variable = { LDAR_t^num > 3 } } localization_key = LDAR_line_3 }
+	text = { localization_key = LDAR_line_none }
+}
+defined_text = {
+	name = GetLDARLine4
+	text = { trigger = { has_country_flag = ow_set_auto_research check_variable = { LDAR_t^num > 4 } } localization_key = LDAR_line_4 }
+	text = { localization_key = LDAR_line_none }
+}
+defined_text = {
+	name = GetLDARLine5
+	text = { trigger = { has_country_flag = ow_set_auto_research check_variable = { LDAR_t^num > 5 } } localization_key = LDAR_line_5 }
+	text = { localization_key = LDAR_line_none }
+}
+
+defined_text = {
+	name = GetOwSetAutoFocus
+	text = { trigger = { NOT = { has_country_flag = ow_set_auto_focus } } localization_key = OW_OPT_OFF }
+	text = { trigger = { has_country_flag = ow_set_auto_focus_all } localization_key = OW_OPT_MAKES_CHOICES }
+	text = { localization_key = OW_OPT_SKIPS_CHOICES }
+}
+
+defined_text = {
+	name = GetLDAFLine
+	text = { trigger = { has_country_flag = ow_set_auto_focus check_variable = { LDAF_cur > 0 } } localization_key = LDAF_line }
+	text = { trigger = { has_country_flag = ow_set_auto_focus } localization_key = LDAF_line_idle }
+	text = { localization_key = LDAR_line_none }
 }

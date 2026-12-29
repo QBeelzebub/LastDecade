@@ -1,7 +1,7 @@
 
 bookmarks = {
 	bookmark = {
-		name = "Last Decade"
+		name = "LAST_DECADE_DEBUG"
 		desc = "LAST_DECADE_DESC"
 		date = 2020.1.1.12
 		picture = "GFX_srp_scenario_2020"
@@ -30,12 +30,6 @@ bookmarks = {
 			history = "IRS_LAST_DECADE_DESC"
 			ideology = srp_hive
 			label = { label_parasite_factions }
-		}
-		SWR = {
-			history = "SWR_LAST_DECADE_DESC"
-			ideology = communism
-			label = { label_human_nations }
-			minor = yes
 		}
 		CHN = {
 			history = "CHN_LAST_DECADE_DESC"
@@ -66,52 +60,117 @@ bookmarks = {
 			history = "EFH_LAST_DECADE_DESC"
 			ideology = democratic
 			label = { label_human_nations }
+			ideas = {
+				EFH_fusion_economy
+				EFH_northern_establishment
+				EFH_party_continuity_mandate
+			}
+			focuses = {
+				EFH_end_of_long_peace
+				EFH_second_space_race
+				EFH_modernization_program
+			}
 		}
 		USA = {
 			history = "USA_LAST_DECADE_DESC"
 			ideology = democratic
 			label = { label_human_nations }
+			ideas = {
+				USA_trust_strain_idea
+			}
+			focuses = {
+				USA_american_century
+				USA_fossil_fuel_expansion
+				USA_great_power_doctrine
+			}
 		}
 		RSF = {
 			history = "RSF_LAST_DECADE_DESC"
 			ideology = neutrality
 			label = { label_human_nations }
 			minor = yes
+			focuses = {
+				RSF_iron_grip
+			}
 		}
 		IRS = {
 			history = "IRS_BTS_DESC"
 			ideology = srp_hive
 			label = { label_parasite_factions }
+			ideas = {
+				IRS_passive_accumulation
+				IRS_measured_digestion
+				IRS_dormant_emergence
+			}
+			focuses = {
+				IRS_dorm_learn_the_radio
+				IRS_dorm_overwinter
+				IRS_dorm_follow_the_water
+			}
 		}
 		CHN = {
 			history = "CHN_LAST_DECADE_DESC"
 			ideology = communism
 			label = { label_human_nations }
 			minor = yes
+			focuses = {
+				CHN_business_as_usual
+				CHN_align_EFH
+				CHN_align_USA
+			}
 		}
 		JAP = {
 			history = "JAP_LAST_DECADE_DESC"
 			ideology = democratic
 			label = { label_human_nations }
 			minor = yes
+			ideas = {
+				srp_managed_imports
+				JAP_pacific_treaty_idea
+				JAP_island_economy
+			}
+			focuses = {
+				JAP_the_pacific_treaty
+				JAP_the_rice_reserve
+				JAP_the_reactor_fleet
+			}
 		}
 		IND = {
 			history = "IND_LAST_DECADE_DESC"
 			ideology = democratic
 			label = { label_human_nations }
 			minor = yes
+			ideas = {
+				IND_one_india
+			}
+			focuses = {
+				IND_the_delhi_cabinet
+				IND_the_five_year_plan
+				IND_mountain_divisions
+			}
 		}
 		ARU = {
 			history = "ARU_LAST_DECADE_DESC"
 			ideology = neutrality
 			label = { label_human_nations }
 			minor = yes
+			ideas = {
+				ARU_nine_seats
+			}
+			focuses = {
+				ARU_the_baghdad_secretariat
+				ARU_the_oil_compact
+				ARU_the_gulf_terminals
+			}
 		}
 		SAC = {
 			history = "SAC_LAST_DECADE_DESC"
 			ideology = democratic
 			label = { label_human_nations }
 			minor = yes
+			focuses = {
+				SAC_the_council
+			}
 		}
 		effect = {
 			randomize_weather = 22345

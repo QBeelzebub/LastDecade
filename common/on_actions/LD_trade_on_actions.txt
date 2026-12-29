@@ -1,0 +1,38 @@
+
+on_actions = {
+
+	on_startup = {
+		effect = {
+			EFH = { add_opinion_modifier = { target = CHN modifier = LD_trade_china_europe } }
+			CHN = { add_opinion_modifier = { target = EFH modifier = LD_trade_china_europe } }
+			USA = {
+				add_opinion_modifier = { target = JAP modifier = LD_trade_pacific }
+				add_opinion_modifier = { target = OCE modifier = LD_trade_pacific }
+			}
+			JAP = {
+				add_opinion_modifier = { target = USA modifier = LD_trade_pacific }
+				add_opinion_modifier = { target = EFH modifier = LD_trade_japan_europe }
+			}
+			RSF = { add_opinion_modifier = { target = EFH modifier = LD_trade_russia_europe } }
+			EFH = {
+				add_opinion_modifier = { target = JAP modifier = LD_trade_japan_europe }
+				add_opinion_modifier = { target = RSF modifier = LD_trade_russia_europe }
+			}
+			OCE = { add_opinion_modifier = { target = USA modifier = LD_trade_pacific } }
+		}
+	}
+
+	on_monthly_CHN = {
+		effect = {
+			if = {
+				limit = { has_country_flag = CHN_efh_trade_accepted country_exists = EFH NOT = { has_war_with = EFH } }
+				CHN_efh_supply_contracts_effect = yes
+			}
+			else_if = {
+				limit = { has_idea = CHN_efh_supply_contracts_idea has_war_with = EFH }
+				remove_ideas = CHN_efh_supply_contracts_idea
+				EFH = { remove_ideas = CHN_efh_supply_contracts_idea }
+			}
+		}
+	}
+}

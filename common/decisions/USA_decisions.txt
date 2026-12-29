@@ -16,7 +16,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = USA_congress_panic_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_congress_panic_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
                 check_variable = { public_panic > 0 }
@@ -66,7 +66,7 @@ SRP_situation = {
                 tooltip = srp_panic_tt_headroom
                 check_variable = { public_panic_headroom > 49 }
             }
-            NOT = { has_country_flag = USA_president_address_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_president_address_cd } }
             custom_trigger_tooltip = {
                 tooltip = srp_panic_tt_any
                 check_variable = { public_panic > 0 }
@@ -139,7 +139,7 @@ SRP_situation = {
         }
 
         available = {
-            NOT = { has_country_flag = USA_northern_rotation_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_northern_rotation_cd } }
         }
 
         cost = 30
@@ -166,7 +166,7 @@ SRP_situation = {
         }
 
         available = {
-            NOT = { has_country_flag = USA_incident_network_cd }
+            custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = USA_incident_network_cd } }
         }
 
         cost = 25

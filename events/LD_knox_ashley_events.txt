@@ -1,0 +1,139 @@
+
+add_namespace = ldknx
+
+country_event = {
+	id = ldknx.1
+	title = ldknx.1.t
+	desc = ldknx.1.d
+	picture = GFX_report_event_ow_knox
+	is_triggered_only = yes
+	trigger = { country_exists = KNX }
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldknx.1" LD_important_event = yes }
+
+	option = {
+		name = ldknx.1.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = ldknx.1.a_tt
+		hidden_effect = {
+			clr_country_flag = LDK_offers_money
+			KNX = { country_event = { id = ldknx.2 days = 2 } }
+		}
+	}
+	option = {
+		name = ldknx.1.b
+		ai_chance = { base = 40 }
+		add_political_power = -100
+		custom_effect_tooltip = ldknx.1.b_tt
+		hidden_effect = {
+			set_country_flag = LDK_offers_money
+			KNX = { country_event = { id = ldknx.2 days = 2 } }
+		}
+	}
+	option = {
+		name = ldknx.1.c
+		ai_chance = { base = 0 }
+	}
+}
+
+country_event = {
+	id = ldknx.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldknx.2" }
+	title = ldknx.2.t
+	desc = { text = ldknx.2.d trigger = { EFH = { NOT = { has_country_flag = LDK_offers_money } } } }
+	desc = { text = ldknx.2.d.money trigger = { EFH = { has_country_flag = LDK_offers_money } } }
+	picture = GFX_report_event_ow_knox
+	is_triggered_only = yes
+
+	option = {
+		name = ldknx.2.a
+		ai_chance = { base = 100 }
+		if = {
+			limit = { EFH = { has_country_flag = LDK_offers_money } }
+			add_timed_idea = { idea = LD_money_from_europe days = 730 }
+		}
+		else = {
+			add_tech_bonus = { bonus = 0.75 uses = 2 category = basic_parasites name = LDK_exchange }
+		}
+		hidden_effect = { EFH = { country_event = { id = ldknx.3 days = 2 } } }
+	}
+	option = {
+		name = ldknx.2.b
+		ai_chance = { base = 0 }
+		hidden_effect = { EFH = { country_event = { id = ldknx.4 days = 2 } } }
+	}
+}
+
+country_event = {
+	id = ldknx.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldknx.3" }
+	title = ldknx.3.t
+	desc = ldknx.3.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	option = {
+		name = ldknx.3.a
+		if = {
+			limit = { has_country_flag = LDK_offers_money }
+			add_tech_bonus = { bonus = 1 uses = 3 category = srp_parasite_tech name = LDK_exchange }
+		}
+		else = {
+			add_tech_bonus = { bonus = 1 uses = 2 category = srp_parasite_tech name = LDK_exchange }
+		}
+		USA = { add_opinion_modifier = { target = EFH modifier = LD24_told_washington } }
+	}
+}
+
+country_event = {
+	id = ldknx.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldknx.4" }
+	title = ldknx.4.t
+	desc = ldknx.4.d
+	picture = GFX_report_event_ow_knox
+	is_triggered_only = yes
+
+	option = {
+		name = ldknx.4.a
+		if = {
+			limit = { has_country_flag = LDK_offers_money }
+			add_political_power = 100
+		}
+	}
+}
+
+country_event = {
+	id = ldknx.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldknx.5" }
+	title = ldknx.5.t
+	desc = ldknx.5.d
+	picture = GFX_report_event_ow_knox
+	is_triggered_only = yes
+	trigger = { NOT = { has_country_flag = KNX_went_to_toronto } }
+
+	option = {
+		name = ldknx.5.a
+		ai_chance = { base = 100 }
+		hidden_effect = { country_event = { id = knx.4 days = 2 } }
+	}
+	option = {
+		name = ldknx.5.b
+		ai_chance = { base = 0 }
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = ldknx.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldknx.6" }
+	title = ldknx.6.t
+	desc = ldknx.6.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldknx.6.a
+		add_tech_bonus = { bonus = 0.5 uses = 1 category = srp_parasite_tech name = LDK_exchange }
+	}
+}

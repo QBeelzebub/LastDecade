@@ -135,6 +135,16 @@ ideas = {
 			}
 		}
 
+		EFH_canal_landing_plans = {
+			picture = srp_fleet
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_invasion_prep_speed = 0.25
+				amphibious_invasion = 0.15
+			}
+		}
+
 		EFH_panama_access = {
 			picture = srp_canal
 			allowed = { always = no }

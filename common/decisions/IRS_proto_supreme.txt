@@ -16,7 +16,7 @@ SRP_situation = {
 
 		visible = {
 			check_variable = { global.proto_supreme_count > 0 }
-			NOT = { is_parasite_nation = yes }
+			NOT = { is_full_parasite = yes }
 		}
 
 		available = {
@@ -52,7 +52,7 @@ SRP_situation = {
 						}
 						IRS = {
 							add_ideas = proto_supreme_setback
-							country_event = { id = proto_supreme.5 days = 180 }
+							hidden_effect = { country_event = { id = proto_supreme.5 days = 180 } }
 						}
 					}
 					90 = {

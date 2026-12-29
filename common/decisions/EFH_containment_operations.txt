@@ -11,7 +11,7 @@ SRP_situation = {
 		}
 
 		available = {
-			has_country_flag = EFH_parasite_threat_assessed
+			hidden_trigger = { has_country_flag = EFH_parasite_threat_assessed }
 			country_exists = IRS
 			NOT = { has_idea = EFH_threat_estimate_current }
 		}
@@ -81,7 +81,7 @@ SRP_situation = {
 		}
 
 		available = {
-			has_country_flag = EFH_SAC_infrastructure_built
+			hidden_trigger = { has_country_flag = EFH_SAC_infrastructure_built }
 		}
 
 		cost = 50
@@ -123,7 +123,7 @@ SRP_situation = {
 		}
 
 		available = {
-			has_country_flag = EFH_containment_exercise_authorized
+			hidden_trigger = { has_country_flag = EFH_containment_exercise_authorized }
 		}
 
 		cost = 50
@@ -163,7 +163,7 @@ SRP_situation = {
 		}
 
 		available = {
-			has_country_flag = EFH_harvesting_groundwork
+			hidden_trigger = { has_country_flag = EFH_harvesting_groundwork }
 		}
 
 		cost = 35

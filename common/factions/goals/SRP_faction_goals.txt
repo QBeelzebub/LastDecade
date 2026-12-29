@@ -5,7 +5,7 @@ SRP_goal_ep_anti_parasite_front = {
 	description = SRP_goal_ep_anti_parasite_front_desc
 	category = short_term
 	group = FOCUS_FILTER_WAR_SUPPORT
-	visible = { FROM = { original_tag = EFH } }
+	visible = { has_global_flag = parasites_emerged FROM = { original_tag = EFH } }
 	completed = {
 		OR = { has_war_with = IRS has_war_with = KNX }
 	}
@@ -24,7 +24,7 @@ SRP_goal_ep_war_industry = {
 	group = FOCUS_FILTER_INDUSTRY
 	visible = { FROM = { original_tag = EFH } }
 	completed = {
-		num_of_controlled_factories > 150
+		num_of_controlled_factories > 799
 	}
 	complete_effect = {
 		add_faction_power_projection = 200
@@ -56,7 +56,7 @@ SRP_goal_ep_exploit_parasites = {
 	description = SRP_goal_ep_exploit_parasites_desc
 	category = long_term
 	group = FOCUS_FILTER_RESEARCH
-	visible = { FROM = { original_tag = EFH has_country_flag = is_hybrid_nation } }
+	visible = { has_global_flag = parasites_emerged FROM = { original_tag = EFH has_country_flag = is_hybrid_nation } }
 	completed = {
 		any_owned_state = { EFH_contained_beckon_cluster > 1 }
 	}
@@ -100,7 +100,7 @@ SRP_goal_wa_arsenal = {
 	group = FOCUS_FILTER_INDUSTRY
 	visible = { FROM = { original_tag = USA } }
 	completed = {
-		num_of_controlled_factories > 200
+		num_of_controlled_factories > 699
 	}
 	complete_effect = {
 		add_faction_power_projection = 200

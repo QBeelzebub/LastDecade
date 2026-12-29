@@ -1,0 +1,25 @@
+ideas = {
+	country = {
+		EFH_party_anmon_mandate = {
+			picture = srp_mandate
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.12
+				political_power_factor = -0.15
+				army_org_factor = -0.03
+			}
+		}
+		LD_rome = {
+			picture = srp_ready
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.10
+				stability_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+	}
+}

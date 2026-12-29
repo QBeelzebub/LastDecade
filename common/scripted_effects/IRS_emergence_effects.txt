@@ -10,6 +10,9 @@ SRP_recompute_infestation_derived = {
 	set_variable = { var = iris_infestation_bonus value = iris_infestation_level }
 	multiply_variable = { var = iris_infestation_bonus value = 0.005 }
 
+	set_variable = { var = iris_infestation_slow value = iris_infestation_level }
+	multiply_variable = { var = iris_infestation_slow value = -0.004 }
+
 	set_variable = { var = iris_infestation_supply value = iris_infestation_level }
 	multiply_variable = { var = iris_infestation_supply value = 0.02 }
 
@@ -114,8 +117,10 @@ SRP_restamp_infestation_modifier = {
 }
 
 SRP_refresh_infestation_state = {
-	SRP_recompute_infestation_derived = yes
-	SRP_restamp_infestation_modifier = yes
+	hidden_effect = {
+		SRP_recompute_infestation_derived = yes
+		SRP_restamp_infestation_modifier = yes
+	}
 }
 
 IRS_refresh_dormancy_adaptation = {
@@ -316,6 +321,30 @@ IRS_perform_emergence = {
 				}
 			}
 		}
+		if = {
+			limit = { NOT = { has_template = "Rupter Pack" } }
+			division_template = {
+				name = "Rupter Pack"
+				force_allow_recruiting = yes
+				regiments = {
+					rupter_pack = { x = 0 y = 0 }
+					rupter_pack = { x = 0 y = 1 }
+					rupter_pack = { x = 0 y = 2 }
+					rupter_pack = { x = 0 y = 3 }
+					rupter_pack = { x = 1 y = 0 }
+					rupter_pack = { x = 1 y = 1 }
+					rupter_pack = { x = 1 y = 2 }
+					rupter_pack = { x = 1 y = 3 }
+					rupter_pack = { x = 2 y = 0 }
+					rupter_pack = { x = 2 y = 1 }
+					rupter_pack = { x = 2 y = 2 }
+					rupter_pack = { x = 2 y = 3 }
+					rupter_pack = { x = 3 y = 0 }
+					rupter_pack = { x = 3 y = 1 }
+					rupter_pack = { x = 3 y = 2 }
+				}
+			}
+		}
 		load_oob = "IRS_2020"
 
 		if = {
@@ -328,7 +357,7 @@ IRS_perform_emergence = {
 
 		if = {
 			limit = { OR = { has_country_flag = IRS_archetype_tromos has_country_flag = IRS_archetype_unchecked } }
-			add_equipment_to_stockpile = { type = basic_parasite_equipment_1 amount = 100 producer = IRS }
+			add_equipment_to_stockpile = { type = rupter_equipment_1 amount = 2000 producer = IRS }
 		}
 		if = {
 			limit = { has_country_flag = IRS_archetype_vitreous }
@@ -380,6 +409,19 @@ IRS_perform_emergence = {
 			902 = { add_building_construction = { type = beckon_cluster level = 1 instant_build = yes } }
 		}
 
+		if = {
+			limit = { has_country_flag = IRS_ground_coast }
+			274 = { add_building_construction = { type = beckon_cluster level = 1 instant_build = yes } }
+		}
+		if = {
+			limit = { has_country_flag = IRS_ground_inland }
+			hidden_effect = {
+				900 = { add_to_variable = { var = iris_infestation_level value = 20 } SRP_recompute_infestation_derived = yes }
+				901 = { add_to_variable = { var = iris_infestation_level value = 20 } SRP_recompute_infestation_derived = yes }
+				902 = { add_to_variable = { var = iris_infestation_level value = 20 } SRP_recompute_infestation_derived = yes }
+			}
+		}
+
 		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|arrival" }
 		set_temp_variable = { srp_super_id = 1 }
 		SRP_super_event = yes
@@ -413,7 +455,7 @@ IRS_perform_emergence = {
 
 		EFH = {
 			set_country_flag = EFH_sf6_lawsuit_active
-			news_event = { id = efh_hna.3 days = 14 }
+			news_event = { id = efh_hna.3 days = 150 }
 
 			set_country_flag = EFH_prologue_closed
 			news_event = { id = ldpro.10 days = 1 }

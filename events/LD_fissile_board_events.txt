@@ -3,6 +3,7 @@ add_namespace = ldfissile
 
 country_event = {
 	id = ldfissile.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldfissile.1" }
 	title = ldfissile.1.t
 	desc = ldfissile.1.d
 	picture = GFX_report_event_ow_reactor
@@ -77,6 +78,7 @@ country_event = {
 
 country_event = {
 	id = ldfissile.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldfissile.2" }
 	title = ldfissile.2.t
 	desc = ldfissile.2.d
 	picture = GFX_report_event_ow_reactor
@@ -125,6 +127,7 @@ country_event = {
 
 country_event = {
 	id = ldfissile.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldfissile.3" }
 	title = ldfissile.3.t
 	desc = ldfissile.3.d
 	picture = GFX_report_event_ow_reactor
@@ -132,6 +135,29 @@ country_event = {
 
 	option = {
 		name = ldfissile.3.a
+		ai_chance = { base = 10 }
+		add_timed_idea = {
+			idea = LD_fissile_alloc_depleted
+			days = 365
+		}
+	}
+
+	option = {
+		name = ldfissile.3.b
+		trigger = {
+			NOT = { has_country_flag = LD_fissile_plant_ordered }
+			NOT = { original_tag = SAC }
+			has_political_power > 149
+			any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT is_capital = no }
+		}
+		ai_chance = { base = 90 }
+		add_political_power = -150
+		set_country_flag = LD_fissile_plant_ordered
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT is_capital = no }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = srp_fissile_extractor level = 1 instant_build = yes }
+		}
 		add_timed_idea = {
 			idea = LD_fissile_alloc_depleted
 			days = 365

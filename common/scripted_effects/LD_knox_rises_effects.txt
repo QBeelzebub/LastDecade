@@ -1,0 +1,91 @@
+LD_knox_rises = {
+	LD_kentucky_brood_template = yes
+
+	if = {
+		limit = { NOT = { has_country_flag = LD_knox_risen } }
+		set_country_flag = LD_knox_risen
+		if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|WORLD|beat|knox_risen" }
+		LD_knox_spawn_twelve = yes
+		LD_knox_spawn_twelve = yes
+	}
+
+	if = {
+		limit = { has_war_with = USA NOT = { has_idea = LD_knox_hunts } }
+		add_ideas = LD_knox_hunts
+	}
+	if = {
+		limit = { has_idea = LD_knox_hunts NOT = { has_war_with = USA } }
+		remove_ideas = LD_knox_hunts
+	}
+
+	if = {
+		limit = {
+			is_ai = yes
+			has_war_with = USA
+			num_divisions < 100
+		}
+		LD_knox_spawn_six = yes
+	}
+}
+
+LD_knox_spawn_twelve = {
+	369 = {
+		create_unit = {
+			division = "division_template = \"Kentucky Brood\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+			owner = KNX
+			count = 12
+		}
+	}
+}
+
+LD_knox_spawn_six = {
+	369 = {
+		create_unit = {
+			division = "division_template = \"Kentucky Brood\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+			owner = KNX
+			count = 6
+		}
+	}
+}
+
+LD_kentucky_brood_template = {
+	if = {
+		limit = { NOT = { has_template = "Kentucky Brood" } }
+		division_template = {
+			name = "Kentucky Brood"
+			is_locked = yes
+			regiments = {
+				rupter_pack = { x = 0 y = 0 }
+				rupter_pack = { x = 0 y = 1 }
+				rupter_pack = { x = 0 y = 2 }
+				rupter_pack = { x = 0 y = 3 }
+				vigilante_battery = { x = 1 y = 0 }
+				vigilante_battery = { x = 1 y = 1 }
+				monarch_hunter = { x = 2 y = 0 }
+				monarch_hunter = { x = 2 y = 1 }
+				monarch_hunter = { x = 2 y = 2 }
+			}
+		}
+	}
+}
+
+LD_hive_presses_america = {
+	if = {
+		limit = {
+			has_war_with = USA
+			USA = { is_ai = yes }
+			EFH = { is_ai = no }
+			num_divisions < 450
+			any_controlled_state = { LD_hive_state_on_americas_line = yes }
+		}
+		LD_woken_brood_template = yes
+		random_controlled_state = {
+			limit = { LD_hive_state_on_americas_line = yes }
+			create_unit = {
+				division = "division_template = \"Woken Brood\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = ROOT
+				count = 2
+			}
+		}
+	}
+}

@@ -1,0 +1,46 @@
+
+IRS_hive = {
+
+	IRS_into_russia = {
+		icon = GFX_decision_srp_h_biomass
+
+		allowed = { original_tag = IRS }
+
+		visible = {
+			any_other_country = { IRS_russian_war_target = yes }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = IRS_into_russia_border_tt
+				any_controlled_state = {
+					any_neighbor_state = { controller = { original_tag = RSF } }
+				}
+			}
+		}
+
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 30
+
+		complete_effect = {
+			custom_effect_tooltip = IRS_into_russia_effect_tt
+			hidden_effect = {
+				every_other_country = {
+					limit = { IRS_russian_war_target = yes }
+					ROOT = {
+						declare_war_on = {
+							target = PREV
+							type = annex_everything
+						}
+						add_ai_strategy = { type = antagonize id = PREV value = 250 }
+						add_ai_strategy = { type = conquer id = PREV value = 250 }
+					}
+				}
+				log = "LDRUS|iris_goes_north|[GetDateText]"
+			}
+		}
+
+		ai_will_do = { base = 5000 }
+	}
+}

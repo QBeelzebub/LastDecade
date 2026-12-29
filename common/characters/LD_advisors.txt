@@ -1,0 +1,1174 @@
+characters = {
+
+	EFH_angela_merkel = {
+		name = "Angela Merkel"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_female_06"
+				small = "GFX_idea_generic_political_advisor_female_europe"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EFH_angela_merkel_token
+			allowed = { original_tag = EFH }
+			traits = { EFH_waits_it_out }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	EFH_donald_tusk = {
+		name = "Donald Tusk"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_01"
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EFH_donald_tusk_token
+			allowed = { original_tag = EFH }
+			traits = { democratic_reformer }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	EFH_petr_pavel = {
+		name = "Petr Pavel"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_04"
+				small = "GFX_idea_generic_political_advisor_europe_3"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EFH_petr_pavel_token
+			allowed = { original_tag = EFH }
+			traits = { EFH_calm_general }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	EFH_ursula_von_der_leyen = {
+		name = "Ursula von der Leyen"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_female_07"
+				small = "GFX_idea_LD_woman_europe_22"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EFH_ursula_von_der_leyen_token
+			allowed = { original_tag = EFH }
+			traits = { EFH_fund_for_everything }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	EFH_jean_claude_juncker = {
+		name = "Jean-Claude Juncker"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_07"
+				small = "GFX_idea_generic_political_advisor_europe_5"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EFH_jean_claude_juncker_token
+			allowed = { original_tag = EFH }
+			traits = { EFH_knows_everybody }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	EFH_damian_boeselager = {
+		name = "Damian Boeselager"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_10"
+				small = "GFX_idea_generic_political_advisor_europe_6"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EFH_damian_boeselager_token
+			allowed = { original_tag = EFH }
+			traits = { EFH_one_of_everything }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	EFH_nigel_farage = {
+		name = "Nigel Farage"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_08"
+				small = "GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EFH_nigel_farage_token
+			allowed = { original_tag = EFH }
+			traits = { EFH_professional_outsider }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_luo_jianhua = {
+		name = "Luo Jianhua"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_male_02"
+				small = "GFX_idea_generic_political_advisor_asia_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHN_luo_jianhua_token
+			allowed = { original_tag = CHN }
+			traits = { captain_of_industry }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_fang_meilin = {
+		name = "Fang Meilin"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_female_02"
+				small = "GFX_idea_generic_political_advisor_female_asia"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHN_fang_meilin_token
+			allowed = { original_tag = CHN }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_tan_guoqiang = {
+		name = "Tan Guoqiang"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_male_04"
+				small = "GFX_idea_generic_political_advisor_asia_3"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHN_tan_guoqiang_token
+			allowed = { original_tag = CHN }
+			traits = { war_industrialist }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_shen_yulan = {
+		name = "Shen Yulan"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_female_05"
+				small = "GFX_idea_generic_political_advisor_female_asia"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHN_shen_yulan_token
+			allowed = { original_tag = CHN }
+			traits = { propaganda_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_he_zhigang = {
+		name = "He Zhigang"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_male_06"
+				small = "GFX_idea_generic_political_advisor_asia_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHN_he_zhigang_token
+			allowed = { original_tag = CHN }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_ren_guowei = {
+		name = "Ren Guowei"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_land_3"
+				small = "GFX_idea_generic_army_asia_3"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = CHN_ren_guowei_token
+			ledger = army
+			allowed = { original_tag = CHN }
+			traits = { army_chief_planning_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_lin_haiming = {
+		name = "Lin Haiming"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_navy_1"
+				small = "GFX_idea_generic_navy_asia_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = CHN_lin_haiming_token
+			ledger = navy
+			allowed = { original_tag = CHN }
+			traits = { navy_chief_naval_aviation_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	CHN_peng_xiaofeng = {
+		name = "Peng Xiaofeng"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_land_2"
+				small = "GFX_idea_generic_air_asia_2"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = CHN_peng_xiaofeng_token
+			ledger = air
+			allowed = { original_tag = CHN }
+			traits = { air_chief_reform_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_emi_kuroda = {
+		name = "Emi Kuroda"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_female_03"
+				small = "GFX_idea_generic_political_advisor_female_asia"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = JAP_emi_kuroda_token
+			allowed = { original_tag = JAP }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_masato_hayami = {
+		name = "Masato Hayami"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_male_03"
+				small = "GFX_idea_generic_political_advisor_asia_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = JAP_masato_hayami_token
+			allowed = { original_tag = JAP }
+			traits = { captain_of_industry }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_sayuri_onodera = {
+		name = "Sayuri Onodera"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_female_06"
+				small = "GFX_idea_generic_political_advisor_female_asia"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = JAP_sayuri_onodera_token
+			allowed = { original_tag = JAP }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_kenji_arakawa = {
+		name = "Kenji Arakawa"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_male_05"
+				small = "GFX_idea_generic_political_advisor_asia_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = JAP_kenji_arakawa_token
+			allowed = { original_tag = JAP }
+			traits = { backroom_backstabber }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_tadashi_mori = {
+		name = "Tadashi Mori"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_asia_male_07"
+				small = "GFX_idea_generic_political_advisor_asia_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = JAP_tadashi_mori_token
+			allowed = { original_tag = JAP }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_noboru_ishida = {
+		name = "Noboru Ishida"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_land_5"
+				small = "GFX_idea_generic_army_asia_2"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = JAP_noboru_ishida_token
+			ledger = army
+			allowed = { original_tag = JAP }
+			traits = { army_chief_entrenchment_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_akira_segawa = {
+		name = "Akira Segawa"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_navy_2"
+				small = "GFX_idea_generic_navy_asia_2"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = JAP_akira_segawa_token
+			ledger = navy
+			allowed = { original_tag = JAP }
+			traits = { navy_chief_maneuver_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	JAP_shigeru_oda = {
+		name = "Shigeru Oda"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_land_1"
+				small = "GFX_idea_generic_air_asia_1"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = JAP_shigeru_oda_token
+			ledger = air
+			allowed = { original_tag = JAP }
+			traits = { air_chief_all_weather_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_lucia_ferreyra = {
+		name = "Lucía Ferreyra"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_southamerica_female_02"
+				small = "GFX_idea_generic_political_advisor_female_south_america"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SAC_lucia_ferreyra_token
+			allowed = { original_tag = SAC }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_joaquin_salvatierra = {
+		name = "Joaquín Salvatierra"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_southamerica_male_03"
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SAC_joaquin_salvatierra_token
+			allowed = { original_tag = SAC }
+			traits = { captain_of_industry }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_beatriz_nogueira = {
+		name = "Beatriz Nogueira"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_southamerica_female_04"
+				small = "GFX_idea_generic_political_advisor_female_south_america"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SAC_beatriz_nogueira_token
+			allowed = { original_tag = SAC }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_esteban_quiroga = {
+		name = "Esteban Quiroga"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_southamerica_male_05"
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SAC_esteban_quiroga_token
+			allowed = { original_tag = SAC }
+			traits = { backroom_backstabber }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_mariana_cuellar = {
+		name = "Mariana Cuéllar"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_southamerica_female_06"
+				small = "GFX_idea_generic_political_advisor_female_south_america"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SAC_mariana_cuellar_token
+			allowed = { original_tag = SAC }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_ramiro_escalante = {
+		name = "Ramiro Escalante"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_South_America_Generic_land_2"
+				small = "GFX_idea_generic_army_south_america_2"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SAC_ramiro_escalante_token
+			ledger = army
+			allowed = { original_tag = SAC }
+			traits = { army_chief_maneuver_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_paulo_teixeira = {
+		name = "Paulo Teixeira"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_South_America_Generic_navy_1"
+				small = "GFX_idea_generic_navy_south_america_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SAC_paulo_teixeira_token
+			ledger = navy
+			allowed = { original_tag = SAC }
+			traits = { navy_chief_commerce_raiding_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	SAC_hector_villalobos = {
+		name = "Héctor Villalobos"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_South_America_Generic_land_4"
+				small = "GFX_idea_generic_air_south_america_1"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = SAC_hector_villalobos_token
+			ledger = air
+			allowed = { original_tag = SAC }
+			traits = { air_chief_ground_support_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_adaeze_nwosu = {
+		name = "Adaeze Nwosu"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_africa_female_02"
+				small = "GFX_idea_generic_political_advisor_female_africa"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_adaeze_nwosu_token
+			allowed = { original_tag = AFR }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_tesfaye_alemu = {
+		name = "Tesfaye Alemu"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_africa_male_02"
+				small = "GFX_idea_generic_political_advisor_african_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_tesfaye_alemu_token
+			allowed = { original_tag = AFR }
+			traits = { captain_of_industry }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_youssef_mansour = {
+		name = "Youssef Mansour"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_africa_male_04"
+				small = "GFX_idea_generic_political_advisor_african_3"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_youssef_mansour_token
+			allowed = { original_tag = AFR }
+			traits = { backroom_backstabber }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_naledi_mokoena = {
+		name = "Naledi Mokoena"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_africa_female_05"
+				small = "GFX_idea_generic_political_advisor_female_africa"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_naledi_mokoena_token
+			allowed = { original_tag = AFR }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_kofi_antwi = {
+		name = "Kofi Antwi"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_africa_male_06"
+				small = "GFX_idea_generic_political_advisor_african_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_kofi_antwi_token
+			allowed = { original_tag = AFR }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_samuel_okello = {
+		name = "Samuel Okello"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Africa_Generic_land_2"
+				small = "GFX_idea_generic_army_african_2"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = AFR_samuel_okello_token
+			ledger = army
+			allowed = { original_tag = AFR }
+			traits = { army_chief_organizational_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_hassan_barre = {
+		name = "Hassan Barre"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Africa_Generic_navy_1"
+				small = "GFX_idea_generic_navy_african_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = AFR_hassan_barre_token
+			ledger = navy
+			allowed = { original_tag = AFR }
+			traits = { navy_chief_commerce_raiding_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	AFR_themba_ndlovu = {
+		name = "Themba Ndlovu"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Africa_Generic_land_3"
+				small = "GFX_idea_generic_air_african_3"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = AFR_themba_ndlovu_token
+			ledger = air
+			allowed = { original_tag = AFR }
+			traits = { air_chief_safety_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_margaret_tully = {
+		name = "Margaret Tully"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_female_10"
+				small = "GFX_idea_generic_political_advisor_female_europe"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OCE_margaret_tully_token
+			allowed = { original_tag = OCE }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_daniel_ngata = {
+		name = "Daniel Ngata"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_05"
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OCE_daniel_ngata_token
+			allowed = { original_tag = OCE }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_bruce_halloran = {
+		name = "Bruce Halloran"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_06"
+				small = "GFX_idea_generic_political_advisor_europe_3"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OCE_bruce_halloran_token
+			allowed = { original_tag = OCE }
+			traits = { captain_of_industry }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_leilani_fonoti = {
+		name = "Leilani Fonoti"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_female_11"
+				small = "GFX_idea_generic_political_advisor_female_europe"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OCE_leilani_fonoti_token
+			allowed = { original_tag = OCE }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_colin_strand = {
+		name = "Colin Strand"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_13"
+				small = "GFX_idea_generic_political_advisor_europe_5"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OCE_colin_strand_token
+			allowed = { original_tag = OCE }
+			traits = { war_industrialist }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_graham_pike = {
+		name = "Graham Pike"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Europe_Generic_land_2"
+				small = "GFX_idea_generic_army_europe_2"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = OCE_graham_pike_token
+			ledger = army
+			allowed = { original_tag = OCE }
+			traits = { army_chief_morale_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_wiremu_paki = {
+		name = "Wiremu Paki"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Europe_Generic_navy_3"
+				small = "GFX_idea_generic_navy_europe_3"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = OCE_wiremu_paki_token
+			ledger = navy
+			allowed = { original_tag = OCE }
+			traits = { navy_chief_maneuver_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	OCE_alan_brisco = {
+		name = "Alan Brisco"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Europe_Generic_land_5"
+				small = "GFX_idea_generic_air_europe_2"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = OCE_alan_brisco_token
+			ledger = air
+			allowed = { original_tag = OCE }
+			traits = { air_chief_all_weather_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	RSF_irina_belskaya = {
+		name = "Irina Belskaya"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_female_12"
+				small = "GFX_idea_generic_political_advisor_female_europe"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = RSF_irina_belskaya_token
+			allowed = { original_tag = RSF }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	RSF_gennady_sorokin = {
+		name = "Gennady Sorokin"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_14"
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = RSF_gennady_sorokin_token
+			allowed = { original_tag = RSF }
+			traits = { backroom_backstabber }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	RSF_valery_lapin = {
+		name = "Valery Lapin"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_europe_male_15"
+				small = "GFX_idea_generic_political_advisor_europe_3"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = RSF_valery_lapin_token
+			allowed = { original_tag = RSF }
+			traits = { propaganda_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	RSF_anatoly_gromov = {
+		name = "Anatoly Gromov"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Europe_Generic_land_4"
+				small = "GFX_idea_generic_army_europe_1"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = RSF_anatoly_gromov_token
+			ledger = army
+			allowed = { original_tag = RSF }
+			traits = { army_chief_offensive_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	RSF_pavel_rudenko = {
+		name = "Pavel Rudenko"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Europe_Generic_navy_1"
+				small = "GFX_idea_generic_navy_europe_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = RSF_pavel_rudenko_token
+			ledger = navy
+			allowed = { original_tag = RSF }
+			traits = { navy_chief_commerce_raiding_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	RSF_oleg_tarasov = {
+		name = "Oleg Tarasov"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Europe_Generic_land_1"
+				small = "GFX_idea_generic_air_europe_1"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = RSF_oleg_tarasov_token
+			ledger = air
+			allowed = { original_tag = RSF }
+			traits = { air_chief_ground_support_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	IND_suresh_iyer = {
+		name = "Suresh Iyer"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_india_male_01"
+				small = "GFX_idea_generic_political_advisor_india_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IND_suresh_iyer_token
+			allowed = { original_tag = IND }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	IND_kavita_deshmukh = {
+		name = "Kavita Deshmukh"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_india_female_01"
+				small = "GFX_idea_generic_political_advisor_female_asia"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IND_kavita_deshmukh_token
+			allowed = { original_tag = IND }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	IND_arjun_bhatt = {
+		name = "Arjun Bhatt"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_india_male_02"
+				small = "GFX_idea_generic_political_advisor_india_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IND_arjun_bhatt_token
+			allowed = { original_tag = IND }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	IND_vikram_nair = {
+		name = "Vikram Nair"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_The_Raj_Generic_navy_1"
+				small = "GFX_idea_RAJ_generic_navy_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = IND_vikram_nair_token
+			ledger = navy
+			allowed = { original_tag = IND }
+			traits = { navy_chief_naval_aviation_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	ARU_omar_sabri = {
+		name = "Omar Sabri"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_arabia_male_02"
+				small = "GFX_idea_generic_political_advisor_arab_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ARU_omar_sabri_token
+			allowed = { original_tag = ARU }
+			traits = { backroom_backstabber }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	ARU_nasrin_farrokhi = {
+		name = "Nasrin Farrokhi"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_arabia_female_02"
+				small = "GFX_idea_generic_political_advisor_female_arab"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ARU_nasrin_farrokhi_token
+			allowed = { original_tag = ARU }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	ARU_faisal_qadiri = {
+		name = "Faisal Qadiri"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_arabia_male_05"
+				small = "GFX_idea_generic_political_advisor_arab_3"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ARU_faisal_qadiri_token
+			allowed = { original_tag = ARU }
+			traits = { captain_of_industry }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	ARU_khalid_mansouri = {
+		name = "Khalid Mansouri"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Arabia_Generic_land_2"
+				small = "GFX_idea_generic_army_arab_2"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = ARU_khalid_mansouri_token
+			ledger = army
+			allowed = { original_tag = ARU }
+			traits = { army_chief_maneuver_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	ARU_saif_haddad = {
+		name = "Saif Haddad"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Arabia_Generic_navy_1"
+				small = "GFX_idea_generic_navy_arab_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = ARU_saif_haddad_token
+			ledger = navy
+			allowed = { original_tag = ARU }
+			traits = { navy_chief_commerce_raiding_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+
+	ARU_yasin_rahmani = {
+		name = "Yasin Rahmani"
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Arabia_Generic_land_3"
+				small = "GFX_idea_generic_air_arab_3"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = ARU_yasin_rahmani_token
+			ledger = air
+			allowed = { original_tag = ARU }
+			traits = { air_chief_reform_2 }
+			cost = 100
+			ai_will_do = { base = 1 }
+		}
+	}
+}

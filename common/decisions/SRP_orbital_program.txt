@@ -12,7 +12,7 @@ SRP_space = {
 		}
 
 		available = {
-			num_of_available_civilian_factories > 3
+			num_of_civilian_factories_available_for_projects > 3
 		}
 
 		fire_only_once = no
@@ -56,7 +56,7 @@ SRP_space = {
 		}
 
 		available = {
-			num_of_available_civilian_factories > 3
+			num_of_civilian_factories_available_for_projects > 3
 		}
 
 		fire_only_once = no
@@ -101,9 +101,9 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { var = SRP_nuclear_warheads value = 0 compare = greater_than }
-			check_variable = { var = SRP_military_satellites value = 0 compare = greater_than }
-			check_variable = { var = SRP_orbital_armed_warheads value = SRP_military_satellites compare = less_than }
+			custom_trigger_tooltip = { tooltip = LD_tt_warhead check_variable = { var = SRP_nuclear_warheads value = 0 compare = greater_than } }
+			custom_trigger_tooltip = { tooltip = LD_tt_milsat check_variable = { var = SRP_military_satellites value = 0 compare = greater_than } }
+			custom_trigger_tooltip = { tooltip = LD_tt_freesat check_variable = { var = SRP_orbital_armed_warheads value = SRP_military_satellites compare = less_than } }
 		}
 
 		fire_only_once = no
@@ -145,9 +145,9 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { var = SRP_nuclear_warheads value = 0 compare = greater_than }
-			check_variable = { var = SRP_military_satellites value = 0 compare = greater_than }
-			check_variable = { var = SRP_orbital_armed_warheads value = SRP_military_satellites compare = less_than }
+			custom_trigger_tooltip = { tooltip = LD_tt_warhead check_variable = { var = SRP_nuclear_warheads value = 0 compare = greater_than } }
+			custom_trigger_tooltip = { tooltip = LD_tt_milsat check_variable = { var = SRP_military_satellites value = 0 compare = greater_than } }
+			custom_trigger_tooltip = { tooltip = LD_tt_freesat check_variable = { var = SRP_orbital_armed_warheads value = SRP_military_satellites compare = less_than } }
 		}
 
 		fire_only_once = no
@@ -213,7 +213,7 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { var = SRP_orbital_regular_warheads value = 0 compare = greater_than }
+			hidden_trigger = { check_variable = { var = SRP_orbital_regular_warheads value = 0 compare = greater_than } }
 			command_power > 24
 			FROM = {
 				controller = {
@@ -289,7 +289,7 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { var = SRP_orbital_thermo_warheads value = 0 compare = greater_than }
+			hidden_trigger = { check_variable = { var = SRP_orbital_thermo_warheads value = 0 compare = greater_than } }
 			command_power > 34
 			FROM = {
 				controller = {
@@ -404,8 +404,8 @@ SRP_space = {
 		}
 
 		available = {
-			check_variable = { var = SRP_military_satellites value = 0 compare = greater_than }
-			num_of_available_civilian_factories > 3
+			hidden_trigger = { check_variable = { var = SRP_military_satellites value = 0 compare = greater_than } }
+			num_of_civilian_factories_available_for_projects > 3
 		}
 
 		fire_only_once = no

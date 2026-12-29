@@ -1,0 +1,25 @@
+ideas = {
+	hidden_ideas = {
+		LD_hive_organ_growth = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				military_industrial_organization_funds_gain = 3.5
+			}
+		}
+		LD_hive_organ_growth_daughters = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				military_industrial_organization_funds_gain = 11.5
+			}
+		}
+		LD_hive_organ_growth_deep = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				military_industrial_organization_funds_gain = 19
+			}
+		}
+	}
+}

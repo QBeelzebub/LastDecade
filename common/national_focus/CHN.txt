@@ -132,9 +132,9 @@ focus_tree = {
 			is_subject = no
 			has_capitulated = no
 			NOT = { is_in_faction_with = USA }
-			NOT = { has_country_flag = CHN_usa_aligned }
-			NOT = { has_country_flag = CHN_efh_offer_pending }
-			NOT = { has_country_flag = CHN_usa_offer_pending }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_usa_aligned NOT = { has_country_flag = CHN_usa_aligned } }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_efh_offer_pending NOT = { has_country_flag = CHN_efh_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_usa_offer_pending NOT = { has_country_flag = CHN_usa_offer_pending } }
 			EFH = { has_war = no is_subject = no has_capitulated = no }
 		}
 		ai_will_do = { base = 1 }
@@ -157,9 +157,9 @@ focus_tree = {
 			is_subject = no
 			has_capitulated = no
 			NOT = { is_in_faction_with = EFH }
-			NOT = { has_country_flag = CHN_efh_aligned }
-			NOT = { has_country_flag = CHN_efh_offer_pending }
-			NOT = { has_country_flag = CHN_usa_offer_pending }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_efh_aligned NOT = { has_country_flag = CHN_efh_aligned } }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_efh_offer_pending NOT = { has_country_flag = CHN_efh_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_usa_offer_pending NOT = { has_country_flag = CHN_usa_offer_pending } }
 			USA = { has_war = no is_subject = no has_capitulated = no }
 		}
 		ai_will_do = {
@@ -514,8 +514,8 @@ focus_tree = {
 			is_subject = no
 			has_capitulated = no
 			NOT = { is_in_faction_with = USA }
-			NOT = { has_country_flag = CHN_fusion_offer_pending }
-			NOT = { has_country_flag = CHN_fusion_licensed }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_fusion_offer_pending NOT = { has_country_flag = CHN_fusion_offer_pending } }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_fusion_licensed NOT = { has_country_flag = CHN_fusion_licensed } }
 			NOT = { has_tech = srp_fusion_reactor_1 }
 			EFH = { has_tech = srp_fusion_reactor_1 has_war = no is_subject = no has_capitulated = no }
 		}
@@ -557,7 +557,7 @@ focus_tree = {
 		available = {
 			has_country_flag = CHN_efh_aligned
 			has_country_flag = CHN_efh_trade_accepted
-			NOT = { has_country_flag = CHN_usa_aligned }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_usa_aligned NOT = { has_country_flag = CHN_usa_aligned } }
 			country_exists = EFH
 			country_exists = USA
 			has_war = no
@@ -567,12 +567,15 @@ focus_tree = {
 			EFH = { has_war = no is_subject = no has_capitulated = no NOT = { is_in_faction_with = USA } }
 			USA = { has_war = no is_subject = no has_capitulated = no }
 			685 = { is_owned_by = USA is_controlled_by = USA }
-			NOT = { has_global_flag = LD_panama_settled }
-			NOT = { has_global_flag = LD_panama_war_opened }
-			NOT = { has_global_flag = LD_atlantic_nuclear_opened }
-			NOT = { has_global_flag = LD_atlantic_conventional_opened }
-			NOT = { has_global_flag = LD_first_atlantic_war_ended }
-			NOT = { has_global_flag = LD_second_atlantic_war_open }
+			custom_trigger_tooltip = {
+				tooltip = LD_tt_chn_panama_open
+				NOT = { has_global_flag = LD_panama_settled }
+				NOT = { has_global_flag = LD_panama_war_opened }
+				NOT = { has_global_flag = LD_atlantic_nuclear_opened }
+				NOT = { has_global_flag = LD_atlantic_conventional_opened }
+				NOT = { has_global_flag = LD_first_atlantic_war_ended }
+				NOT = { has_global_flag = LD_second_atlantic_war_open }
+			}
 		}
 		ai_will_do = { base = 1 }
 		completion_reward = {
@@ -614,7 +617,7 @@ focus_tree = {
 		available = {
 			has_country_flag = CHN_efh_aligned
 			has_country_flag = CHN_efh_trade_accepted
-			NOT = { has_country_flag = CHN_usa_aligned }
+			custom_trigger_tooltip = { tooltip = LD_tt_not_CHN_usa_aligned NOT = { has_country_flag = CHN_usa_aligned } }
 			country_exists = EFH
 			is_subject = no
 			has_capitulated = no

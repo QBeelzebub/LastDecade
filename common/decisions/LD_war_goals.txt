@@ -1,0 +1,766 @@
+
+LD_war_goals = {
+
+	LD_goal_efh_detroit = {
+		icon = GFX_decision_srp_armour
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			has_war_with = USA
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 393 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_enemy_holds_it_tt
+				NOT = { 393 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 75
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = USA }
+				393 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+			}
+		}
+
+		modifier = {
+			planning_speed = 0.15
+		}
+		targeted_modifier = {
+			tag = USA
+			attack_bonus_against = 0.10
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 77 }
+			set_country_flag = { flag = LD_goal_efh_detroit_aim value = 1 days = 77 }
+			custom_effect_tooltip = LD_goal_efh_detroit_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|detroit start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_efh_detroit_aim
+				if = {
+					limit = {
+						has_war_with = USA
+						393 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+					}
+					add_war_support = 0.05
+					USA = { add_timed_idea = { idea = LD_lost_detroit days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|detroit done" }
+				}
+				else_if = {
+					limit = { has_war_with = USA }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|detroit missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 393 = { any_neighbor_state = { is_controlled_by = EFH } } }
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = LD_war_goal_missed
+			}
+		}
+	}
+
+	LD_goal_efh_boston = {
+		icon = GFX_decision_srp_fleet
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			has_war_with = USA
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 357 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_enemy_holds_it_tt
+				NOT = { 357 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 90
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = USA }
+				357 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+			}
+		}
+
+		modifier = {
+			planning_speed = 0.15
+		}
+		targeted_modifier = {
+			tag = USA
+			attack_bonus_against = 0.10
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 92 }
+			set_country_flag = { flag = LD_goal_efh_boston_aim value = 1 days = 92 }
+			custom_effect_tooltip = LD_goal_efh_boston_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|boston start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_efh_boston_aim
+				if = {
+					limit = {
+						has_war_with = USA
+						357 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+					}
+					add_war_support = 0.05
+					USA = { add_timed_idea = { idea = LD_lost_boston days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|boston done" }
+				}
+				else_if = {
+					limit = { has_war_with = USA }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|boston missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 357 = { any_neighbor_state = { is_controlled_by = EFH } } }
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = LD_war_goal_missed
+			}
+		}
+	}
+
+	LD_goal_efh_newyork = {
+		icon = GFX_decision_srp_command
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			has_war_with = USA
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 358 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_enemy_holds_it_tt
+				NOT = { 358 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 120
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = USA }
+				358 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+			}
+		}
+
+		modifier = {
+			planning_speed = 0.15
+		}
+		targeted_modifier = {
+			tag = USA
+			attack_bonus_against = 0.10
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 122 }
+			set_country_flag = { flag = LD_goal_efh_newyork_aim value = 1 days = 122 }
+			custom_effect_tooltip = LD_goal_efh_newyork_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|newyork start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_efh_newyork_aim
+				if = {
+					limit = {
+						has_war_with = USA
+						358 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+					}
+					add_war_support = 0.05
+					USA = { add_timed_idea = { idea = LD_lost_newyork days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|newyork done" }
+				}
+				else_if = {
+					limit = { has_war_with = USA }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|newyork missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 80000
+			modifier = {
+				factor = 0
+				NOT = { 358 = { any_neighbor_state = { is_controlled_by = EFH } } }
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = LD_war_goal_missed
+			}
+		}
+	}
+
+	LD_goal_efh_halifax = {
+		icon = GFX_decision_srp_cordon
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			has_war_with = USA
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 464 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_we_hold_it_tt
+				464 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 90
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = USA }
+				NOT = { 464 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } } }
+			}
+		}
+
+		modifier = {
+			army_core_defence_factor = 0.15
+			dig_in_speed_factor = 0.25
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 92 }
+			set_country_flag = { flag = LD_goal_efh_halifax_aim value = 1 days = 92 }
+			custom_effect_tooltip = LD_goal_efh_halifax_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|halifax start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_efh_halifax_aim
+				if = {
+					limit = {
+						has_war_with = USA
+						464 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+					}
+					add_war_support = 0.05
+					EFH = { add_timed_idea = { idea = LD_held_halifax days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|halifax done" }
+				}
+				else_if = {
+					limit = { has_war_with = USA }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|halifax missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 464 = { any_neighbor_state = { is_controlled_by = USA } } }
+			}
+		}
+	}
+
+	LD_goal_efh_ohio = {
+		icon = GFX_decision_srp_bridge
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			has_war_with = USA
+			has_global_flag = LD_second_atlantic_war_open
+			country_exists = KNX
+			KNX = { has_war_with = USA }
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 261 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_enemy_holds_it_tt
+				NOT = { 261 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 120
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = USA }
+				261 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+			}
+		}
+
+		modifier = {
+			planning_speed = 0.15
+		}
+		targeted_modifier = {
+			tag = USA
+			attack_bonus_against = 0.10
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 122 }
+			set_country_flag = { flag = LD_goal_efh_ohio_aim value = 1 days = 122 }
+			custom_effect_tooltip = LD_goal_efh_ohio_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|ohio start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_efh_ohio_aim
+				if = {
+					limit = {
+						has_war_with = USA
+						261 = { controller = { OR = { tag = EFH is_in_faction_with = EFH } } }
+					}
+					add_war_support = 0.05
+					KNX = { add_timed_idea = { idea = LD_road_to_knox days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|ohio done" }
+				}
+				else_if = {
+					limit = { has_war_with = USA }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|war_goal|ohio missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 261 = { any_neighbor_state = { is_controlled_by = EFH } } }
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = LD_war_goal_missed
+			}
+		}
+	}
+
+	LD_goal_usa_toronto = {
+		icon = GFX_decision_srp_armour
+
+		allowed = { original_tag = USA }
+
+		visible = {
+			has_war_with = EFH
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 276 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_enemy_holds_it_tt
+				NOT = { 276 = { controller = { OR = { tag = USA is_in_faction_with = USA } } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 75
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = EFH }
+				276 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+			}
+		}
+
+		modifier = {
+			planning_speed = 0.15
+		}
+		targeted_modifier = {
+			tag = EFH
+			attack_bonus_against = 0.10
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 77 }
+			set_country_flag = { flag = LD_goal_usa_toronto_aim value = 1 days = 77 }
+			custom_effect_tooltip = LD_goal_usa_toronto_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|toronto start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_usa_toronto_aim
+				if = {
+					limit = {
+						has_war_with = EFH
+						276 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+					}
+					add_war_support = 0.05
+					EFH = { add_timed_idea = { idea = LD_lost_toronto days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|toronto done" }
+				}
+				else_if = {
+					limit = { has_war_with = EFH }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|toronto missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 276 = { any_neighbor_state = { is_controlled_by = USA } } }
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = LD_war_goal_missed
+			}
+		}
+	}
+
+	LD_goal_usa_halifax = {
+		icon = GFX_decision_srp_fleet
+
+		allowed = { original_tag = USA }
+
+		visible = {
+			has_war_with = EFH
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 464 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_enemy_holds_it_tt
+				NOT = { 464 = { controller = { OR = { tag = USA is_in_faction_with = USA } } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 75
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = EFH }
+				464 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+			}
+		}
+
+		modifier = {
+			planning_speed = 0.15
+		}
+		targeted_modifier = {
+			tag = EFH
+			attack_bonus_against = 0.10
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 77 }
+			set_country_flag = { flag = LD_goal_usa_halifax_aim value = 1 days = 77 }
+			custom_effect_tooltip = LD_goal_usa_halifax_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|halifax start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_usa_halifax_aim
+				if = {
+					limit = {
+						has_war_with = EFH
+						464 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+					}
+					add_war_support = 0.05
+					EFH = { add_timed_idea = { idea = LD_lost_halifax days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|halifax done" }
+				}
+				else_if = {
+					limit = { has_war_with = EFH }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|halifax missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 464 = { any_neighbor_state = { is_controlled_by = USA } } }
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = LD_war_goal_missed
+			}
+		}
+	}
+
+	LD_goal_usa_montreal = {
+		icon = GFX_decision_srp_command
+
+		allowed = { original_tag = USA }
+
+		visible = {
+			has_war_with = EFH
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 468 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_enemy_holds_it_tt
+				NOT = { 468 = { controller = { OR = { tag = USA is_in_faction_with = USA } } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 90
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = EFH }
+				468 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+			}
+		}
+
+		modifier = {
+			planning_speed = 0.15
+		}
+		targeted_modifier = {
+			tag = EFH
+			attack_bonus_against = 0.10
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 92 }
+			set_country_flag = { flag = LD_goal_usa_montreal_aim value = 1 days = 92 }
+			custom_effect_tooltip = LD_goal_usa_montreal_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|montreal start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_usa_montreal_aim
+				if = {
+					limit = {
+						has_war_with = EFH
+						468 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+					}
+					add_war_support = 0.05
+					EFH = { add_timed_idea = { idea = LD_lost_montreal days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|montreal done" }
+				}
+				else_if = {
+					limit = { has_war_with = EFH }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|montreal missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 468 = { any_neighbor_state = { is_controlled_by = USA } } }
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = LD_war_goal_missed
+			}
+		}
+	}
+
+	LD_goal_usa_boston = {
+		icon = GFX_decision_srp_cordon
+
+		allowed = { original_tag = USA }
+
+		visible = {
+			has_war_with = EFH
+		}
+
+		highlight_states = {
+			highlight_state_targets = { state = 357 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_one_at_a_time_tt
+				NOT = { has_country_flag = LD_war_goal_running }
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_goal_we_hold_it_tt
+				357 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+			}
+		}
+
+		cost = 30
+		fire_only_once = no
+		days_remove = 90
+		days_re_enable = 180
+
+		remove_trigger = {
+			OR = {
+				NOT = { has_war_with = EFH }
+				NOT = { 357 = { controller = { OR = { tag = USA is_in_faction_with = USA } } } }
+			}
+		}
+
+		modifier = {
+			army_core_defence_factor = 0.15
+			dig_in_speed_factor = 0.25
+		}
+
+		complete_effect = {
+			set_country_flag = { flag = LD_war_goal_running value = 1 days = 92 }
+			set_country_flag = { flag = LD_goal_usa_boston_aim value = 1 days = 92 }
+			custom_effect_tooltip = LD_goal_usa_boston_tt
+			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|boston start" }
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = LD_war_goal_running
+				clr_country_flag = LD_goal_usa_boston_aim
+				if = {
+					limit = {
+						has_war_with = EFH
+						357 = { controller = { OR = { tag = USA is_in_faction_with = USA } } }
+					}
+					add_war_support = 0.05
+					USA = { add_timed_idea = { idea = LD_held_boston days = 180 } }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|boston done" }
+				}
+				else_if = {
+					limit = { has_war_with = EFH }
+					add_war_support = -0.10
+					set_country_flag = { flag = LD_war_goal_missed value = 1 days = 150 }
+					if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|USA|war_goal|boston missed" }
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100000
+			modifier = {
+				factor = 0
+				NOT = { 357 = { any_neighbor_state = { is_controlled_by = EFH } } }
+			}
+		}
+	}
+}

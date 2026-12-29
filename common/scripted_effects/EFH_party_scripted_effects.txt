@@ -13,6 +13,15 @@ EFH_party_remove_all_mandates_effect = {
 	clr_country_flag = EFH_party_continuity_incumbent
 	clr_country_flag = EFH_party_social_green_incumbent
 	clr_country_flag = EFH_party_sovereigntist_incumbent
+	if = {
+		limit = { has_country_flag = EFH_party_anmon_incumbent }
+		clr_country_flag = EFH_party_anmon_incumbent
+		remove_ideas = EFH_party_anmon_mandate
+		if = {
+			limit = { NOT = { has_country_flag = LD_rome_proclaimed } }
+			drop_cosmetic_tag = yes
+		}
+	}
 }
 
 EFH_party_init_effect = {
@@ -29,6 +38,13 @@ EFH_party_init_effect = {
 		add_ideas = EFH_party_continuity_mandate
 		set_country_flag = EFH_party_continuity_incumbent
 		country_event = { id = efh_party.40 days = 30 }
+		if = {
+			limit = {
+				is_ai = no
+				NOT = { has_global_flag = LD_start_2020 }
+			}
+			country_event = { id = efh_party.41 days = 75 }
+		}
 	}
 }
 
@@ -75,6 +91,7 @@ EFH_party_clamp_support_effect = {
 }
 
 EFH_party_astra_campaign_effect = {
+	custom_effect_tooltip = EFH_party_campaign_astra_tt
 	add_to_variable = { var = EFH_party_astra value = 4 }
 	add_to_variable = { var = EFH_party_volt value = -1 }
 	add_to_variable = { var = EFH_party_continuity value = -1 }
@@ -84,6 +101,7 @@ EFH_party_astra_campaign_effect = {
 }
 
 EFH_party_volt_campaign_effect = {
+	custom_effect_tooltip = EFH_party_campaign_volt_tt
 	add_to_variable = { var = EFH_party_volt value = 4 }
 	add_to_variable = { var = EFH_party_astra value = -1 }
 	add_to_variable = { var = EFH_party_continuity value = -1 }
@@ -93,6 +111,7 @@ EFH_party_volt_campaign_effect = {
 }
 
 EFH_party_ave_campaign_effect = {
+	custom_effect_tooltip = EFH_party_campaign_ave_tt
 	add_to_variable = { var = EFH_party_ave value = 4 }
 	add_to_variable = { var = EFH_party_astra value = -1 }
 	add_to_variable = { var = EFH_party_continuity value = -1 }
@@ -102,6 +121,7 @@ EFH_party_ave_campaign_effect = {
 }
 
 EFH_party_continuity_campaign_effect = {
+	custom_effect_tooltip = EFH_party_campaign_continuity_tt
 	add_to_variable = { var = EFH_party_continuity value = 4 }
 	add_to_variable = { var = EFH_party_astra value = -1 }
 	add_to_variable = { var = EFH_party_volt value = -1 }
@@ -111,6 +131,7 @@ EFH_party_continuity_campaign_effect = {
 }
 
 EFH_party_social_green_campaign_effect = {
+	custom_effect_tooltip = EFH_party_campaign_social_green_tt
 	add_to_variable = { var = EFH_party_social_green value = 4 }
 	add_to_variable = { var = EFH_party_astra value = -1 }
 	add_to_variable = { var = EFH_party_volt value = -1 }
@@ -120,6 +141,7 @@ EFH_party_social_green_campaign_effect = {
 }
 
 EFH_party_sovereigntist_campaign_effect = {
+	custom_effect_tooltip = EFH_party_campaign_sovereigntist_tt
 	add_to_variable = { var = EFH_party_sovereigntist value = 4 }
 	add_to_variable = { var = EFH_party_astra value = -1 }
 	add_to_variable = { var = EFH_party_volt value = -1 }
@@ -138,6 +160,7 @@ EFH_party_apply_astra_win_effect = {
 		ruling_party = democratic
 		elections_allowed = yes
 	}
+	set_party_name = { ideology = democratic long_name = EFH_party_name_astra_long name = EFH_party_name_astra }
 }
 
 EFH_party_apply_volt_win_effect = {
@@ -148,6 +171,7 @@ EFH_party_apply_volt_win_effect = {
 		ruling_party = democratic
 		elections_allowed = yes
 	}
+	set_party_name = { ideology = democratic long_name = EFH_party_name_volt_long name = EFH_party_name_volt }
 }
 
 EFH_party_apply_ave_win_effect = {
@@ -158,6 +182,7 @@ EFH_party_apply_ave_win_effect = {
 		ruling_party = democratic
 		elections_allowed = yes
 	}
+	set_party_name = { ideology = democratic long_name = EFH_party_name_ave_long name = EFH_party_name_ave }
 }
 
 EFH_party_apply_continuity_win_effect = {
@@ -168,6 +193,7 @@ EFH_party_apply_continuity_win_effect = {
 		ruling_party = democratic
 		elections_allowed = yes
 	}
+	set_party_name = { ideology = democratic long_name = EFH_democratic_party_long name = EFH_democratic_party }
 }
 
 EFH_party_apply_social_green_win_effect = {
@@ -178,6 +204,7 @@ EFH_party_apply_social_green_win_effect = {
 		ruling_party = democratic
 		elections_allowed = yes
 	}
+	set_party_name = { ideology = democratic long_name = EFH_party_name_social_green_long name = EFH_party_name_social_green }
 }
 
 EFH_party_apply_sovereigntist_win_effect = {
@@ -189,7 +216,24 @@ EFH_party_apply_sovereigntist_win_effect = {
 		ruling_party = democratic
 		elections_allowed = yes
 	}
+	set_party_name = { ideology = democratic long_name = EFH_party_name_sovereigntist_long name = EFH_party_name_sovereigntist }
 	EFH_party_check_separatist_thresholds_effect = yes
+}
+
+EFH_party_apply_anmon_win_effect = {
+	EFH_party_remove_all_mandates_effect = yes
+	add_ideas = EFH_party_anmon_mandate
+	set_country_flag = EFH_party_anmon_incumbent
+	set_variable = { EFH_anmon_stage = 3 }
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+	set_party_name = { ideology = democratic long_name = EFH_party_name_anmon_long name = EFH_party_name_anmon }
+	if = {
+		limit = { NOT = { has_country_flag = LD_rome_proclaimed } }
+		set_cosmetic_tag = EFH_ANMON
+	}
 }
 
 EFH_party_check_separatist_thresholds_effect = {

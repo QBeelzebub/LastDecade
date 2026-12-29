@@ -427,7 +427,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_emergency_powers = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_emergency_powers_eff }
 		add_to_variable = { srp_law_srp_emergency_powers_eff = srp_law_srp_emergency_powers_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_emergency_powers_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_emergency_powers_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 1 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_emergency_powers_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_emergency_powers_dm }
@@ -437,7 +437,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_mobilization_laws = yes }
 		set_temp_variable = { ow_eff_before = srp_law_mobilization_laws_eff }
 		add_to_variable = { srp_law_mobilization_laws_eff = srp_law_mobilization_laws_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_mobilization_laws_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_mobilization_laws_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 2 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_mobilization_laws_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_mobilization_laws_dm }
@@ -447,7 +447,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_suppression = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_suppression_eff }
 		add_to_variable = { srp_law_srp_suppression_eff = srp_law_srp_suppression_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_suppression_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_suppression_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 3 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_suppression_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_suppression_dm }
@@ -457,7 +457,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_economy = yes }
 		set_temp_variable = { ow_eff_before = srp_law_economy_eff }
 		add_to_variable = { srp_law_economy_eff = srp_law_economy_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_economy_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_economy_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 4 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_economy_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_economy_dm }
@@ -467,7 +467,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_trade_laws = yes }
 		set_temp_variable = { ow_eff_before = srp_law_trade_laws_eff }
 		add_to_variable = { srp_law_trade_laws_eff = srp_law_trade_laws_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_trade_laws_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_trade_laws_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 5 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_trade_laws_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_trade_laws_dm }
@@ -477,7 +477,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_fiscal_policy = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_fiscal_policy_eff }
 		add_to_variable = { srp_law_srp_fiscal_policy_eff = srp_law_srp_fiscal_policy_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_fiscal_policy_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_fiscal_policy_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 6 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_fiscal_policy_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_fiscal_policy_dm }
@@ -487,7 +487,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_machine_intelligence = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_machine_intelligence_eff }
 		add_to_variable = { srp_law_srp_machine_intelligence_eff = srp_law_srp_machine_intelligence_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_machine_intelligence_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_machine_intelligence_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 7 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_machine_intelligence_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_machine_intelligence_dm }
@@ -497,7 +497,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_press = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_press_eff }
 		add_to_variable = { srp_law_srp_press_eff = srp_law_srp_press_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_press_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_press_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 8 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_press_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_press_dm }
@@ -507,7 +507,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_movement = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_movement_eff }
 		add_to_variable = { srp_law_srp_movement_eff = srp_law_srp_movement_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_movement_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_movement_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 9 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_movement_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_movement_dm }
@@ -517,7 +517,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_draft_exemptions = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_draft_exemptions_eff }
 		add_to_variable = { srp_law_srp_draft_exemptions_eff = srp_law_srp_draft_exemptions_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_draft_exemptions_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_draft_exemptions_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 10 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_draft_exemptions_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_draft_exemptions_dm }
@@ -527,7 +527,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_training = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_training_eff }
 		add_to_variable = { srp_law_srp_training_eff = srp_law_srp_training_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_training_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_training_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 11 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_training_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_training_dm }
@@ -537,7 +537,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_rules_of_engagement = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_rules_of_engagement_eff }
 		add_to_variable = { srp_law_srp_rules_of_engagement_eff = srp_law_srp_rules_of_engagement_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_rules_of_engagement_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_rules_of_engagement_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 12 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_rules_of_engagement_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_rules_of_engagement_dm }
@@ -547,7 +547,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_rationing = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_rationing_eff }
 		add_to_variable = { srp_law_srp_rationing_eff = srp_law_srp_rationing_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_rationing_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_rationing_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 13 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_rationing_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_rationing_dm }
@@ -557,7 +557,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_labour = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_labour_eff }
 		add_to_variable = { srp_law_srp_labour_eff = srp_law_srp_labour_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_labour_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_labour_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 14 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_labour_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_labour_dm }
@@ -567,7 +567,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_medical = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_medical_eff }
 		add_to_variable = { srp_law_srp_medical_eff = srp_law_srp_medical_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_medical_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_medical_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 15 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_medical_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_medical_dm }
@@ -577,7 +577,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_displaced = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_displaced_eff }
 		add_to_variable = { srp_law_srp_displaced_eff = srp_law_srp_displaced_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_displaced_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_displaced_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 16 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_displaced_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_displaced_dm }
@@ -587,7 +587,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_civil_defence = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_civil_defence_eff }
 		add_to_variable = { srp_law_srp_civil_defence_eff = srp_law_srp_civil_defence_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_civil_defence_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_civil_defence_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 17 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_civil_defence_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_civil_defence_dm }
@@ -597,7 +597,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_lgbt_rights = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_lgbt_rights_eff }
 		add_to_variable = { srp_law_srp_lgbt_rights_eff = srp_law_srp_lgbt_rights_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_lgbt_rights_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_lgbt_rights_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 18 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_lgbt_rights_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_lgbt_rights_dm }
@@ -607,7 +607,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_women_service = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_women_service_eff }
 		add_to_variable = { srp_law_srp_women_service_eff = srp_law_srp_women_service_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_women_service_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_women_service_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 19 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_women_service_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_women_service_dm }
@@ -617,7 +617,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_education = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_education_eff }
 		add_to_variable = { srp_law_srp_education_eff = srp_law_srp_education_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_education_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_education_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 20 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_education_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_education_dm }
@@ -627,7 +627,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_penal = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_penal_eff }
 		add_to_variable = { srp_law_srp_penal_eff = srp_law_srp_penal_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_penal_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_penal_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 21 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_penal_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_penal_dm }
@@ -637,7 +637,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_relay_density = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_relay_density_eff }
 		add_to_variable = { srp_law_srp_relay_density_eff = srp_law_srp_relay_density_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_relay_density_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_relay_density_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 22 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_relay_density_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_relay_density_dm }
@@ -647,7 +647,7 @@ srp_laws_monthly = {
 		limit = { srp_law_has_srp_lineage_priority = yes }
 		set_temp_variable = { ow_eff_before = srp_law_srp_lineage_priority_eff }
 		add_to_variable = { srp_law_srp_lineage_priority_eff = srp_law_srp_lineage_priority_gain }
-		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_lineage_priority_eff > 99.9 } } set_temp_variable = { ow_law_completed_this_month = 1 } }
+		if = { limit = { check_variable = { ow_eff_before < 100 } check_variable = { srp_law_srp_lineage_priority_eff > 99.9 } } add_to_temp_variable = { ow_law_completed_this_month = 1 } set_variable = { ow_law_done = 23 } }
 		if = {
 			limit = { NOT = { has_dynamic_modifier = { modifier = srp_law_srp_lineage_priority_dm } } }
 			add_dynamic_modifier = { modifier = srp_law_srp_lineage_priority_dm }
@@ -720,13 +720,10 @@ srp_laws_monthly = {
 		}
 	}
 	if = {
-		limit = { is_ai = no NOT = { has_country_flag = ow_set_law_remind_off } check_variable = { ow_law_completed_this_month > 0 } }
+		limit = { is_ai = no NOT = { has_country_flag = ow_set_law_remind_off } OR = { has_country_flag = ow_set_all_news NOT = { has_country_flag = ow_law_done_told } } check_variable = { ow_law_completed_this_month > 0 } }
+		set_country_flag = ow_law_done_told
+		set_variable = { ow_laws_done_count = ow_law_completed_this_month }
 		country_event = { id = srp_ow_settings.1 }
-	}
-	if = {
-		limit = { is_ai = no NOT = { has_country_flag = ow_set_law_remind_off } NOT = { has_country_flag = ow_cab_remind_ha_sent } srp_cab_has_hab = yes date > 2018.2.1 check_variable = { srp_cab_hab_staff_count < 1 } }
-		set_country_flag = ow_cab_remind_ha_sent
-		country_event = { id = srp_ow_settings.2 }
 	}
 	if = { limit = { is_ai = yes srp_cab_has_hab = yes } srp_cab_hab_ai = yes }
 	if = { limit = { is_ai = yes has_political_power < 0 } set_political_power = 0 }
@@ -4055,6 +4052,14 @@ srp_cab_hab_calc = {
 		else_if = { limit = { check_variable = { srp_cab_hab_staff_3 = 0 } } set_variable = { srp_cab_hab_staff_3 = 5017 } }
 		else_if = { limit = { check_variable = { srp_cab_hab_staff_4 = 0 } } set_variable = { srp_cab_hab_staff_4 = 5017 } }
 	}
+	if = {
+		limit = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
+		add_to_variable = { srp_cab_hab_staff_count = 1 }
+		if = { limit = { check_variable = { srp_cab_hab_staff_1 = 0 } } set_variable = { srp_cab_hab_staff_1 = 5018 } }
+		else_if = { limit = { check_variable = { srp_cab_hab_staff_2 = 0 } } set_variable = { srp_cab_hab_staff_2 = 5018 } }
+		else_if = { limit = { check_variable = { srp_cab_hab_staff_3 = 0 } } set_variable = { srp_cab_hab_staff_3 = 5018 } }
+		else_if = { limit = { check_variable = { srp_cab_hab_staff_4 = 0 } } set_variable = { srp_cab_hab_staff_4 = 5018 } }
+	}
 }
 
 srp_cab_hire_EFH_ashley_woods_hab = {
@@ -4301,6 +4306,20 @@ srp_cab_unseated_EFH_matthias_kroger_hab = {
 	srp_laws_refresh = yes
 }
 
+srp_cab_hire_EFH_reinhard_voss_hab = {
+	add_political_power = -100
+	activate_advisor = EFH_reinhard_voss_hab
+	srp_cab_seated_EFH_reinhard_voss_hab = yes
+}
+srp_cab_seated_EFH_reinhard_voss_hab = {
+	set_country_flag = srp_cab_EFH_reinhard_voss_hab_seated
+	srp_laws_refresh = yes
+}
+srp_cab_unseated_EFH_reinhard_voss_hab = {
+	clr_country_flag = srp_cab_EFH_reinhard_voss_hab_seated
+	srp_laws_refresh = yes
+}
+
 srp_cab_hab_ai = {
 	if = {
 		limit = { has_political_power > -1 }
@@ -4341,6 +4360,7 @@ srp_cab_hab_ai = {
 					AND = { srp_cab_avail_EFH_agnieszka_zielinska_hab = yes NOT = { srp_cab_is_seated_EFH_agnieszka_zielinska_hab = yes } }
 					AND = { srp_cab_avail_EFH_petra_lindner_hab = yes NOT = { srp_cab_is_seated_EFH_petra_lindner_hab = yes } }
 					AND = { srp_cab_avail_EFH_matthias_kroger_hab = yes NOT = { srp_cab_is_seated_EFH_matthias_kroger_hab = yes } }
+					AND = { srp_cab_avail_EFH_reinhard_voss_hab = yes NOT = { srp_cab_is_seated_EFH_reinhard_voss_hab = yes } }
 				}
 				}
 				random_list = {
@@ -4423,6 +4443,11 @@ srp_cab_hab_ai = {
 						modifier = { factor = 0 NOT = { srp_cab_avail_EFH_matthias_kroger_hab = yes } }
 						modifier = { factor = 0 srp_cab_is_seated_EFH_matthias_kroger_hab = yes }
 						srp_cab_hire_EFH_matthias_kroger_hab = yes
+					}
+					8 = {
+						modifier = { factor = 0 NOT = { srp_cab_avail_EFH_reinhard_voss_hab = yes } }
+						modifier = { factor = 0 srp_cab_is_seated_EFH_reinhard_voss_hab = yes }
+						srp_cab_hire_EFH_reinhard_voss_hab = yes
 					}
 				}
 			}

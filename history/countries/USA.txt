@@ -115,7 +115,7 @@ oob = "USA_2020"
 set_naval_oob = "USA_2020_naval"
 set_politics = {
     ruling_party = democratic
-    last_election = "2020.11.1"
+    last_election = "2016.11.8"
     election_frequency = 48
     elections_allowed = yes
 }
@@ -185,7 +185,7 @@ create_equipment_variant = {
         fixed_auxiliary_weapon_slot_3 = bomb_locks
         fixed_auxiliary_weapon_slot_4 = IRMissile
         engine_type_slot = srp_afterburner
-        special_type_slot_1 = USA_lockheed_f35_lo_wing
+        special_type_slot_1 = srp_wing_conventional
         special_type_slot_2 = srp_aesa_radar
         special_type_slot_3 = srp_stealth_coating
     }
@@ -207,7 +207,7 @@ create_equipment_variant = {
     }
 }
 create_equipment_variant = {
-    name = "B-21 Raider"
+    name = "B-2 Spirit"
     type = srp_strategic_bomber_1_airframe
     parent_version = 0
     modules = {
@@ -317,4 +317,20 @@ create_equipment_variant = {
         mid_1_custom_slot = ship_anechoic_tile
         rear_1_custom_slot = ship_torpedo_sub_4
     }
+}
+
+create_import = {
+	resource = rubber
+	factories = 5
+	exporter = JAP
+}
+create_import = {
+	resource = aluminium
+	factories = 6
+	exporter = OCE
+}
+create_import = {
+	resource = chromium
+	factories = 3
+	exporter = OCE
 }

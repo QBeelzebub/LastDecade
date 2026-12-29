@@ -58,11 +58,11 @@ KNX_county = {
 			tag = KNX
 			FROM = {
 				is_owned_by = KNX
-				check_variable = {
+				custom_trigger_tooltip = { tooltip = LD_tt_infest_100 check_variable = {
 					var = iris_infestation_level
 					value = 99
 					compare = greater_than
-				}
+				} }
 				NOT = { has_dynamic_modifier = { modifier = knx_consumed_state } }
 				NOT = { has_dynamic_modifier = { modifier = irs_consumed_state } }
 			}
@@ -152,11 +152,11 @@ KNX_county = {
 			tag = KNX
 			FROM = {
 				is_owned_by = KNX
-				check_variable = {
+				custom_trigger_tooltip = { tooltip = LD_tt_infest_100 check_variable = {
 					var = iris_infestation_level
 					value = 99
 					compare = greater_than
-				}
+				} }
 				has_dynamic_modifier = { modifier = irs_consumed_state }
 				NOT = { has_dynamic_modifier = { modifier = knx_consumed_state } }
 			}

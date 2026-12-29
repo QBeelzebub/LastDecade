@@ -1,5 +1,16 @@
 
 division_template = {
+	name = "EF Garrison Battalion"
+	force_allow_recruiting = yes
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	priority = 0
+}
+
+division_template = {
 	name = "EF Infantry Brigade"
 	force_allow_recruiting = yes
 	regiments = {
@@ -65,17 +76,6 @@ division_template = {
 }
 
 division_template = {
-	name = "EF Garrison Battalion"
-	force_allow_recruiting = yes
-	regiments = {
-		infantry = { x = 0 y = 0 }
-		infantry = { x = 0 y = 1 }
-		infantry = { x = 0 y = 2 }
-	}
-	priority = 0
-}
-
-division_template = {
 	name = "EF Marine Battalion"
 	force_allow_recruiting = yes
 	regiments = {
@@ -98,7 +98,7 @@ division_template = {
 instant_effect = {
 	add_equipment_to_stockpile = {
 		type = convoy_1
-		amount = 6000
+		amount = 3000
 		producer = EFH
 	}
 	add_equipment_to_stockpile = {
@@ -114,6 +114,11 @@ instant_effect = {
 	add_equipment_to_stockpile = {
 		type = srp_ifv_equipment_1
 		amount = 4000
+		producer = EFH
+	}
+	add_equipment_to_stockpile = {
+		type = srp_wheeled_ifv_equipment_1
+		amount = 900
 		producer = EFH
 	}
 	add_equipment_to_stockpile = {
@@ -134,45 +139,103 @@ instant_effect = {
 
 	add_equipment_production = {
 		equipment = {
-			type = srp_truck_equipment_1
+			type = infantry_equipment0
 			creator = "EFH"
 		}
-		requested_factories = 1
+		requested_factories = 50
+		progress = 0.50
+		efficiency = 70
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "EFH"
+		}
+		requested_factories = 5
 		progress = 0.50
 		efficiency = 60
 	}
-
-
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_2
+			creator = "EFH"
+		}
+		requested_factories = 20
+		progress = 0.50
+		efficiency = 60
+	}
 	add_equipment_production = {
 		equipment = {
 			type = srp_mbt_chassis1
 			creator = "EFH"
 		}
-		requested_factories = 1
+		requested_factories = 30
 		progress = 0.50
 		efficiency = 50
 	}
-
 	add_equipment_production = {
 		equipment = {
-			type = srp_destroyer_hull_1
+			type = srp_ifv_equipment_1
 			creator = "EFH"
 		}
-		requested_factories = 1
-		progress = 0.30
+		requested_factories = 10
+		progress = 0.50
 		efficiency = 50
 	}
-
 	add_equipment_production = {
 		equipment = {
 			type = srp_fighter_gen4_airframe
 			creator = "EFH"
 		}
-		requested_factories = 2
+		requested_factories = 6
 		progress = 0.50
 		efficiency = 60
 	}
-	
+	add_equipment_production = {
+		equipment = {
+			type = srp_destroyer_hull_1
+			creator = "EFH"
+		}
+		requested_factories = 10
+		progress = 0.30
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = srp_truck_equipment_1
+			creator = "EFH"
+		}
+		requested_factories = 5
+		progress = 0.50
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = convoy_1
+			creator = "EFH"
+		}
+		requested_factories = 10
+		progress = 0.50
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = srp_submarine_hull_1
+			creator = "EFH"
+		}
+		requested_factories = 10
+		progress = 0.30
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = srp_carrier_hull_1
+			creator = "EFH"
+		}
+		requested_factories = 5
+		progress = 0.20
+		efficiency = 40
+	}
 	add_equipment_production = {
 		equipment = {
 			type = srp_strategic_bomber_1_airframe
@@ -181,36 +244,6 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.40
 		efficiency = 50
-	}
-
-	add_equipment_production = {
-		equipment = {
-			type = artillery_equipment_2
-			creator = "EFH"
-		}
-		requested_factories = 1
-		progress = 0.50
-		efficiency = 60
-	}
-
-	add_equipment_production = {
-		equipment = {
-			type = infantry_equipment0
-			creator = "EFH"
-		}
-		requested_factories = 2
-		progress = 0.50
-		efficiency = 70
-	}
-
-	add_equipment_production = {
-		equipment = {
-			type = support_equipment_1
-			creator = "EFH"
-		}
-		requested_factories = 1
-		progress = 0.50
-		efficiency = 60
 	}
 	add_equipment_to_stockpile = {
 		type = srp_fighter_gen4_airframe
@@ -221,24 +254,6 @@ instant_effect = {
 		type = srp_strategic_bomber_1_airframe
 		amount = 20
 		producer = EFH
-	}
-	add_equipment_production = {
-		equipment = {
-			type = srp_carrier_hull_1
-			creator = "EFH"
-		}
-		requested_factories = 1
-		progress = 0.20
-		efficiency = 40
-	}
-	add_equipment_production = {
-		equipment = {
-			type = srp_submarine_hull_1
-			creator = "EFH"
-		}
-		requested_factories = 1
-		progress = 0.30
-		efficiency = 50
 	}
 }
 

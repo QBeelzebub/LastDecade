@@ -62,8 +62,14 @@ SRP_situation = {
 			if = { limit = { is_debug = yes } log = "LDLOG|[GetDate]|EFH|beat|truce_offered_early" }
 			set_global_flag = LD_truce_offered_early
 			set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
-			USA = { country_event = { id = ldwar.21 days = 3 } }
-			custom_effect_tooltip = LD_truce_offered_tt
+			if = {
+				limit = { is_ai = no }
+				country_event = ldwar.20
+			}
+			else = {
+				USA = { country_event = { id = ldwar.21 days = 3 } }
+				custom_effect_tooltip = LD_truce_offered_tt
+			}
 		}
 
 		ai_will_do = {
@@ -103,5 +109,68 @@ SRP_situation = {
 				srp_ai_story_mode = yes
 			}
 		}
+	}
+
+	LD_truce_after_all_efh = {
+		icon = GFX_decision_srp_channel
+		priority = 90
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			has_country_flag = LD_war_first_running
+			has_war_with = USA
+			NOT = { has_global_flag = LD_first_atlantic_war_ended }
+		}
+
+		cost = 25
+		days_re_enable = 14
+
+		complete_effect = {
+			USA = { country_event = { id = ldwar.21 days = 3 } }
+			custom_effect_tooltip = LD_truce_after_all_tt
+		}
+
+		ai_will_do = { base = 100 }
+	}
+
+	LD_second_truce_efh = {
+		icon = GFX_decision_srp_channel
+		priority = 69
+
+		allowed = { original_tag = EFH }
+
+		visible = {
+			is_ai = no
+			has_war_with = USA
+			has_war_with = IRS
+			has_global_flag = LD_first_atlantic_war_ended
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LD_second_truce_ground_tt
+				any_state = {
+					is_core_of = EFH
+					is_controlled_by = IRS
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = LD_second_truce_cd_tt
+				NOT = { has_country_flag = LD_white_peace_cd }
+			}
+		}
+
+		cost = 100
+		fire_only_once = no
+
+		complete_effect = {
+			set_country_flag = { flag = LD_white_peace_cd value = 1 days = 120 }
+			USA = { country_event = { id = ldwar.26 days = 3 } }
+			custom_effect_tooltip = LD_truce_offered_tt
+			custom_effect_tooltip = LD_second_truce_price_tt
+		}
+
+		ai_will_do = { base = 0 }
 	}
 }

@@ -66,6 +66,13 @@ ideas = {
 			removal_cost = -1
 			available = {
 				srp_law_mobilization_laws_unlocked = yes
+				OR = {
+					srp_law_crisis = yes
+					AND = {
+						OR = { tag = EFH tag = USA }
+						check_variable = { EFH_USA_escalation > 64 }
+					}
+				}
 				has_war_support > 0.25
 			}
 			allowed = {
@@ -94,6 +101,10 @@ ideas = {
 			removal_cost = -1
 			available = {
 				srp_law_mobilization_laws_unlocked = yes
+				OR = {
+					has_war = yes
+					has_global_flag = parasites_emerged
+				}
 				has_war_support > 0.40
 			}
 			allowed = {
@@ -153,7 +164,23 @@ ideas = {
 			removal_cost = -1
 			available = {
 				srp_law_mobilization_laws_unlocked = yes
-				has_war_support > 0.60
+				OR = {
+					AND = {
+						is_ai = yes
+						has_war = yes
+						OR = {
+							any_enemy_country = { is_full_parasite = yes }
+							surrender_progress > 0.10
+						}
+						has_war_support > 0.60
+					}
+					AND = {
+						has_war = yes
+						surrender_progress > 0.10
+						OR = { has_idea = srp_universal_conscription has_idea = srp_desperate_enlistment }
+						has_war_support > 0.60
+					}
+				}
 			}
 			allowed = {
 				NOT = { is_full_parasite = yes }

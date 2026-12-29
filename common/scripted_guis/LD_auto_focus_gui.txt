@@ -1,0 +1,20 @@
+scripted_gui = {
+	ld_auto_focus_gui = {
+		context_type = national_focus_context
+		parent_window_name = "nationalfocusview"
+		window_name = "ld_auto_focus_window"
+		ai_enabled = { always = no }
+
+		visible = { has_country_flag = ow_set_auto_focus }
+
+		effects = {
+			ldaf_icon_click = {
+				if = {
+					limit = { has_country_flag = ow_set_auto_focus_all }
+					clr_country_flag = ow_set_auto_focus_all
+				}
+				else = { set_country_flag = ow_set_auto_focus_all }
+			}
+		}
+	}
+}

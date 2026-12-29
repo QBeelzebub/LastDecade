@@ -32,7 +32,7 @@ technologies = {
 		}
 	
 		path = {
-			leads_to_tech = srp_fighter_gen45
+			leads_to_tech = srp_helmet_sights
 			research_cost_coeff = 1
 		}
 
@@ -54,7 +54,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 0 y = 2 }
+			position = { x = 0 y = 6 }
 		}
 		enable_equipments = {
 			srp_fighter_gen45_airframe
@@ -90,7 +90,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 0 y = 4 }
+			position = { x = 0 y = 8 }
 		}
 		enable_equipment_modules = { srp_wing_tandem }
 
@@ -117,7 +117,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 0 y = 6 }
+			position = { x = 0 y = 10 }
 		}
 		enable_equipments = {
 			srp_fighter_gen5_airframe
@@ -141,7 +141,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_fighter_gen6
+			leads_to_tech = srp_self_checking_engines
 			research_cost_coeff = 1
 		}
 	}
@@ -153,7 +153,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 0 y = 10 }
+			position = { x = 0 y = 20 }
 		}
 
 		categories = { srp_air_tech srp_fighter_tech }
@@ -189,7 +189,7 @@ technologies = {
 		ground_attack_factor = 0.05
 
 		path = {
-			leads_to_tech = srp_cas_drone
+			leads_to_tech = srp_targeting_pods
 			research_cost_coeff = 1
 		}
 
@@ -205,7 +205,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 3 y = 4 }
+			position = { x = 3 y = 8 }
 		}
 
 		enable_equipment_modules = {
@@ -225,7 +225,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_cas_drone_2
+			leads_to_tech = srp_low_passes
 			research_cost_coeff = 1
 		}
 	}
@@ -237,7 +237,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 3 y = 8 }
+			position = { x = 3 y = 18 }
 		}
 
 		categories = { srp_air_tech srp_cas_tech }
@@ -282,7 +282,7 @@ technologies = {
 		air_range_factor = 0.05
 
 		path = {
-			leads_to_tech = srp_bomber_2
+			leads_to_tech = srp_long_missions
 			research_cost_coeff = 1
 		}
 
@@ -299,7 +299,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 6 y = 6 }
+			position = { x = 6 y = 10 }
 		}
 
 		categories = { srp_air_tech srp_bomber_tech }
@@ -307,6 +307,10 @@ technologies = {
 		air_strategic_bomber_bombing_factor = 0.08
 		strategic_bomb_visibility = -0.10
 
+		path = {
+			leads_to_tech = srp_damocles_crews
+			research_cost_coeff = 1
+		}
 		ai_will_do = {
 			base = 1
 		}
@@ -331,7 +335,7 @@ technologies = {
 		enable_equipments = { transport_plane_equipment_1 }
 
 		path = {
-			leads_to_tech = srp_transport_2
+			leads_to_tech = srp_aerial_refuelling
 			research_cost_coeff = 1
 		}
 
@@ -347,7 +351,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 9 y = 6 }
+			position = { x = 9 y = 10 }
 		}
 
 		categories = { srp_air_tech transport_planes_cat }
@@ -360,7 +364,7 @@ technologies = {
 		paradrop_organization_factor = 0.10
 
 		path = {
-			leads_to_tech = srp_transport_3
+			leads_to_tech = srp_unmanned_freighters
 			research_cost_coeff = 1
 		}
 
@@ -374,7 +378,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 9 y = 10 }
+			position = { x = 9 y = 20 }
 		}
 
 		categories = { srp_air_tech transport_planes_cat }
@@ -421,7 +425,7 @@ technologies = {
 		air_close_air_support_org_damage_factor = 0.05
 
 		path = {
-			leads_to_tech = srp_helicopter_2
+			leads_to_tech = srp_rotor_blades
 			research_cost_coeff = 1
 		}
 
@@ -437,7 +441,7 @@ technologies = {
 
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 12 y = 2 }
+			position = { x = 12 y = 6 }
 		}
 
 		enable_equipments = {
@@ -474,7 +478,7 @@ technologies = {
 		start_year = 2023
 		folder = {
 			name = bba_air_techs_folder
-			position = { x = 12 y = 6 }
+			position = { x = 12 y = 10 }
 		}
 
 		enable_equipments = {
@@ -491,6 +495,14 @@ technologies = {
 		air_range_factor = 0.10
 		air_maximum_speed_factor = 0.05
 
+		path = {
+			leads_to_tech = srp_helicopter_drones
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = srp_medevac_seats
+			research_cost_coeff = 1
+		}
 		ai_will_do = {
 			base = 2
 		}

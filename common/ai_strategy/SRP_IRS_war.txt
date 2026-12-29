@@ -67,6 +67,10 @@ IRS_area_suez_push = {
 				has_completed_focus = IRS_suez_crossing
 			}
 		}
+		NOT = {
+			453 = { is_controlled_by = IRS }
+			446 = { controller = { has_war_with = IRS } }
+		}
 	}
 	abort_when_not_enabled = yes
 
@@ -87,6 +91,30 @@ IRS_area_suez_push = {
 
 	ai_strategy = { type = strategic_air_importance id = 128 value = 30000 }
 	ai_strategy = { type = strategic_air_importance id = 232 value = 26000 }
+}
+
+IRS_area_suez_pocket = {
+	allowed = { original_tag = IRS }
+	enable = {
+		453 = { is_controlled_by = IRS }
+		446 = { controller = { has_war_with = IRS } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority  id = suez           value = 200 }
+	ai_strategy = { type = area_priority  id = middle_east    value = 480 }
+	ai_strategy = { type = area_priority  id = africa         value = 80  }
+
+	ai_strategy = { type = front_control
+		area = suez
+		ordertype = front
+		execution_type = careful
+		priority = 200
+		ratio = 0.3
+		execute_order = yes
+	}
+
+	ai_strategy = { type = strategic_air_importance id = 128 value = 30000 }
 }
 
 IRS_area_middle_east = {
@@ -119,6 +147,7 @@ IRS_area_middle_east_europe_holds = {
 		srp_ai_story_mode = yes
 		has_completed_focus = IRS_suez_crossing
 		NOT = { has_completed_focus = IRS_turn_east }
+		EFH = { is_ai = yes }
 	}
 	abort_when_not_enabled = yes
 
@@ -178,11 +207,34 @@ IRS_area_china = {
 	ai_strategy = { type = force_concentration_target_weight tag = CHN  value = 60   }
 }
 
+IRS_front_russia = {
+	allowed = { original_tag = IRS }
+	enable = {
+		any_enemy_country = { original_tag = RSF has_capitulated = no }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_unit_request
+		country_trigger = { original_tag = RSF }
+		value = 150
+	}
+	ai_strategy = {
+		type = front_control
+		country_trigger = { original_tag = RSF }
+		priority = 200
+		ordertype = front
+		execution_type = rush_weak
+		execute_order = yes
+	}
+}
+
 IRS_area_china_europe_holds = {
 	allowed = { original_tag = IRS }
 	enable = {
 		srp_ai_story_mode = yes
 		has_completed_focus = IRS_turn_east
+		EFH = { is_ai = yes }
 	}
 	abort_when_not_enabled = yes
 
@@ -237,6 +289,35 @@ IRS_area_central_america = {
 	ai_strategy = { type = naval_dominance        id   = 52   value = 90 }
 	ai_strategy = { type = naval_dominance        id   = 170  value = 90 }
 	ai_strategy = { type = naval_dominance        id   = 106  value = 80 }
+}
+
+IRS_america_too = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_war_with = USA
+		USA = { is_ai = yes }
+		EFH = { is_ai = no }
+		306 = { is_controlled_by = IRS }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority          id   = north_america               value = 300  }
+	ai_strategy = { type = area_priority          id   = irs_gulf_coast_landing      value = 400  }
+	ai_strategy = { type = area_priority          id   = irs_caribbean_landing       value = 300  }
+	ai_strategy = { type = area_priority          id   = irs_central_america_landing value = 200  }
+	ai_strategy = { type = area_priority          id   = europe                      value = -160 }
+	ai_strategy = { type = front_unit_request     area = north_america               value = 150  }
+	ai_strategy = { type = invasion_unit_request  area = irs_gulf_coast_landing      value = 40   }
+	ai_strategy = { type = invasion_unit_request  area = irs_central_america_landing value = 30   }
+	ai_strategy = { type = invade                 id   = USA                         value = 200  }
+	ai_strategy = {
+		type = put_unit_buffers
+		ratio = 0.15
+		states = { 306 307 }
+		area = irs_gulf_coast_landing
+		subtract_invasions_from_need = yes
+		subtract_fronts_from_need = yes
+	}
 }
 
 IRS_round_panama = {
@@ -355,6 +436,7 @@ IRS_sac_before_europe = {
 		SAC = { has_capitulated = no }
 		SAC = { num_of_controlled_states > 5 }
 		NOT = { date > 2023.1.1 }
+		EFH = { is_ai = yes }
 	}
 	abort_when_not_enabled = yes
 
@@ -363,6 +445,20 @@ IRS_sac_before_europe = {
 	ai_strategy = { type = front_unit_request                tag = EFH     value = -100 }
 	ai_strategy = { type = force_concentration_target_weight tag = SAC     value = 50   }
 	ai_strategy = { type = force_concentration_target_weight tag = EFH     value = -40  }
+}
+
+IRS_sac_beside_a_players_europe = {
+	allowed = { original_tag = IRS }
+	enable = {
+		has_war_with = SAC
+		SAC = { has_capitulated = no }
+		SAC = { num_of_controlled_states > 5 }
+		EFH = { is_ai = no }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = front_unit_request                tag = SAC     value = 100  }
+	ai_strategy = { type = force_concentration_target_weight tag = SAC     value = 40   }
 }
 
 IRS_madagascar_landing_drive = {

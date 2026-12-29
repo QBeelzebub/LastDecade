@@ -10,7 +10,7 @@ EFH_balance_of_power_category = {
 
 		available = {
 			original_tag = EFH
-			has_country_flag = EFH_hyperbiology_founded
+			hidden_trigger = { has_country_flag = EFH_hyperbiology_founded }
 		}
 
 		cost = 25
@@ -23,7 +23,7 @@ EFH_balance_of_power_category = {
 
 		complete_effect = {
 			mio:EFH_ha_hyperbiology_mio = {
-				add_mio_funds = 6000
+				add_mio_funds = 20000
 			}
 		}
 
@@ -50,7 +50,7 @@ EFH_balance_of_power_category = {
 
 		available = {
 			original_tag = EFH
-			has_country_flag = EFH_hyperbiology_expanded
+			hidden_trigger = { has_country_flag = EFH_hyperbiology_expanded }
 		}
 
 		cost = 40
@@ -63,7 +63,7 @@ EFH_balance_of_power_category = {
 
 		complete_effect = {
 			mio:EFH_ha_hyperbiology_mio = {
-				add_mio_funds = 12000
+				add_mio_funds = 40000
 			}
 		}
 

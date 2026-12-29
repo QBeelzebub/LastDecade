@@ -1,4 +1,4 @@
-SRP_situation = {
+SRP_ground_containment = {
 	uproot_beckon_cluster = {
 		icon = GFX_decision_srp_uproot
 
@@ -47,7 +47,20 @@ SRP_situation = {
 			}
 		}
 
-		cost = 75
+		custom_cost_trigger = {
+			OR = {
+				AND = {
+					is_ai = yes
+					has_political_power > 74
+				}
+				AND = {
+					is_ai = no
+					NOT = { has_equipment = { infantry_equipment < 500 } }
+					has_manpower > 1999
+				}
+			}
+		}
+		custom_cost_text = srp_cost_ie_500_mp_2000
 		days_remove = 3
 
 		ai_will_do = {
@@ -62,8 +75,17 @@ SRP_situation = {
 			}
 		}
 
-		modifier = {
-			political_power_gain = -0.10
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = { is_ai = yes }
+					add_political_power = -75
+				}
+				else = {
+					add_equipment_to_stockpile = { type = infantry_equipment amount = -500 }
+					add_manpower = -2000
+				}
+			}
 		}
 
 		remove_effect = {
@@ -76,9 +98,15 @@ SRP_situation = {
 			if = {
 				limit = { has_country_flag = SRP_uproot_crews }
 				custom_effect_tooltip = SRP_uproot_crews_tt
-				add_political_power = 30
 				army_experience = 3
 				hidden_effect = {
+					if = {
+						limit = { is_ai = yes }
+						add_political_power = 30
+					}
+					else = {
+						add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
+					}
 					FROM = {
 						add_to_variable = { var = iris_infestation_level value = -15 }
 						clamp_variable = { var = iris_infestation_level min = 0 max = 100 }
@@ -104,6 +132,7 @@ SRP_situation = {
 			highlight_states_trigger = {
 				is_controlled_by = ROOT
 				check_variable = { iris_infestation_level > 49 }
+				LD_sweep_worth_a_row = yes
 			}
 		}
 
@@ -115,6 +144,7 @@ SRP_situation = {
 			}
 			any_controlled_state = {
 				check_variable = { iris_infestation_level > 49 }
+				LD_sweep_worth_a_row = yes
 			}
 		}
 
@@ -122,6 +152,7 @@ SRP_situation = {
 			FROM = {
 				is_controlled_by = ROOT
 				check_variable = { iris_infestation_level > 49 }
+				LD_sweep_worth_a_row = yes
 			}
 		}
 
@@ -130,7 +161,7 @@ SRP_situation = {
 		}
 
 		available = {
-			NOT = { has_country_flag = srp_containment_sweep_cd }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = srp_containment_sweep_cd } }
 			FROM = { is_controlled_by = ROOT }
 		}
 

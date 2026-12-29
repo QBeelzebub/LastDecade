@@ -1060,6 +1060,7 @@ operation_coup_government = {
 	is_staged_coup = yes
 
 	visible = {
+		always = no
 		network_strength = {
 			target = FROM
 			value > 35
@@ -1076,6 +1077,7 @@ operation_coup_government = {
 		targets = { FROM }
 	}
 	allowed = {
+		always = no
 		NOT = {
 			has_game_rule = {
 				rule = allow_coups

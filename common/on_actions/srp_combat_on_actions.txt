@@ -42,7 +42,7 @@ on_actions = {
 				FROM.FROM = { save_event_target_as = srp_combat_lost_state }
 				FROM = {
 					set_country_flag = srp_combat_25_fired
-					set_country_flag = { flag = srp_combat_report_cd value = 1 days = 25 }
+					set_country_flag = { flag = srp_combat_report_cd value = 1 days = 60 }
 					log = "SRPCOMBAT srp_combat.25 for [This.GetTag], [GetDateText]"
 					country_event = { id = srp_combat.25 }
 				}

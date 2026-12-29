@@ -3,6 +3,7 @@ add_namespace = srp_moon
 
 news_event = {
 	id = srp_moon.1
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.1" }
 	title = srp_moon.1.t
 	desc = srp_moon.1.d
 	picture = GFX_news_event_ow_launch_pad
@@ -16,6 +17,7 @@ news_event = {
 
 country_event = {
 	id = srp_moon.2
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.2" }
 	title = srp_moon.2.t
 	desc = srp_moon.2.d
 	picture = GFX_report_event_ow_space
@@ -30,6 +32,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.4
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.4" }
 	title = srp_moon.4.t
 	desc = srp_moon.4.d
 	picture = GFX_report_event_ow_company
@@ -37,7 +40,7 @@ country_event = {
 
 	option = {
 		name = srp_moon.4.a
-		add_stability = -0.02
+		add_political_power = -15
 		add_to_variable = { var = SRP_moon_base_procurement_heat value = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -45,6 +48,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.5
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.5" }
 	title = srp_moon.5.t
 	desc = srp_moon.5.d
 	picture = GFX_report_event_ow_space
@@ -61,6 +65,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.6
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.6" }
 	title = srp_moon.6.t
 	desc = srp_moon.6.d
 	picture = GFX_report_event_ow_launch_pad
@@ -75,6 +80,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.7
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.7" }
 	title = srp_moon.7.t
 	desc = srp_moon.7.d
 	picture = GFX_report_event_ow_spy
@@ -89,6 +95,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.8
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.8" }
 	title = srp_moon.8.t
 	desc = srp_moon.8.d
 	picture = GFX_report_event_journalists_speech
@@ -96,7 +103,6 @@ country_event = {
 
 	option = {
 		name = srp_moon.8.a
-		add_stability = -0.03
 		add_political_power = -35
 		add_timed_idea = {
 			idea = SRP_moon_base_procurement_scandal
@@ -110,6 +116,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.9
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.9" }
 	title = srp_moon.9.t
 	desc = srp_moon.9.d
 	picture = GFX_report_event_ow_space
@@ -124,6 +131,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.10
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.10" }
 	title = srp_moon.10.t
 	desc = srp_moon.10.d
 	picture = GFX_report_event_ow_space
@@ -147,6 +155,7 @@ country_event = {
 
 country_event = {
 	id = srp_moon.11
+	immediate = { log = "EVT|[THIS.GetTag]|srp_moon.11" }
 	title = srp_moon.11.t
 	desc = srp_moon.11.d
 	picture = GFX_report_event_ow_space
@@ -154,7 +163,7 @@ country_event = {
 
 	option = {
 		name = srp_moon.11.a
-		add_stability = -0.02
+		add_political_power = -25
 		ai_chance = { base = 10 }
 	}
 }

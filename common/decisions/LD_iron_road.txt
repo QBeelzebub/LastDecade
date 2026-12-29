@@ -1,0 +1,95 @@
+
+LD_iron_road = {
+
+	LDI_clear_the_line = {
+		icon = GFX_decision_srp_armour
+
+		allowed = { original_tag = EFH }
+
+		activation = { always = no }
+		is_good = yes
+		selectable_mission = no
+		days_mission_timeout = 150
+
+		highlight_states = {
+			highlight_state_targets = { state = 653 state = 571 state = 570 state = 568 state = 566 state = 564 state = 563 state = 561 state = 409 state = 408 }
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = LDI_line_open_tt
+				check_variable = { LDI_rail_lost < 3 }
+			}
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = LDI_trains_leave_tt
+			hidden_effect = { LDI_depart = yes }
+		}
+
+		timeout_effect = {
+			custom_effect_tooltip = LDI_trains_leave_tt
+			hidden_effect = { LDI_depart = yes }
+		}
+	}
+}
+
+LD_hiroshima = {
+
+	LDH_strike_after_all = {
+		icon = GFX_decision_srp_weakpoint
+
+		allowed = { original_tag = EFH }
+
+		cost = 0
+		fire_only_once = no
+
+		highlight_states = {
+			highlight_state_targets = { state = 529 }
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = ldhiro.1.a_tt
+			hidden_effect = {
+				if = {
+					limit = { OR = { 529 = { controller = { NOT = { tag = EFH } is_in_faction_with = EFH } } 529 = { controller = { NOT = { tag = EFH } NOT = { is_full_parasite = yes } NOT = { has_war_with = EFH } NOT = { is_in_faction_with = EFH } } } } }
+					529 = { controller = { country_event = { id = ldhiro.4 days = 1 } } }
+				}
+				if = {
+					limit = { NOT = { 529 = { LD_hive_controls = yes } } }
+					529 = { add_manpower = -120000 }
+				}
+				LDH_strike = yes
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = { add = 500 check_variable = { global.LDH_growth > 9 } }
+		}
+	}
+
+	LDH_feed_it = {
+		icon = GFX_decision_srp_h_biomass
+
+		allowed = { original_tag = IRS }
+
+		available = { has_equipment = { rupter_equipment > 1499 } }
+
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 35
+
+		highlight_states = {
+			highlight_state_targets = { state = 529 }
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = LDH_feed_it_tt
+			add_equipment_to_stockpile = { type = rupter_equipment amount = -1500 }
+			hidden_effect = { add_to_variable = { global.LDH_growth = 2 } }
+		}
+
+		ai_will_do = { base = 50 }
+	}
+}

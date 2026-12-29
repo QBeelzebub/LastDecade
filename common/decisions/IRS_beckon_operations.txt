@@ -38,7 +38,7 @@ irs_beckon_operations = {
 		}
 
 		available = {
-			check_variable = { global.srp_crisis_enabled > 0 }
+			hidden_trigger = { check_variable = { global.srp_crisis_enabled > 0 } }
 			any_controlled_state = {
 				beckon_cluster > 0
 			}

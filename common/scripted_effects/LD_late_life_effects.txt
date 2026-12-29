@@ -1,0 +1,109 @@
+LD_late_life_tick_effect = {
+	if = {
+		limit = {
+			is_ai = no
+			has_global_flag = parasites_emerged
+			NOT = { is_full_parasite = yes }
+			NOT = { original_tag = KNX }
+			has_capitulated = no
+			NOT = { has_country_flag = LD_life_event_cd }
+		}
+		if = {
+			limit = {
+				date > 2022.6.1
+				has_war_with = IRS
+				NOT = { has_country_flag = ldlate_private_fired }
+			}
+			set_country_flag = ldlate_private_fired
+			set_country_flag = { flag = LD_life_event_cd value = 1 days = 75 }
+			country_event = { id = ldlate.6 days = 5 }
+		}
+		else_if = {
+			limit = {
+				date > 2022.9.1
+				any_owned_state = { is_controlled_by = ROOT check_variable = { iris_infestation_level > 25 } }
+				NOT = { has_country_flag = ldlate_permit_fired }
+			}
+			set_country_flag = ldlate_permit_fired
+			set_country_flag = { flag = LD_life_event_cd value = 1 days = 75 }
+			random_owned_controlled_state = {
+				limit = { check_variable = { iris_infestation_level > 25 } }
+				save_event_target_as = LDL_state
+			}
+			country_event = { id = ldlate.1 days = 5 }
+		}
+		else_if = {
+			limit = {
+				date > 2023.1.1
+				check_variable = { global.LD_hive_states > 100 }
+				NOT = { has_country_flag = ldlate_twins_fired }
+			}
+			set_country_flag = ldlate_twins_fired
+			set_country_flag = { flag = LD_life_event_cd value = 1 days = 75 }
+			country_event = { id = ldlate.2 days = 5 }
+		}
+		else_if = {
+			limit = {
+				date > 2023.1.1
+				LDL_no_coffee = yes
+				NOT = { has_country_flag = ldlate_coffee_fired }
+			}
+			set_country_flag = ldlate_coffee_fired
+			set_country_flag = { flag = LD_life_event_cd value = 1 days = 75 }
+			country_event = { id = ldlate.3 days = 5 }
+		}
+		else_if = {
+			limit = {
+				date > 2023.3.1
+				any_owned_state = { is_coastal = yes }
+				has_war_with = IRS
+				NOT = { has_country_flag = ldlate_cruise_fired }
+			}
+			set_country_flag = ldlate_cruise_fired
+			set_country_flag = { flag = LD_life_event_cd value = 1 days = 75 }
+			country_event = { id = ldlate.4 days = 5 }
+		}
+		else_if = {
+			limit = {
+				date > 2023.1.1
+				any_state = { is_core_of = ROOT LD_hive_controls = yes }
+				NOT = { has_country_flag = ldlate_club_fired }
+			}
+			set_country_flag = ldlate_club_fired
+			set_country_flag = { flag = LD_life_event_cd value = 1 days = 75 }
+			random_state = {
+				limit = { is_core_of = ROOT LD_hive_controls = yes }
+				save_event_target_as = LDL_state
+			}
+			country_event = { id = ldlate.5 days = 5 }
+		}
+		else_if = {
+			limit = {
+				date > 2023.6.1
+				OR = {
+					any_controlled_state = { check_variable = { iris_infestation_level > 0 } }
+					any_neighbor_country = { is_full_parasite = yes }
+				}
+				NOT = { has_country_flag = ldlate_tours_fired }
+			}
+			set_country_flag = ldlate_tours_fired
+			set_country_flag = { flag = LD_life_event_cd value = 1 days = 75 }
+			country_event = { id = ldlate.7 days = 5 }
+		}
+	}
+}
+
+LD_story_so_far_effect = {
+	if = {
+		limit = {
+			is_ai = no
+			NOT = { has_country_flag = LD_story_so_far_said }
+			OR = {
+				has_global_flag = LDI_story_done
+				date > 2026.7.1
+			}
+		}
+		set_country_flag = LD_story_so_far_said
+		country_event = { id = ldlate.100 days = 25 }
+	}
+}

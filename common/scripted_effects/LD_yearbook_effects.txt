@@ -66,7 +66,7 @@ LDY_close_year = {
 	for_each_scope_loop = {
 		array = global.LDY_run_lost
 		if = {
-			limit = { controller = { is_full_parasite = yes } }
+			limit = { LD_hive_controls = yes }
 			add_to_array = { array = global.LDY_lost value = THIS }
 		}
 		else = {

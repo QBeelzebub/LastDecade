@@ -155,6 +155,7 @@ OCE_events_monthly = {
 			date > 2022.1.31
 			has_global_flag = parasites_emerged
 			NOT = { has_country_flag = OCE_growth_found }
+			controls_state = 520
 		}
 		set_country_flag = OCE_growth_found
 		country_event = { id = oce.6 days = 5 }

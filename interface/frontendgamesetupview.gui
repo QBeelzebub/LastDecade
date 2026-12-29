@@ -156,10 +156,10 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name = "country_name"
-			position = { x = 8 y = 241 }
-			font = "hoi_20b"
+			position = { x = 2 y = 243 }
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 131
+			maxWidth = 143
 			maxHeight = 20
 			fixedsize = yes
 			format = center
@@ -1562,6 +1562,11 @@ guiTypes = {
 			quadTextureSprite ="GFX_srp_tile_box"
 		}
 
+		background = {
+			name = "on_indicator"
+			quadTextureSprite = "GFX_LD_invisible"
+			position = { x = 0 y = 0 }
+		}
 
 		iconType = {
 			name = "custom_difficulty_icon"

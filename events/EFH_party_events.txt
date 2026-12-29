@@ -18,6 +18,11 @@ country_event = {
 			clr_country_flag = EFH_federal_election_in_progress
 			EFH_party_clamp_support_effect = yes
 			if = {
+				limit = { check_variable = { EFH_anmon_stage > 4 } }
+				EFH_party_apply_anmon_win_effect = yes
+				country_event = { id = ldking.2 days = 1 }
+			}
+			else_if = {
 				limit = {
 					check_variable = { var = EFH_party_astra value = EFH_party_volt compare = greater_than_or_equals }
 					check_variable = { var = EFH_party_astra value = EFH_party_ave compare = greater_than_or_equals }
@@ -77,6 +82,7 @@ country_event = {
 
 news_event = {
 	id = efh_party.2
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.2" }
 	major = yes
 	title = efh_party.2.t
 	desc = efh_party.2.d
@@ -87,6 +93,7 @@ news_event = {
 
 news_event = {
 	id = efh_party.3
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.3" }
 	major = yes
 	title = efh_party.3.t
 	desc = efh_party.3.d
@@ -97,6 +104,7 @@ news_event = {
 
 news_event = {
 	id = efh_party.4
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.4" }
 	major = yes
 	title = efh_party.4.t
 	desc = efh_party.4.d
@@ -107,6 +115,7 @@ news_event = {
 
 news_event = {
 	id = efh_party.5
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.5" }
 	major = yes
 	title = efh_party.5.t
 	desc = efh_party.5.d
@@ -117,6 +126,7 @@ news_event = {
 
 news_event = {
 	id = efh_party.6
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.6" }
 	major = yes
 	title = efh_party.6.t
 	desc = efh_party.6.d
@@ -127,6 +137,7 @@ news_event = {
 
 news_event = {
 	id = efh_party.7
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.7" }
 	major = yes
 	title = efh_party.7.t
 	desc = efh_party.7.d
@@ -138,6 +149,7 @@ news_event = {
 
 news_event = {
 	id = efh_party.20
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.20" }
 	title = efh_party.20.t
 	desc = efh_party.20.d
 	picture = GFX_news_event_ow_water_cannon
@@ -147,15 +159,35 @@ news_event = {
 
 news_event = {
 	id = efh_party.21
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.21" }
 	title = efh_party.21.t
 	desc = efh_party.21.d
 	picture = GFX_news_event_ow_water_cannon
 	is_triggered_only = yes
-	option = { name = efh_party.21.a }
+	option = {
+		name = efh_party.21.a
+		ai_chance = { base = 1 }
+	}
+	option = {
+		name = efh_party.21.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = efh_party.21.b_tt
+		hidden_effect = {
+			random_list = {
+				60 = { add_to_variable = { var = EFH_separatist_pressure value = -30 } }
+				40 = {
+					add_to_variable = { var = EFH_separatist_pressure value = 10 }
+					add_stability = -0.05
+				}
+			}
+			EFH_party_check_separatist_thresholds_effect = yes
+		}
+	}
 }
 
 news_event = {
 	id = efh_party.22
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.22" }
 	title = efh_party.22.t
 	desc = efh_party.22.d
 	picture = GFX_news_event_generic_parliament
@@ -165,6 +197,7 @@ news_event = {
 
 news_event = {
 	id = efh_party.23
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.23" }
 	title = efh_party.23.t
 	desc = efh_party.23.d
 	picture = GFX_news_event_generic_parliament
@@ -179,6 +212,9 @@ country_event = {
 	picture = GFX_report_event_ow_federation
 	is_triggered_only = yes
 
+	immediate = {
+		log = "EVT|[THIS.GetTag]|efh_party.30" LD_important_event = yes }
+
 	option = {
 		name = efh_party.30.a
 		hidden_effect = {
@@ -186,7 +222,8 @@ country_event = {
 			SRP_super_event = yes
 		}
 		ai_chance = { base = 20 }
-		EFH_release_old_nations_effect = yes
+		custom_effect_tooltip = efh_party.30.a_tt
+		hidden_effect = { EFH_release_old_nations_effect = yes }
 		set_country_flag = EFH_old_nations_released
 		add_stability = -0.10
 		add_political_power = -150
@@ -195,10 +232,11 @@ country_event = {
 	option = {
 		name = efh_party.30.b
 		ai_chance = { base = 80 }
-		EFH_release_old_nations_effect = yes
+		custom_effect_tooltip = efh_party.30.b_tt
+		hidden_effect = { EFH_release_old_nations_effect = yes }
 		set_country_flag = EFH_old_nations_released
 		set_country_flag = EFH_old_nations_suppressed
-		country_event = { id = efh_party.31 days = 1 }
+		hidden_effect = { country_event = { id = efh_party.31 days = 1 } }
 		add_stability = -0.15
 		add_war_support = 0.10
 	}
@@ -250,5 +288,38 @@ country_event = {
 		EFH_party_clamp_support_effect = yes
 		EFH_party_check_separatist_thresholds_effect = yes
 		country_event = { id = efh_party.40 days = 30 }
+	}
+}
+
+country_event = {
+	id = efh_party.41
+	immediate = { log = "EVT|[THIS.GetTag]|efh_party.41" }
+	title = efh_party.41.t
+	desc = efh_party.41.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		original_tag = EFH
+		has_country_flag = EFH_party_system_initialized
+		NOT = { has_country_flag = EFH_old_nations_released }
+	}
+
+	option = {
+		name = efh_party.41.a
+		EFH_party_volt_campaign_effect = yes
+	}
+	option = {
+		name = efh_party.41.b
+		EFH_party_astra_campaign_effect = yes
+	}
+	option = {
+		name = efh_party.41.c
+		EFH_party_ave_campaign_effect = yes
+	}
+	option = {
+		name = efh_party.41.f
+		add_political_power = 25
 	}
 }

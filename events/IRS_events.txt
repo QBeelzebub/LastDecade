@@ -3,6 +3,7 @@ add_namespace = irs
 
 country_event = {
 	id = irs.1
+	immediate = { log = "EVT|[THIS.GetTag]|irs.1" }
 	title = irs.1.t
 	desc = irs.1.d
 	picture = GFX_report_event_ow_war
@@ -17,6 +18,7 @@ country_event = {
 
 country_event = {
 	id = irs.2
+	immediate = { log = "EVT|[THIS.GetTag]|irs.2" }
 	title = irs.2.t
 	desc = irs.2.d
 	picture = GFX_report_event_ow_hive_sea

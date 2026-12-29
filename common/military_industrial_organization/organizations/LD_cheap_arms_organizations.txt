@@ -1,0 +1,292 @@
+
+EFH_garden_gates_mio = {
+	icon = GFX_idea_srp_logo_EFH_garden_gates_mio
+
+	allowed = { original_tag = EFH }
+
+	equipment_type = { infantry_equipment }
+	research_categories = { infantry_weapons }
+
+	initial_trait = {
+		name = LD_gates_initial
+		equipment_bonus = {
+			soft_attack = -0.25
+			defense = -0.25
+			breakthrough = -0.25
+			reliability = -0.20
+		}
+		production_bonus = {
+			production_cost_factor = -0.40
+		}
+	}
+
+	trait = {
+		token = LD_gates_root
+		name = LD_gates_root
+		icon = GFX_srp_trait_crate
+
+		position = { x = 2 y = 0 }
+
+		production_bonus = {
+			production_cost_factor = -0.04
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_gates_t2a
+		name = LD_gates_t2a
+		icon = GFX_srp_trait_gears
+
+		position = { x = -1 y = 1 }
+		relative_position_id = LD_gates_root
+		all_parents = { LD_gates_root }
+
+		production_bonus = {
+			production_cost_factor = -0.06
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_gates_t2b
+		name = LD_gates_t2b
+		icon = GFX_srp_trait_factory
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_gates_root
+		all_parents = { LD_gates_root }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.12
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_gates_t3
+		name = LD_gates_t3
+		icon = GFX_srp_trait_orders
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_gates_t2a
+		any_parent = { LD_gates_t2a LD_gates_t2b }
+		special_trait_background = yes
+
+		production_bonus = {
+			production_cost_factor = -0.08
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_gates_t4
+		name = LD_gates_t4
+		icon = GFX_srp_trait_swap
+
+		position = { x = 0 y = 1 }
+		relative_position_id = LD_gates_t3
+		all_parents = { LD_gates_t3 }
+		special_trait_background = yes
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.1
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_gates_t5a
+		name = LD_gates_t5a
+		icon = GFX_srp_trait_arms
+
+		position = { x = -1 y = 1 }
+		relative_position_id = LD_gates_t4
+		all_parents = { LD_gates_t4 }
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			reliability = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_gates_t5b
+		name = LD_gates_t5b
+		icon = GFX_srp_trait_company
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_gates_t4
+		all_parents = { LD_gates_t4 }
+
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_gates_t6
+		name = LD_gates_t6
+		icon = GFX_srp_trait_armsworks
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_gates_t5a
+		all_parents = { LD_gates_t5a LD_gates_t5b }
+		special_trait_background = yes
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.1
+			production_cost_factor = -0.04
+		}
+		ai_will_do = { base = 2 }
+	}
+}
+
+USA_shopping_carts_mio = {
+	icon = GFX_idea_srp_logo_USA_shopping_carts_mio
+
+	allowed = { original_tag = USA }
+
+	equipment_type = { infantry_equipment }
+	research_categories = { infantry_weapons }
+
+	initial_trait = {
+		name = LD_carts_initial
+		equipment_bonus = {
+			soft_attack = -0.25
+			defense = -0.25
+			breakthrough = -0.25
+			reliability = -0.20
+		}
+		production_bonus = {
+			production_cost_factor = -0.40
+		}
+	}
+
+	trait = {
+		token = LD_carts_root
+		name = LD_carts_root
+		icon = GFX_srp_trait_crate
+
+		position = { x = 2 y = 0 }
+
+		production_bonus = {
+			production_cost_factor = -0.04
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_carts_t2a
+		name = LD_carts_t2a
+		icon = GFX_srp_trait_gears
+
+		position = { x = -1 y = 1 }
+		relative_position_id = LD_carts_root
+		all_parents = { LD_carts_root }
+
+		production_bonus = {
+			production_cost_factor = -0.06
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_carts_t2b
+		name = LD_carts_t2b
+		icon = GFX_srp_trait_factory
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_carts_root
+		all_parents = { LD_carts_root }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.12
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_carts_t3
+		name = LD_carts_t3
+		icon = GFX_srp_trait_orders
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_carts_t2a
+		any_parent = { LD_carts_t2a LD_carts_t2b }
+		special_trait_background = yes
+
+		production_bonus = {
+			production_cost_factor = -0.08
+			production_efficiency_cap_factor = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_carts_t4
+		name = LD_carts_t4
+		icon = GFX_srp_trait_swap
+
+		position = { x = 0 y = 1 }
+		relative_position_id = LD_carts_t3
+		all_parents = { LD_carts_t3 }
+		special_trait_background = yes
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.1
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_carts_t5a
+		name = LD_carts_t5a
+		icon = GFX_srp_trait_arms
+
+		position = { x = -1 y = 1 }
+		relative_position_id = LD_carts_t4
+		all_parents = { LD_carts_t4 }
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			reliability = 0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_carts_t5b
+		name = LD_carts_t5b
+		icon = GFX_srp_trait_company
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_carts_t4
+		all_parents = { LD_carts_t4 }
+
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+		ai_will_do = { base = 2 }
+	}
+
+	trait = {
+		token = LD_carts_t6
+		name = LD_carts_t6
+		icon = GFX_srp_trait_armsworks
+
+		position = { x = 1 y = 1 }
+		relative_position_id = LD_carts_t5a
+		all_parents = { LD_carts_t5a LD_carts_t5b }
+		special_trait_background = yes
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.1
+			production_cost_factor = -0.04
+		}
+		ai_will_do = { base = 2 }
+	}
+}

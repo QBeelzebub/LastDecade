@@ -8,6 +8,18 @@ on_actions = {
 						AND = { ROOT = { tag = USA } FROM = { tag = EFH } }
 						AND = { ROOT = { tag = EFH } FROM = { tag = USA } }
 					}
+					NOT = { has_global_flag = LD_first_atlantic_war_ended }
+					NOT = { has_global_flag = LD_second_atlantic_war_open }
+					USA = { NOT = { has_idea = LD_first_war_mobilisation } }
+				}
+				USA = { add_ideas = LD_first_war_mobilisation }
+			}
+			if = {
+				limit = {
+					OR = {
+						AND = { ROOT = { tag = USA } FROM = { tag = EFH } }
+						AND = { ROOT = { tag = EFH } FROM = { tag = USA } }
+					}
 					has_global_flag = LD_first_atlantic_war_ended
 					NOT = { has_global_flag = LD_second_atlantic_war_open }
 				}
@@ -30,6 +42,14 @@ on_actions = {
 
 	on_monthly_EFH = {
 		effect = {
+			if = {
+				limit = {
+					NOT = { has_war_with = USA }
+					OR = { has_idea = EFH_nuclear_war_blowback has_idea = EFH_nuclear_war_rally has_idea = LD_war_before_the_ground has_country_flag = LD_war_first_running }
+				}
+				LD_war_first_end = yes
+				LD_atlantic_war_spirits_end = yes
+			}
 
 			if = {
 				limit = {
@@ -69,6 +89,23 @@ on_actions = {
 				}
 				set_global_flag = LD_summit_dated
 				news_event = { id = efh.26 days = 1 }
+			}
+
+			if = {
+				limit = {
+					date > 2020.3.31
+					has_global_flag = parasites_emerged
+					NOT = { has_country_flag = LD_six_weeks }
+					check_variable = { EFH_USA_escalation > 79 }
+					LD_second_summit_movable = yes
+					NOT = { has_active_mission = LD_second_summit_clock }
+					OR = {
+						is_ai = no
+						USA = { is_ai = no }
+					}
+				}
+				set_global_flag = LD_summit_by_tension
+				LD_move_second_summit_forward = yes
 			}
 
 			if = {
@@ -132,7 +169,12 @@ on_actions = {
 				limit = {
 					country_exists = KNX
 					country_exists = USA
-					KNX = { has_country_flag = KNX_first_accord_signed }
+					KNX = {
+						OR = {
+							has_country_flag = KNX_first_accord_signed
+							has_country_flag = KNX_vagrant_contact_accepted_by_efh
+						}
+					}
 					USA = { has_war_with = KNX }
 					NOT = { has_war_with = USA }
 					NOT = { has_country_flag = LD_knox_intervention_offered }
@@ -147,7 +189,15 @@ on_actions = {
 					country_exists = CHN
 					country_exists = USA
 					has_country_flag = EFH_china_leaning_efh
-					check_variable = { EFH_summit_holds > 0 }
+					NOT = { LD_second_summit_counting = yes }
+					OR = {
+						check_variable = { EFH_summit_holds > 0 }
+						AND = {
+							check_variable = { EFH_USA_escalation > 49 }
+							has_global_flag = parasites_emerged
+							date > 2022.6.1
+						}
+					}
 					NOT = { has_war_with = USA }
 					NOT = { has_war_with = CHN }
 					CHN = {

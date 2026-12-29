@@ -1,0 +1,17 @@
+LD_war_first = {
+	enable = { has_war_with = USA }
+	remove_trigger = { NOT = { has_war_with = USA } }
+	icon = "GFX_idea_srp_armour"
+	stability_factor = LD_wf_stability
+	war_support_factor = LD_wf_support
+	industrial_capacity_factory = LD_wf_output
+	army_attack_factor = LD_wf_attack
+	supply_consumption_factor = LD_wf_supply
+}
+
+LD_war_first_iris = {
+	enable = { EFH = { has_war_with = USA } }
+	remove_trigger = { NOT = { EFH = { has_war_with = USA } } }
+	icon = "GFX_idea_srp_armour"
+	army_attack_factor = LD_wf_iris
+}

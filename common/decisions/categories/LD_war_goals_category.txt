@@ -1,0 +1,14 @@
+LD_war_goals = {
+	icon = GFX_decision_category_srp_warplan
+	priority = 290
+	visible_when_empty = yes
+
+	allowed = { OR = { original_tag = EFH original_tag = USA } }
+
+	visible = {
+		OR = {
+			AND = { original_tag = EFH has_war_with = USA }
+			AND = { original_tag = USA has_war_with = EFH }
+		}
+	}
+}

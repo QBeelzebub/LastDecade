@@ -45,7 +45,7 @@ LDA_china_tick = {
 			NOT = { has_country_flag = LDA_5_fired }
 			date > 2021.6.1
 			date < 2024.1.1
-			335 = { controller = { is_full_parasite = yes } }
+			335 = { LD_hive_controls = yes }
 			OR = {
 				has_war_with = IRS
 				has_war_with = TET
@@ -58,6 +58,7 @@ LDA_china_tick = {
 	if = {
 		limit = {
 			NOT = { has_country_flag = LDA_7_fired }
+			controls_state = 592
 			date > 2022.1.31
 			date < 2024.1.1
 		}
@@ -146,7 +147,7 @@ LDA_india_tick = {
 			NOT = { has_country_flag = LDA_24_fired }
 			date > 2021.6.1
 			date < 2024.1.1
-			335 = { controller = { is_full_parasite = yes } }
+			335 = { LD_hive_controls = yes }
 		}
 		set_country_flag = LDA_24_fired
 		log = "LDASIA|ldasia.24|[This.GetTag]|[GetDateText]"
@@ -155,6 +156,7 @@ LDA_india_tick = {
 	if = {
 		limit = {
 			NOT = { has_country_flag = LDA_25_fired }
+			controls_state = 439
 			date > 2023.5.31
 			date < 2023.8.1
 		}
@@ -169,7 +171,7 @@ LDA_count_lost_ground = {
 	every_state = {
 		limit = {
 			is_core_of = CHN
-			controller = { is_full_parasite = yes }
+			LD_hive_controls = yes
 		}
 		CHN = { add_to_variable = { LDA_lost_ground = 1 } }
 	}

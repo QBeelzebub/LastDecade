@@ -3,6 +3,7 @@ add_namespace = ldarr
 
 country_event = {
 	id = ldarr.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.1" }
 	title = ldarr.1.t
 	desc = {
 		trigger = {
@@ -33,7 +34,6 @@ country_event = {
 		name = ldarr.1.b
 		ai_chance = { base = 20 }
 		add_manpower = 100000
-		add_stability = -0.03
 		custom_effect_tooltip = LD_life_panic_up_15_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = 15 }
@@ -67,7 +67,7 @@ country_event = {
 	option = {
 		name = ldarr.1.e
 		ai_chance = { base = 15 }
-		add_stability = -0.04
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 		custom_effect_tooltip = LD_life_panic_down_20_tt
 		hidden_effect = {
 			add_to_variable = { var = public_panic value = -20 }
@@ -91,6 +91,7 @@ country_event = {
 
 country_event = {
 	id = ldarr.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.2" }
 	title = ldarr.2.t
 	desc = {
 		trigger = {
@@ -202,7 +203,6 @@ country_event = {
 			has_country_flag = LDA_arr_anchor
 		}
 		ai_chance = { base = 40 }
-		add_stability = -0.04
 		add_political_power = -25
 		hidden_effect = { country_event = { id = ldarr.3 days = 90 } }
 	}
@@ -213,7 +213,6 @@ country_event = {
 			has_country_flag = LDA_arr_turned
 		}
 		ai_chance = { base = 50 }
-		add_stability = 0.02
 		add_political_power = -100
 		add_manpower = 40000
 	}
@@ -232,6 +231,7 @@ country_event = {
 
 country_event = {
 	id = ldarr.3
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.3" }
 	title = ldarr.3.t
 	desc = {
 		trigger = {
@@ -252,7 +252,6 @@ country_event = {
 		name = ldarr.3.a
 		ai_chance = { base = 40 }
 		add_political_power = -75
-		add_stability = -0.02
 		EFH_bop_low_ef_effect = yes
 		set_country_flag = LDA_borders_open
 		hidden_effect = { country_event = { id = ldarr.4 days = 180 } }
@@ -277,7 +276,7 @@ country_event = {
 		name = ldarr.3.c
 		ai_chance = { base = 30 }
 		add_political_power = -125
-		add_stability = 0.02
+		add_timed_idea = { idea = LD_small_workshop days = 365 }
 		set_country_flag = LDA_borders_open
 		hidden_effect = { country_event = { id = ldarr.4 days = 180 } }
 	}
@@ -285,6 +284,7 @@ country_event = {
 
 country_event = {
 	id = ldarr.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.4" }
 	title = ldarr.4.t
 	desc = {
 		trigger = {
@@ -305,7 +305,7 @@ country_event = {
 		name = ldarr.4.a
 		ai_chance = { base = 45 }
 		add_political_power = -50
-		add_stability = 0.04
+		add_manpower = 50000
 		hidden_effect = { EFH_party_social_green_campaign_effect = yes }
 		custom_effect_tooltip = LDA_party_social_green_tt
 	}
@@ -320,12 +320,13 @@ country_event = {
 		name = ldarr.4.c
 		ai_chance = { base = 25 }
 		add_manpower = 150000
-		add_stability = -0.02
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 	}
 }
 
 country_event = {
 	id = ldarr.5
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.5" }
 	title = ldarr.5.t
 	desc = {
 		trigger = {
@@ -382,6 +383,7 @@ country_event = {
 
 country_event = {
 	id = ldarr.11
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.11" }
 	title = ldarr.11.t
 	desc = {
 		trigger = {
@@ -436,6 +438,7 @@ country_event = {
 
 country_event = {
 	id = ldarr.21
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.21" }
 	title = ldarr.21.t
 	desc = {
 		trigger = {
@@ -485,7 +488,7 @@ country_event = {
 		name = ldarr.21.c
 		ai_chance = { base = 20 }
 		add_political_power = 40
-		add_stability = 0.02
+		add_war_support = -0.02
 		CHN = {
 			add_opinion_modifier = {
 				target = ROOT
@@ -497,6 +500,7 @@ country_event = {
 
 country_event = {
 	id = ldarr.22
+	immediate = { log = "EVT|[THIS.GetTag]|ldarr.22" }
 	title = ldarr.22.t
 	desc = ldarr.22.d
 	picture = GFX_report_event_ow_new_york
@@ -506,14 +510,14 @@ country_event = {
 		name = ldarr.22.a
 		ai_chance = { base = 45 }
 		add_political_power = 50
-		add_stability = 0.02
+		AFR = { add_opinion_modifier = { target = ROOT modifier = LDA_no_places } }
 	}
 
 	option = {
 		name = ldarr.22.b
 		ai_chance = { base = 25 }
 		add_manpower = 100000
-		add_stability = -0.03
+		add_timed_idea = { idea = LD_small_letters days = 180 }
 		AFR = {
 			add_opinion_modifier = {
 				target = ROOT

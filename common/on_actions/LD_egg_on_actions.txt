@@ -1,4 +1,10 @@
 on_actions = {
+	on_nuke_drop = {
+		effect = {
+			if = { limit = { FROM = { state = 703 } } LDE_wrong_planet = yes }
+		}
+	}
+
 
 	on_monthly = {
 		effect = {

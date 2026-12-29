@@ -163,7 +163,7 @@ create_navy_leader = {
 
 set_politics = {
     ruling_party = democratic
-    last_election = "2019.5.1"
+    last_election = "2015.5.1"
     election_frequency = 48
     elections_allowed = yes
 }
@@ -239,7 +239,7 @@ create_equipment_variant = {
         fixed_auxiliary_weapon_slot_3 = bomb_locks
         fixed_auxiliary_weapon_slot_4 = IRMissile
         engine_type_slot = srp_afterburner
-        special_type_slot_1 = EFH_ha_wing_canard_delta
+        special_type_slot_1 = srp_wing_canard_delta
         special_type_slot_2 = srp_aesa_radar
         special_type_slot_3 = srp_ew_suite
     }
@@ -270,13 +270,13 @@ create_equipment_variant = {
         fixed_auxiliary_weapon_slot_3 = IRMissile
         fixed_auxiliary_weapon_slot_4 = IRMissile
         engine_type_slot = srp_afterburner
-        special_type_slot_1 = EFH_ha_wing_canard_delta
+        special_type_slot_1 = srp_wing_canard_delta
         special_type_slot_2 = srp_aesa_radar
         special_type_slot_3 = srp_stealth_coating
     }
 }
 create_equipment_variant = {
-    name = "EB-26 \"Atom\""
+    name = "EB-18 \"Atom\""
     type = srp_strategic_bomber_1_airframe
     parent_version = 0
     modules = {
@@ -365,3 +365,17 @@ create_equipment_variant = {
         rear_1_custom_slot = ship_torpedo_sub_4
     }
 }
+
+create_import = {
+	resource = rubber
+	factories = 10
+	exporter = CHN
+}
+
+recruit_character = EFH_angela_merkel
+recruit_character = EFH_donald_tusk
+recruit_character = EFH_petr_pavel
+recruit_character = EFH_ursula_von_der_leyen
+recruit_character = EFH_jean_claude_juncker
+recruit_character = EFH_damian_boeselager
+recruit_character = EFH_nigel_farage

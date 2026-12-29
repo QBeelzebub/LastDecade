@@ -1,4 +1,8 @@
 opinion_modifiers = {
+	EFH_congo_lifeline_opinion = {
+		value = 20
+		decay = 1
+	}
 
 	LD_parasite_isolation = {
 		value = -200
@@ -124,5 +128,52 @@ opinion_modifiers = {
 	srp_efh_chn_press_welcomed = {
 		value = 30
 		decay = 1
+	}
+
+	LD_trade_china_europe = {
+		trade = yes
+		value = 100
+	}
+	LD_trade_pacific = {
+		trade = yes
+		value = 80
+	}
+
+	LD_fehlinger_maps = {
+		value = -60
+	}
+
+	LD_atlantic_trade_entente = {
+		trade = yes
+		value = 0
+	}
+	LD_atlantic_trade_detente = {
+		trade = yes
+		value = -35
+	}
+	LD_atlantic_trade_standoff = {
+		trade = yes
+		value = -70
+	}
+	LD_atlantic_trade_rivalry = {
+		trade = yes
+		value = -100
+	}
+	LD_atlantic_trade_coldwar = {
+		trade = yes
+		value = -140
+	}
+	LD_atlantic_trade_brink = {
+		trade = yes
+		value = -200
+	}
+
+	LD_trade_russia_europe = {
+		trade = yes
+		value = -60
+	}
+	LD_trade_japan_europe = {
+		trade = yes
+		value = -50
 	}
 }

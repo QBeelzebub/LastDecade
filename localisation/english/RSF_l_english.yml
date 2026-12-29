@@ -38,7 +38,7 @@
  RSF_desperate_measures_desc: "Conscription, requisition, scorched earth. The list is short and none of it comes cheap."
 
  RSF_peoples_council: "The People's Council Forms"
- RSF_peoples_council_desc: "The workers' councils in the Ural cities have voted to formalise. They are armed, organised, and no longer asking permission from Moscow. The People's Council of Sweramoa convenes for the first time."
+ RSF_peoples_council_desc: "The workers' councils in the Ural cities have voted to formalise. They are armed, organised, and no longer asking permission from Moscow."
 
  RSF_federal_suppression: "Federal Suppression"
  RSF_federal_suppression_desc: "Crush the councils before they spread. Reassert federal authority at gunpoint if necessary."
@@ -57,40 +57,44 @@
 
 
  rsf.1.t: "The State Cannot Hold"
- rsf.1.d: "The line has been crossed. The federal government no longer controls the eastern oblasts. The councils are armed and organised. The military is fracturing along ideological lines.\n\nRussia is ending. What rises from this depends on who chooses to lead the transition."
+ rsf.1.d: "The government has lost the east. The councils there have weapons and their own officers, and half of the army is ready to join them.\n\nThis is the end of the old Russia. Who gets to decide what comes next?"
  rsf.1.a: "Let the councils form. Sweramoa will rise."
  rsf.1.a_tt: "The transformation to Sweramoa will begin in 14 days."
  rsf.1.b: "We die fighting the old way."
  rsf.1.b_tt: "Russia resists the transition. The outcome is the same, just slower and worse."
 
  rsf.2.t: "Sweramoa"
- rsf.2.d: "The Council of Twelve has declared the formation of Sweramoa. The Ural cities are its heartland. Its military is every soldier who chose to stay. Its ideology is whatever survives the next year.\n\nThe old Russia is gone. Nothing has been decided about what replaces it except the name."
+ rsf.2.d: "The Council of Twelve has declared a new country, Sweramoa. Every soldier who stayed is now in its army.\n\nIt has a name. The rest will have to wait."
  rsf.2.a: "We build something new."
 
  rsf.3.t: "The Billionaires' Table"
- rsf.3.d: "Arsenyev, Klenov, and Vassiliev are the three most powerful men in Russia who are not formally part of the government. They sit across the table with polite smiles and quiet threats.\n\nArsenyev wants exclusive contracts on the Siberian pipeline network. Klenov wants his son removed from a criminal investigation. Vassiliev wants a seat on the national security council.\n\nThey have not asked what Russia wants from them. They do not think they need to."
+ rsf.3.d: "Arsenyev, Klenov and Vassiliev have come to see us. Nobody elected them, and they own half of the country.\n\nArsenyev wants the pipelines in Siberia. Klenov wants the police to forget about his son. Vassiliev wants a seat on the security council.\n\nThey didn't ask what we want."
  rsf.3.a: "Nationalise their assets. Remove their leverage."
  rsf.3.a_tt: "The nationalisation path becomes available. The oligarchs become enemies. Expect instability."
  rsf.3.b: "Accept their terms. Buy their cooperation."
  rsf.3.b_tt: "The compact path becomes available. The oligarchs become temporary allies. Expect a price later."
 
  rsf.4.t: "The European Silence"
- rsf.4.d: "The European Federation's sanctions have now frozen roughly 40 billion euros in Russian state assets. The diplomatic channel has been reduced to a single cultural attache in Warsaw who relays messages no one responds to.\n\nOur foreign minister believes there is still a back channel available, with a quiet economic proposal that might reduce the pressure. Alternatively, we could treat the silence as the opening move in a longer conflict."
+ rsf.4.d: "The Europeans have frozen about 40 billion euros of our money. The last diplomat who still picks up the phone is a cultural attaché in Warsaw.\n\nOur foreign minister wants to try a quiet offer. Or we stop asking."
  rsf.4.a: "Propose an economic ceasefire through the back channel."
  rsf.4.a_tt: "Russia opens a quiet trade arrangement with the European Federation. Limited but real."
  rsf.4.b: "Economic war is the only language they understand."
 
  rsf.5.t: "The Chinese Offer"
- rsf.5.d: "The Chinese ambassador has made a formal approach through private channels. China is prepared to offer infrastructure investment and consumer goods contracts in exchange for long-term energy concessions and raw material supply agreements.\n\nThe terms favour China significantly. But they are real terms, from a counterparty that is still willing to talk."
+ rsf.5.d: "The Chinese ambassador came to see us in private. China would build roads and sell us everything we can't make anymore. They want our oil, gas and metals for a very long time.\n\nIt's a bad deal. It's also the only one we've been offered."
  rsf.5.a: "Accept the arrangement. We need the trade."
  rsf.5.b: "Their terms make us a resource colony. We decline."
 
  rsf.6.t: "The Front Report"
- rsf.6.d: "General Voronov's dispatch arrives at 0300. The 45th and 7th Combined Arms Armies are combat ineffective. The parasite incursions have bypassed two defensive lines and are operating in the rear. Novosibirsk has been partially evacuated.\n\nVoronov requests permission to implement scorched earth protocols in the Ob basin. He does not wait for a response before beginning."
+ rsf.6.d: "General Voronov reports that the 45th and the 7th Army can't fight anymore. The parasites went around two of our lines and are behind them now, and Novosibirsk is being evacuated.\n\nHe asks if he may burn everything along the Ob. The report says he has already started."
  rsf.6.a: "Note the report. Continue operations."
+ rsf.6.b: "Let him burn it."
+ rsf.6.b_tt: "Between Yekaterinburg and Krasnoyarsk we lose §R3§! levels of infrastructure, and for a year enemies there move §G40%§! slower and lose more to attrition."
+ LD_burned_ground: "Burned Ground"
+ LD_burned_ground_desc: "The fields, the fuel and the bridges were burned before anyone could use them."
 
  rsf.7.t: "Voices in the Factories"
- rsf.7.d: "The Kazan Workers' Assembly has voted to form a defence committee. Within 72 hours, similar committees have formed in Perm, Chelyabinsk, and Ufa. They are organising their own supply chains and recruiting their own security forces.\n\nThey have sent a delegation to Moscow. Their message is respectful but clear: the councils will defend the Urals whether or not the federal government supports them. They are asking for cooperation."
+ rsf.7.d: "The workers in Kazan have formed a defence committee. Three days later there's one in Perm, one in Chelyabinsk and one in Ufa. They have their own guards and their own supplies.\n\nThey say they'll defend the Urals with us or without us, and they'd like it to be with us."
  rsf.7.a: "Suppress the committees. Arrest the organisers."
  rsf.7.b: "Engage with them. Send a government representative."
  rsf.7.b_tt: "When Sweramoa forms, it will have a stronger foundation."
@@ -201,14 +205,14 @@
 
 
  swr.1.t: "A Question of Survival"
- swr.1.d: "The Council of Twelve has convened an emergency session on military research. The parasite advance into the former Russian heartland shows no sign of slowing, and our weapons programmes cannot keep pace with the threat.\n\nThe European Federation possesses RTG research and other anti-parasite technology that we do not. The question is how we pursue it, and what price we are willing to pay."
+ swr.1.d: "The Council of Twelve met tonight about our weapons. The parasites keep coming through what used to be Russia, and we can't build anything that stops them.\n\nThe Europeans can. They have RTG weapons and we don't. How do we get them?"
  swr.1.a: "Sweramoa builds its own weapons. We trust no one."
  swr.1.b: "Request Federation assistance through formal channels."
  swr.1.c: "Make the Federation understand what refusing us costs them."
  swr.1.c_tt: "Sweramoa has threatened the Federation with its nuclear reserve. The Federation will respond shortly."
 
  swr.2.t: "Sweramoa's Nuclear Ultimatum"
- swr.2.d: "A secured diplomatic communique from Sweramoa has been decoded by European Intelligence. Its contents are direct: the Council of Twelve has formally demanded access to our RTG weapons research, citing Sweramoa's inherited nuclear stockpile as leverage.\n\nWe cannot dismiss this. The stockpile is real, it is armed, and the council has demonstrated it is willing to use it as a bargaining instrument.\n\nThe demand is credible."
+ swr.2.d: "Sweramoa wants our RTG weapons, and they've reminded us that they still have Russia's nuclear missiles.\n\nThe missiles are real, and they work."
  swr.2.a: "Provide them the research. Desperation makes them predictable."
  swr.2.a_tt: "Sweramoa receives access to Federation anti-parasite research. The Federation absorbs a small stability cost from the political fallout of complying under threat."
  swr.2.b: "We will not be coerced. Reject the ultimatum."

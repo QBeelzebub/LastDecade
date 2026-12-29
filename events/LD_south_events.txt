@@ -1,0 +1,97 @@
+
+add_namespace = ldsouth
+
+country_event = {
+	id = ldsouth.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldsouth.1" }
+	title = ldsouth.1.t
+	desc = ldsouth.1.d
+	picture = GFX_report_event_ow_america
+	is_triggered_only = yes
+
+	option = {
+		name = ldsouth.1.a
+		custom_effect_tooltip = ldsouth.1.a_tt
+		set_country_flag = LDS_tehuantepec
+		hidden_effect = {
+			country_event = { id = ldsouth.3 days = 90 }
+			LDS_tell_the_hive = yes
+		}
+		ai_chance = { base = 60 }
+	}
+
+	option = {
+		name = ldsouth.1.b
+		custom_effect_tooltip = ldsouth.1.b_tt
+		add_timed_idea = { idea = LD_rio_grande_line days = 730 }
+		set_country_flag = LDS_rio_grande
+		hidden_effect = {
+			country_event = { id = ldsouth.3 days = 150 }
+			LDS_tell_the_hive = yes
+		}
+		ai_chance = { base = 40 }
+	}
+}
+
+country_event = {
+	id = ldsouth.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldsouth.2" }
+	title = ldsouth.2.t
+	desc = ldsouth.2.d
+	picture = GFX_report_event_ow_evacuation
+	is_triggered_only = yes
+
+	option = {
+		name = ldsouth.2.a
+		add_timed_idea = { idea = LD_county_militias days = 730 }
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = ldsouth.2.b
+		custom_effect_tooltip = ldsouth.2.b_tt
+		hidden_effect = { LDS_blow_the_bridges = yes }
+		ai_chance = { base = 30 }
+	}
+}
+
+country_event = {
+	id = ldsouth.3
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		log = "LDSOUTH|line_done|[GetDateText]"
+		if = {
+			limit = { has_country_flag = LDS_tehuantepec controls_state = 476 }
+			476 = {
+				add_building_construction = { type = bunker level = 6 province = 2021 instant_build = yes }
+				add_building_construction = { type = bunker level = 6 province = 8236 instant_build = yes }
+			}
+		}
+		if = {
+			limit = { has_country_flag = LDS_rio_grande }
+			LDS_build_rio_grande = yes
+		}
+	}
+}
+
+country_event = {
+	id = ldsouth.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldsouth.4" }
+	title = ldsouth.4.t
+	desc = { text = ldsouth.4.d.narrow trigger = { USA = { has_country_flag = LDS_tehuantepec } } }
+	desc = { text = ldsouth.4.d.river trigger = { USA = { NOT = { has_country_flag = LDS_tehuantepec } } } }
+	picture = GFX_report_event_ow_hive_dispatcher
+	is_triggered_only = yes
+
+	option = {
+		name = ldsouth.4.a
+		add_timed_idea = { idea = LD_south_around_it days = 365 }
+	}
+
+	option = {
+		name = ldsouth.4.b
+		add_timed_idea = { idea = LD_south_through_it days = 365 }
+	}
+}

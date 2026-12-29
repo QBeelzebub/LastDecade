@@ -1,0 +1,359 @@
+
+on_actions = {
+
+	on_monthly_EFH = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.2.1
+						NOT = { has_country_flag = LD_quiet_1 }
+					}
+					set_country_flag = LD_quiet_1
+					country_event = { id = ldquiet.1 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.5.1
+						NOT = { has_country_flag = LD_quiet_2 }
+					}
+					set_country_flag = LD_quiet_2
+					country_event = { id = ldquiet.2 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.9.15
+						NOT = { has_country_flag = LD_quiet_3 }
+					}
+					set_country_flag = LD_quiet_3
+					country_event = { id = ldquiet.3 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.12.1
+						NOT = { has_country_flag = LD_quiet_4 }
+					}
+					set_country_flag = LD_quiet_4
+					country_event = { id = ldquiet.4 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.3.15
+						NOT = { has_country_flag = LD_quiet_5 }
+					}
+					set_country_flag = LD_quiet_5
+					country_event = { id = ldquiet.5 days = 9 }
+				}
+			}
+			if = {
+				limit = {
+					is_ai = no
+					date > 2020.12.31
+					has_capitulated = no
+				}
+				if = {
+					limit = {
+						date > 2021.5.1
+						NOT = { has_country_flag = LD_quiet_6 }
+					}
+					set_country_flag = LD_quiet_6
+					country_event = { id = ldquiet.6 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2023.2.1
+						NOT = { has_country_flag = LD_quiet_7 }
+					}
+					set_country_flag = LD_quiet_7
+					country_event = { id = ldquiet.7 days = 9 }
+				}
+			}
+		}
+	}
+
+	on_monthly_USA = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.3.1
+						NOT = { has_country_flag = LD_quiet_11 }
+					}
+					set_country_flag = LD_quiet_11
+					country_event = { id = ldquiet.11 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.7.1
+						NOT = { has_country_flag = LD_quiet_12 }
+					}
+					set_country_flag = LD_quiet_12
+					country_event = { id = ldquiet.12 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.11.1
+						NOT = { has_country_flag = LD_quiet_13 }
+					}
+					set_country_flag = LD_quiet_13
+					country_event = { id = ldquiet.13 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.2.1
+						NOT = { has_country_flag = LD_quiet_14 }
+					}
+					set_country_flag = LD_quiet_14
+					country_event = { id = ldquiet.14 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.6.1
+						NOT = { has_country_flag = LD_quiet_15 }
+					}
+					set_country_flag = LD_quiet_15
+					country_event = { id = ldquiet.15 days = 9 }
+				}
+			}
+		}
+	}
+
+	on_monthly_JAP = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.3.1
+						NOT = { has_country_flag = LD_quiet_21 }
+					}
+					set_country_flag = LD_quiet_21
+					country_event = { id = ldquiet.21 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.7.1
+						NOT = { has_country_flag = LD_quiet_22 }
+					}
+					set_country_flag = LD_quiet_22
+					country_event = { id = ldquiet.22 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.11.1
+						NOT = { has_country_flag = LD_quiet_23 }
+					}
+					set_country_flag = LD_quiet_23
+					country_event = { id = ldquiet.23 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.2.1
+						NOT = { has_country_flag = LD_quiet_24 }
+					}
+					set_country_flag = LD_quiet_24
+					country_event = { id = ldquiet.24 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.6.1
+						NOT = { has_country_flag = LD_quiet_25 }
+					}
+					set_country_flag = LD_quiet_25
+					country_event = { id = ldquiet.25 days = 9 }
+				}
+			}
+		}
+	}
+
+	on_monthly_CHN = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.4.1
+						NOT = { has_country_flag = LD_quiet_31 }
+					}
+					set_country_flag = LD_quiet_31
+					country_event = { id = ldquiet.31 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2018.8.1
+						NOT = { has_country_flag = LD_quiet_32 }
+					}
+					set_country_flag = LD_quiet_32
+					country_event = { id = ldquiet.32 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.1.1
+						NOT = { has_country_flag = LD_quiet_33 }
+					}
+					set_country_flag = LD_quiet_33
+					country_event = { id = ldquiet.33 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.4.1
+						NOT = { has_country_flag = LD_quiet_34 }
+					}
+					set_country_flag = LD_quiet_34
+					country_event = { id = ldquiet.34 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.8.1
+						NOT = { has_country_flag = LD_quiet_35 }
+					}
+					set_country_flag = LD_quiet_35
+					country_event = { id = ldquiet.35 days = 9 }
+				}
+			}
+		}
+	}
+
+	on_monthly_OCE = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.4.1
+						NOT = { has_country_flag = LD_quiet_41 }
+					}
+					set_country_flag = LD_quiet_41
+					country_event = { id = ldquiet.41 days = 9 }
+				}
+			}
+			if = {
+				limit = {
+					is_ai = no
+					date > 2020.12.31
+					has_capitulated = no
+				}
+				if = {
+					limit = {
+						date > 2022.2.1
+						NOT = { has_country_flag = LD_quiet_42 }
+					}
+					set_country_flag = LD_quiet_42
+					country_event = { id = ldquiet.42 days = 9 }
+				}
+			}
+		}
+	}
+
+	on_monthly_SAC = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.5.1
+						NOT = { has_country_flag = LD_quiet_51 }
+					}
+					set_country_flag = LD_quiet_51
+					country_event = { id = ldquiet.51 days = 9 }
+				}
+			}
+			if = {
+				limit = {
+					is_ai = no
+					date > 2020.12.31
+					has_capitulated = no
+				}
+				if = {
+					limit = {
+						date > 2021.3.1
+						NOT = { has_country_flag = LD_quiet_52 }
+					}
+					set_country_flag = LD_quiet_52
+					country_event = { id = ldquiet.52 days = 9 }
+				}
+			}
+		}
+	}
+
+	on_monthly_AFR = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.3.1
+						NOT = { has_country_flag = LD_quiet_61 }
+					}
+					set_country_flag = LD_quiet_61
+					country_event = { id = ldquiet.61 days = 9 }
+				}
+				if = {
+					limit = {
+						date > 2019.8.1
+						NOT = { has_country_flag = LD_quiet_62 }
+					}
+					set_country_flag = LD_quiet_62
+					country_event = { id = ldquiet.62 days = 9 }
+				}
+			}
+		}
+	}
+
+	on_monthly_IND = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					date < 2020.1.1
+				}
+				if = {
+					limit = {
+						date > 2018.6.1
+						NOT = { has_country_flag = LD_quiet_71 }
+					}
+					set_country_flag = LD_quiet_71
+					country_event = { id = ldquiet.71 days = 9 }
+				}
+			}
+			if = {
+				limit = {
+					is_ai = no
+					date > 2020.12.31
+					has_capitulated = no
+				}
+				if = {
+					limit = {
+						date > 2024.4.1
+						NOT = { has_country_flag = LD_quiet_72 }
+					}
+					set_country_flag = LD_quiet_72
+					country_event = { id = ldquiet.72 days = 9 }
+				}
+			}
+		}
+	}
+}

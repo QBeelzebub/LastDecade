@@ -1,0 +1,53 @@
+
+add_namespace = ldhive
+
+country_event = {
+	id = ldhive.1
+	immediate = { log = "EVT|[THIS.GetTag]|ldhive.1" }
+	title = ldhive.1.t
+	desc = ldhive.1.d
+	picture = GFX_report_event_ow_hive_sea
+	is_triggered_only = yes
+
+	option = {
+		name = ldhive.1.a
+		add_political_power = -50
+		if = {
+			limit = { country_exists = EFH }
+			EFH = { add_timed_idea = { idea = LD_cables_cut days = 240 } }
+		}
+		if = {
+			limit = { country_exists = USA }
+			USA = { add_timed_idea = { idea = LD_cables_cut days = 240 } }
+		}
+	}
+
+	option = {
+		name = ldhive.1.b
+		custom_effect_tooltip = IRS_ep_gain_20_tt
+		add_to_variable = { IRS_evolution_points = 20 }
+	}
+}
+
+country_event = {
+	id = ldhive.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldhive.2" }
+	title = ldhive.2.t
+	desc = ldhive.2.d
+	picture = GFX_report_event_ow_hive_spread
+	is_triggered_only = yes
+
+	option = {
+		name = ldhive.2.a
+		custom_effect_tooltip = ldhive.2.a_tt
+		hidden_effect = { LDV_break_the_dam = yes }
+	}
+
+	option = {
+		name = ldhive.2.b
+		1037 = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = beckon_cluster level = 2 instant_build = yes }
+		}
+	}
+}

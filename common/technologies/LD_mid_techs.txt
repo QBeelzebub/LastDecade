@@ -1,0 +1,4220 @@
+technologies = {
+
+	srp_prefab_construction = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 4 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_speed_buildings_factor = 0.04
+		global_building_slots_factor = 0.10
+
+		path = {
+			leads_to_tech = srp_steel_catalogue
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_industrial_robots = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 4 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.04
+		industrial_capacity_dockyard = 0.04
+		industry_repair_factor = 0.10
+
+		path = {
+			leads_to_tech = srp_digital_twins
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_container_terminals = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 4 }
+		}
+
+		categories = { srp_industry_tech }
+
+		supply_consumption_factor = -0.05
+
+		path = {
+			leads_to_tech = srp_block_trains
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_block_trains = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 6 }
+		}
+
+		categories = { srp_industry_tech }
+
+		supply_node_range = 0.08
+
+		path = {
+			leads_to_tech = srp_logistics_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_satellite_links = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 2 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		land_reinforce_rate = 0.03
+
+		path = {
+			leads_to_tech = srp_battlefield_network
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_battlefield_network = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 4 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		planning_speed = 0.10
+
+		path = {
+			leads_to_tech = srp_comms_3
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_passive_radar = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = electronics_folder
+			position = { x = 2 y = 2 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		air_interception_detect_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_radar_station_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_shared_databases = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = electronics_folder
+			position = { x = 6 y = 2 }
+		}
+
+		categories = { srp_electronics_tech srp_compute_tech }
+
+		research_speed_factor = 0.005
+		line_change_production_efficiency_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_graphics_clusters
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_graphics_clusters = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = electronics_folder
+			position = { x = 6 y = 4 }
+		}
+
+		categories = { srp_electronics_tech srp_compute_tech }
+
+		research_speed_factor = 0.005
+		decryption = 0.05
+
+		path = {
+			leads_to_tech = srp_compute_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_steel_catalogue = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 8 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_speed_buildings_factor = 0.05
+		global_building_slots_factor = 0.15
+
+		path = {
+			leads_to_tech = srp_modular_industry
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_digital_twins = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 8 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_factory_efficiency_gain_factor = 0.15
+
+		path = {
+			leads_to_tech = srp_automated_mfg
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_tailings = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = industry_folder
+			position = { x = 6 y = 14 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_speed_srp_fissile_extractor_factor = 0.10
+		local_resources_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_fissile_extraction_3
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_canal_freight = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 26 }
+		}
+
+		categories = { srp_industry_tech }
+
+		supply_node_range = 0.08
+		supply_consumption_factor = -0.03
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_password_rules = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = electronics_folder
+			position = { x = 4 y = 0 }
+		}
+
+		categories = { srp_electronics_tech srp_cyber_tech }
+
+		intelligence_agency_defense = 0.04
+
+		path = {
+			leads_to_tech = srp_response_team
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_response_team = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = electronics_folder
+			position = { x = 4 y = 4 }
+		}
+
+		categories = { srp_electronics_tech srp_cyber_tech }
+
+		intelligence_agency_defense = 0.05
+		encryption = 0.05
+
+		path = {
+			leads_to_tech = srp_cyber_1
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_homegrown_chips = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = electronics_folder
+			position = { x = 6 y = 10 }
+		}
+
+		categories = { srp_electronics_tech srp_compute_tech }
+
+		research_speed_factor = 0.005
+		industrial_capacity_factory = 0.03
+		industrial_capacity_dockyard = 0.03
+
+		path = {
+			leads_to_tech = srp_compute_3
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_paper_maps = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 12 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		planning_speed = 0.08
+		max_planning_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_mesh_radios
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_balloon_radar = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = electronics_folder
+			position = { x = 2 y = 12 }
+		}
+
+		categories = { srp_electronics_tech srp_radar_tech }
+
+		air_superiority_detect_factor = 0.08
+		air_interception_detect_factor = 0.06
+
+		path = {
+			leads_to_tech = srp_radar_drones
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_offline_archives = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = electronics_folder
+			position = { x = 4 y = 12 }
+		}
+
+		categories = { srp_electronics_tech srp_cyber_tech }
+
+		encryption = 0.08
+		intelligence_agency_defense = 0.04
+
+		path = {
+			leads_to_tech = srp_cyber_4
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_field_fibre = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = support_folder
+			position = { x = 0 y = 4 }
+		}
+
+		categories = { support_tech }
+
+		signal_company = { initiative = 0.04 }
+
+		path = {
+			leads_to_tech = tech_signal_company_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_tourniquets = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = support_folder
+			position = { x = 2 y = 2 }
+		}
+
+		categories = { support_tech }
+
+		experience_loss_factor = -0.06
+
+		path = {
+			leads_to_tech = srp_blood_drones
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_grown_skin = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = support_folder
+			position = { x = 2 y = 18 }
+		}
+
+		categories = { support_tech }
+
+		casualty_trickleback = 0.06
+		experience_loss_factor = -0.05
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_field_kitchens = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = support_folder
+			position = { x = 6 y = 2 }
+		}
+
+		categories = { support_tech }
+
+		army_org_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_fuel_bladders
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_fuel_bladders = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = support_folder
+			position = { x = 6 y = 4 }
+		}
+
+		categories = { support_tech }
+
+		out_of_supply_factor = -0.06
+
+		path = {
+			leads_to_tech = tech_logistics_company_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_robot_mules = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = support_folder
+			position = { x = 6 y = 12 }
+		}
+
+		categories = { support_tech }
+
+		logistics_company = { supply_consumption_factor = -0.05 }
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_pocket_drones = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = support_folder
+			position = { x = 8 y = 2 }
+		}
+
+		categories = { support_tech }
+
+		recon = { recon = 1 }
+
+		path = {
+			leads_to_tech = srp_quiet_motorcycles
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_folding_bridges = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = support_folder
+			position = { x = 12 y = 2 }
+		}
+
+		categories = { support_tech }
+
+		dig_in_speed_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_mine_robots
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_mine_robots = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = support_folder
+			position = { x = 12 y = 4 }
+		}
+
+		categories = { support_tech }
+
+		engineer = { entrenchment = 1 }
+		dig_in_speed_factor = 0.05
+
+		path = {
+			leads_to_tech = tech_engineer_company_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_poured_trenches = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = support_folder
+			position = { x = 12 y = 18 }
+		}
+
+		categories = { support_tech }
+
+		max_dig_in_factor = 0.10
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_printed_parts = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = support_folder
+			position = { x = 16 y = 4 }
+		}
+
+		categories = { support_tech }
+
+		industry_repair_factor = 0.10
+
+		path = {
+			leads_to_tech = tech_maintenance_company
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_deep_refining = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 2 }
+		}
+
+		categories = { srp_industry_tech }
+
+		fuel_gain_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_strategic_reserves
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_strategic_reserves = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 4 }
+		}
+
+		categories = { srp_industry_tech }
+
+		max_fuel_factor = 0.20
+		fuel_gain_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_synthetic_fuel
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_power_to_fuel = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 10 }
+		}
+
+		categories = { srp_industry_tech }
+
+		fuel_gain_factor = 0.05
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
+		path = {
+			leads_to_tech = srp_seawater_fuel
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_seawater_fuel = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 14 }
+		}
+
+		categories = { srp_industry_tech }
+
+		fuel_gain_factor = 0.05
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 2
+			}
+		}
+
+		path = {
+			leads_to_tech = srp_fuel_without_oil
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_fuel_without_oil = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 26 }
+		}
+
+		categories = { srp_industry_tech }
+
+		fuel_gain_factor = 0.10
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 2
+			}
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_modular_rifles = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 3 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_attack_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_night_vision
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_night_vision = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 6 }
+		}
+
+		categories = { infantry_weapons }
+
+		land_night_attack = 0.10
+
+		path = {
+			leads_to_tech = srp_incendiary1
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_run_flat_tyres = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = infantry_folder
+			position = { x = 14 y = 3 }
+		}
+
+		categories = { srp_land_tech srp_motorized_tech }
+
+		motorized = { maximum_speed = 0.08 defense = 0.05 }
+
+		path = {
+			leads_to_tech = srp_mine_protected
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_mine_protected = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = infantry_folder
+			position = { x = 14 y = 6 }
+		}
+
+		categories = { srp_land_tech srp_motorized_tech }
+
+		motorized = { defense = 0.10 }
+		mechanized = { defense = 0.06 }
+
+		path = {
+			leads_to_tech = srp_wheeled_ifv_1
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_counter_battery = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = artillery_folder
+			position = { x = 0 y = 4 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		artillery_brigade = { soft_attack = 0.05 }
+
+		path = {
+			leads_to_tech = srp_shoot_and_scoot
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_shoot_and_scoot = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = 0 y = 6 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		artillery_brigade = { soft_attack = 0.04 defense = 0.08 }
+
+		path = {
+			leads_to_tech = srp_artillery_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_drone_jammers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = artillery_folder
+			position = { x = -4 y = 4 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		anti_air = { air_attack = 0.12 }
+
+		path = {
+			leads_to_tech = srp_linked_batteries
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_linked_batteries = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = -4 y = 6 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		static_anti_air_damage_factor = 0.12
+
+		path = {
+			leads_to_tech = srp_aa_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_top_attack = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = artillery_folder
+			position = { x = 7 y = 4 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		anti_tank = { hard_attack = 0.10 }
+
+		path = {
+			leads_to_tech = srp_folding_launchers
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_targeting_pods = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 3 y = 2 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_targeting_pod }
+
+		path = {
+			leads_to_tech = srp_laser_kits
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_helmet_sights = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 0 y = 2 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_helmet_sight }
+
+		path = {
+			leads_to_tech = srp_motorway_airfields
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_motorway_airfields = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 0 y = 4 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_accidents_factor = -0.15
+		air_mission_efficiency = 0.04
+
+		path = {
+			leads_to_tech = srp_fighter_gen45
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_aerial_refuelling = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 9 y = 2 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_range_factor = 0.10
+
+		path = {
+			leads_to_tech = srp_steered_parachutes
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_night_rotorcraft = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 12 y = 4 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_close_air_support_org_damage_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_helicopter_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_torpedo_decoys = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 2 }
+		}
+
+		categories = { srp_naval_tech }
+
+		convoy_escort_efficiency = 0.10
+
+		path = {
+			leads_to_tech = srp_towed_arrays
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_sea_skimmers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 2 y = 2 }
+		}
+
+		categories = { srp_naval_tech }
+
+		enable_equipment_modules = { srp_sea_skimmer }
+
+		path = {
+			leads_to_tech = srp_shared_firing_data
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_shared_firing_data = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 2 y = 4 }
+		}
+
+		categories = { srp_naval_tech }
+
+		navy_screen_attack_factor = 0.08
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_machine_tools = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 2 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_factory_max_efficiency_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_common_parts
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = srp_metal_printing
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_synthetic_data = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = electronics_folder
+			position = { x = 6 y = 16 }
+		}
+
+		categories = { srp_electronics_tech srp_compute_tech }
+
+		research_speed_factor = 0.005
+		production_factory_efficiency_gain_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_compute_5
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_mesh_radios = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 14 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		coordination_bonus = 0.06
+		land_reinforce_rate = 0.02
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_radar_drones = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = electronics_folder
+			position = { x = 2 y = 16 }
+		}
+
+		categories = { srp_electronics_tech srp_radar_tech }
+
+		air_superiority_detect_factor = 0.08
+		naval_detection = 0.05
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_own_satnav = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = electronics_folder
+			position = { x = 8 y = 0 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		planning_speed = 0.06
+
+		path = {
+			leads_to_tech = srp_small_satellites
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_small_satellites = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = electronics_folder
+			position = { x = 8 y = 4 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		recon_factor = 0.06
+
+		path = {
+			leads_to_tech = srp_ground_beacons
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_ground_beacons = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = electronics_folder
+			position = { x = 8 y = 12 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_org_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_star_trackers
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_star_trackers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = electronics_folder
+			position = { x = 8 y = 14 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		air_mission_efficiency = 0.06
+		naval_detection = 0.04
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_laser_rangefinders = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = electronics_folder
+			position = { x = 10 y = 0 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_infantry_attack_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_thermal_sights
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = srp_helmet_displays
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_ore_sorting = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = industry_folder
+			position = { x = 6 y = 4 }
+		}
+
+		categories = { srp_industry_tech }
+
+		local_resources_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_fissile_extraction_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_precision_farming = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = industry_folder
+			position = { x = 12 y = 2 }
+		}
+
+		categories = { srp_industry_tech }
+
+		consumer_goods_factor = -0.01
+
+		path = {
+			leads_to_tech = srp_field_robots
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_field_robots = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = industry_folder
+			position = { x = 12 y = 4 }
+		}
+
+		categories = { srp_industry_tech }
+
+		conscription_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_greenhouse_towers
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_greenhouse_towers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = industry_folder
+			position = { x = 12 y = 8 }
+		}
+
+		categories = { srp_industry_tech }
+
+		stability_factor = 0.02
+
+		path = {
+			leads_to_tech = srp_protein_vats
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_protein_vats = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = industry_folder
+			position = { x = 12 y = 14 }
+		}
+
+		categories = { srp_industry_tech }
+
+		consumer_goods_factor = -0.015
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_new_helmets = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = infantry_folder
+			position = { x = 2 y = 0 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_defence_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_load_belts
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_load_belts = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = infantry_folder
+			position = { x = 2 y = 9 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_speed_factor = 0.03
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_winter_school = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = 0 }
+		}
+
+		categories = { infantry_weapons }
+
+		infantry = {
+			forest = { attack = 0.06 defence = 0.06 }
+		}
+		mechanized = {
+			forest = { attack = 0.06 defence = 0.06 }
+		}
+		winter_attrition_factor = -0.10
+
+		path = {
+			leads_to_tech = srp_jungle_school
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_jungle_school = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = 6 }
+		}
+
+		categories = { infantry_weapons }
+
+		infantry = {
+			jungle = { attack = 0.10 defence = 0.10 movement = 0.05 }
+			marsh = { attack = 0.08 defence = 0.08 }
+		}
+		mechanized = {
+			jungle = { attack = 0.10 defence = 0.10 movement = 0.05 }
+			marsh = { attack = 0.08 defence = 0.08 }
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_boat_drill = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = infantry_folder
+			position = { x = 6 y = 3 }
+		}
+
+		categories = { infantry_weapons }
+
+		amphibious_invasion = 0.08
+
+		path = {
+			leads_to_tech = srp_shore_teams
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_shore_teams = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = infantry_folder
+			position = { x = 6 y = 9 }
+		}
+
+		categories = { infantry_weapons }
+
+		invasion_preparation = -0.10
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_marksman_course = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = infantry_folder
+			position = { x = 8 y = 0 }
+		}
+
+		categories = { infantry_weapons }
+
+		infantry = {
+			hills = { attack = 0.08 defence = 0.08 }
+			mountain = { attack = 0.08 defence = 0.08 }
+		}
+		mechanized = {
+			hills = { attack = 0.08 defence = 0.08 }
+			mountain = { attack = 0.08 defence = 0.08 }
+		}
+
+		path = {
+			leads_to_tech = srp_urban_course
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = srp_foam_barriers
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_drone_nets = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = infantry_folder
+			position = { x = 12 y = 6 }
+		}
+
+		categories = { infantry_weapons }
+
+		category_all_infantry = { defense = 0.05 }
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_rest_rotation = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = 24 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_morale_factor = 0.02
+		army_infantry_attack_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_aim_low
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = srp_dig_first
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_blood_drones = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = support_folder
+			position = { x = 2 y = 6 }
+		}
+
+		categories = { support_tech }
+
+		field_hospital = { casualty_trickleback = 0.05 }
+
+		path = {
+			leads_to_tech = tech_field_hospital_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_quiet_motorcycles = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = support_folder
+			position = { x = 8 y = 6 }
+		}
+
+		categories = { support_tech }
+
+		recon = { recon = 1 }
+
+		path = {
+			leads_to_tech = tech_recon_company_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_search_dogs = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = support_folder
+			position = { x = 18 y = 4 }
+		}
+
+		categories = { support_tech }
+
+		required_garrison_factor = -0.08
+
+		path = {
+			leads_to_tech = srp_mobile_gendarmerie
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_flatbed_wagons = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = support_folder
+			position = { x = 20 y = 2 }
+		}
+
+		categories = { support_tech }
+
+		supply_node_range = 0.05
+
+		path = {
+			leads_to_tech = ld_military_train
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_longer_barrels = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = artillery_folder
+			position = { x = 0 y = 10 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		enable_equipment_modules = { srp_long_howitzer }
+
+		path = {
+			leads_to_tech = srp_artillery_3
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_rocket_pods = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = artillery_folder
+			position = { x = 3 y = 4 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		category_rocket_artillery = { soft_attack = 0.08 }
+
+		path = {
+			leads_to_tech = srp_satellite_fuzes
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_satellite_fuzes = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = artillery_folder
+			position = { x = 3 y = 8 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		category_rocket_artillery = { soft_attack = 0.10 }
+
+		path = {
+			leads_to_tech = srp_rocket_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_folding_launchers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = 7 y = 6 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		category_all_infantry = { hard_attack = 0.10 }
+
+		path = {
+			leads_to_tech = srp_fire_and_forget
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_fire_and_forget = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = artillery_folder
+			position = { x = 7 y = 8 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		anti_tank = { hard_attack = 0.10 ap_attack = 0.05 }
+
+		path = {
+			leads_to_tech = srp_atgm_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_muzzle_radar = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = artillery_folder
+			position = { x = -8 y = 2 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		artillery_brigade = { soft_attack = 0.05 }
+
+		path = {
+			leads_to_tech = srp_spotter_drones
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_spotter_drones = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = -8 y = 6 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		army_artillery_attack_factor = 0.06
+
+		path = {
+			leads_to_tech = srp_soft_ground_shells
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = srp_farm_trailers
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_robot_loaders = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = artillery_folder
+			position = { x = -8 y = 22 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		army_artillery_attack_factor = 0.06
+		army_artillery_defence_factor = 0.06
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_tank_simulators = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 0 }
+		}
+
+		categories = { srp_land_tech }
+
+		experience_gain_army_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_winter_tracks
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_winter_tracks = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 2 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_speed_factor = 0.04
+		winter_attrition_factor = -0.05
+
+		path = {
+			leads_to_tech = srp_recovery_tanks
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_recovery_tanks = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 4 }
+		}
+
+		categories = { srp_land_tech }
+
+		equipment_capture_factor = 0.06
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_camouflage_nets = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 21 y = 0 }
+		}
+
+		categories = { srp_land_tech }
+
+		category_tanks = { defense = 0.08 }
+
+		path = {
+			leads_to_tech = srp_heat_blankets
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_heat_blankets = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 21 y = 2 }
+		}
+
+		categories = { srp_land_tech }
+
+		enable_equipment_modules = { srp_thermal_cover }
+
+		path = {
+			leads_to_tech = srp_silent_watch
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_silent_watch = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 21 y = 4 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_fuel_consumption_factor = -0.08
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_crew_seats = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 16 }
+		}
+
+		categories = { srp_land_tech }
+
+		category_tanks = { breakthrough = 0.05 }
+
+		path = {
+			leads_to_tech = srp_air_conditioning
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_air_conditioning = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 18 }
+		}
+
+		categories = { srp_land_tech }
+
+		enable_equipment_modules = { srp_crew_cooling }
+
+		path = {
+			leads_to_tech = srp_tank_drones
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_tank_drones = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 24 }
+		}
+
+		categories = { srp_land_tech }
+
+		enable_equipment_modules = { srp_tank_drone_rack }
+
+		path = {
+			leads_to_tech = srp_welded_skirts
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = srp_robot_wingmen
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_self_checking_engines = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 0 y = 18 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_accidents_factor = -0.15
+		air_agility_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_fighter_gen6
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_laser_kits = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 3 y = 4 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_guided_bombs }
+
+		path = {
+			leads_to_tech = srp_small_bombs
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_small_bombs = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 3 y = 6 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_small_diameter_bombs }
+
+		path = {
+			leads_to_tech = srp_cas_drone
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_long_missions = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 6 y = 4 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_conformal_tanks }
+
+		path = {
+			leads_to_tech = srp_standoff_racks
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_standoff_racks = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 6 y = 6 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_rotary_rack }
+
+		path = {
+			leads_to_tech = srp_quiet_paint
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_quiet_paint = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 6 y = 8 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_durable_coating }
+
+		path = {
+			leads_to_tech = srp_bomber_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_damocles_crews = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 6 y = 18 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_bombing_targetting = 0.08
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_steered_parachutes = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 9 y = 6 }
+		}
+
+		categories = { srp_air_tech }
+
+		out_of_supply_factor = -0.08
+
+		path = {
+			leads_to_tech = srp_transport_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_unmanned_freighters = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 9 y = 18 }
+		}
+
+		categories = { srp_air_tech }
+
+		supply_node_range = 0.06
+		supply_consumption_factor = -0.03
+
+		path = {
+			leads_to_tech = srp_transport_3
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_rotor_blades = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 12 y = 2 }
+		}
+
+		categories = { srp_air_tech }
+
+		enable_equipment_modules = { srp_quiet_blades }
+
+		path = {
+			leads_to_tech = srp_night_rotorcraft
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_towed_arrays = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 6 }
+		}
+
+		categories = { srp_naval_tech }
+
+		enable_equipment_modules = { srp_towed_array }
+
+		path = {
+			leads_to_tech = srp_asw_drones
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_quiet_radio = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2018
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 4 y = 0 }
+		}
+
+		categories = { srp_naval_tech }
+
+		navy_org_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_smoke_and_foil
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_smoke_and_foil = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 4 y = 4 }
+		}
+
+		categories = { srp_naval_tech }
+
+		enable_equipment_modules = { srp_foil_launcher }
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_wire_schools = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 0 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		coordination_bonus = 0.06
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_ward_trains = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 2 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		field_hospital = { casualty_trickleback = 0.05 experience_loss_factor = -0.05 }
+
+		path = {
+			leads_to_tech = srp_grown_skin
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_spore_showers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 4 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		attrition = -0.06
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_steel_floors = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 12 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		max_dig_in_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_poured_trenches
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_ditch_fires = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 14 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		army_defence_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_ash_roads
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_wreck_markets = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 16 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		equipment_conversion_speed = 0.15
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_guarded_trains = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 20 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		supply_node_range = 0.06
+
+		path = {
+			leads_to_tech = srp_double_track
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_double_track = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = support_folder
+			position = { x = 20 y = 18 }
+		}
+
+		categories = { support_tech }
+
+		supply_node_range = 0.06
+		industry_repair_factor = 0.08
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_ash_roads = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2030
+
+		folder = {
+			name = support_folder
+			position = { x = 14 y = 21 }
+		}
+
+		categories = { support_tech }
+
+		army_attack_factor = 0.03
+		attrition = -0.03
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_low_passes = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 3 y = 12 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_cas_efficiency = 0.06
+
+		path = {
+			leads_to_tech = srp_marked_targets
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_marked_targets = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 3 y = 14 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_cas_efficiency = 0.06
+		ground_attack_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_ten_minute_turnaround
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_ten_minute_turnaround = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 3 y = 16 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_cas_efficiency = 0.06
+		air_mission_efficiency = 0.04
+
+		path = {
+			leads_to_tech = srp_cas_drone_2
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_common_parts = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 6 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_factory_max_efficiency_factor = 0.11
+
+		XOR = { srp_metal_printing }
+
+		path = {
+			leads_to_tech = srp_war_standards
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_war_standards = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 10 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_factory_max_efficiency_factor = 0.13
+		production_factory_efficiency_gain_factor = 0.10
+
+		path = {
+			leads_to_tech = srp_state_orders
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_state_orders = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 18 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.06
+		industrial_capacity_dockyard = 0.06
+		global_building_slots_factor = 0.10
+
+		path = {
+			leads_to_tech = srp_shared_drawings
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_shared_drawings = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 20 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.08
+		industrial_capacity_dockyard = 0.08
+		production_factory_efficiency_gain_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_idle_machines
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_idle_machines = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 22 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.08
+		industrial_capacity_dockyard = 0.08
+		production_factory_start_efficiency_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_whole_town_plants
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_whole_town_plants = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 24 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.08
+		industrial_capacity_dockyard = 0.08
+		global_building_slots_factor = 0.20
+
+		path = {
+			leads_to_tech = srp_endless_lines
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_endless_lines = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = industry_folder
+			position = { x = 16 y = 26 }
+		}
+
+		categories = { srp_industry_tech }
+
+		production_factory_max_efficiency_factor = 0.14
+		production_factory_efficiency_gain_factor = 0.10
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_metal_printing = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = industry_folder
+			position = { x = 14 y = 6 }
+		}
+
+		categories = { srp_industry_tech }
+
+		line_change_production_efficiency_factor = 0.15
+		production_factory_start_efficiency_factor = 0.08
+
+		XOR = { srp_common_parts }
+
+		path = {
+			leads_to_tech = srp_mobile_lathes
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_mobile_lathes = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = industry_folder
+			position = { x = 14 y = 10 }
+		}
+
+		categories = { srp_industry_tech }
+
+		line_change_production_efficiency_factor = 0.10
+		production_factory_max_efficiency_factor = 0.05
+		industry_repair_factor = 0.10
+
+		path = {
+			leads_to_tech = srp_village_workshops
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_village_workshops = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = industry_folder
+			position = { x = 14 y = 18 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.04
+		industrial_capacity_dockyard = 0.04
+		global_building_slots_factor = 0.15
+		industry_air_damage_factor = -0.20
+
+		path = {
+			leads_to_tech = srp_parts_by_post
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_parts_by_post = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = industry_folder
+			position = { x = 14 y = 20 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.07
+		industrial_capacity_dockyard = 0.07
+		production_factory_efficiency_gain_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_cellar_plants
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_cellar_plants = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = industry_folder
+			position = { x = 14 y = 22 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.04
+		industrial_capacity_dockyard = 0.04
+		global_building_slots_factor = 0.15
+		industry_air_damage_factor = -0.25
+
+		path = {
+			leads_to_tech = srp_no_head_office
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_no_head_office = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = industry_folder
+			position = { x = 14 y = 24 }
+		}
+
+		categories = { srp_industry_tech }
+
+		industrial_capacity_factory = 0.07
+		industrial_capacity_dockyard = 0.07
+		production_factory_start_efficiency_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_model_by_friday
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_model_by_friday = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = industry_folder
+			position = { x = 14 y = 26 }
+		}
+
+		categories = { srp_industry_tech }
+
+		line_change_production_efficiency_factor = 0.15
+		production_factory_start_efficiency_factor = 0.10
+		production_factory_max_efficiency_factor = 0.08
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_urban_course = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = infantry_folder
+			position = { x = 8 y = 3 }
+		}
+
+		categories = { infantry_weapons }
+
+		infantry = {
+			urban = { attack = 0.12 movement = 0.05 }
+		}
+		mechanized = {
+			urban = { attack = 0.12 movement = 0.05 }
+		}
+
+		XOR = { srp_foam_barriers }
+
+		path = {
+			leads_to_tech = srp_breaching_kits
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_breaching_kits = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = infantry_folder
+			position = { x = 8 y = 6 }
+		}
+
+		categories = { infantry_weapons }
+
+		category_all_infantry = { breakthrough = 0.10 }
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_foam_barriers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = infantry_folder
+			position = { x = 10 y = 3 }
+		}
+
+		categories = { infantry_weapons }
+
+		infantry = {
+			urban = { defence = 0.10 }
+		}
+		mechanized = {
+			urban = { defence = 0.10 }
+		}
+
+		XOR = { srp_urban_course }
+
+		path = {
+			leads_to_tech = srp_tunnel_course
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_tunnel_course = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = infantry_folder
+			position = { x = 10 y = 6 }
+		}
+
+		categories = { infantry_weapons }
+
+		infantry = {
+			urban = { attack = 0.05 defence = 0.15 }
+		}
+		mechanized = {
+			urban = { attack = 0.05 defence = 0.15 }
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_aim_low = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = 27 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_attack_factor = 0.06
+		army_infantry_defence_factor = 0.03
+
+		XOR = { srp_dig_first }
+
+		path = {
+			leads_to_tech = srp_two_man_rule
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_two_man_rule = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = 30 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_attack_factor = 0.06
+		army_infantry_defence_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_known_weak_spots
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_known_weak_spots = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = 33 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_attack_factor = 0.08
+		army_infantry_defence_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_old_hands
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_old_hands = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = 36 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_attack_factor = 0.06
+		experience_loss_factor = -0.05
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_dig_first = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = infantry_folder
+			position = { x = 6 y = 27 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_defence_factor = 0.08
+		max_dig_in_factor = 0.05
+
+		XOR = { srp_aim_low }
+
+		path = {
+			leads_to_tech = srp_thick_doors
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_thick_doors = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = infantry_folder
+			position = { x = 6 y = 30 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_defence_factor = 0.08
+		army_core_defence_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_kitchen_guard
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_kitchen_guard = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = infantry_folder
+			position = { x = 6 y = 33 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_defence_factor = 0.10
+		army_infantry_attack_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_long_watch
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_long_watch = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = infantry_folder
+			position = { x = 6 y = 36 }
+		}
+
+		categories = { infantry_weapons }
+
+		army_infantry_defence_factor = 0.06
+		army_org_factor = 0.03
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_soft_ground_shells = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = artillery_folder
+			position = { x = -8 y = 14 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		army_artillery_attack_factor = 0.06
+
+		XOR = { srp_farm_trailers }
+
+		path = {
+			leads_to_tech = srp_shell_sorting
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_shell_sorting = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = artillery_folder
+			position = { x = -8 y = 16 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		army_artillery_attack_factor = 0.06
+		supply_consumption_factor = -0.02
+
+		path = {
+			leads_to_tech = srp_old_barrage
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_old_barrage = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = artillery_folder
+			position = { x = -8 y = 18 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		army_artillery_attack_factor = 0.07
+		army_artillery_defence_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_every_gun
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_every_gun = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = artillery_folder
+			position = { x = -8 y = 20 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		army_artillery_attack_factor = 0.08
+		army_artillery_defence_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_robot_loaders
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_farm_trailers = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = artillery_folder
+			position = { x = -11 y = 14 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		category_rocket_artillery = { soft_attack = 0.12 }
+
+		XOR = { srp_soft_ground_shells }
+
+		path = {
+			leads_to_tech = srp_ripple_fire
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_ripple_fire = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = artillery_folder
+			position = { x = -11 y = 16 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		category_rocket_artillery = { soft_attack = 0.12 breakthrough = 0.08 }
+
+		path = {
+			leads_to_tech = srp_spare_pods
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_spare_pods = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = artillery_folder
+			position = { x = -11 y = 18 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		category_rocket_artillery = { soft_attack = 0.15 }
+		supply_consumption_factor = -0.02
+
+		path = {
+			leads_to_tech = srp_rocket_rain
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_rocket_rain = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = artillery_folder
+			position = { x = -11 y = 20 }
+		}
+
+		categories = { srp_artillery_tech srp_land_tech }
+
+		category_rocket_artillery = { soft_attack = 0.18 defense = 0.10 }
+
+		path = {
+			leads_to_tech = srp_robot_loaders
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_welded_skirts = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 28 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_defence_factor = 0.06
+		mechanized_defence_factor = 0.06
+
+		XOR = { srp_robot_wingmen }
+
+		path = {
+			leads_to_tech = srp_canister_rounds
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_canister_rounds = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 30 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_attack_factor = 0.07
+		mechanized_attack_factor = 0.06
+
+		path = {
+			leads_to_tech = srp_tank_and_foot
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_tank_and_foot = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 32 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_attack_factor = 0.06
+		mechanized_attack_factor = 0.06
+		mechanized_defence_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_field_overhauls
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_field_overhauls = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 18 y = 34 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_attack_factor = 0.06
+		army_armor_defence_factor = 0.06
+		mechanized_attack_factor = 0.06
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_robot_wingmen = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 21 y = 28 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_attack_factor = 0.08
+
+		XOR = { srp_welded_skirts }
+
+		path = {
+			leads_to_tech = srp_empty_tank_first
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_empty_tank_first = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 21 y = 30 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_attack_factor = 0.08
+		army_armor_defence_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_one_crew_five
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_one_crew_five = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 21 y = 32 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_attack_factor = 0.09
+		army_fuel_consumption_factor = -0.05
+
+		path = {
+			leads_to_tech = srp_steel_herd
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_steel_herd = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2027
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 21 y = 34 }
+		}
+
+		categories = { srp_land_tech }
+
+		army_armor_attack_factor = 0.09
+		army_armor_defence_factor = 0.06
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_helicopter_drones = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 12 y = 12 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_close_air_support_org_damage_factor = 0.06
+
+		XOR = { srp_medevac_seats }
+
+		path = {
+			leads_to_tech = srp_treetop_height
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_treetop_height = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 12 y = 14 }
+		}
+
+		categories = { srp_air_tech }
+
+		ground_attack_factor = 0.05
+		air_close_air_support_org_damage_factor = 0.04
+
+		path = {
+			leads_to_tech = srp_hunting_pairs
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_hunting_pairs = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 12 y = 16 }
+		}
+
+		categories = { srp_air_tech }
+
+		air_close_air_support_org_damage_factor = 0.08
+		air_cas_efficiency = 0.04
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_medevac_seats = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 15 y = 12 }
+		}
+
+		categories = { srp_air_tech }
+
+		casualty_trickleback = 0.05
+
+		XOR = { srp_helicopter_drones }
+
+		path = {
+			leads_to_tech = srp_golden_hour
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_golden_hour = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 15 y = 14 }
+		}
+
+		categories = { srp_air_tech }
+
+		experience_loss_factor = -0.06
+		casualty_trickleback = 0.04
+
+		path = {
+			leads_to_tech = srp_nobody_stays
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_nobody_stays = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.2
+		start_year = 2026
+
+		folder = {
+			name = bba_air_techs_folder
+			position = { x = 15 y = 16 }
+		}
+
+		categories = { srp_air_tech }
+
+		army_morale_factor = 0.06
+		casualty_trickleback = 0.05
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_thermal_sights = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = electronics_folder
+			position = { x = 10 y = 2 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		category_tanks = { soft_attack = 0.04 hard_attack = 0.04 }
+
+		XOR = { srp_helmet_displays }
+
+		path = {
+			leads_to_tech = srp_shot_locators
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_shot_locators = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = electronics_folder
+			position = { x = 10 y = 6 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_armor_defence_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_turret_cameras
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_turret_cameras = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = electronics_folder
+			position = { x = 10 y = 10 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		enable_equipment_modules = { srp_allround_cameras }
+
+		path = {
+			leads_to_tech = srp_motion_filters
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_motion_filters = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = electronics_folder
+			position = { x = 10 y = 12 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_core_defence_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_automatic_lookouts
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_automatic_lookouts = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = electronics_folder
+			position = { x = 10 y = 16 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_core_defence_factor = 0.05
+		max_dig_in_factor = 0.05
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_helmet_displays = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.2
+		start_year = 2019
+
+		folder = {
+			name = electronics_folder
+			position = { x = 12 y = 2 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_infantry_attack_factor = 0.04
+
+		XOR = { srp_thermal_sights }
+
+		path = {
+			leads_to_tech = srp_hearing_protection
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_hearing_protection = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = electronics_folder
+			position = { x = 12 y = 6 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_org_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_sleeve_maps
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_sleeve_maps = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.8
+		start_year = 2023
+
+		folder = {
+			name = electronics_folder
+			position = { x = 12 y = 10 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_infantry_attack_factor = 0.04
+		land_reinforce_rate = 0.02
+
+		path = {
+			leads_to_tech = srp_linked_sights
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_linked_sights = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.0
+		start_year = 2024
+
+		folder = {
+			name = electronics_folder
+			position = { x = 12 y = 12 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_attack_factor = 0.05
+
+		path = {
+			leads_to_tech = srp_quiet_words
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_quiet_words = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = electronics_folder
+			position = { x = 12 y = 16 }
+		}
+
+		categories = { srp_electronics_tech }
+
+		army_attack_factor = 0.04
+		coordination_bonus = 0.04
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_minesweeping_boats = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 6 y = 4 }
+		}
+
+		categories = { srp_naval_tech }
+
+		mines_sweeping_by_fleets_factor = 0.20
+
+		XOR = { srp_sleeping_mines }
+
+		path = {
+			leads_to_tech = srp_mine_dolphins
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_mine_dolphins = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 6 y = 6 }
+		}
+
+		categories = { srp_naval_tech }
+
+		naval_mines_effect_reduction = 0.20
+
+		path = {
+			leads_to_tech = srp_seabed_maps
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_seabed_maps = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 6 y = 8 }
+		}
+
+		categories = { srp_naval_tech }
+
+		naval_speed_factor = 0.04
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_sleeping_mines = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.3
+		start_year = 2020
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 8 y = 4 }
+		}
+
+		categories = { srp_naval_tech }
+
+		mines_planting_by_fleets_factor = 0.20
+
+		XOR = { srp_minesweeping_boats }
+
+		path = {
+			leads_to_tech = srp_moving_mines
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_moving_mines = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.4
+		start_year = 2021
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 8 y = 6 }
+		}
+
+		categories = { srp_naval_tech }
+
+		naval_mines_damage_factor = 0.15
+
+		path = {
+			leads_to_tech = srp_paper_minefield
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 1 }
+	}
+
+	srp_paper_minefield = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 1.5
+		start_year = 2022
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 8 y = 8 }
+		}
+
+		categories = { srp_naval_tech }
+
+		naval_mines_damage_factor = 0.10
+		mines_planting_by_fleets_factor = 0.15
+
+		ai_will_do = { base = 2 }
+	}
+
+	srp_long_patrols = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 8 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		recon = { recon = 1 }
+
+		XOR = { srp_resin_maps }
+
+		path = {
+			leads_to_tech = srp_borrowed_eyes
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_borrowed_eyes = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = support_folder
+			position = { x = 8 y = 18 }
+		}
+
+		categories = { support_tech }
+
+		recon_factor = 0.08
+
+		path = {
+			leads_to_tech = srp_old_foresters
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_old_foresters = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2030
+
+		folder = {
+			name = support_folder
+			position = { x = 8 y = 21 }
+		}
+
+		categories = { support_tech }
+
+		infantry = {
+			forest = { attack = 0.12 defence = 0.12 }
+		}
+		mechanized = {
+			forest = { attack = 0.12 defence = 0.12 }
+		}
+		recon_factor = 0.05
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_resin_maps = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.1
+		start_year = 2025
+
+		folder = {
+			name = support_folder
+			position = { x = 10 y = 15 }
+		}
+
+		categories = { support_tech }
+
+		planning_speed = 0.08
+
+		XOR = { srp_long_patrols }
+
+		path = {
+			leads_to_tech = srp_ground_listeners
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_ground_listeners = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2028
+
+		folder = {
+			name = support_folder
+			position = { x = 10 y = 18 }
+		}
+
+		categories = { support_tech }
+
+		max_planning_factor = 0.06
+		army_core_defence_factor = 0.03
+
+		path = {
+			leads_to_tech = srp_old_surveyors
+			research_cost_coeff = 1
+		}
+
+		ai_will_do = { base = 0.3 }
+	}
+
+	srp_old_surveyors = {
+		allow = { NOT = { is_full_parasite = yes } }
+		research_cost = 2.5
+		start_year = 2030
+
+		folder = {
+			name = support_folder
+			position = { x = 10 y = 21 }
+		}
+
+		categories = { support_tech }
+
+		planning_speed = 0.06
+		max_planning_factor = 0.06
+
+		ai_will_do = { base = 1 }
+	}
+}

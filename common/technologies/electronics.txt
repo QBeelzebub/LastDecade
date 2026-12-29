@@ -21,7 +21,7 @@ technologies = {
 		max_planning = 0.05
 
 		path = {
-			leads_to_tech = srp_comms_3
+			leads_to_tech = srp_satellite_links
 			research_cost_coeff = 1
 		}
 
@@ -38,7 +38,7 @@ technologies = {
 		start_year = 2022
 		folder = {
 			name = electronics_folder
-			position = { x = 0 y = 4 }
+			position = { x = 0 y = 8 }
 		}
 
 		categories = { srp_electronics_tech }
@@ -53,6 +53,10 @@ technologies = {
 		planning_speed = 0.1
 		max_planning = 0.05
 
+		path = {
+			leads_to_tech = srp_paper_maps
+			research_cost_coeff = 1
+		}
 		ai_will_do = {
 			base = 2
 		}
@@ -81,7 +85,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_radar_station_2
+			leads_to_tech = srp_passive_radar
 			research_cost_coeff = 1
 		}
 
@@ -97,7 +101,7 @@ technologies = {
 
 		folder = {
 			name = electronics_folder
-			position = { x = 2 y = 2 }
+			position = { x = 2 y = 6 }
 		}
 
 		categories = { srp_electronics_tech srp_radar_tech }
@@ -120,12 +124,15 @@ technologies = {
 	}
 
 	srp_radar_3 = {
-		allow = { NOT = { is_full_parasite = yes } }
+		allow = {
+			NOT = { is_full_parasite = yes }
+			custom_trigger_tooltip = { tooltip = LD_tt_a_use_for_it has_global_flag = parasites_emerged }
+		}
 		research_cost = 2.0
 		start_year = 2022
 		folder = {
 			name = electronics_folder
-			position = { x = 2 y = 4 }
+			position = { x = 2 y = 8 }
 		}
 
 		categories = { srp_electronics_tech srp_radar_tech }
@@ -140,6 +147,10 @@ technologies = {
 		recon_factor = 0.18
 		army_core_attack_factor = 0.07
 
+		path = {
+			leads_to_tech = srp_balloon_radar
+			research_cost_coeff = 1
+		}
 		ai_will_do = {
 			base = 2
 		}
@@ -153,7 +164,7 @@ technologies = {
 
 		folder = {
 			name = electronics_folder
-			position = { x = 4 y = 2 }
+			position = { x = 4 y = 6 }
 		}
 
 		categories = { srp_electronics_tech srp_cyber_tech }
@@ -182,7 +193,7 @@ technologies = {
 
 		folder = {
 			name = electronics_folder
-			position = { x = 4 y = 4 }
+			position = { x = 4 y = 8 }
 		}
 
 		categories = { srp_electronics_tech srp_cyber_tech }
@@ -193,7 +204,7 @@ technologies = {
 		intel_from_operatives_factor = 0.10
 
 		path = {
-			leads_to_tech = srp_cyber_4
+			leads_to_tech = srp_offline_archives
 			research_cost_coeff = 1
 		}
 
@@ -213,7 +224,7 @@ technologies = {
 
 		folder = {
 			name = electronics_folder
-			position = { x = 4 y = 12 }
+			position = { x = 4 y = 16 }
 		}
 
 		categories = { srp_electronics_tech srp_cyber_tech }
@@ -243,6 +254,7 @@ technologies = {
 
 		categories = { srp_electronics_tech srp_compute_tech }
 
+		research_speed_factor = 0.005
 		decryption_power = 1
 		encryption = 0.05
 
@@ -252,7 +264,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_compute_2
+			leads_to_tech = srp_shared_databases
 			research_cost_coeff = 1
 		}
 
@@ -268,11 +280,12 @@ technologies = {
 
 		folder = {
 			name = electronics_folder
-			position = { x = 6 y = 2 }
+			position = { x = 6 y = 6 }
 		}
 
 		categories = { srp_electronics_tech srp_compute_tech }
 
+		research_speed_factor = 0.006
 		decryption_power = 1
 		intel_from_operatives_factor = 0.05
 		enemy_operative_detection_chance_factor = 0.05
@@ -283,7 +296,7 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = srp_compute_3
+			leads_to_tech = srp_homegrown_chips
 			research_cost_coeff = 1
 		}
 
@@ -296,17 +309,17 @@ technologies = {
 		allow = {
 			NOT = { is_full_parasite = yes }
 		}
-		dependencies = { srp_fusion_reactor_1 = 1 }
 		research_cost = 2.0
 		start_year = 2024
 
 		folder = {
 			name = electronics_folder
-			position = { x = 6 y = 8 }
+			position = { x = 6 y = 12 }
 		}
 
 		categories = { srp_electronics_tech srp_compute_tech }
 
+		research_speed_factor = 0.007
 		decryption_power = 2
 		encryption = 0.05
 		intel_from_operatives_factor = 0.05
@@ -333,7 +346,7 @@ technologies = {
 
 		folder = {
 			name = electronics_folder
-			position = { x = 6 y = 10 }
+			position = { x = 6 y = 14 }
 		}
 
 		categories = { srp_electronics_tech srp_compute_tech }
@@ -342,12 +355,13 @@ technologies = {
 			building = srp_data_center_2
 			level = 2
 		}
+		research_speed_factor = 0.008
 		decryption_power = 2
 		enemy_operative_detection_chance_factor = 0.08
 		intelligence_agency_defense = 0.05
 
 		path = {
-			leads_to_tech = srp_compute_5
+			leads_to_tech = srp_synthetic_data
 			research_cost_coeff = 1
 		}
 
@@ -363,11 +377,12 @@ technologies = {
 
 		folder = {
 			name = electronics_folder
-			position = { x = 6 y = 14 }
+			position = { x = 6 y = 18 }
 		}
 
 		categories = { srp_electronics_tech srp_compute_tech }
 
+		research_speed_factor = 0.009
 		decryption_power = 3
 		encryption = 0.08
 		intel_from_operatives_factor = 0.08

@@ -7,7 +7,7 @@ IRS_hive = {
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_growth } has_country_flag = IRS_phase_0_active }
 		available = {
-			NOT = { has_country_flag = IRS_ep_sacrifice_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_sacrifice_cooldown } }
 			has_equipment = { rupter_equipment > 50 }
 		}
 		cost = 0
@@ -35,8 +35,8 @@ IRS_hive = {
 		visible = {
 			NOT = { has_country_flag = SRP_ui_hide_growth } has_country_flag = IRS_phase_0_active }
 		available = {
-			check_variable = { IRS_evolution_points > 99 }
-			NOT = { has_country_flag = IRS_ep_surge_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_100 check_variable = { IRS_evolution_points > 99 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_surge_cooldown } }
 		}
 		cost = 0
 		fire_only_once = no
@@ -65,8 +65,8 @@ IRS_hive = {
 			has_tech = early_primitive_parasites
 		}
 		available = {
-			check_variable = { IRS_evolution_points > 149 }
-			NOT = { has_country_flag = IRS_ep_refine_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_150 check_variable = { IRS_evolution_points > 149 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_refine_cooldown } }
 		}
 		cost = 0
 		fire_only_once = no
@@ -93,8 +93,8 @@ IRS_hive = {
 			has_tech = early_pure_parasites
 		}
 		available = {
-			check_variable = { IRS_evolution_points > 299 }
-			NOT = { has_country_flag = IRS_ep_refine_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_300 check_variable = { IRS_evolution_points > 299 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_refine_cooldown } }
 		}
 		cost = 0
 		fire_only_once = no
@@ -121,8 +121,8 @@ IRS_hive = {
 			has_tech = late_preeminent_parasites
 		}
 		available = {
-			check_variable = { IRS_evolution_points > 799 }
-			NOT = { has_country_flag = IRS_ep_refine_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_800 check_variable = { IRS_evolution_points > 799 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_refine_cooldown } }
 		}
 		cost = 0
 		fire_only_once = no
@@ -189,9 +189,9 @@ IRS_hive = {
 		}
 
 		available = {
-			check_variable = { global.srp_infest_growth_mult > 0 }
-			check_variable = { IRS_evolution_points > 59 }
-			NOT = { has_country_flag = IRS_ep_quicken_cooldown }
+			hidden_trigger = { check_variable = { global.srp_infest_growth_mult > 0 } }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_60 check_variable = { IRS_evolution_points > 59 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_quicken_cooldown } }
 			FROM = {
 				is_controlled_by = ROOT
 				beckon_cluster > 0
@@ -273,9 +273,9 @@ IRS_hive = {
 		}
 
 		available = {
-			check_variable = { global.srp_infest_growth_mult > 0 }
-			check_variable = { IRS_evolution_points > 19 }
-			NOT = { has_country_flag = IRS_ep_seed_beckon_cooldown }
+			hidden_trigger = { check_variable = { global.srp_infest_growth_mult > 0 } }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_20 check_variable = { IRS_evolution_points > 19 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_seed_beckon_cooldown } }
 			FROM = {
 				is_controlled_by = ROOT
 				is_owned_by = ROOT
@@ -323,8 +323,8 @@ IRS_hive = {
 			NOT = { has_country_flag = SRP_ui_hide_growth } has_country_flag = IRS_phase_0_active }
 
 		available = {
-			check_variable = { IRS_evolution_points > 79 }
-			NOT = { has_country_flag = IRS_ep_adaptation_cooldown }
+			custom_trigger_tooltip = { tooltip = LD_tt_ep_80 check_variable = { IRS_evolution_points > 79 } }
+			custom_trigger_tooltip = { tooltip = LD_not_recently_tt NOT = { has_country_flag = IRS_ep_adaptation_cooldown } }
 		}
 
 		cost = 0

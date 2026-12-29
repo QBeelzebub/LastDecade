@@ -7,7 +7,10 @@ equipments = {
 		is_archetype = yes
 		picture = srp_arch_srp_atgm_equipment
 		is_buildable = no
-		type = anti_tank
+		type = {
+			anti_tank
+			infantry
+		}
 		group_by = archetype
 
 		interface_category = interface_category_land

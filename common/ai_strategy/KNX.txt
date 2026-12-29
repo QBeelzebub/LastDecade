@@ -14,6 +14,8 @@ KNX_relentless_expansion = {
 	ai_strategy = { type = area_priority  id = asia           value = 20 }
 	ai_strategy = { type = area_priority  id = middle_east    value = 20 }
 	ai_strategy = { type = area_priority  id = oceania        value = 20 }
+
+	ai_strategy = { type = force_build_armies value = 100 }
 }
 
 knx_irregular_deployment = {
@@ -42,12 +44,13 @@ KNX_besieged = {
 
 	ai_strategy = {
 		type = front_control
-		area = knox_county
+		tag = USA
 		ordertype = front
 		execution_type = careful
+		execute_order = no
 		manual_attack = no
-		priority = 200
-		ratio = 0.4
+		priority = 300
+		ratio = 0
 	}
 	ai_strategy = { type = force_concentration_factor value = -60 }
 
@@ -116,6 +119,27 @@ KNX_joint_offensive = {
 	ai_strategy = { type = force_build_armies value = 100 }
 
 	ai_strategy = { type = naval_invasion_focus value = 0 }
+}
+
+KNX_second_front = {
+	allowed = { original_tag = KNX }
+	enable = {
+		has_idea = LD_joint_offensive
+		has_war_with = USA
+		has_army_size = { size > 50 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = area_priority id = knox_breakout value = 200 }
+	ai_strategy = {
+		type = front_control
+		area = knox_breakout
+		ordertype = front
+		execution_type = balanced
+		execute_order = yes
+		priority = 270
+		ratio = 0.5
+	}
 }
 
 KNX_breakout_air = {

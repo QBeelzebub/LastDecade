@@ -1,0 +1,385 @@
+
+add_namespace = ldhiro
+add_namespace = ldiron
+
+country_event = {
+	id = ldhiro.1
+	title = ldhiro.1.t
+	desc = { text = ldhiro.1.d.ally trigger = { 529 = { controller = { NOT = { tag = EFH } is_in_faction_with = EFH } } } }
+	desc = { text = ldhiro.1.d.own trigger = { 529 = { controller = { tag = EFH } } } }
+	desc = { text = ldhiro.1.d.war trigger = { 529 = { controller = { NOT = { is_full_parasite = yes } has_war_with = EFH } } } }
+	desc = { text = ldhiro.1.d.neutral trigger = { 529 = { controller = { NOT = { tag = EFH } NOT = { is_full_parasite = yes } NOT = { has_war_with = EFH } NOT = { is_in_faction_with = EFH } } } } }
+	desc = { text = ldhiro.1.d.hive trigger = { 529 = { LD_hive_controls = yes } } }
+	picture = GFX_report_event_ow_hive_bulb
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldhiro.1" LD_important_event = yes }
+
+	option = {
+		name = ldhiro.1.a
+		ai_chance = {
+			base = 25
+			modifier = { factor = 8 OR = { 529 = { LD_hive_controls = yes } 529 = { controller = { NOT = { is_full_parasite = yes } has_war_with = EFH } } 529 = { controller = { tag = EFH } } } }
+		}
+		custom_effect_tooltip = ldhiro.1.a_tt
+		hidden_effect = {
+			if = {
+				limit = { OR = { 529 = { controller = { NOT = { tag = EFH } is_in_faction_with = EFH } } 529 = { controller = { NOT = { tag = EFH } NOT = { is_full_parasite = yes } NOT = { has_war_with = EFH } NOT = { is_in_faction_with = EFH } } } } }
+				529 = { controller = { country_event = { id = ldhiro.4 days = 1 } } }
+			}
+			if = {
+				limit = { NOT = { 529 = { LD_hive_controls = yes } } }
+				529 = { add_manpower = -240000 }
+			}
+			LDH_strike = yes
+		}
+	}
+	option = {
+		name = ldhiro.1.c
+		trigger = { OR = { 529 = { controller = { NOT = { tag = EFH } is_in_faction_with = EFH } } 529 = { controller = { NOT = { tag = EFH } NOT = { is_full_parasite = yes } NOT = { has_war_with = EFH } NOT = { is_in_faction_with = EFH } } } } }
+		ai_chance = { base = 80 }
+		custom_effect_tooltip = ldhiro.1.c_tt
+		hidden_effect = { 529 = { controller = { country_event = { id = ldhiro.3 days = 3 } } } }
+	}
+	option = {
+		name = ldhiro.1.b
+		ai_chance = { base = 5 }
+		custom_effect_tooltip = ldhiro.1.b_tt
+		hidden_effect = {
+			if = {
+				limit = { OR = { 529 = { controller = { NOT = { tag = EFH } is_in_faction_with = EFH } } 529 = { controller = { NOT = { tag = EFH } NOT = { is_full_parasite = yes } NOT = { has_war_with = EFH } NOT = { is_in_faction_with = EFH } } } } }
+				529 = { controller = { country_event = { id = ldhiro.11 days = 2 } } }
+			}
+			else = { LDH_start_digging = yes }
+		}
+	}
+}
+
+country_event = {
+	id = ldhiro.3
+	title = ldhiro.3.t
+	desc = ldhiro.3.d
+	picture = GFX_report_event_ow_hive_bulb
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldhiro.3" LD_important_event = yes }
+
+	option = {
+		name = ldhiro.3.a
+		ai_chance = { base = 75 }
+		add_opinion_modifier = { target = EFH modifier = trade_deal }
+		hidden_effect = { EFH = { country_event = { id = ldhiro.6 days = 1 } } }
+	}
+	option = {
+		name = ldhiro.3.b
+		ai_chance = { base = 25 }
+		hidden_effect = { EFH = { country_event = { id = ldhiro.7 days = 1 } } }
+	}
+}
+
+country_event = {
+	id = ldhiro.4
+	immediate = { log = "EVT|[THIS.GetTag]|ldhiro.4" }
+	title = ldhiro.4.t
+	desc = ldhiro.4.d
+	picture = GFX_report_event_ow_nuclear
+	is_triggered_only = yes
+
+	option = {
+		name = ldhiro.4.a
+		ai_chance = { base = 80 }
+		add_stability = -0.05
+	}
+	option = {
+		name = ldhiro.4.b
+		trigger = { NOT = { has_war_with = EFH } NOT = { is_in_faction_with = EFH } }
+		ai_chance = {
+			base = 20
+			modifier = { factor = 0 has_war_with = IRS }
+		}
+		add_war_support = 0.15
+		declare_war_on = { target = EFH type = annex_everything }
+	}
+}
+
+country_event = {
+	id = ldhiro.5
+	title = ldhiro.5.t
+	desc = ldhiro.5.d
+	picture = GFX_report_event_ow_hive
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldhiro.5" hidden_effect = { LDH_too_late = yes } }
+
+	option = {
+		name = ldhiro.5.a
+		add_stability = -0.05
+	}
+}
+
+country_event = {
+	id = ldhiro.6
+	immediate = { log = "EVT|[THIS.GetTag]|ldhiro.6" }
+	title = ldhiro.6.t
+	desc = ldhiro.6.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = ldhiro.6.a
+		custom_effect_tooltip = ldhiro.1.a_tt
+		hidden_effect = {
+			529 = { add_manpower = -120000 }
+			LDH_strike = yes
+		}
+	}
+}
+
+country_event = {
+	id = ldhiro.7
+	immediate = { log = "EVT|[THIS.GetTag]|ldhiro.7" }
+	title = ldhiro.7.t
+	desc = ldhiro.7.d
+	picture = GFX_report_event_ow_nuclear
+	is_triggered_only = yes
+
+	option = {
+		name = ldhiro.7.a
+		ai_chance = { base = 90 }
+		custom_effect_tooltip = ldhiro.1.a_tt
+		hidden_effect = {
+			if = {
+				limit = { OR = { 529 = { controller = { NOT = { tag = EFH } is_in_faction_with = EFH } } 529 = { controller = { NOT = { tag = EFH } NOT = { is_full_parasite = yes } NOT = { has_war_with = EFH } NOT = { is_in_faction_with = EFH } } } } }
+				529 = { controller = { country_event = { id = ldhiro.4 days = 1 } } }
+			}
+			529 = { add_manpower = -240000 }
+			LDH_strike = yes
+		}
+	}
+	option = {
+		name = ldhiro.7.b
+		trigger = { NOT = { has_country_flag = LDH_not_let_in } }
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = ldhiro.1.b_tt
+		hidden_effect = { 529 = { controller = { country_event = { id = ldhiro.11 days = 2 } } } }
+	}
+}
+
+country_event = {
+	id = ldhiro.8
+	title = ldhiro.8.t
+	desc = ldhiro.8.d
+	picture = GFX_report_event_ow_company
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldhiro.8"
+		hidden_effect = {
+			set_global_flag = LDH_saved
+			IRS = {
+				add_ideas = proto_supreme_setback
+				country_event = { id = proto_supreme.5 days = 180 }
+			}
+			LDH_close = yes
+		}
+	}
+
+	option = {
+		name = ldhiro.8.a
+		add_tech_bonus = { bonus = 1 uses = 3 category = srp_parasite_tech name = LDH_what_we_dug_up }
+		add_stability = 0.05
+		add_war_support = 0.05
+		529 = { controller = { add_opinion_modifier = { target = EFH modifier = LDH_saved_hiroshima } } }
+	}
+}
+
+country_event = {
+	id = ldhiro.9
+	immediate = { log = "EVT|[THIS.GetTag]|ldhiro.9" }
+	title = ldhiro.9.t
+	desc = ldhiro.9.d
+	picture = GFX_report_event_ow_hive_bulb
+	is_triggered_only = yes
+
+	option = {
+		name = ldhiro.9.a
+		custom_effect_tooltip = ldhiro.9.a_tt
+	}
+}
+
+country_event = {
+	id = ldhiro.11
+	title = ldhiro.11.t
+	desc = ldhiro.11.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldhiro.11" LD_important_event = yes }
+
+	option = {
+		name = ldhiro.11.a
+		ai_chance = { base = 100 }
+		if = {
+			limit = { NOT = { is_in_faction_with = EFH } }
+			give_military_access = EFH
+		}
+		hidden_effect = { EFH = { LDH_start_digging = yes } }
+	}
+	option = {
+		name = ldhiro.11.b
+		ai_chance = { base = 0 }
+		hidden_effect = {
+			EFH = {
+				set_country_flag = LDH_not_let_in
+				country_event = { id = ldhiro.7 days = 1 }
+			}
+		}
+	}
+}
+
+news_event = {
+	id = ldhiro.10
+	immediate = { log = "EVT|[THIS.GetTag]|ldhiro.10" }
+	title = ldhiro.10.t
+	desc = { text = ldhiro.10.d trigger = { 529 = { controller = { NOT = { is_full_parasite = yes } } } } }
+	desc = { text = ldhiro.10.d.hive trigger = { 529 = { LD_hive_controls = yes } } }
+	picture = GFX_news_event_generic_ruins
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ldhiro.10.a
+		trigger = { NOT = { is_full_parasite = yes } }
+	}
+	option = {
+		name = ldhiro.10.b
+		trigger = { is_full_parasite = yes }
+	}
+}
+
+country_event = {
+	id = ldiron.1
+	title = ldiron.1.t
+	desc = { text = ldiron.1.d.japan trigger = { LDI_japan_waits = yes } }
+	desc = { text = ldiron.1.d.war trigger = { NOT = { LDI_japan_waits = yes } country_exists = JAP JAP = { has_war_with = EFH has_capitulated = no } } }
+	desc = { text = ldiron.1.d.fallen trigger = { NOT = { LDI_japan_waits = yes } NOT = { AND = { country_exists = JAP JAP = { has_war_with = EFH has_capitulated = no } } } } }
+	picture = GFX_report_event_ow_snow_train
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldiron.1" LD_important_event = yes hidden_effect = { LDI_count_rail = yes } }
+
+	option = {
+		name = ldiron.1.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = ldiron.1.a_tt
+		hidden_effect = { LDI_depart = yes }
+	}
+	option = {
+		name = ldiron.1.b
+		trigger = { check_variable = { LDI_rail_lost > 2 } }
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = ldiron.1.b_tt
+		set_country_flag = LDI_clearing
+		activate_mission = LDI_clear_the_line
+	}
+	option = {
+		name = ldiron.1.c
+		ai_chance = { base = 0 }
+		add_stability = -0.03
+		set_country_flag = LDI_refused
+	}
+}
+
+country_event = {
+	id = ldiron.2
+	immediate = { log = "EVT|[THIS.GetTag]|ldiron.2" }
+	title = ldiron.2.t
+	desc = { text = ldiron.2.d.japan trigger = { LDI_japan_waits = yes } }
+	desc = { text = ldiron.2.d.empty trigger = { NOT = { LDI_japan_waits = yes } } }
+	picture = GFX_report_event_ow_snow_train
+	is_triggered_only = yes
+
+	option = {
+		name = ldiron.2.a
+		add_war_support = 0.03
+		hidden_effect = {
+			news_event = { id = ldiron.10 hours = 12 }
+			country_event = { id = ldiron.3 days = 40 }
+		}
+	}
+}
+
+country_event = {
+	id = ldiron.3
+	title = ldiron.3.t
+	desc = { text = ldiron.3.d.japan.good trigger = { LDI_japan_waits = yes check_variable = { LDI_rail_lost < 3 } } }
+	desc = { text = ldiron.3.d.japan.half trigger = { LDI_japan_waits = yes check_variable = { LDI_rail_lost > 2 } check_variable = { LDI_rail_lost < 7 } } }
+	desc = { text = ldiron.3.d.japan.last trigger = { LDI_japan_waits = yes check_variable = { LDI_rail_lost > 6 } } }
+	desc = { text = ldiron.3.d.empty.good trigger = { NOT = { LDI_japan_waits = yes } check_variable = { LDI_rail_lost < 3 } } }
+	desc = { text = ldiron.3.d.empty.half trigger = { NOT = { LDI_japan_waits = yes } check_variable = { LDI_rail_lost > 2 } check_variable = { LDI_rail_lost < 7 } } }
+	desc = { text = ldiron.3.d.empty.last trigger = { NOT = { LDI_japan_waits = yes } check_variable = { LDI_rail_lost > 6 } } }
+	picture = GFX_report_event_ow_snow_train
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldiron.3"
+		hidden_effect = {
+			LDI_count_rail = yes
+			log = "LDIRON|arrived|lost=[?LDI_rail_lost]|[GetDateText]"
+		}
+	}
+
+	option = {
+		name = ldiron.3.a
+		clr_country_flag = LDI_on_the_way
+		LDI_deliver = yes
+		hidden_effect = { country_event = { id = ldiron.4 days = 30 } }
+	}
+}
+
+country_event = {
+	id = ldiron.4
+	title = ldiron.4.t
+	desc = { text = ldiron.4.d.china trigger = { country_exists = CHN CHN = { has_capitulated = no NOT = { has_war_with = EFH } } } }
+	desc = { text = ldiron.4.d.fallen trigger = { NOT = { AND = { country_exists = CHN CHN = { has_capitulated = no NOT = { has_war_with = EFH } } } } } }
+	picture = GFX_report_event_ow_hive
+	is_triggered_only = yes
+
+	immediate = {
+		log = "EVT|[THIS.GetTag]|ldiron.4"
+		hidden_effect = {
+			set_global_flag = LDI_story_done
+			log = "LDIRON|the_fourth|[Root.GetTag]|[GetDateText]"
+		}
+	}
+
+	option = {
+		name = ldiron.4.a
+		add_war_support = 0.05
+		army_experience = 25
+	}
+}
+
+news_event = {
+	id = ldiron.10
+	immediate = { log = "EVT|[THIS.GetTag]|ldiron.10" }
+	title = ldiron.10.t
+	desc = ldiron.10.d
+	picture = GFX_news_event_ow_snow_train
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ldiron.10.a
+		trigger = { NOT = { is_full_parasite = yes } }
+	}
+	option = {
+		name = ldiron.10.b
+		trigger = { is_full_parasite = yes }
+	}
+}

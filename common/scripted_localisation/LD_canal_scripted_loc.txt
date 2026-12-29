@@ -1,0 +1,104 @@
+
+defined_text = {
+	name = GetEfhCanal1T
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_1_ours AND = { NOT = { has_completed_focus = EFH_panama_pressure } controls_state = 685 } } }
+		localization_key = EFH_panama_pressure_ours
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_1_war AND = { NOT = { has_completed_focus = EFH_panama_pressure } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_pressure_war
+	}
+	text = { localization_key = EFH_panama_pressure_peace }
+}
+
+defined_text = {
+	name = GetEfhCanal1D
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_1_ours AND = { NOT = { has_completed_focus = EFH_panama_pressure } controls_state = 685 } } }
+		localization_key = EFH_panama_pressure_ours_desc
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_1_war AND = { NOT = { has_completed_focus = EFH_panama_pressure } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_pressure_war_desc
+	}
+	text = { localization_key = EFH_panama_pressure_peace_desc }
+}
+
+defined_text = {
+	name = GetEfhCanal2T
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_2_ours AND = { NOT = { has_completed_focus = EFH_panama_deals } controls_state = 685 } } }
+		localization_key = EFH_panama_deals_ours
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_2_war AND = { NOT = { has_completed_focus = EFH_panama_deals } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_deals_war
+	}
+	text = { localization_key = EFH_panama_deals_peace }
+}
+
+defined_text = {
+	name = GetEfhCanal2D
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_2_ours AND = { NOT = { has_completed_focus = EFH_panama_deals } controls_state = 685 } } }
+		localization_key = EFH_panama_deals_ours_desc
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_2_war AND = { NOT = { has_completed_focus = EFH_panama_deals } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_deals_war_desc
+	}
+	text = { localization_key = EFH_panama_deals_peace_desc }
+}
+
+defined_text = {
+	name = GetEfhCanal3T
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_3_ours AND = { NOT = { has_completed_focus = EFH_panama_cores } controls_state = 685 } } }
+		localization_key = EFH_panama_cores_ours
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_3_war AND = { NOT = { has_completed_focus = EFH_panama_cores } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_cores_war
+	}
+	text = { localization_key = EFH_panama_cores_peace }
+}
+
+defined_text = {
+	name = GetEfhCanal3D
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_3_ours AND = { NOT = { has_completed_focus = EFH_panama_cores } controls_state = 685 } } }
+		localization_key = EFH_panama_cores_ours_desc
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_3_war AND = { NOT = { has_completed_focus = EFH_panama_cores } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_cores_war_desc
+	}
+	text = { localization_key = EFH_panama_cores_peace_desc }
+}
+
+defined_text = {
+	name = GetEfhCanal4T
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_4_ours AND = { NOT = { has_completed_focus = EFH_panama_resistance } controls_state = 685 } } }
+		localization_key = EFH_panama_resistance_ours
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_4_war AND = { NOT = { has_completed_focus = EFH_panama_resistance } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_resistance_war
+	}
+	text = { localization_key = EFH_panama_resistance_peace }
+}
+
+defined_text = {
+	name = GetEfhCanal4D
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_4_ours AND = { NOT = { has_completed_focus = EFH_panama_resistance } controls_state = 685 } } }
+		localization_key = EFH_panama_resistance_ours_desc
+	}
+	text = {
+		trigger = { OR = { has_country_flag = EFH_canal_4_war AND = { NOT = { has_completed_focus = EFH_panama_resistance } LD_canal_in_the_war = yes } } }
+		localization_key = EFH_panama_resistance_war_desc
+	}
+	text = { localization_key = EFH_panama_resistance_peace_desc }
+}
